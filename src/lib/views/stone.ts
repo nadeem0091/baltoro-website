@@ -26,6 +26,7 @@ export type StoneCardView = {
   dimensions: { length: number; width: number; depth: number | null } | null
   shapeName: string | null
   colorName: string | null
+  colorFamily: string | null
   origin: string | null
   originSlug: string | null
   treatment: { name: string; isNone: boolean }
@@ -79,6 +80,7 @@ export function toStoneCardView(doc: Stone): StoneCardView | null {
       d?.length && d?.width ? { length: d.length, width: d.width, depth: d.depth ?? null } : null,
     shapeName: shape?.name ?? null,
     colorName: doc.colorName ?? null,
+    colorFamily: doc.colorFamily ?? null,
     origin: origin ? origin.name : doc.originCountry || null,
     originSlug: origin?.slug ?? null,
     treatment: { name: treatment.name, isNone: Boolean(treatment.isNone) },
@@ -118,6 +120,7 @@ export const STONE_CARD_SELECT = {
   shape: true,
   colorHex: true,
   colorName: true,
+  colorFamily: true,
   images: true,
   carats: true,
   grams: true,

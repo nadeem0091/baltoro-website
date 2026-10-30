@@ -76,6 +76,8 @@ export interface Config {
     shapes: Shape;
     labs: Lab;
     media: Media;
+    testimonials: Testimonial;
+    subscribers: Subscriber;
     pages: Page;
     posts: Post;
     categories: Category;
@@ -106,6 +108,8 @@ export interface Config {
     shapes: ShapesSelect<false> | ShapesSelect<true>;
     labs: LabsSelect<false> | LabsSelect<true>;
     media: MediaSelect<false> | MediaSelect<true>;
+    testimonials: TestimonialsSelect<false> | TestimonialsSelect<true>;
+    subscribers: SubscribersSelect<false> | SubscribersSelect<true>;
     pages: PagesSelect<false> | PagesSelect<true>;
     posts: PostsSelect<false> | PostsSelect<true>;
     categories: CategoriesSelect<false> | CategoriesSelect<true>;
@@ -128,11 +132,13 @@ export interface Config {
   globals: {
     'site-settings': SiteSetting;
     'marketplace-settings': MarketplaceSetting;
+    'our-story': OurStory;
     'currency-rates': CurrencyRate;
   };
   globalsSelect: {
     'site-settings': SiteSettingsSelect<false> | SiteSettingsSelect<true>;
     'marketplace-settings': MarketplaceSettingsSelect<false> | MarketplaceSettingsSelect<true>;
+    'our-story': OurStorySelect<false> | OurStorySelect<true>;
     'currency-rates': CurrencyRatesSelect<false> | CurrencyRatesSelect<true>;
   };
   locale: null;
@@ -702,6 +708,46 @@ export interface Lab {
    * Lower numbers show first.
    */
   order?: number | null;
+  updatedAt: string;
+  createdAt: string;
+}
+/**
+ * Only add words a real client gave you, with their permission.
+ *
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "testimonials".
+ */
+export interface Testimonial {
+  id: number;
+  quote: string;
+  /**
+   * As the client agreed, e.g. "Sarah K."
+   */
+  name: string;
+  /**
+   * e.g. New York
+   */
+  location?: string | null;
+  /**
+   * Optional, e.g. "Jewelry designer"
+   */
+  role?: string | null;
+  permission: boolean;
+  published?: boolean | null;
+  order?: number | null;
+  updatedAt: string;
+  createdAt: string;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "subscribers".
+ */
+export interface Subscriber {
+  id: number;
+  email: string;
+  status?: ('pending' | 'subscribed' | 'unsubscribed') | null;
+  source?: string | null;
+  interests?: (number | GemType)[] | null;
   updatedAt: string;
   createdAt: string;
 }
@@ -1446,6 +1492,14 @@ export interface PayloadLockedDocument {
         value: number | Media;
       } | null)
     | ({
+        relationTo: 'testimonials';
+        value: number | Testimonial;
+      } | null)
+    | ({
+        relationTo: 'subscribers';
+        value: number | Subscriber;
+      } | null)
+    | ({
         relationTo: 'pages';
         value: number | Page;
       } | null)
@@ -1797,6 +1851,33 @@ export interface MediaSelect<T extends boolean = true> {
   focalX?: T;
   focalY?: T;
   sizes?: T | {};
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "testimonials_select".
+ */
+export interface TestimonialsSelect<T extends boolean = true> {
+  quote?: T;
+  name?: T;
+  location?: T;
+  role?: T;
+  permission?: T;
+  published?: T;
+  order?: T;
+  updatedAt?: T;
+  createdAt?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "subscribers_select".
+ */
+export interface SubscribersSelect<T extends boolean = true> {
+  email?: T;
+  status?: T;
+  source?: T;
+  interests?: T;
+  updatedAt?: T;
+  createdAt?: T;
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
@@ -2407,6 +2488,28 @@ export interface MarketplaceSetting {
   createdAt?: string | null;
 }
 /**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "our-story".
+ */
+export interface OurStory {
+  id: number;
+  intro?: string | null;
+  /**
+   * The climb, from the valley floor to K2. Keep each chapter short.
+   */
+  chapters?:
+    | {
+        title: string;
+        body: string;
+        image?: (number | null) | Media;
+        id?: string | null;
+      }[]
+    | null;
+  sourcing?: string | null;
+  updatedAt?: string | null;
+  createdAt?: string | null;
+}
+/**
  * Updated automatically once a day. To fix a rate yourself, use Site Settings → Buying.
  *
  * This interface was referenced by `Config`'s JSON-Schema
@@ -2514,6 +2617,25 @@ export interface MarketplaceSettingsSelect<T extends boolean = true> {
       };
   maskContacts?: T;
   idRetentionDays?: T;
+  updatedAt?: T;
+  createdAt?: T;
+  globalType?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "our-story_select".
+ */
+export interface OurStorySelect<T extends boolean = true> {
+  intro?: T;
+  chapters?:
+    | T
+    | {
+        title?: T;
+        body?: T;
+        image?: T;
+        id?: T;
+      };
+  sourcing?: T;
   updatedAt?: T;
   createdAt?: T;
   globalType?: T;

@@ -66,4 +66,22 @@ Newest at the bottom. Each entry: what we chose, why, and what we gave up.
 
 **Database connection** uses keep-alive and timeouts, because builds on the owner's connection kept failing with `ECONNRESET` mid-query.
 
+## 2026-10-30: Phase 3 (Home & Our Story)
+
+**Living Gem.** A round-brilliant cut is built facet by facet in code (`src/components/three/brilliant.ts`, 57 facets in classic proportions) and rendered with drei's transmission material: refraction, a little dispersion, and a studio of light panels created in code, so no environment file is downloaded. The light follows the cursor; the species changes with scroll (aquamarine → ruby → emerald → sapphire) or a tap/click. It loads after first paint, only with WebGL2, no Save-Data, no reduced-motion, and at least 4 GB memory and 4 cores; it pauses off-screen. Everyone else sees the drawn gem, which is also what the 3D fades in over, so the headline stays the LCP. No bloom post-processing: it cost too much on phones for little gain.
+
+**Hero video mode.** In Site Settings → Home hero, "Full-screen video" swaps the gem for the owner's footage (Cloudinary MP4 with a poster).
+
+**Altitude gauge.** It shows only "Valley floor" and "K2 · 8,611 m" (the one elevation in the brief); chapters in between show names, not numbers, as spec 4.5 asks when an elevation isn't verified. Scenes stay in place with CSS `sticky` rather than GSAP pinning, so scrolling never feels hijacked. GSAP, ScrollTrigger and SplitText load only on that page.
+
+**Our Story content** lives in an editable global (`our-story`). Defaults use only facts from the brief; personal parts are clearly marked `[OWNER: …]` and display as dashed placeholders until replaced.
+
+**Origin map** is a stylized drawing (contour terrain, schematic Indus, Shigar and Hunza rivers, the Baltoro Glacier towards K2), labeled "not to scale", with no political borders. Locality markers are real links positioned from each origin's map position (admin-editable).
+
+**Home sections hide when empty:** journal highlights (no posts yet), testimonials (none yet; each needs a "permission given" tick), featured sellers (only verified sellers with stones on sale).
+
+**Newsletter** sign-ups are stored as "waiting for confirmation"; the confirmation email (double opt-in) comes with Resend in Phase 4. The form answers identically whether or not an address is already subscribed, and has a hidden bot trap. Rate limits and Turnstile come in Phase 4.
+
+**Local builds and stale servers.** On Windows, a production server left running while rebuilding rewrote cached pages with old file names (unstyled pages). Always stop servers before `npm run build`.
+
 **Phase 1 checks.** Typecheck, lint, 18 tests (money + access control against the real database) and the production build all pass. Screenshots at 390/768/1440 are in `docs/screenshots/phase-1`; two phone-width overflow bugs in the stone card were found from them and fixed.

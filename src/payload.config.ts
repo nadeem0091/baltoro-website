@@ -13,8 +13,11 @@ import { AuditLog } from './collections/AuditLog'
 import { GemTypes, Labs, Origins, Shapes, Treatments } from './collections/catalog'
 import { SellerProfiles } from './collections/SellerProfiles'
 import { Stones } from './collections/Stones'
+import { Subscribers } from './collections/Subscribers'
+import { Testimonials } from './collections/Testimonials'
 import { CurrencyRates } from './globals/CurrencyRates'
 import { MarketplaceSettings } from './globals/MarketplaceSettings'
+import { OurStory } from './globals/OurStory'
 import { SiteSettings } from './globals/SiteSettings'
 import { deleteSamplesEndpoint } from './endpoints/samples'
 import { plugins } from './plugins'
@@ -88,6 +91,8 @@ export default buildConfig({
     Shapes,
     Labs,
     Media,
+    Testimonials,
+    Subscribers,
     Pages,
     Posts,
     Categories,
@@ -96,7 +101,7 @@ export default buildConfig({
   serverURL: getServerSideURL(),
   cors: [getServerSideURL()].filter(Boolean),
   csrf: [getServerSideURL()].filter(Boolean),
-  globals: [SiteSettings, MarketplaceSettings, CurrencyRates],
+  globals: [SiteSettings, MarketplaceSettings, OurStory, CurrencyRates],
   endpoints: [deleteSamplesEndpoint],
   plugins,
   secret: process.env.PAYLOAD_SECRET,
