@@ -15,6 +15,7 @@ import { GemTypes, Labs, Origins, Shapes, Treatments } from './collections/catal
 import { SellerProfiles } from './collections/SellerProfiles'
 import { Stones } from './collections/Stones'
 import { Deals } from './collections/commerce/Deals'
+import { MARKETPLACE_COLLECTIONS } from './collections/marketplace'
 import { Orders } from './collections/commerce/Orders'
 import { Notifications, PaymentProofs, RateLimits, SavedSearches } from './collections/commerce/Private'
 import { Subscribers } from './collections/Subscribers'
@@ -23,6 +24,7 @@ import { CurrencyRates } from './globals/CurrencyRates'
 import { MarketplaceSettings } from './globals/MarketplaceSettings'
 import { OurStory } from './globals/OurStory'
 import { SiteSettings } from './globals/SiteSettings'
+import { marketplaceAdminEndpoints } from './endpoints/marketplace-admin'
 import { deleteSamplesEndpoint } from './endpoints/samples'
 import { runScheduledChecks, savedSearchAlerts } from './lib/commerce/scheduled'
 import { Counters } from './lib/counters'
@@ -37,7 +39,7 @@ export default buildConfig({
   admin: {
     components: {
       beforeLogin: ['@/components/BeforeLogin'],
-      beforeDashboard: ['@/components/admin/SampleDataNotice#SampleDataNotice'],
+      beforeDashboard: ['@/components/admin/SampleDataNotice#SampleDataNotice', '@/components/admin/Queues#Queues'],
       graphics: {
         Logo: '@/components/admin/Graphics#AdminLogo',
         Icon: '@/components/admin/Graphics#AdminIcon',
@@ -114,6 +116,7 @@ export default buildConfig({
     Notifications,
     RateLimits,
     Counters,
+    ...MARKETPLACE_COLLECTIONS,
     Pages,
     Posts,
     Categories,
@@ -123,7 +126,7 @@ export default buildConfig({
   cors: [getServerSideURL()].filter(Boolean),
   csrf: [getServerSideURL()].filter(Boolean),
   globals: [SiteSettings, MarketplaceSettings, OurStory, CurrencyRates],
-  endpoints: [deleteSamplesEndpoint],
+  endpoints: [deleteSamplesEndpoint, ...marketplaceAdminEndpoints],
   plugins,
   secret: process.env.PAYLOAD_SECRET,
   sharp,

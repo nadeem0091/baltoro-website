@@ -1,10 +1,12 @@
-import type { Access, CollectionConfig, FieldAccess } from 'payload'
+import type { Access, CollectionConfig, FieldAccess, Where } from 'payload'
 
 import { isSellerUser, isStaffUser, staffField, staffOrDocUserField } from '@/access'
 import { colorFamilyOptions } from '@/domain/colors'
 import { LISTING_CURRENCIES } from '@/domain/money'
 import { moneyField } from '@/fields/money'
 import { STONE_FORMS } from '@/components/stone/gem-art-options'
+
+import { stoneReviewEndpoints } from '@/endpoints/marketplace-admin'
 
 import { auditStatusChange, prepareStone, revalidateStone } from './hooks'
 
@@ -24,9 +26,11 @@ export const STONE_STATUSES = [
 
 const readStones: Access = ({ req: { user } }) => {
   if (isStaffUser(user)) return true
-  const isPublic = { status: { in: [...PUBLIC_STATUSES] } }
+  // Public: listed statuses, from sellers who are not suspended or banned (spec 9.3)
+  const isPublic: Where = { and: [{ status: { in: [...PUBLIC_STATUSES] } }, { 'seller.status': { equals: 'active' } }] }
   if (user?.collection === 'users') {
-    return { or: [isPublic, { sellerUser: { equals: user.id } }] }
+    const where: Where = { or: [isPublic, { sellerUser: { equals: user.id } }] }
+    return where
   }
   return isPublic
 }
@@ -56,12 +60,18 @@ export const Stones: CollectionConfig = {
     update: updateStones,
     delete: ({ req: { user } }) => isStaffUser(user),
   },
+  endpoints: stoneReviewEndpoints,
   hooks: {
     beforeValidate: [prepareStone],
     afterChange: [auditStatusChange, revalidateStone],
     afterDelete: [revalidateStone],
   },
   fields: [
+    {
+      name: 'review',
+      type: 'ui',
+      admin: { components: { Field: '@/components/admin/ListingReview#ListingReview' } },
+    },
     {
       type: 'tabs',
       tabs: [
@@ -471,6 +481,26 @@ export const Stones: CollectionConfig = {
         { name: 'saves', type: 'number', defaultValue: 0, admin: { readOnly: true } },
         { name: 'messages', type: 'number', defaultValue: 0, admin: { readOnly: true } },
         { name: 'offers', type: 'number', defaultValue: 0, admin: { readOnly: true } },
+      ],
+    },
+    {
+      name: 'moderation',
+      type: 'group',
+      access: { read: staffOrDocUserField('sellerUser'), create: staffField, update: staffField },
+      admin: { position: 'sidebar' },
+      fields: [
+        { name: 'note', type: 'textarea', admin: { description: 'Shown to the seller when changes are requested or the listing is rejected.' } },
+        { name: 'reviewedAt', type: 'date', admin: { readOnly: true } },
+      ],
+    },
+    {
+      name: 'fraudFlags',
+      type: 'array',
+      access: { read: staffField, create: () => false, update: () => false },
+      admin: { position: 'sidebar', readOnly: true, description: 'Automatic checks. Look closely before approving.' },
+      fields: [
+        { name: 'code', type: 'text' },
+        { name: 'detail', type: 'text' },
       ],
     },
     {

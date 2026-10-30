@@ -2,11 +2,16 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
 
+import configPromise from '@payload-config'
+import { getPayload } from 'payload'
+
 import { DealButtons, PaymentProofForm } from '@/components/account/AccountForms'
+import { ReviewForm } from '@/components/marketplace/MarketForms'
 import { StepTracker } from '@/components/account/OrderParts'
 import { statusText, type DealState } from '@/domain/deal'
 import { formatMoney } from '@/domain/money'
 import { myOrder } from '@/lib/account'
+import { myReviewState } from '@/lib/marketplace/views'
 import { countryName } from '@/lib/countries'
 import { currentUser } from '@/lib/security'
 import { getSiteSettings } from '@/lib/settings'
@@ -27,6 +32,7 @@ export default async function OrderPage({ params, searchParams }: Props) {
   if (!found) notFound()
   const { order, deals } = found
   const settings = await getSiteSettings()
+  const reviewed = await myReviewState(await getPayload({ config: configPromise }), user, deals.map((d) => d.id))
   const status = order.status as DealState
   const money = (n?: number | null) => formatMoney(n ?? 0, order.currency)
   const a = order.shippingAddress
@@ -145,6 +151,16 @@ export default async function OrderPage({ params, searchParams }: Props) {
                 <p className="bg-basalt p-5 text-ivory">
                   You reported a problem. BALTORO is reviewing it and will contact you; nothing is paid to the seller meanwhile.
                 </p>
+              ) : null}
+              {!seller?.isHouse && ['accepted', 'payout_due', 'completed'].includes(ds) ? (
+                reviewed.has(d.id) ? (
+                  <p className="text-[0.875rem] text-mist">Thank you for reviewing {seller?.shopName}.</p>
+                ) : (
+                  <div className="grid gap-4 border-t border-hairline pt-6">
+                    <p className="text-ivory">How was buying from {seller?.shopName}?</p>
+                    <ReviewForm dealId={d.id} direction="buyer_to_seller" />
+                  </div>
+                )
               ) : null}
             </article>
           )

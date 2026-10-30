@@ -5,6 +5,8 @@ import { formatMoney } from '@/domain/money'
 import { audit } from '@/lib/audit'
 import type { Deal, Order, User } from '@/payload-types'
 
+import { refreshSellerStats } from '@/lib/marketplace/conversations'
+
 import { notifyTeam, notifyUser } from './notify'
 
 /**
@@ -107,8 +109,14 @@ export async function act(
       if (!input.note?.trim()) throw new DealError('Add a short note on the outcome.')
       data.problem = { ...(deal.problem ?? {}), resolution: input.note.trim().slice(0, 2000) }
       break
-    case 'complete':
     case 'release_payout':
+      if (!input.reference?.trim()) throw new DealError('Add the payout reference (bank or wallet transaction ID).')
+      dates.completedAt = now.toISOString()
+      break
+    case 'record_refund':
+      if (!input.reference?.trim()) throw new DealError('Add the refund reference.')
+      break
+    case 'complete':
       dates.completedAt = now.toISOString()
       break
   }
@@ -147,6 +155,31 @@ export async function act(
   const stoneIds = (deal.items ?? []).map((i) => relId(i.stone)).filter((id): id is number => id !== null)
   if (result.to === 'paid') await setStoneStatus(payload, stoneIds, ['reserved'], 'sold')
   if (result.to === 'cancelled') await setStoneStatus(payload, stoneIds, ['reserved'], 'live')
+
+  // The payouts ledger (spec 9.9): what was sent, when, and the reference
+  if (action === 'release_payout' && who !== 'system') {
+    const sellerId = relId(deal.seller)!
+    const profile = await payload.findByID({ collection: 'seller-profiles', id: sellerId, depth: 1, overrideAccess: true })
+    const method = typeof profile.payoutMethod === 'object' && profile.payoutMethod ? profile.payoutMethod.type : null
+    await payload.create({
+      collection: 'payouts',
+      overrideAccess: true,
+      data: {
+        deal: deal.id,
+        seller: sellerId,
+        sellerUser: relId(deal.sellerUser),
+        currency: deal.currency,
+        gross: deal.subtotal ?? 0,
+        commission: deal.commission ?? 0,
+        amount: deal.payoutDue ?? 0,
+        method,
+        reference: input.reference!.trim().slice(0, 200),
+        paidAt: now.toISOString(),
+        recordedBy: who.id,
+      },
+    })
+  }
+  if (result.to === 'accepted' && !deal.isHouse) await refreshSellerStats(payload, relId(deal.seller)!)
 
   const order = await syncOrder(payload, relId(deal.order)!)
   await announce(payload, { deal: next, order, action, to: result.to, input })

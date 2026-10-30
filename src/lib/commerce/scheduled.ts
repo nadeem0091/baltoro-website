@@ -3,6 +3,8 @@ import type { Payload, Where } from 'payload'
 import { refreshRates } from '@/lib/currency'
 import { parseFilters, toWhere } from '@/lib/catalog/filters'
 
+import { expireOffers } from '@/lib/marketplace/conversations'
+
 import { act, DealError } from './deal-service'
 import { notifyUser } from './notify'
 
@@ -104,6 +106,9 @@ export async function runScheduledChecks(
   }
 
   if (opts.orderIds) return report // tests: leave global chores alone
+
+  // Offers past their expiry close themselves
+  await expireOffers(payload, now)
 
   // 5. Daily currency rates (refreshRates is a no-op if the service is down)
   const rates = await payload.findGlobal({ slug: 'currency-rates', overrideAccess: true, depth: 0 })

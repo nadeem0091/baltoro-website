@@ -1,4 +1,5 @@
-import type { Access, CollectionConfig, Where } from 'payload'
+import { revalidateTag } from 'next/cache'
+import type { Access, CollectionAfterChangeHook, CollectionConfig, Where } from 'payload'
 import { slugField } from 'payload'
 
 import { isStaffUser, staffField, staffOnly } from '@/access'
@@ -13,10 +14,17 @@ const readProfiles: Access = ({ req: { user } }) => {
   return { status: { equals: 'active' } }
 }
 
-const staffOrProfileOwner: Access = ({ req: { user } }) => {
-  if (isStaffUser(user)) return true
-  if (!user || user.collection !== 'users') return false
-  return { user: { equals: user.id } }
+/** Storefronts, cards and stone pages show shop names and ratings: refresh them after a change. */
+const refreshShops: CollectionAfterChangeHook = ({ doc, context }) => {
+  if (!context.disableRevalidate) {
+    try {
+      revalidateTag('seller-profiles', 'max')
+      revalidateTag('stones', 'max')
+    } catch {
+      // Outside a Next.js request (scripts): nothing cached to refresh
+    }
+  }
+  return doc
 }
 
 export const SellerProfiles: CollectionConfig = {
@@ -30,9 +38,11 @@ export const SellerProfiles: CollectionConfig = {
   access: {
     read: readProfiles,
     create: staffOnly, // created by approving a seller application (Phase 5)
-    update: staffOrProfileOwner,
+    // Sellers change their storefront through the seller area (updateStorefront), never the raw API
+    update: staffOnly,
     delete: staffOnly,
   },
+  hooks: { afterChange: [refreshShops] },
   fields: [
     { name: 'shopName', type: 'text', required: true },
     slugField({ fieldToUse: 'shopName' }),
@@ -134,6 +144,21 @@ export const SellerProfiles: CollectionConfig = {
           ],
         },
       ],
+    },
+    {
+      name: 'commissionOverride',
+      type: 'number',
+      min: 0,
+      max: 100,
+      access: { read: staffField, create: staffField, update: staffField },
+      admin: { position: 'sidebar', description: 'Commission % for this seller only. Empty = Marketplace Settings.' },
+    },
+    {
+      name: 'payoutMethod',
+      type: 'relationship',
+      relationTo: 'payout-methods',
+      access: { read: ({ req: { user }, doc }) => isStaffUser(user) || Boolean(user && doc && (typeof doc.user === 'object' ? doc.user?.id : doc.user) === user.id), create: staffField, update: staffField },
+      admin: { position: 'sidebar' },
     },
     {
       name: 'isSample',

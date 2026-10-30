@@ -67,5 +67,503 @@
     "originUnknown": "Origin unknown",
     "pieces": "{count} pcs",
     "sample": "Sample"
+  },
+  "account": {
+    "nav": {
+      "label": "Account",
+      "yourAccount": "Your account",
+      "overview": "Overview",
+      "orders": "Orders",
+      "messages": "Messages",
+      "offers": "Offers",
+      "wishlist": "Wishlist",
+      "searches": "Saved searches",
+      "notifications": "Notifications",
+      "settings": "Settings & addresses",
+      "sellerArea": "Seller area",
+      "startSelling": "Start selling",
+      "signOut": "Sign out"
+    }
+  },
+  "selling": {
+    "nav": {
+      "label": "Seller area",
+      "overview": "Overview",
+      "listings": "Listings",
+      "messages": "Messages",
+      "offers": "Offers",
+      "deals": "Deals",
+      "earnings": "Earnings",
+      "reviews": "Reviews",
+      "storefront": "Storefront",
+      "payout": "Payout details",
+      "help": "Help",
+      "verified": "Verified Seller",
+      "levelNew": "New seller",
+      "levelTrusted": "Trusted seller",
+      "suspended": "Your shop is suspended. Please contact BALTORO."
+    },
+    "overview": {
+      "title": "Overview",
+      "addStone": "Add a stone",
+      "live": "Live listings",
+      "pending": "Waiting for review",
+      "views": "Views",
+      "unread": "Unread messages",
+      "offers": "Open offers",
+      "deals": "Deals in progress",
+      "toShip": "{count, plural, one {# deal is} other {# deals are}} waiting for you to ship",
+      "shipBy": "ship by {date}",
+      "moneyTitle": "Money",
+      "earningsPending": "Coming to you",
+      "earningsPendingNote": "Paid after the buyer accepts the stone.",
+      "earningsPaid": "Paid to you",
+      "earningsLink": "See all payouts"
+    },
+    "listings": {
+      "title": "Your listings",
+      "add": "Add a stone",
+      "filter": "Show listings",
+      "group": {
+        "all": "All",
+        "live": "Live",
+        "pending": "Review",
+        "draft": "Drafts",
+        "paused": "Paused",
+        "sold": "Sold"
+      },
+      "status": {
+        "draft": "Draft",
+        "pending": "In review",
+        "changes": "Changes needed",
+        "live": "Live",
+        "paused": "Paused",
+        "reserved": "Reserved",
+        "sold": "Sold",
+        "rejected": "Not accepted",
+        "archived": "Archived"
+      },
+      "viewsCount": "{count, plural, one {# view} other {# views}}",
+      "noteFromBaltoro": "Note from BALTORO",
+      "emptyAll": "You have no listings yet. Add your first stone: it takes a few minutes from your phone.",
+      "emptyGroup": "Nothing here.",
+      "edit": "Edit",
+      "pause": "Pause",
+      "resume": "Put back on sale",
+      "markSold": "Sold elsewhere",
+      "duplicate": "Duplicate",
+      "confirmSold": "Mark this stone as sold elsewhere? It will leave the collection."
+    },
+    "wizard": {
+      "titleNew": "Add a stone",
+      "titleEdit": "Edit listing",
+      "noteFromBaltoro": "Note from BALTORO",
+      "locked": "Reserved, sold or rejected listings cannot be edited.",
+      "stepsLabel": "Steps",
+      "steps": {
+        "photos": "Photos & video",
+        "what": "What is it",
+        "size": "Size",
+        "nature": "Nature & treatment",
+        "price": "Price",
+        "review": "Review"
+      },
+      "intro": {
+        "photos": "Add at least {min} sharp photos in daylight: face up, side and back. A short video helps buyers most. The first photo is the cover.",
+        "what": "Tell buyers what the stone is.",
+        "size": "Weigh it and measure it. Cut stones need length and width in millimeters.",
+        "nature": "Say honestly if the stone is natural and how it was treated. BALTORO checks this.",
+        "price": "Set your price. You can also let buyers make offers.",
+        "review": "Check everything, then send it."
+      },
+      "addPhotos": "Add photos or a video",
+      "photosLabel": "Photos",
+      "cover": "Cover",
+      "moveEarlier": "Move earlier",
+      "moveLater": "Move later",
+      "remove": "Remove",
+      "videoAdded": "Video added",
+      "photoTips": "Tips: clean the stone, use daylight near a window, no filters. Show inclusions honestly.",
+      "choose": "Choose…",
+      "originUnknown": "Not known",
+      "natural": "Natural",
+      "labCreated": "Lab-created",
+      "priceOnRequest": "Price on request",
+      "acceptOffers": "Let buyers make offers",
+      "disclosure": "Every treatment must be disclosed. A stone sold with a hidden treatment is refunded and the seller can be banned.",
+      "fields": {
+        "gem": "Gem type",
+        "variety": "Variety or trade name",
+        "form": "Form",
+        "shape": "Shape",
+        "colorName": "Color, in your words",
+        "colorFamily": "Color group",
+        "clarity": "Clarity",
+        "carats": "Weight in carats",
+        "grams": "Weight in grams",
+        "length": "Length (mm)",
+        "width": "Width (mm)",
+        "depth": "Depth (mm)",
+        "pieces": "Number of pieces",
+        "nature": "Nature",
+        "treatment": "Treatment",
+        "treatmentNotes": "Treatment details",
+        "origin": "Origin",
+        "originCountry": "Country of origin",
+        "currency": "Currency",
+        "unit": "Price is per",
+        "price": "Price",
+        "minimumOffer": "Lowest offer you will consider",
+        "shortDescription": "Short description",
+        "shipsFromCity": "Ships from (city)",
+        "shipsFromCountry": "Ships from (country)"
+      },
+      "hints": {
+        "variety": "For example: Paraiba, padparadscha, rubellite.",
+        "colorName": "For example: medium sky blue.",
+        "weight": "Give carats for cut stones, grams for rough and specimens.",
+        "treatmentNotes": "For example: heated, minor oil. Write what you know.",
+        "price": "Numbers only, for example 1250 or 1250.50.",
+        "minimumOffer": "Private. Buyers never see it. Offers below it are declined for you.",
+        "shortDescription": "One or two sentences. No phone numbers or links."
+      },
+      "clarity": {
+        "loupe-clean": "Loupe clean",
+        "eye-clean": "Eye clean",
+        "slightly-included": "Slightly included",
+        "included": "Included",
+        "opaque": "Opaque"
+      },
+      "unit": {
+        "stone": "",
+        "carat": "/ ct",
+        "gram": "/ g",
+        "kg": "/ kg",
+        "lot": "/ lot"
+      },
+      "unitName": {
+        "stone": "Stone",
+        "carat": "Carat",
+        "gram": "Gram",
+        "kg": "Kilogram",
+        "lot": "Lot"
+      },
+      "reviewNew": "As a new seller, BALTORO reviews each listing before it goes live. This usually takes a day.",
+      "reviewTrusted": "As a Trusted seller, your listing goes live as soon as you publish it.",
+      "back": "Back",
+      "next": "Next",
+      "saving": "Saving…",
+      "publish": "Publish",
+      "sendForReview": "Send for review",
+      "saveDraft": "Save as draft",
+      "draftSaved": "Draft saved.",
+      "errors": {
+        "gem": "Choose the gem type first.",
+        "treatment": "Choose the treatment (or None)."
+      },
+      "ticket": {
+        "label": "How your listing looks so far",
+        "gem": "Gem",
+        "form": "Form",
+        "weight": "Weight",
+        "size": "Size",
+        "nature": "Nature",
+        "treatment": "Treatment",
+        "photos": "Photos",
+        "price": "Price"
+      },
+      "payout": {
+        "empty": "Set a price to see what you will receive.",
+        "receive": "You will receive",
+        "detail": "{price} minus BALTORO’s {percent}% commission ({commission})"
+      }
+    },
+    "offers": {
+      "title": "Offers",
+      "intro": "Buyers can offer less than your price. Accept, decline, or send a counter-offer. Offers expire on their own.",
+      "offerLine": "{name} offers",
+      "listedAt": "listed at {price}",
+      "expires": "Expires {date}",
+      "emptyOpen": "No open offers.",
+      "past": "Earlier offers",
+      "accept": "Accept",
+      "counter": "Counter",
+      "decline": "Decline",
+      "counterLabel": "Your counter-offer ({currency})",
+      "sendCounter": "Send counter-offer",
+      "status": {
+        "pending": "Open",
+        "countered": "You countered",
+        "accepted": "Accepted",
+        "declined": "Declined",
+        "expired": "Expired",
+        "withdrawn": "Withdrawn",
+        "purchased": "Bought"
+      }
+    },
+    "deals": {
+      "title": "Deals",
+      "intro": "Every sale goes through Secure Deal. The buyer pays BALTORO; you are paid after the buyer accepts the stone.",
+      "routeA": "Ships through BALTORO",
+      "routeB": "You ship to the buyer",
+      "price": "Price",
+      "commission": "Commission",
+      "youReceive": "You receive",
+      "shipToBaltoro": "The buyer has paid. Please pack the stone well and send it to BALTORO for inspection:",
+      "addressByEmail": "BALTORO will send you the address by email.",
+      "shipToBuyer": "The buyer has paid. Please send the stone, fully insured, to:",
+      "shipBy": "Please ship by {date}",
+      "markShipped": "Mark as shipped",
+      "carrier": "Courier",
+      "trackingNumber": "Tracking number",
+      "trackingUrl": "Tracking link (optional)",
+      "tracking": "Tracking",
+      "rateBuyer": "How was this buyer? Only sellers see buyer ratings.",
+      "empty": "No deals yet. When a buyer pays for one of your stones, it appears here."
+    },
+    "earnings": {
+      "title": "Earnings & payouts",
+      "intro": "You are paid after the buyer accepts the stone, to the account in Payout details.",
+      "pending": "Coming to you",
+      "paid": "Payouts sent",
+      "date": "Date",
+      "deal": "Deal",
+      "gross": "Price",
+      "commission": "Commission",
+      "amount": "Paid to you",
+      "reference": "Reference",
+      "none": "No payouts yet."
+    },
+    "reviews": {
+      "title": "Reviews",
+      "intro": "Buyers rate you after each completed deal. You can reply once to each review.",
+      "empty": "No reviews yet.",
+      "replyLabel": "Your reply (shown under the review)",
+      "replySend": "Post reply"
+    },
+    "storefront": {
+      "title": "Storefront",
+      "view": "View your shop",
+      "intro": "Your shop page on BALTORO. Your shop name, level and Verified mark are managed by BALTORO.",
+      "logo": "Logo (square)",
+      "banner": "Banner (wide)",
+      "upload": "Choose a picture",
+      "remove": "Remove",
+      "tagline": "One short line about your shop",
+      "story": "Your story",
+      "storyHint": "Where your stones come from, how long you have worked with them. Facts, no phone numbers or links.",
+      "specialties": "Specialties",
+      "save": "Save storefront",
+      "saving": "Saving…"
+    },
+    "payout": {
+      "title": "Payout details",
+      "intro": "Where BALTORO sends your money. Only you and the BALTORO Owner can see these details.",
+      "current": "Current",
+      "noneYet": "Not set yet.",
+      "change": "Change payout details",
+      "changeNote": "For your safety, BALTORO confirms every change with you before the next payout.",
+      "type": "How do you want to be paid?",
+      "choose": "Choose…",
+      "types": {
+        "iban": "Bank account (IBAN)",
+        "jazzcash": "JazzCash",
+        "easypaisa": "Easypaisa",
+        "payoneer": "Payoneer",
+        "wire": "International wire"
+      },
+      "accountName": "Name on the account",
+      "accountNameHint": "Must match your ID document.",
+      "details": "Account details",
+      "detailsHint": "IBAN or account number and bank name; or wallet number; or Payoneer email; or SWIFT details.",
+      "save": "Save payout details"
+    },
+    "apply": {
+      "title": "Sell on BALTORO",
+      "verifyFirst": "Please confirm your email address first. Check your inbox for the link.",
+      "waiting": "Your application for {shop} is with BALTORO.",
+      "waitingNote": "We check every seller by hand. We will email you when it is reviewed.",
+      "moreInfo": "BALTORO needs a little more information. Please read the note, then send your application again.",
+      "rejected": "Your earlier application was not accepted.",
+      "intro1": "Verified sellers list their stones on BALTORO and sell to buyers worldwide. Buyers pay BALTORO, and you are paid after the buyer accepts the stone.",
+      "intro2": "New sellers pay {percent}% commission on each sale. Nothing to pay before you sell.",
+      "intro3": "As a new seller, each listing is reviewed and stones come to BALTORO for inspection before reaching the buyer.",
+      "secureDealLink": "How Secure Deal works",
+      "shop": "Your shop",
+      "shopName": "Shop name",
+      "about": "About you",
+      "aboutHint": "Who you are and where your stones come from. At least a few sentences.",
+      "city": "City",
+      "phone": "Phone or WhatsApp",
+      "phoneHint": "With country code. Only BALTORO sees it.",
+      "sellerType": "You are a",
+      "choose": "Choose…",
+      "types": {
+        "miner": "Miner",
+        "dealer": "Dealer",
+        "cutter": "Cutter",
+        "collector": "Collector",
+        "company": "Company"
+      },
+      "specialties": "Gems you sell most",
+      "identity": "Your identity",
+      "identityNote": "Kept private. Only the BALTORO Owner can open these files, and they are deleted after the retention period.",
+      "idDocument": "CNIC or passport (photo or PDF)",
+      "idDocumentHint": "Both sides of a CNIC, or the photo page of a passport.",
+      "selfie": "Selfie holding the same document",
+      "selfieHint": "Your face and the document must both be clear.",
+      "business": "Business documents (optional)",
+      "businessHint": "Up to 3 files, for example a mining license or company registration.",
+      "payout": "How you are paid",
+      "payoutNote": "Private. Only you and the BALTORO Owner can see this.",
+      "agreement": "I accept the Seller Agreement and fees, and I will disclose every treatment honestly.",
+      "agreementLink": "Read the Seller Agreement",
+      "submit": "Send application",
+      "sending": "Sending…",
+      "backToAccount": "Back to your account"
+    },
+    "help": {
+      "title": "Help for sellers",
+      "intro": "The short version of how selling on BALTORO works.",
+      "photos": {
+        "title": "Good photos",
+        "body": [
+          "Add at least {minPhotos} photos. Use daylight near a window, not direct sun. Clean the stone first.",
+          "Show the face, the side and the back. Put a ruler or coin beside it once, so buyers see the size.",
+          "No filters and no editing of color. Buyers return stones that look different from the photos."
+        ]
+      },
+      "video": {
+        "title": "Short video",
+        "body": [
+          "A 10 to 30 second video sells better than any photo. Turn the stone slowly in daylight.",
+          "Uploads continue in small pieces, so a weak connection is fine. If it stops, press Retry."
+        ]
+      },
+      "disclosure": {
+        "title": "Honest disclosure",
+        "body": [
+          "Say if the stone is heated, oiled, filled or treated in any way. If you do not know, say so in the treatment details.",
+          "Only natural stones can be listed. Hidden treatments or imitations mean a refund to the buyer and can end your account."
+        ]
+      },
+      "shipping": {
+        "title": "Shipping",
+        "body": [
+          "When a buyer pays, you have {shipDays} days to ship. New sellers send the stone to BALTORO, which inspects it and sends it to the buyer.",
+          "Always pack the stone in a gem paper inside a small hard box, and enter the tracking number in Deals."
+        ]
+      },
+      "fees": {
+        "title": "Fees",
+        "body": ["Your commission is {percent}% of the price. You see exactly what you will receive before you publish, and on every deal."]
+      },
+      "payouts": {
+        "title": "Getting paid",
+        "body": [
+          "The buyer has {inspectionDays} days after delivery to inspect the stone. When they accept, or the time passes, your payout is due.",
+          "BALTORO sends it to your account in Payout details and you see the reference in Earnings."
+        ]
+      },
+      "outside": {
+        "title": "Stay on BALTORO",
+        "body": [
+          "Phone numbers, emails and links in messages are hidden until a deal is paid. Deals outside BALTORO are not protected, for you or for the buyer.",
+          "If a buyer asks to pay you directly, please report the message."
+        ]
+      }
+    }
+  },
+  "market": {
+    "messages": {
+      "title": "Messages",
+      "intro": "Your conversations with sellers and buyers. Keep every deal on BALTORO: it protects both sides.",
+      "empty": "No messages yet. You can ask a seller about any stone from its page.",
+      "unread": "Unread",
+      "asSeller": "about your stone",
+      "asBuyer": "",
+      "all": "All messages",
+      "newTitle": "Message {shop}",
+      "verifyFirst": "Please confirm your email address before sending messages.",
+      "videoRequest": "Hello, could you send a short video of this stone in daylight? Thank you.",
+      "listLabel": "Messages",
+      "you": "You",
+      "photo": "Photo",
+      "write": "Your message",
+      "placeholder": "Write your message…",
+      "attach": "Add photos or a video",
+      "addPhoto": "Add a photo or video",
+      "attached": "{count, plural, one {# file} other {# files}} attached",
+      "send": "Send",
+      "sending": "Sending…",
+      "error": "The message was not sent. Please try again.",
+      "maskedNote": "Contact details were hidden",
+      "maskedSent": "Contact details are hidden until a deal is paid. Deals outside BALTORO aren’t protected.",
+      "protection": "Phone numbers, emails and links are hidden until a deal is paid. BALTORO can read conversations when handling a dispute or a report.",
+      "report": "Report this conversation"
+    },
+    "offers": {
+      "title": "Your offers",
+      "intro": "Offers you made on stones. When a seller accepts, you can buy at that price for a limited time.",
+      "sent": "Your offer was sent. We will email you when the seller answers.",
+      "empty": "You have not made any offers.",
+      "yourOffer": "Your offer",
+      "listedAt": "Listed at {price}",
+      "counterIs": "The seller’s counter-offer:",
+      "buyAt": "Accepted. You can buy it for {price}",
+      "until": "until {date}.",
+      "goBuy": "Buy at this price",
+      "acceptCounter": "Accept counter-offer",
+      "withdraw": "Withdraw offer",
+      "state": {
+        "pending": "Waiting for the seller.",
+        "countered": "The seller made a counter-offer.",
+        "accepted": "Accepted.",
+        "declined": "Declined.",
+        "expired": "Expired.",
+        "withdrawn": "You withdrew this offer.",
+        "purchased": "Bought."
+      },
+      "newTitle": "Make an offer",
+      "newIntro": "The seller can accept, decline or counter. If they accept, you can buy at your price for a limited time. Payment still goes through Secure Deal.",
+      "notOpen": "This seller is not taking offers on this stone.",
+      "verifyFirst": "Please confirm your email address before making offers.",
+      "amount": "Your offer ({currency}, for the whole listing)",
+      "validFor": "Offer valid for",
+      "days": "{count, plural, one {# day} other {# days}}",
+      "message": "Message to the seller (optional)",
+      "send": "Send offer",
+      "sending": "Sending…"
+    },
+    "reviews": {
+      "overall": "Overall",
+      "accuracy": "As described",
+      "communication": "Communication",
+      "shipping": "Shipping",
+      "comment": "A few words (optional)",
+      "submit": "Post review"
+    },
+    "report": {
+      "title": {
+        "stone": "Report this listing",
+        "thread": "Report this conversation",
+        "seller": "Report this seller"
+      },
+      "intro": "Tell BALTORO what is wrong. Reports are private: the other person is not told who reported them.",
+      "reason": "What is the problem?",
+      "choose": "Choose…",
+      "reasons": {
+        "misdescribed": "Not as described",
+        "treatment": "Treatment not disclosed",
+        "imitation": "Imitation or lab-created sold as natural",
+        "prohibited": "Item not allowed",
+        "fraud": "Suspected fraud",
+        "outside": "Asked to deal outside BALTORO",
+        "abuse": "Rude or abusive",
+        "other": "Something else"
+      },
+      "details": "Details",
+      "submit": "Send report"
+    }
   }
 }

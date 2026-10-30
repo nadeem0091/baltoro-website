@@ -1,0 +1,81 @@
+import 'server-only'
+
+import type { Payload } from 'payload'
+
+import type { WizardInitial, WizardOptions } from '@/components/selling/ListingWizard'
+import { STONE_FORMS } from '@/components/stone/gem-art-options'
+import { COLOR_FAMILIES } from '@/domain/colors'
+import { fromMinor } from '@/domain/money'
+import type { Media, SellerProfile, Stone } from '@/payload-types'
+
+/** Choices for the listing wizard come from the collections the Owner manages (never hard-coded). */
+export async function wizardOptions(payload: Payload, profile: SellerProfile): Promise<WizardOptions> {
+  const list = (collection: 'gem-types' | 'treatments' | 'shapes' | 'origins') =>
+    payload.find({ collection, depth: 0, limit: 200, sort: 'order', overrideAccess: false, pagination: false })
+  const [gems, treatments, shapes, origins, settings] = await Promise.all([
+    list('gem-types'),
+    list('treatments'),
+    list('shapes'),
+    list('origins'),
+    payload.findGlobal({ slug: 'marketplace-settings', depth: 0, overrideAccess: true }),
+  ])
+  return {
+    gems: gems.docs.map((g) => ({ id: g.id, name: (g as { name: string }).name, color: (g as { color?: string }).color })),
+    treatments: treatments.docs.map((x) => ({ id: x.id, name: (x as { name: string }).name, isNone: Boolean((x as { isNone?: boolean }).isNone) })),
+    shapes: shapes.docs.map((s) => ({ id: s.id, name: (s as { name: string }).name })),
+    origins: origins.docs.map((o) => ({ id: o.id, name: (o as { name: string }).name })),
+    forms: STONE_FORMS.map((f) => ({ value: f.value, label: f.label })),
+    colors: COLOR_FAMILIES.map((c) => ({ value: c.value, label: c.label, hex: c.hex })),
+    minPhotos: settings.minPhotos ?? 3,
+    trusted: profile.level === 'trusted',
+    allowLabCreated: Boolean(settings.allowLabCreated) && !settings.naturalOnly,
+  }
+}
+
+const rel = (v: unknown) => (v && typeof v === 'object' ? String((v as { id: number }).id) : v ? String(v) : '')
+const str = (n: number | null | undefined) => (typeof n === 'number' ? String(n) : '')
+const money = (n: number | null | undefined) => (typeof n === 'number' ? String(fromMinor(n)) : '')
+const media = (list: Stone['images']) =>
+  (list ?? [])
+    .map((m) => (m && typeof m === 'object' ? (m as Media) : null))
+    .filter((m): m is Media => Boolean(m?.url))
+    .map((m) => ({ id: m.id, url: m.url! }))
+
+export function wizardInitial(s: Stone | null): WizardInitial {
+  if (!s) return { id: null, status: null, images: [], videos: [], values: {} }
+  return {
+    id: s.id,
+    status: s.status,
+    images: media(s.images),
+    videos: media(s.videos as Stone['images']),
+    values: {
+      gemType: rel(s.gemType),
+      variety: s.variety ?? '',
+      form: s.form,
+      shape: rel(s.shape),
+      colorName: s.colorName ?? '',
+      colorFamily: s.colorFamily ?? '',
+      clarity: s.clarity ?? '',
+      carats: str(s.carats),
+      grams: str(s.grams),
+      length: str(s.dimensions?.length),
+      width: str(s.dimensions?.width),
+      depth: str(s.dimensions?.depth),
+      pieces: str(s.pieces),
+      nature: s.nature === 'lab-created' ? 'lab-created' : 'natural',
+      treatment: rel(s.treatment),
+      treatmentNotes: s.treatmentNotes ?? '',
+      origin: rel(s.origin),
+      originCountry: s.originCountry ?? '',
+      currency: s.currency,
+      pricingUnit: s.pricingUnit,
+      price: money(s.price),
+      priceOnRequest: Boolean(s.priceOnRequest),
+      acceptOffers: Boolean(s.acceptOffers),
+      minimumOffer: money(s.minimumOffer),
+      shortDescription: s.shortDescription ?? '',
+      shipsFromCity: s.shipsFrom?.city ?? '',
+      shipsFromCountry: s.shipsFrom?.country ?? '',
+    },
+  }
+}

@@ -3,6 +3,8 @@ import type { Payload } from 'payload'
 import { deadlines, payout } from '@/domain/deal'
 import { formatMoney, toMinor } from '@/domain/money'
 import { audit } from '@/lib/audit'
+import { commissionFor } from '@/lib/marketplace/listings'
+import { acceptedOfferPrice } from '@/lib/marketplace/conversations'
 import { maxSuffix, nextCounter } from '@/lib/counters'
 import { getRates } from '@/lib/currency'
 import type { Order, SellerProfile, Stone, User } from '@/payload-types'
@@ -96,11 +98,20 @@ export async function checkout(
   })
   if (found.docs.length !== ids.length) throw new DealError('One of these stones is no longer available.')
 
+  // Accepted offers: the buyer pays the agreed price within the checkout window (spec 8)
+  const offerPrices = new Map<number, { offerId: number; price: number }>()
+  for (const s of found.docs) {
+    const o = await acceptedOfferPrice(payload, user.id, s.id, now)
+    if (o) offerPrices.set(s.id, o)
+  }
+  const priceOf = (s: Stone) => offerPrices.get(s.id)?.price ?? linePrice(s)
+
   for (const s of found.docs) {
     const seller = s.seller as SellerProfile
     if (s.status !== 'live') throw new DealError(`${s.title} is no longer available.`)
     if (s.nature === 'imitation') throw new DealError(`${s.title} cannot be sold.`)
-    if (s.priceOnRequest || linePrice(s) === null) throw new DealError(`${s.title} is priced on request. Please message us.`)
+    if ((s.priceOnRequest && !offerPrices.has(s.id)) || priceOf(s) === null)
+      throw new DealError(`${s.title} is priced on request. Please message us.`)
     if (!seller?.isHouse && !settings.marketplaceCheckout)
       throw new DealError(`${s.title} is sold by ${seller?.shopName}. Buying from verified sellers opens soon; message us meanwhile.`)
     if (relId(s.sellerUser) === user.id) throw new DealError('You cannot buy your own stone.')
@@ -139,16 +150,16 @@ export async function checkout(
         bySeller.set(sid, [...(bySeller.get(sid) ?? []), s])
       }
 
-      const dealDrafts = [...bySeller.values()].map((group) => {
+      const dealDrafts = await Promise.all([...bySeller.values()].map(async (group) => {
         const seller = group[0].seller as SellerProfile
         const items = group.map((s) => ({
           stone: s.id,
           sku: s.sku ?? '',
-          title: s.title ?? '',
-          unit: s.pricingUnit,
+          title: (s.title ?? '') + (offerPrices.has(s.id) ? ' (accepted offer)' : ''),
+          unit: offerPrices.has(s.id) ? 'stone' : s.pricingUnit,
           quantity: 1,
-          unitPrice: s.price ?? 0,
-          lineTotal: linePrice(s)!,
+          unitPrice: offerPrices.get(s.id)?.price ?? s.price ?? 0,
+          lineTotal: priceOf(s)!,
         }))
         const subtotal = items.reduce((n, i) => n + i.lineTotal, 0)
         let shippingFee = 0
@@ -160,8 +171,12 @@ export async function checkout(
           if (feeUsd === null) quoted = false
           else shippingFee = currency === 'USD' ? toMinor(feeUsd) : Math.round(toMinor(feeUsd) * (rates[currency] ?? 0))
         }
-        const pct = seller.isHouse ? 0 : seller.level === 'trusted' ? (settings.commissionTrusted ?? settings.commissionDefault) : (settings.commissionNew ?? settings.commissionDefault)
-        const money = seller.isHouse ? { commission: 0, payout: 0 } : payout(subtotal, pct)
+        // Commission per line (rules can differ by form), summed for the deal
+        let commission = 0
+        if (!seller.isHouse) {
+          for (const s of group) commission += payout(priceOf(s)!, await commissionFor(payload, seller, s.form)).commission
+        }
+        const money = { commission, payout: Math.max(0, subtotal - commission) }
         return {
           seller,
           items,
@@ -172,7 +187,7 @@ export async function checkout(
           payoutDue: money.payout,
           route: seller.isHouse ? null : settings.allowRouteB && seller.level === 'trusted' ? ('B' as const) : ('A' as const),
         }
-      })
+      }))
 
       const subtotal = dealDrafts.reduce((n, d) => n + d.subtotal, 0)
       const shippingFee = dealDrafts.reduce((n, d) => n + d.shippingFee, 0)
@@ -227,6 +242,10 @@ export async function checkout(
         dealIds.push(deal.id)
       }
       const saved = await payload.update({ collection: 'orders', id: order.id, data: { deals: dealIds }, overrideAccess: true })
+      for (const s of stones) {
+        const o = offerPrices.get(s.id)
+        if (o) await payload.update({ collection: 'offers', id: o.offerId, data: { status: 'purchased' }, overrideAccess: true })
+      }
       orders.push(saved as Order)
 
       await audit(payload, undefined, {

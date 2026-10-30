@@ -1,4 +1,4 @@
-import type { Access, CollectionConfig } from 'payload'
+import type { Access, CollectionConfig, Where } from 'payload'
 
 import {
   FixedToolbarFeature,
@@ -8,7 +8,7 @@ import {
 import path from 'path'
 import { fileURLToPath } from 'url'
 
-import { anyone, isSellerUser, isStaffUser, staffField } from '@/access'
+import { isSellerUser, isStaffUser, staffField } from '@/access'
 
 const filename = fileURLToPath(import.meta.url)
 const dirname = path.dirname(filename)
@@ -19,6 +19,15 @@ const staffOrUploader: Access = ({ req: { user } }) => {
   return { uploadedBy: { equals: user.id } }
 }
 
+/** Message attachments are not listed publicly: only their uploader and staff read them here (participants get them via the conversation). */
+const readMedia: Access = ({ req: { user } }) => {
+  if (isStaffUser(user)) return true
+  // Older files have no purpose set: they are public
+  const notPrivate: Where = { or: [{ purpose: { exists: false } }, { purpose: { not_equals: 'message' } }] }
+  if (!user || user.collection !== 'users') return notPrivate
+  return { or: [notPrivate, { uploadedBy: { equals: user.id } }] }
+}
+
 // Files are stored on Cloudinary (see payload.config plugins and src/lib/cloudinary).
 export const Media: CollectionConfig = {
   slug: 'media',
@@ -27,7 +36,7 @@ export const Media: CollectionConfig = {
   access: {
     create: ({ req: { user } }) => isStaffUser(user) || isSellerUser(user),
     delete: staffOrUploader,
-    read: anyone,
+    read: readMedia,
     update: staffOrUploader,
   },
   hooks: {
@@ -54,6 +63,25 @@ export const Media: CollectionConfig = {
       }),
     },
     {
+      name: 'purpose',
+      type: 'select',
+      defaultValue: 'public',
+      index: true,
+      options: [
+        { label: 'Public', value: 'public' },
+        { label: 'Message attachment', value: 'message' },
+      ],
+      access: { create: () => false, update: () => false },
+      admin: { position: 'sidebar', readOnly: true },
+    },
+    {
+      name: 'phash',
+      type: 'text',
+      index: true,
+      access: { read: staffField, create: () => false, update: () => false },
+      admin: { hidden: true },
+    },
+    {
       name: 'uploadedBy',
       type: 'relationship',
       relationTo: 'users',
@@ -62,6 +90,8 @@ export const Media: CollectionConfig = {
     },
   ],
   upload: {
+    // Sellers' files arrive straight from the browser to Cloudinary and are registered afterwards
+    filesRequiredOnCreate: false,
     staticDir: path.resolve(dirname, '../../public/media'),
     adminThumbnail: ({ doc }) =>
       typeof doc.url === 'string' && doc.url.includes('res.cloudinary.com')

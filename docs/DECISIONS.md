@@ -111,3 +111,29 @@ Newest at the bottom. Each entry: what we chose, why, and what we gave up.
 **WhatsApp:** a quiet corner button to BALTORO only, hidden on stone pages (which have "Ask on WhatsApp" with the SKU) and in the account and checkout flow.
 
 **Phase 1 checks.** Typecheck, lint, 18 tests (money + access control against the real database) and the production build all pass. Screenshots at 390/768/1440 are in `docs/screenshots/phase-1`; two phone-width overflow bugs in the stone card were found from them and fixed.
+
+## 2026-10-30: Phase 5 (Marketplace selling)
+
+**Every marketplace change goes through a service** (`src/lib/marketplace/*`): applications, listings, moderation, messages, offers, reviews, reports, storefronts and payout details. The raw API can read (with access rules) but never create or change these records; sellers cannot even edit their own shop profile through the API (name, level and Verified mark stay with BALTORO).
+
+**Seller applications** keep ID documents and selfies in a private upload collection (`id-documents`: R2, signed links, Owner and the applicant only, never Staff). Photos are shrunk in the browser first (weak connections) and re-encoded by sharp on the server, which drops EXIF/GPS. Payout details are stored once and shown everywhere else only as a masked label ("JazzCash ••• 4567"). A changed payout account notifies the Owner, since that is a classic fraud move.
+
+**Listings:** the wizard runs photos & video → what → size → nature & treatment → price → review, with a live "ticket" showing what buyers will see and the payout after commission (computed on the server). New sellers' listings, and key-fact edits by them, go to review; Trusted sellers publish directly. Choices (gem types, treatments, shapes, origins) come from the Owner's collections. A seller's private minimum offer is used only on the server; offers below it are declined automatically without revealing it.
+
+**Direct uploads:** sellers' photos and videos go straight from the phone to Cloudinary in 2 MB pieces, each retried with growing waits, then registered by the server (which checks the file belongs to that user). The server only signs the request. Cloudinary re-encodes each file on arrival (incoming transformation), so stored originals carry no metadata; the browser also re-encodes photos before sending.
+
+**Fraud checks:** a small perceptual hash (dHash) of each photo flags near-copies of other sellers' photos; per-carat price outliers (5× the median of at least 5 similar stones); and brand-new accounts listing $5,000+. Flags show on the review panel; they never block automatically.
+
+**Messages** are plain conversations per buyer and stone, refreshed every 8 seconds while open (no sockets: cheap, works everywhere). Phone numbers, emails, links and handles are masked until money has changed hands between that buyer and seller; the original text is kept for staff only (disputes and reports, stated in the terms). Emails are a digest: at most one per conversation per 15 minutes.
+
+**Offers:** accept, decline or counter; an accepted offer lets that buyer check out at that price for the hours set in Marketplace Settings, and checkout applies it on the server.
+
+**Reports** never take raw ids from the browser: the server finds the stone (by SKU), shop (by slug) or the other side of the reporter's own conversation.
+
+**Payout ledger:** "Record payout sent" needs a reference and creates a `payouts` record (gross, commission, amount, method name only, reference). Sellers see their own; Staff cannot.
+
+**Admin:** a "Needs attention" panel on the dashboard counts payments to confirm, quotes to set, applications, listings to review, stones arriving and to inspect, disputes, reports, payouts and refunds due (money queues are Owner-only), and offers a sales and commission CSV. Listings and applications have decision panels at the top.
+
+**Translations:** all seller-area and marketplace strings are in `en.json` (namespaces `account`, `selling`, `market`), ready for Urdu. `node scripts/check-i18n.mjs` checks no key is missing.
+
+**Server action uploads** (payment proofs, ID documents) allow up to 12 MB per request (`next.config.ts`); each action still checks type and size. Note for Vercel: its functions accept about 4.5 MB per request, which is why the browser shrinks photos first.

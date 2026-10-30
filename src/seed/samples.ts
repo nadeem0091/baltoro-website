@@ -117,8 +117,29 @@ export async function deleteSamples(payload: Payload) {
       counts.orders = (await payload.delete({ collection: 'orders', where: { id: { in: orderIds } }, overrideAccess: true })).docs.length
     }
     if (sampleUsers.length) {
-      for (const collection of ['notifications', 'saved-searches'] as const)
-        await payload.delete({ collection, where: { user: { in: sampleUsers } }, overrideAccess: true })
+      for (const collection of ['notifications', 'saved-searches', 'seller-applications', 'id-documents', 'payout-methods'] as const)
+        await payload.delete({
+          collection,
+          where: collection === 'id-documents' ? { uploadedBy: { in: sampleUsers } } : { user: { in: sampleUsers } },
+          overrideAccess: true,
+        })
+      // Marketplace activity of sample accounts or on sample stones
+      const threads = await payload.find({
+        collection: 'threads',
+        where: { or: [{ buyer: { in: sampleUsers } }, { sellerUser: { in: sampleUsers } }, { stone: { in: sampleStones } }] },
+        limit: 5000,
+        depth: 0,
+        overrideAccess: true,
+      })
+      const threadIds = threads.docs.map((t) => t.id)
+      if (threadIds.length) {
+        await payload.delete({ collection: 'messages', where: { thread: { in: threadIds } }, overrideAccess: true })
+        await payload.delete({ collection: 'threads', where: { id: { in: threadIds } }, overrideAccess: true })
+      }
+      await payload.delete({ collection: 'offers', where: { or: [{ buyer: { in: sampleUsers } }, { stone: { in: sampleStones } }] }, overrideAccess: true })
+      await payload.delete({ collection: 'reviews', where: { or: [{ author: { in: sampleUsers } }, { buyer: { in: sampleUsers } }] }, overrideAccess: true })
+      await payload.delete({ collection: 'payouts', where: { sellerUser: { in: sampleUsers } }, overrideAccess: true })
+      await payload.delete({ collection: 'reports', where: { reporter: { in: sampleUsers } }, overrideAccess: true })
     }
   }
   for (const collection of ['stones', 'seller-profiles', 'users'] as const) {

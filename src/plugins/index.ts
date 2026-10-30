@@ -36,6 +36,7 @@ export const plugins: Plugin[] = [
     enabled: r2Configured,
     collections: {
       'payment-proofs': { prefix: 'payment-proofs', signedDownloads: { shouldUseSignedURL: () => true, expiresIn: 300 } },
+      'id-documents': { prefix: 'id-documents', signedDownloads: { shouldUseSignedURL: () => true, expiresIn: 300 } },
     },
     bucket: process.env.R2_PRIVATE_BUCKET || '',
     config: {

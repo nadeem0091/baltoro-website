@@ -47,6 +47,8 @@ const nextConfig: NextConfig = {
     return webpackConfig
   },
   reactStrictMode: true,
+  // Payment proofs and ID documents are sent through server actions (limit checked again in each action)
+  experimental: { serverActions: { bodySizeLimit: '12mb' } },
   // Fonts read from disk by the Gem Passport PDF and share images must ship with those routes
   outputFileTracingIncludes: {
     '/passport/[sku]': ['./src/assets/fonts/**'],

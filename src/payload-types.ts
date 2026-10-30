@@ -85,6 +85,15 @@ export interface Config {
     notifications: Notification;
     'rate-limits': RateLimit;
     counters: Counter;
+    'seller-applications': SellerApplication;
+    'id-documents': IdDocument;
+    'payout-methods': PayoutMethod;
+    threads: Thread;
+    messages: Message;
+    offers: Offer;
+    reviews: Review;
+    reports: Report;
+    payouts: Payout;
     pages: Page;
     posts: Post;
     categories: Category;
@@ -124,6 +133,15 @@ export interface Config {
     notifications: NotificationsSelect<false> | NotificationsSelect<true>;
     'rate-limits': RateLimitsSelect<false> | RateLimitsSelect<true>;
     counters: CountersSelect<false> | CountersSelect<true>;
+    'seller-applications': SellerApplicationsSelect<false> | SellerApplicationsSelect<true>;
+    'id-documents': IdDocumentsSelect<false> | IdDocumentsSelect<true>;
+    'payout-methods': PayoutMethodsSelect<false> | PayoutMethodsSelect<true>;
+    threads: ThreadsSelect<false> | ThreadsSelect<true>;
+    messages: MessagesSelect<false> | MessagesSelect<true>;
+    offers: OffersSelect<false> | OffersSelect<true>;
+    reviews: ReviewsSelect<false> | ReviewsSelect<true>;
+    reports: ReportsSelect<false> | ReportsSelect<true>;
+    payouts: PayoutsSelect<false> | PayoutsSelect<true>;
     pages: PagesSelect<false> | PagesSelect<true>;
     posts: PostsSelect<false> | PostsSelect<true>;
     categories: CategoriesSelect<false> | CategoriesSelect<true>;
@@ -396,6 +414,11 @@ export interface SellerProfile {
     responseHours?: number | null;
   };
   /**
+   * Commission % for this seller only. Empty = Marketplace Settings.
+   */
+  commissionOverride?: number | null;
+  payoutMethod?: (number | null) | PayoutMethod;
+  /**
    * Sample data. Delete all samples before launch.
    */
   isSample?: boolean | null;
@@ -487,6 +510,8 @@ export interface Media {
     };
     [k: string]: unknown;
   } | null;
+  purpose?: ('public' | 'message') | null;
+  phash?: string | null;
   uploadedBy?: (number | null) | User;
   _objectKey?: string | null;
   folder?: (number | null) | FolderInterface;
@@ -526,6 +551,26 @@ export interface FolderInterface {
     totalDocs?: number;
   };
   folderType?: 'media'[] | null;
+  updatedAt: string;
+  createdAt: string;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "payout-methods".
+ */
+export interface PayoutMethod {
+  id: number;
+  user: number | User;
+  type: 'iban' | 'jazzcash' | 'easypaisa' | 'payoneer' | 'wire';
+  /**
+   * e.g. "Meezan Bank ••• 4821" (no full numbers)
+   */
+  label?: string | null;
+  accountName: string;
+  /**
+   * Account number / IBAN / wallet / email, bank name, SWIFT.
+   */
+  details: string;
   updatedAt: string;
   createdAt: string;
 }
@@ -707,6 +752,23 @@ export interface Stone {
     messages?: number | null;
     offers?: number | null;
   };
+  moderation?: {
+    /**
+     * Shown to the seller when changes are requested or the listing is rejected.
+     */
+    note?: string | null;
+    reviewedAt?: string | null;
+  };
+  /**
+   * Automatic checks. Look closely before approving.
+   */
+  fraudFlags?:
+    | {
+        code?: string | null;
+        detail?: string | null;
+        id?: string | null;
+      }[]
+    | null;
   /**
    * Sample data. Delete all samples before launch.
    */
@@ -1058,6 +1120,220 @@ export interface Counter {
   id: number;
   key: string;
   value: number;
+  updatedAt: string;
+  createdAt: string;
+}
+/**
+ * Approve, reject, or ask for more information with the buttons at the top of each application.
+ *
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "seller-applications".
+ */
+export interface SellerApplication {
+  id: number;
+  status: 'submitted' | 'more_info' | 'approved' | 'rejected';
+  user: number | User;
+  shopName: string;
+  about?: string | null;
+  city?: string | null;
+  country?: string | null;
+  phone?: string | null;
+  sellerType?: ('miner' | 'dealer' | 'cutter' | 'collector' | 'company') | null;
+  specialties?: (number | GemType)[] | null;
+  /**
+   * Private. Only you (Owner) can open these.
+   */
+  documents?: {
+    idDocument?: (number | null) | IdDocument;
+    selfie?: (number | null) | IdDocument;
+    business?: (number | IdDocument)[] | null;
+  };
+  payoutMethod?: (number | null) | PayoutMethod;
+  agreementAccepted?: boolean | null;
+  agreementVersion?: string | null;
+  /**
+   * Shown to the applicant.
+   */
+  decisionNote?: string | null;
+  decidedAt?: string | null;
+  internalNotes?: string | null;
+  updatedAt: string;
+  createdAt: string;
+}
+/**
+ * Private. Owner only. Deleted after the retention period in Marketplace Settings.
+ *
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "id-documents".
+ */
+export interface IdDocument {
+  id: number;
+  purpose: 'id' | 'selfie' | 'business';
+  uploadedBy: number | User;
+  prefix?: string | null;
+  _objectKey?: string | null;
+  updatedAt: string;
+  createdAt: string;
+  url?: string | null;
+  thumbnailURL?: string | null;
+  filename?: string | null;
+  mimeType?: string | null;
+  filesize?: number | null;
+  width?: number | null;
+  height?: number | null;
+  focalX?: number | null;
+  focalY?: number | null;
+  sizes?: {};
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "threads".
+ */
+export interface Thread {
+  id: number;
+  subject: string;
+  stone?: (number | null) | Stone;
+  deal?: (number | null) | Deal;
+  buyer: number | User;
+  seller: number | SellerProfile;
+  sellerUser?: (number | null) | User;
+  lastMessageAt?: string | null;
+  lastPreview?: string | null;
+  read?: {
+    buyerAt?: string | null;
+    sellerAt?: string | null;
+    buyerNotifiedAt?: string | null;
+    sellerNotifiedAt?: string | null;
+  };
+  updatedAt: string;
+  createdAt: string;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "messages".
+ */
+export interface Message {
+  id: number;
+  thread: number | Thread;
+  author: number | User;
+  authorRole: 'buyer' | 'seller' | 'staff';
+  /**
+   * As shown to the other side (contact details masked before payment).
+   */
+  body: string;
+  /**
+   * Unmasked text, for disputes and reports only.
+   */
+  originalBody?: string | null;
+  masked?: boolean | null;
+  attachments?: (number | Media)[] | null;
+  updatedAt: string;
+  createdAt: string;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "offers".
+ */
+export interface Offer {
+  id: number;
+  stone: number | Stone;
+  buyer: number | User;
+  seller: number | SellerProfile;
+  sellerUser?: (number | null) | User;
+  currency: string;
+  /**
+   * Minor units
+   */
+  amount: number;
+  counterAmount?: number | null;
+  status: 'pending' | 'countered' | 'accepted' | 'declined' | 'expired' | 'withdrawn' | 'purchased';
+  message?: string | null;
+  expiresAt?: string | null;
+  /**
+   * Price the buyer may check out at
+   */
+  acceptedPrice?: number | null;
+  acceptedUntil?: string | null;
+  history?:
+    | {
+        at?: string | null;
+        by?: string | null;
+        event?: string | null;
+        amount?: number | null;
+        id?: string | null;
+      }[]
+    | null;
+  updatedAt: string;
+  createdAt: string;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "reviews".
+ */
+export interface Review {
+  id: number;
+  deal: number | Deal;
+  direction: 'buyer_to_seller' | 'seller_to_buyer';
+  author: number | User;
+  authorName?: string | null;
+  seller: number | SellerProfile;
+  buyer: number | User;
+  rating: number;
+  accuracy?: number | null;
+  communication?: number | null;
+  shipping?: number | null;
+  comment?: string | null;
+  reply?: string | null;
+  repliedAt?: string | null;
+  /**
+   * Hide a review that breaks the rules. Reviews are never edited.
+   */
+  hidden?: boolean | null;
+  updatedAt: string;
+  createdAt: string;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "reports".
+ */
+export interface Report {
+  id: number;
+  reporter?: (number | null) | User;
+  targetType: 'stone' | 'message' | 'user' | 'seller';
+  stone?: (number | null) | Stone;
+  message?: (number | null) | Message;
+  user?: (number | null) | User;
+  seller?: (number | null) | SellerProfile;
+  reason: 'misdescribed' | 'treatment' | 'imitation' | 'prohibited' | 'fraud' | 'outside' | 'abuse' | 'other';
+  details?: string | null;
+  status?: ('open' | 'reviewing' | 'closed') | null;
+  resolution?: string | null;
+  updatedAt: string;
+  createdAt: string;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "payouts".
+ */
+export interface Payout {
+  id: number;
+  deal: number | Deal;
+  seller: number | SellerProfile;
+  sellerUser?: (number | null) | User;
+  currency: string;
+  gross: number;
+  commission: number;
+  /**
+   * Paid to the seller, minor units
+   */
+  amount: number;
+  /**
+   * e.g. "JazzCash" (never the account number)
+   */
+  method?: string | null;
+  reference: string;
+  paidAt: string;
+  recordedBy?: (number | null) | User;
   updatedAt: string;
   createdAt: string;
 }
@@ -1847,6 +2123,42 @@ export interface PayloadLockedDocument {
         value: number | Counter;
       } | null)
     | ({
+        relationTo: 'seller-applications';
+        value: number | SellerApplication;
+      } | null)
+    | ({
+        relationTo: 'id-documents';
+        value: number | IdDocument;
+      } | null)
+    | ({
+        relationTo: 'payout-methods';
+        value: number | PayoutMethod;
+      } | null)
+    | ({
+        relationTo: 'threads';
+        value: number | Thread;
+      } | null)
+    | ({
+        relationTo: 'messages';
+        value: number | Message;
+      } | null)
+    | ({
+        relationTo: 'offers';
+        value: number | Offer;
+      } | null)
+    | ({
+        relationTo: 'reviews';
+        value: number | Review;
+      } | null)
+    | ({
+        relationTo: 'reports';
+        value: number | Report;
+      } | null)
+    | ({
+        relationTo: 'payouts';
+        value: number | Payout;
+      } | null)
+    | ({
         relationTo: 'pages';
         value: number | Page;
       } | null)
@@ -2192,6 +2504,19 @@ export interface StonesSelect<T extends boolean = true> {
         messages?: T;
         offers?: T;
       };
+  moderation?:
+    | T
+    | {
+        note?: T;
+        reviewedAt?: T;
+      };
+  fraudFlags?:
+    | T
+    | {
+        code?: T;
+        detail?: T;
+        id?: T;
+      };
   isSample?: T;
   updatedAt?: T;
   createdAt?: T;
@@ -2229,6 +2554,8 @@ export interface SellerProfilesSelect<T extends boolean = true> {
         ratingCount?: T;
         responseHours?: T;
       };
+  commissionOverride?: T;
+  payoutMethod?: T;
   isSample?: T;
   updatedAt?: T;
   createdAt?: T;
@@ -2371,6 +2698,8 @@ export interface LabsSelect<T extends boolean = true> {
 export interface MediaSelect<T extends boolean = true> {
   alt?: T;
   caption?: T;
+  purpose?: T;
+  phash?: T;
   uploadedBy?: T;
   _objectKey?: T;
   folder?: T;
@@ -2461,6 +2790,198 @@ export interface RateLimitsSelect<T extends boolean = true> {
 export interface CountersSelect<T extends boolean = true> {
   key?: T;
   value?: T;
+  updatedAt?: T;
+  createdAt?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "seller-applications_select".
+ */
+export interface SellerApplicationsSelect<T extends boolean = true> {
+  status?: T;
+  user?: T;
+  shopName?: T;
+  about?: T;
+  city?: T;
+  country?: T;
+  phone?: T;
+  sellerType?: T;
+  specialties?: T;
+  documents?:
+    | T
+    | {
+        idDocument?: T;
+        selfie?: T;
+        business?: T;
+      };
+  payoutMethod?: T;
+  agreementAccepted?: T;
+  agreementVersion?: T;
+  decisionNote?: T;
+  decidedAt?: T;
+  internalNotes?: T;
+  updatedAt?: T;
+  createdAt?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "id-documents_select".
+ */
+export interface IdDocumentsSelect<T extends boolean = true> {
+  purpose?: T;
+  uploadedBy?: T;
+  prefix?: T;
+  _objectKey?: T;
+  updatedAt?: T;
+  createdAt?: T;
+  url?: T;
+  thumbnailURL?: T;
+  filename?: T;
+  mimeType?: T;
+  filesize?: T;
+  width?: T;
+  height?: T;
+  focalX?: T;
+  focalY?: T;
+  sizes?: T | {};
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "payout-methods_select".
+ */
+export interface PayoutMethodsSelect<T extends boolean = true> {
+  user?: T;
+  type?: T;
+  label?: T;
+  accountName?: T;
+  details?: T;
+  updatedAt?: T;
+  createdAt?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "threads_select".
+ */
+export interface ThreadsSelect<T extends boolean = true> {
+  subject?: T;
+  stone?: T;
+  deal?: T;
+  buyer?: T;
+  seller?: T;
+  sellerUser?: T;
+  lastMessageAt?: T;
+  lastPreview?: T;
+  read?:
+    | T
+    | {
+        buyerAt?: T;
+        sellerAt?: T;
+        buyerNotifiedAt?: T;
+        sellerNotifiedAt?: T;
+      };
+  updatedAt?: T;
+  createdAt?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "messages_select".
+ */
+export interface MessagesSelect<T extends boolean = true> {
+  thread?: T;
+  author?: T;
+  authorRole?: T;
+  body?: T;
+  originalBody?: T;
+  masked?: T;
+  attachments?: T;
+  updatedAt?: T;
+  createdAt?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "offers_select".
+ */
+export interface OffersSelect<T extends boolean = true> {
+  stone?: T;
+  buyer?: T;
+  seller?: T;
+  sellerUser?: T;
+  currency?: T;
+  amount?: T;
+  counterAmount?: T;
+  status?: T;
+  message?: T;
+  expiresAt?: T;
+  acceptedPrice?: T;
+  acceptedUntil?: T;
+  history?:
+    | T
+    | {
+        at?: T;
+        by?: T;
+        event?: T;
+        amount?: T;
+        id?: T;
+      };
+  updatedAt?: T;
+  createdAt?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "reviews_select".
+ */
+export interface ReviewsSelect<T extends boolean = true> {
+  deal?: T;
+  direction?: T;
+  author?: T;
+  authorName?: T;
+  seller?: T;
+  buyer?: T;
+  rating?: T;
+  accuracy?: T;
+  communication?: T;
+  shipping?: T;
+  comment?: T;
+  reply?: T;
+  repliedAt?: T;
+  hidden?: T;
+  updatedAt?: T;
+  createdAt?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "reports_select".
+ */
+export interface ReportsSelect<T extends boolean = true> {
+  reporter?: T;
+  targetType?: T;
+  stone?: T;
+  message?: T;
+  user?: T;
+  seller?: T;
+  reason?: T;
+  details?: T;
+  status?: T;
+  resolution?: T;
+  updatedAt?: T;
+  createdAt?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "payouts_select".
+ */
+export interface PayoutsSelect<T extends boolean = true> {
+  deal?: T;
+  seller?: T;
+  sellerUser?: T;
+  currency?: T;
+  gross?: T;
+  commission?: T;
+  amount?: T;
+  method?: T;
+  reference?: T;
+  paidAt?: T;
+  recordedBy?: T;
   updatedAt?: T;
   createdAt?: T;
 }

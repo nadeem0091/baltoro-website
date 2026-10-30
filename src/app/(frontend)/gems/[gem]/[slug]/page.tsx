@@ -172,7 +172,7 @@ export default async function StonePage({ params }: Props) {
               <SoldByCard s={s} />
               <p className="mt-6 text-[0.8125rem] text-mist">
                 Something wrong with this listing?{' '}
-                <Link href={`/contact?subject=report&stone=${s.sku}`} className="text-glacier underline-offset-4 hover:underline">
+                <Link href={`/account/report?kind=stone&target=${s.sku}`} className="text-glacier underline-offset-4 hover:underline">
                   Report it
                 </Link>
               </p>

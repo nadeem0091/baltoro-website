@@ -240,7 +240,7 @@ export function HeaderClient({ brand, currency, gemTypes, spectrum, forms, whats
                 <Link
                   href={item.href}
                   className={linkLabel}
-                  aria-current={pathname.startsWith(item.href) ? 'page' : undefined}
+                  aria-current={pathname === item.href || pathname.startsWith(item.href + '/') ? 'page' : undefined}
                 >
                   {labels[item.key]}
                 </Link>

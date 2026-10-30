@@ -66,7 +66,7 @@ export function buildTitle(s: {
   }
 }
 
-export const prepareStone: CollectionBeforeValidateHook = async ({ data, originalDoc, operation, req }) => {
+export const prepareStone: CollectionBeforeValidateHook = async ({ data, originalDoc, operation, req, context }) => {
   if (!data) return data
   const merged = { ...(originalDoc ?? {}), ...data }
   const staff = isStaffUser(req.user)
@@ -76,7 +76,8 @@ export const prepareStone: CollectionBeforeValidateHook = async ({ data, origina
   }
 
   // Sellers can only list under their own shop, and new listings go to review.
-  if (!staff && req.user?.collection === 'users') {
+  // (The listing service enforces the seller rules itself and may publish for Trusted sellers.)
+  if (!staff && req.user?.collection === 'users' && !context.listingService) {
     const own = relId(req.user.sellerProfile as Rel)
     if (!own) throw new APIError('Only approved sellers can list stones.', 403, null, true)
     data.seller = own
