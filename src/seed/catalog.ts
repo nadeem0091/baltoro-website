@@ -6,21 +6,21 @@ import type { Payload } from 'payload'
  * Facts are kept conservative; owner-specific details are left empty.
  */
 
-export const GEM_TYPES = [
-  { name: 'Aquamarine', color: '#7FCFD6', mohs: '7.5–8', birthstone: 'March' },
-  { name: 'Tourmaline', color: '#D9548A', mohs: '7–7.5', birthstone: 'October' },
-  { name: 'Topaz', color: '#D98A3D', mohs: '8', birthstone: 'November' },
-  { name: 'Morganite', color: '#E2A49A', mohs: '7.5–8' },
-  { name: 'Apatite', color: '#3FB2B0', mohs: '5' },
-  { name: 'Ruby', color: '#9B1B30', mohs: '9', birthstone: 'July', urduName: 'یاقوت' },
-  { name: 'Spinel', color: '#C2335A', mohs: '8', birthstone: 'August' },
-  { name: 'Sapphire', color: '#1F4FA3', mohs: '9', birthstone: 'September' },
-  { name: 'Emerald', color: '#0F7A4F', mohs: '7.5–8', birthstone: 'May' },
-  { name: 'Garnet', color: '#7A1E2B', mohs: '6.5–7.5', birthstone: 'January' },
-  { name: 'Peridot', color: '#9DBA3A', mohs: '6.5–7', birthstone: 'August' },
-  { name: 'Amethyst', color: '#6E3FA3', mohs: '7', birthstone: 'February' },
-  { name: 'Citrine', color: '#E3A428', mohs: '7', birthstone: 'November' },
-  { name: 'Quartz', color: '#CFC8BD', mohs: '7' },
+export const GEM_TYPES: { name: string; colorFamily: string; color: string; mohs: string; birthstone?: string; urduName?: string }[] = [
+  { name: 'Aquamarine', colorFamily: 'blue-green', color: '#7FCFD6', mohs: '7.5–8', birthstone: 'March' },
+  { name: 'Tourmaline', colorFamily: 'pink', color: '#D9548A', mohs: '7–7.5', birthstone: 'October' },
+  { name: 'Topaz', colorFamily: 'orange', color: '#D98A3D', mohs: '8', birthstone: 'November' },
+  { name: 'Morganite', colorFamily: 'pink', color: '#E2A49A', mohs: '7.5–8' },
+  { name: 'Apatite', colorFamily: 'blue-green', color: '#3FB2B0', mohs: '5' },
+  { name: 'Ruby', colorFamily: 'red', color: '#9B1B30', mohs: '9', birthstone: 'July', urduName: 'یاقوت' },
+  { name: 'Spinel', colorFamily: 'red', color: '#C2335A', mohs: '8', birthstone: 'August' },
+  { name: 'Sapphire', colorFamily: 'blue', color: '#1F4FA3', mohs: '9', birthstone: 'September' },
+  { name: 'Emerald', colorFamily: 'green', color: '#0F7A4F', mohs: '7.5–8', birthstone: 'May' },
+  { name: 'Garnet', colorFamily: 'red', color: '#7A1E2B', mohs: '6.5–7.5', birthstone: 'January' },
+  { name: 'Peridot', colorFamily: 'yellow-green', color: '#9DBA3A', mohs: '6.5–7', birthstone: 'August' },
+  { name: 'Amethyst', colorFamily: 'purple', color: '#6E3FA3', mohs: '7', birthstone: 'February' },
+  { name: 'Citrine', colorFamily: 'yellow', color: '#E3A428', mohs: '7', birthstone: 'November' },
+  { name: 'Quartz', colorFamily: 'colorless', color: '#CFC8BD', mohs: '7' },
 ]
 
 // Localities named in the brief (spec 2). Map positions are for the stylized map only.
@@ -88,7 +88,13 @@ type Slug = 'gem-types' | 'origins' | 'treatments' | 'shapes' | 'labs'
 async function upsert(payload: Payload, collection: Slug, data: Record<string, unknown> & { name: string }) {
   const slug = slugify(data.name)
   const existing = await payload.find({ collection, where: { slug: { equals: slug } }, limit: 1, depth: 0 })
-  if (existing.docs[0]) return existing.docs[0].id
+  const found = existing.docs[0] as { id: number; colorFamily?: string | null } | undefined
+  if (found) {
+    if (collection === 'gem-types' && !found.colorFamily && data.colorFamily) {
+      await payload.update({ collection, id: found.id, data: { colorFamily: data.colorFamily } as never, context: { disableRevalidate: true } })
+    }
+    return found.id
+  }
   const doc = await payload.create({
     collection,
     data: { ...data, slug } as never,

@@ -47,6 +47,11 @@ const nextConfig: NextConfig = {
     return webpackConfig
   },
   reactStrictMode: true,
+  // Fonts read from disk by the Gem Passport PDF and share images must ship with those routes
+  outputFileTracingIncludes: {
+    '/passport/[sku]': ['./src/assets/fonts/**'],
+    '/gems/[gem]/[slug]/opengraph-image*': ['./src/assets/fonts/**'],
+  },
   redirects,
   turbopack: {
     root: path.resolve(dirname),

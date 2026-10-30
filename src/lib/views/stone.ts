@@ -2,6 +2,7 @@ import type { GemType, Media, Origin, SellerProfile, Shape, Stone, Treatment } f
 
 import type { GemArtShape } from '@/components/stone/gem-art'
 import type { StoneForm } from '@/components/stone/gem-art-options'
+import { perCaratMinor } from '@/domain/money'
 
 /**
  * Public "safe view" of a stone for cards and lists.
@@ -24,10 +25,14 @@ export type StoneCardView = {
   pieces: number | null
   dimensions: { length: number; width: number; depth: number | null } | null
   shapeName: string | null
+  colorName: string | null
   origin: string | null
+  originSlug: string | null
   treatment: { name: string; isNone: boolean }
   nature: 'natural' | 'lab-created'
   price: { minor: number; currency: string; unit: string } | null
+  /** Per-carat price in the listing currency, when it can be known */
+  perCarat: number | null
   priceOnRequest: boolean
   seller: { name: string; slug: string; isHouse: boolean; verified: boolean }
   baltoroVerified: boolean
@@ -73,12 +78,22 @@ export function toStoneCardView(doc: Stone): StoneCardView | null {
     dimensions:
       d?.length && d?.width ? { length: d.length, width: d.width, depth: d.depth ?? null } : null,
     shapeName: shape?.name ?? null,
+    colorName: doc.colorName ?? null,
     origin: origin ? origin.name : doc.originCountry || null,
+    originSlug: origin?.slug ?? null,
     treatment: { name: treatment.name, isNone: Boolean(treatment.isNone) },
     nature: doc.nature === 'lab-created' ? 'lab-created' : 'natural',
     price:
       !doc.priceOnRequest && typeof doc.price === 'number'
         ? { minor: doc.price, currency: doc.currency, unit: doc.pricingUnit }
+        : null,
+    perCarat:
+      !doc.priceOnRequest && typeof doc.price === 'number'
+        ? doc.pricingUnit === 'carat'
+          ? doc.price
+          : doc.pricingUnit === 'stone' || doc.pricingUnit === 'lot'
+            ? perCaratMinor(doc.price, doc.carats ?? 0)
+            : null
         : null,
     priceOnRequest: Boolean(doc.priceOnRequest),
     seller: {
@@ -102,6 +117,7 @@ export const STONE_CARD_SELECT = {
   gemType: true,
   shape: true,
   colorHex: true,
+  colorName: true,
   images: true,
   carats: true,
   grams: true,

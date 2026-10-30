@@ -128,10 +128,12 @@ export interface Config {
   globals: {
     'site-settings': SiteSetting;
     'marketplace-settings': MarketplaceSetting;
+    'currency-rates': CurrencyRate;
   };
   globalsSelect: {
     'site-settings': SiteSettingsSelect<false> | SiteSettingsSelect<true>;
     'marketplace-settings': MarketplaceSettingsSelect<false> | MarketplaceSettingsSelect<true>;
+    'currency-rates': CurrencyRatesSelect<false> | CurrencyRatesSelect<true>;
   };
   locale: null;
   widgets: {
@@ -224,6 +226,26 @@ export interface Stone {
    */
   colorName?: string | null;
   /**
+   * For color pages and filters. Empty = the gem type’s usual color.
+   */
+  colorFamily?:
+    | (
+        | 'red'
+        | 'pink'
+        | 'orange'
+        | 'yellow'
+        | 'green'
+        | 'yellow-green'
+        | 'blue-green'
+        | 'blue'
+        | 'purple'
+        | 'brown'
+        | 'colorless'
+        | 'black'
+        | 'multicolor'
+      )
+    | null;
+  /**
    * Swatch color. Leave empty to use the gem type color.
    */
   colorHex?: string | null;
@@ -311,6 +333,14 @@ export interface Stone {
    * Filled from the seller.
    */
   sellerUser?: (number | null) | User;
+  /**
+   * Total price in USD cents, for sorting.
+   */
+  priceUsd?: number | null;
+  priceSortAsc?: number | null;
+  priceSortDesc?: number | null;
+  rankScore?: number | null;
+  hasVideo?: boolean | null;
   stats?: {
     views?: number | null;
     saves?: number | null;
@@ -443,6 +473,26 @@ export interface GemType {
    * Hex color used for swatches and placeholder art, e.g. #7FCFD6.
    */
   color: string;
+  /**
+   * Usual color family
+   */
+  colorFamily?:
+    | (
+        | 'red'
+        | 'pink'
+        | 'orange'
+        | 'yellow'
+        | 'green'
+        | 'yellow-green'
+        | 'blue-green'
+        | 'blue'
+        | 'purple'
+        | 'brown'
+        | 'colorless'
+        | 'black'
+        | 'multicolor'
+      )
+    | null;
   image?: (number | null) | Media;
   /**
    * Mohs hardness, e.g. 7.5–8
@@ -1499,6 +1549,7 @@ export interface StonesSelect<T extends boolean = true> {
   form?: T;
   shape?: T;
   colorName?: T;
+  colorFamily?: T;
   colorHex?: T;
   clarity?: T;
   transparency?: T;
@@ -1556,6 +1607,11 @@ export interface StonesSelect<T extends boolean = true> {
   sku?: T;
   slug?: T;
   sellerUser?: T;
+  priceUsd?: T;
+  priceSortAsc?: T;
+  priceSortDesc?: T;
+  rankScore?: T;
+  hasVideo?: T;
   stats?:
     | T
     | {
@@ -1647,6 +1703,7 @@ export interface GemTypesSelect<T extends boolean = true> {
   slug?: T;
   urduName?: T;
   color?: T;
+  colorFamily?: T;
   image?: T;
   mohs?: T;
   birthstone?: T;
@@ -2350,6 +2407,28 @@ export interface MarketplaceSetting {
   createdAt?: string | null;
 }
 /**
+ * Updated automatically once a day. To fix a rate yourself, use Site Settings → Buying.
+ *
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "currency-rates".
+ */
+export interface CurrencyRate {
+  id: number;
+  rates?:
+    | {
+        [k: string]: unknown;
+      }
+    | unknown[]
+    | string
+    | number
+    | boolean
+    | null;
+  fetchedAt?: string | null;
+  source?: string | null;
+  updatedAt?: string | null;
+  createdAt?: string | null;
+}
+/**
  * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "site-settings_select".
  */
@@ -2435,6 +2514,18 @@ export interface MarketplaceSettingsSelect<T extends boolean = true> {
       };
   maskContacts?: T;
   idRetentionDays?: T;
+  updatedAt?: T;
+  createdAt?: T;
+  globalType?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "currency-rates_select".
+ */
+export interface CurrencyRatesSelect<T extends boolean = true> {
+  rates?: T;
+  fetchedAt?: T;
+  source?: T;
   updatedAt?: T;
   createdAt?: T;
   globalType?: T;

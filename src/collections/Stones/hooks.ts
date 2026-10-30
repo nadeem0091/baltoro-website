@@ -1,8 +1,16 @@
-import type { CollectionAfterChangeHook, CollectionBeforeValidateHook, PayloadRequest } from 'payload'
+import type {
+  CollectionAfterChangeHook,
+  CollectionAfterDeleteHook,
+  CollectionBeforeValidateHook,
+  PayloadRequest,
+} from 'payload'
+import { revalidateTag } from 'next/cache'
 import { APIError } from 'payload'
 
 import { isStaffUser } from '@/access'
+import { rankScore, totalUsdMinor } from '@/domain/pricing'
 import { audit } from '@/lib/audit'
+import { getRates } from '@/lib/currency'
 import { STONE_FORMS } from '@/components/stone/gem-art-options'
 
 type Rel = number | string | { id: number | string } | null | undefined
@@ -16,11 +24,18 @@ const slugify = (s: string) =>
     .replace(/[^a-z0-9]+/g, '-')
     .replace(/^-+|-+$/g, '')
 
-async function nameOf(req: PayloadRequest, collection: 'gem-types' | 'shapes', id: Rel) {
+async function nameOf(req: PayloadRequest, collection: 'shapes', id: Rel) {
   const key = relId(id)
   if (!key) return null
   const doc = await req.payload.findByID({ collection, id: key, depth: 0, req, overrideAccess: true })
   return doc?.name ?? null
+}
+
+/** "Ruby" → "Rubies", "Quartz" → "Quartz", "Spinel" → "Spinels" */
+export function plural(word: string) {
+  if (/[sxz]$/i.test(word)) return word
+  if (/[^aeiou]y$/i.test(word)) return word.slice(0, -1) + 'ies'
+  return word + 's'
 }
 
 /** "4.21 ct Oval Aquamarine", "Aquamarine Specimen, 182 g", "Parcel of 24 Spinels, 18.4 ct" */
@@ -36,11 +51,11 @@ export function buildTitle(s: {
   const g = s.grams ? `${s.grams} g` : null
   switch (s.form) {
     case 'faceted':
-      return [ct, s.shape, s.gem].filter(Boolean).join(' ')
+      return [ct, s.shape === 'Emerald' ? 'Emerald-cut' : s.shape, s.gem].filter(Boolean).join(' ')
     case 'cabochon':
       return [ct, s.gem, 'Cabochon'].filter(Boolean).join(' ')
     case 'parcel':
-      return `Parcel of ${s.pieces ?? ''} ${s.gem}`.replace(/\s+/g, ' ').trim() + (ct ? `, ${ct}` : '')
+      return `Parcel of ${s.pieces ?? ''} ${plural(s.gem)}`.replace(/\s+/g, ' ').trim() + (ct ? `, ${ct}` : '')
     case 'bead':
       return `${s.gem} Beads` + (ct ? `, ${ct}` : g ? `, ${g}` : '')
     default: {
@@ -81,6 +96,7 @@ export const prepareStone: CollectionBeforeValidateHook = async ({ data, origina
     sellerId = house.docs[0]?.id ?? null
     if (sellerId) data.seller = sellerId
   }
+  let sellerVerified = false
   if (sellerId) {
     const profile = await req.payload.findByID({
       collection: 'seller-profiles',
@@ -90,9 +106,42 @@ export const prepareStone: CollectionBeforeValidateHook = async ({ data, origina
       req,
     })
     data.sellerUser = relId(profile?.user as Rel)
+    sellerVerified = Boolean(profile?.verified)
   }
 
-  const gem = await nameOf(req, 'gem-types', merged.gemType)
+  const gemKey = relId(merged.gemType)
+  const gemDoc = gemKey
+    ? await req.payload.findByID({ collection: 'gem-types', id: gemKey, depth: 0, overrideAccess: true, req })
+    : null
+  const gem = gemDoc?.name ?? null
+
+  // Derived fields for filters and sorting (spec 7.3, 4.10)
+  if (!merged.colorFamily && gemDoc?.colorFamily) data.colorFamily = gemDoc.colorFamily
+  const rates = await getRates(req.payload)
+  data.priceUsd = totalUsdMinor(
+    {
+      price: merged.price,
+      currency: merged.currency ?? 'USD',
+      unit: merged.pricingUnit ?? 'stone',
+      carats: merged.carats,
+      grams: merged.grams,
+      priceOnRequest: merged.priceOnRequest,
+    },
+    rates,
+  )
+  data.priceSortAsc = data.priceUsd ?? Number.MAX_SAFE_INTEGER
+  data.priceSortDesc = data.priceUsd ?? -1
+  data.hasVideo = Array.isArray(merged.videos) && merged.videos.length > 0
+  const settings = await req.payload.findGlobal({ slug: 'marketplace-settings', overrideAccess: true, depth: 0, req })
+  data.rankScore = rankScore(
+    {
+      hasVideo: data.hasVideo,
+      sellerVerified,
+      baltoroVerified: Boolean(merged.inspection?.verified),
+      featured: Boolean(merged.featured),
+    },
+    settings.defaultSortBoost ?? {},
+  )
 
   if (operation === 'create' && !merged.sku) {
     const code = (gem ?? 'GM').replace(/[^A-Za-z]/g, '').slice(0, 2).toUpperCase() || 'GM'
@@ -132,5 +181,18 @@ export const auditStatusChange: CollectionAfterChangeHook = async ({ doc, previo
     before: operation === 'create' ? null : previousDoc?.status,
     after: doc.status,
   })
+  return doc
+}
+
+/** Saving or deleting a stone refreshes cached pages within seconds (spec 12). */
+export const revalidateStone: CollectionAfterChangeHook & CollectionAfterDeleteHook = ({ doc, context }) => {
+  if (!context.disableRevalidate) {
+    try {
+      revalidateTag('stones', 'max')
+      if (doc?.slug) revalidateTag(`stone_${doc.slug}`, 'max')
+    } catch {
+      // Outside a Next.js request (scripts): nothing cached to refresh
+    }
+  }
   return doc
 }

@@ -44,4 +44,26 @@ Newest at the bottom. Each entry: what we chose, why, and what we gave up.
 
 **Sitemap generation removed until Phase 8.** The template's sitemap step pointed at sitemaps that no longer exist; Phase 8 (SEO) builds the real ones.
 
+## 2026-10-30: Phase 2 (Catalog)
+
+**Stone URLs** follow spec 13: `/gems/aquamarine/4-21-ct-oval-aquamarine-bal-aq-00024`. A wrong gem segment redirects permanently to the canonical URL.
+
+**Filters live in the URL** (`src/lib/catalog/filters.ts`), parsed with a whitelist (unknown values are dropped) and turned into a Payload query that always keeps the public status rule. Pages re-render on the server; the client only changes the URL. "Load more" uses crawlable `?page=N` links (page N shows 1…N).
+
+**Calculated fields on stones**, refreshed on every save and by `npm run reindex`: `colorFamily` (defaults from the gem type), `priceUsd` (total in USD cents across units and currencies, for price filters and sorting), `priceSortAsc/Desc` ("price on request" sorts last both ways), `rankScore` (recommended sort: video, verified seller, BALTORO Verified, featured; weights in Marketplace Settings) and `hasVideo`. A seller becoming verified later is picked up on the next save or reindex.
+
+**Currency rates** come from open.er-api.com, stored in the `currency-rates` global and refreshed when older than a day; Site Settings overrides win. If the service is unreachable, the last stored rates are used. No made-up fallback rates.
+
+**Loupe magnification is 3×**, not literally 10×; "10× loupe" is the jeweler's name for the tool. True 10× of a web photo would only show pixels.
+
+**True-size viewer**: comparison objects are a fingertip (about 16 mm, labeled approximate) and a US quarter (24.26 mm). "Actual size" uses a one-time bank-card calibration (85.6 × 53.98 mm), stored in the visitor's browser only.
+
+**Gem Passport PDF** (`/passport/[SKU]`) uses @react-pdf/renderer with the brand fonts. IBM Plex Mono's WOFF made the PDF library crash, so it is converted to TTF (`scripts/brand/woff-to-ttf.mjs`). The passport states it is not a laboratory report and marks samples "not for sale".
+
+**Safe views extended** to the stone page (`src/lib/views/stone-detail.ts`), which also feeds the PDF, share image and JSON-LD. A unit test feeds them a document full of private data and checks none of it comes out.
+
+**Actions that belong to later phases** (Buy, Make an offer, Message, Save, Private viewing, Report) link to the routes those phases will build (`/cart`, `/account/…`, `/private-viewing`, `/contact`). They are placeholders until Phases 4–7.
+
+**Database connection** uses keep-alive and timeouts, because builds on the owner's connection kept failing with `ECONNRESET` mid-query.
+
 **Phase 1 checks.** Typecheck, lint, 18 tests (money + access control against the real database) and the production build all pass. Screenshots at 390/768/1440 are in `docs/screenshots/phase-1`; two phone-width overflow bugs in the stone card were found from them and fixed.

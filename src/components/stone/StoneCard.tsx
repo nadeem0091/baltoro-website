@@ -7,6 +7,7 @@ import { Tag } from '@/components/ui/Tag'
 import { formatMoney } from '@/domain/money'
 import { cloudinaryLoader } from '@/lib/cloudinary/loader'
 import { keySpecs } from '@/lib/format'
+import { stoneHref } from '@/lib/links'
 import type { StoneCardView } from '@/lib/views/stone'
 import { cn } from '@/utilities/ui'
 
@@ -27,7 +28,7 @@ export async function StoneCard({ stone, priority, className }: Props) {
   const t = await getTranslations('stone')
   const specs = keySpecs(stone)
   const unit = stone.price ? t(`perUnit.${stone.price.unit}` as 'perUnit.stone') : ''
-  const href = `/stones/${stone.slug}`
+  const href = stoneHref(stone)
 
   return (
     <article className={cn('group relative min-w-0', className)}>

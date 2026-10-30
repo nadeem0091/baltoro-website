@@ -30,7 +30,7 @@ export type GemArt = {
   lines: { d: string; stroke: string; width: number; opacity: number }[]
 }
 
-type Pt = [number, number]
+export type Pt = [number, number]
 
 // ── Utilities ─────────────────────────────────────────────────────────
 
@@ -97,7 +97,7 @@ function sample(fn: (t: number) => Pt, n = 180): Pt[] {
   return Array.from({ length: n }, (_, i) => fn((i / n) * Math.PI * 2))
 }
 
-function outlineFor(shape: GemArtShape): Pt[] {
+export function outlineFor(shape: GemArtShape): Pt[] {
   switch (shape) {
     case 'round':
       return sample((t) => [Math.sin(t), -Math.cos(t)])

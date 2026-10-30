@@ -49,6 +49,7 @@ type S = {
   pieces?: number
   colorName: string
   colorHex?: string
+  colorFamily?: string
   clarity?: 'loupe-clean' | 'eye-clean' | 'slightly-included' | 'included' | 'opaque'
   treatment: string
   origin?: string
@@ -71,8 +72,8 @@ const STONES: S[] = [
   { gem: 'Aquamarine', form: 'specimen', grams: 182, dims: [92, 48, 41], colorName: 'Pale blue on feldspar', colorHex: '#8FD3DA', treatment: 'None', origin: 'Braldu', price: 2600, seller: 'house', short: 'Two terminated crystals on matrix.' },
   { gem: 'Aquamarine', form: 'rough', grams: 46, colorName: 'Light blue', treatment: 'None', origin: 'Haramosh', price: 14, unit: 'gram', seller: 'indus', short: 'Facet-grade pieces, mixed sizes.' },
   { gem: 'Tourmaline', form: 'faceted', shape: 'Cushion', carats: 3.12, dims: [9, 8.6, 6], colorName: 'Hot pink', clarity: 'eye-clean', treatment: 'None', price: 940, seller: 'karakoram', short: 'Saturated pink with a crisp, even pattern.' },
-  { gem: 'Tourmaline', form: 'faceted', shape: 'Pear', carats: 2.48, dims: [10.1, 6.9, 4.8], colorName: 'Forest green', colorHex: '#2F7D5B', clarity: 'eye-clean', treatment: 'None', origin: 'Skardu', price: 520, seller: 'karakoram', short: 'A deep green pear, well proportioned.' },
-  { gem: 'Tourmaline', form: 'specimen', grams: 64, dims: [58, 21, 19], colorName: 'Bicolor pink and green', colorHex: '#C9637E', treatment: 'None', origin: 'Braldu', price: 1200, seller: 'indus', short: 'A single bicolor crystal with a clean termination.' },
+  { gem: 'Tourmaline', form: 'faceted', shape: 'Pear', carats: 2.48, dims: [10.1, 6.9, 4.8], colorName: 'Forest green', colorFamily: 'green', colorHex: '#2F7D5B', clarity: 'eye-clean', treatment: 'None', origin: 'Skardu', price: 520, seller: 'karakoram', short: 'A deep green pear, well proportioned.' },
+  { gem: 'Tourmaline', form: 'specimen', grams: 64, dims: [58, 21, 19], colorName: 'Bicolor pink and green', colorFamily: 'multicolor', colorHex: '#C9637E', treatment: 'None', origin: 'Braldu', price: 1200, seller: 'indus', short: 'A single bicolor crystal with a clean termination.' },
   { gem: 'Topaz', form: 'faceted', shape: 'Oval', carats: 6.05, dims: [12.4, 10.1, 7.2], colorName: 'Sherry', colorHex: '#C98B4A', clarity: 'loupe-clean', treatment: 'None', origin: 'Skardu', price: 680, seller: 'house', short: 'Warm sherry color, very bright.' },
   { gem: 'Morganite', form: 'faceted', shape: 'Cushion', carats: 5.4, dims: [11.8, 11.6, 7.9], colorName: 'Peach pink', clarity: 'eye-clean', treatment: 'Heated', origin: 'Shigar Valley', price: 1250, seller: 'house', status: 'sold', short: 'A soft peach cushion.' },
   { gem: 'Apatite', form: 'faceted', shape: 'Trillion', carats: 1.86, dims: [8.4, 8.4, 4.5], colorName: 'Neon blue-green', clarity: 'slightly-included', treatment: 'None', origin: 'Skardu', price: 260, seller: 'karakoram', short: 'Vivid color; a softer stone for pendants and earrings.' },
@@ -82,14 +83,14 @@ const STONES: S[] = [
   { gem: 'Spinel', form: 'rough', carats: 12.4, colorName: 'Pinkish red octahedron', treatment: 'None', origin: 'Hunza', price: 45, unit: 'carat', seller: 'indus', short: 'A sharp octahedral crystal.' },
   { gem: 'Sapphire', form: 'faceted', shape: 'Oval', carats: 2.03, dims: [8.6, 6.9, 4.4], colorName: 'Royal blue', clarity: 'eye-clean', treatment: 'Heated', price: 2900, seller: 'mira', lab: 'GIA', short: 'Rich, even blue.' },
   { gem: 'Emerald', form: 'faceted', shape: 'Emerald', carats: 1.65, dims: [8.2, 6.1, 4.2], colorName: 'Bluish green', clarity: 'slightly-included', treatment: 'Oiled', price: 3800, seller: 'mira', status: 'reserved', lab: 'GRS', short: 'A classic step cut, minor oil.' },
-  { gem: 'Garnet', form: 'faceted', shape: 'Round', carats: 2.9, dims: [8.3, 8.3, 5.5], colorName: 'Mandarin orange', colorHex: '#D9692B', clarity: 'eye-clean', treatment: 'None', variety: 'Spessartine', price: 620, seller: 'mira', short: 'Glowing orange round.' },
+  { gem: 'Garnet', form: 'faceted', shape: 'Round', carats: 2.9, dims: [8.3, 8.3, 5.5], colorName: 'Mandarin orange', colorFamily: 'orange', colorHex: '#D9692B', clarity: 'eye-clean', treatment: 'None', variety: 'Spessartine', price: 620, seller: 'mira', short: 'Glowing orange round.' },
   { gem: 'Peridot', form: 'faceted', shape: 'Marquise', carats: 3.3, dims: [14.1, 7.2, 4.9], colorName: 'Yellowish green', clarity: 'eye-clean', treatment: 'None', price: 380, seller: 'karakoram', status: 'sold', short: 'A long marquise with lively green.' },
   { gem: 'Amethyst', form: 'bead', grams: 58, pieces: 42, colorName: 'Medium purple', clarity: 'included', treatment: 'None', price: 48000, currency: 'PKR', unit: 'lot', seller: 'indus', short: 'A strand of round beads, 8 mm.' },
   { gem: 'Citrine', form: 'parcel', carats: 38.6, pieces: 24, colorName: 'Golden yellow', clarity: 'eye-clean', treatment: 'Heated', price: 12, unit: 'carat', seller: 'mira', short: 'Calibrated mixed shapes for jewelry production.' },
   { gem: 'Tourmaline', form: 'parcel', carats: 14.2, pieces: 30, colorName: 'Pink, calibrated 6 × 4 mm ovals', clarity: 'eye-clean', treatment: 'None', price: 165000, currency: 'PKR', unit: 'lot', seller: 'karakoram', short: 'Matched pink ovals.' },
   { gem: 'Aquamarine', form: 'carving', carats: 28.5, dims: [32, 18, 9], colorName: 'Light blue', treatment: 'None', origin: 'Shigar Valley', price: 640, seller: 'house', short: 'A carved leaf with fine veins.' },
   { gem: 'Aquamarine', form: 'faceted', shape: 'Heart', carats: 2.2, dims: [8.9, 8.8, 5.6], colorName: 'Sky blue', clarity: 'eye-clean', treatment: 'None', origin: 'Shigar Valley', price: 760, seller: 'house', short: 'A symmetrical heart.' },
-  { gem: 'Tourmaline', form: 'faceted', shape: 'Baguette', carats: 1.1, dims: [9.6, 4.1, 3.4], colorName: 'Raspberry red', colorHex: '#B0204E', clarity: 'eye-clean', treatment: 'None', variety: 'Rubellite', price: 410, seller: 'mira', short: 'A slim rubellite baguette.' },
+  { gem: 'Tourmaline', form: 'faceted', shape: 'Baguette', carats: 1.1, dims: [9.6, 4.1, 3.4], colorName: 'Raspberry red', colorFamily: 'red', colorHex: '#B0204E', clarity: 'eye-clean', treatment: 'None', variety: 'Rubellite', price: 410, seller: 'mira', short: 'A slim rubellite baguette.' },
 ]
 
 export async function deleteSamples(payload: Payload) {
@@ -165,6 +166,7 @@ export async function seedSamples(payload: Payload) {
         dimensions: s.dims ? { length: s.dims[0], width: s.dims[1], depth: s.dims[2] } : undefined,
         colorName: s.colorName,
         colorHex: s.colorHex,
+        colorFamily: s.colorFamily as never,
         clarity: s.clarity,
         nature: 'natural',
         treatment: ids.treatment[s.treatment],

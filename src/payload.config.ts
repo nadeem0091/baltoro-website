@@ -13,6 +13,7 @@ import { AuditLog } from './collections/AuditLog'
 import { GemTypes, Labs, Origins, Shapes, Treatments } from './collections/catalog'
 import { SellerProfiles } from './collections/SellerProfiles'
 import { Stones } from './collections/Stones'
+import { CurrencyRates } from './globals/CurrencyRates'
 import { MarketplaceSettings } from './globals/MarketplaceSettings'
 import { SiteSettings } from './globals/SiteSettings'
 import { deleteSamplesEndpoint } from './endpoints/samples'
@@ -70,6 +71,11 @@ export default buildConfig({
   db: postgresAdapter({
     pool: {
       connectionString: process.env.DATABASE_URL || '',
+      // Unstable networks: keep connections alive and drop idle ones before Neon's pooler does
+      keepAlive: true,
+      idleTimeoutMillis: 20_000,
+      connectionTimeoutMillis: 30_000,
+      max: 10,
     },
   }),
   collections: [
@@ -90,7 +96,7 @@ export default buildConfig({
   serverURL: getServerSideURL(),
   cors: [getServerSideURL()].filter(Boolean),
   csrf: [getServerSideURL()].filter(Boolean),
-  globals: [SiteSettings, MarketplaceSettings],
+  globals: [SiteSettings, MarketplaceSettings, CurrencyRates],
   endpoints: [deleteSamplesEndpoint],
   plugins,
   secret: process.env.PAYLOAD_SECRET,

@@ -185,6 +185,11 @@
     text-wrap: pretty;
   }
 
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: var(--graphite) transparent;
+  }
+
   ::selection {
     background: color-mix(in oklab, var(--gold) 45%, transparent);
     color: var(--ivory);

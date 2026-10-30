@@ -1,7 +1,11 @@
 import type { CollectionConfig, Field } from 'payload'
 import { slugField } from 'payload'
 
+import type { CollectionAfterChangeHook, CollectionAfterDeleteHook } from 'payload'
+import { revalidateTag } from 'next/cache'
+
 import { anyone, staffOnly } from '@/access'
+import { colorFamilyOptions } from '@/domain/colors'
 import { GEM_ART_SHAPES } from '@/components/stone/gem-art-options'
 
 /**
@@ -25,6 +29,7 @@ function choiceList(
     },
     access: { read: anyone, create: staffOnly, update: staffOnly, delete: staffOnly },
     defaultSort: 'order',
+    hooks: { afterChange: [revalidateList(slug)], afterDelete: [revalidateList(slug)] },
     fields: [
       { name: 'name', type: 'text', required: true, localized: false },
       slugField({ fieldToUse: 'name' }),
@@ -36,6 +41,20 @@ function choiceList(
         admin: { position: 'sidebar', description: 'Lower numbers show first.' },
       },
     ],
+  }
+}
+
+function revalidateList(slug: string): CollectionAfterChangeHook & CollectionAfterDeleteHook {
+  return ({ doc, context }) => {
+    if (!context.disableRevalidate) {
+      try {
+        revalidateTag(slug, 'max')
+        revalidateTag('stones', 'max')
+      } catch {
+        // Outside a Next.js request (scripts): nothing cached to refresh
+      }
+    }
+    return doc
   }
 }
 
@@ -55,6 +74,7 @@ export const GemTypes = choiceList(
   [
     { name: 'urduName', type: 'text', admin: { description: 'Optional, e.g. یاقوت' } },
     hex,
+    { name: 'colorFamily', type: 'select', options: colorFamilyOptions, admin: { description: 'Usual color family' } },
     { name: 'image', type: 'upload', relationTo: 'media' },
     { name: 'mohs', type: 'text', admin: { description: 'Mohs hardness, e.g. 7.5–8' } },
     { name: 'birthstone', type: 'text', admin: { description: 'e.g. March' } },

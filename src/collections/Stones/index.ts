@@ -1,11 +1,12 @@
 import type { Access, CollectionConfig, FieldAccess } from 'payload'
 
 import { isSellerUser, isStaffUser, staffField, staffOrDocUserField } from '@/access'
+import { colorFamilyOptions } from '@/domain/colors'
 import { LISTING_CURRENCIES } from '@/domain/money'
 import { moneyField } from '@/fields/money'
 import { STONE_FORMS } from '@/components/stone/gem-art-options'
 
-import { auditStatusChange, prepareStone } from './hooks'
+import { auditStatusChange, prepareStone, revalidateStone } from './hooks'
 
 export const PUBLIC_STATUSES = ['live', 'reserved', 'sold'] as const
 
@@ -57,7 +58,8 @@ export const Stones: CollectionConfig = {
   },
   hooks: {
     beforeValidate: [prepareStone],
-    afterChange: [auditStatusChange],
+    afterChange: [auditStatusChange, revalidateStone],
+    afterDelete: [revalidateStone],
   },
   fields: [
     {
@@ -159,9 +161,21 @@ export const Stones: CollectionConfig = {
               admin: { description: 'In words, e.g. "Medium sea blue"' },
             },
             {
-              name: 'colorHex',
-              type: 'text',
-              admin: { description: 'Swatch color. Leave empty to use the gem type color.' },
+              type: 'row',
+              fields: [
+                {
+                  name: 'colorFamily',
+                  type: 'select',
+                  index: true,
+                  options: colorFamilyOptions,
+                  admin: { description: 'For color pages and filters. Empty = the gem type’s usual color.' },
+                },
+                {
+                  name: 'colorHex',
+                  type: 'text',
+                  admin: { description: 'Swatch color. Leave empty to use the gem type color.' },
+                },
+              ],
             },
             {
               name: 'clarity',
@@ -408,6 +422,44 @@ export const Stones: CollectionConfig = {
       index: true,
       access: { read: staffField, create: () => false, update: () => false },
       admin: { position: 'sidebar', readOnly: true, description: 'Filled from the seller.' },
+    },
+    // Calculated on every save, for filtering and sorting (never typed by hand)
+    {
+      name: 'priceUsd',
+      type: 'number',
+      index: true,
+      access: { create: () => false, update: () => false },
+      admin: { position: 'sidebar', readOnly: true, description: 'Total price in USD cents, for sorting.' },
+    },
+    // "Price on request" stones sort last in both directions
+    {
+      name: 'priceSortAsc',
+      type: 'number',
+      index: true,
+      access: { create: () => false, update: () => false },
+      admin: { hidden: true },
+    },
+    {
+      name: 'priceSortDesc',
+      type: 'number',
+      index: true,
+      access: { create: () => false, update: () => false },
+      admin: { hidden: true },
+    },
+    {
+      name: 'rankScore',
+      type: 'number',
+      index: true,
+      defaultValue: 0,
+      access: { create: () => false, update: () => false },
+      admin: { position: 'sidebar', readOnly: true },
+    },
+    {
+      name: 'hasVideo',
+      type: 'checkbox',
+      defaultValue: false,
+      access: { create: () => false, update: () => false },
+      admin: { position: 'sidebar', readOnly: true },
     },
     {
       name: 'stats',
