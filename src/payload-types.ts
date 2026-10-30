@@ -67,11 +67,19 @@ export interface Config {
   };
   blocks: {};
   collections: {
+    stones: Stone;
+    'seller-profiles': SellerProfile;
+    users: User;
+    'gem-types': GemType;
+    origins: Origin;
+    treatments: Treatment;
+    shapes: Shape;
+    labs: Lab;
+    media: Media;
     pages: Page;
     posts: Post;
-    media: Media;
     categories: Category;
-    users: User;
+    'audit-log': AuditLog;
     redirects: Redirect;
     forms: Form;
     'form-submissions': FormSubmission;
@@ -89,11 +97,19 @@ export interface Config {
     };
   };
   collectionsSelect: {
+    stones: StonesSelect<false> | StonesSelect<true>;
+    'seller-profiles': SellerProfilesSelect<false> | SellerProfilesSelect<true>;
+    users: UsersSelect<false> | UsersSelect<true>;
+    'gem-types': GemTypesSelect<false> | GemTypesSelect<true>;
+    origins: OriginsSelect<false> | OriginsSelect<true>;
+    treatments: TreatmentsSelect<false> | TreatmentsSelect<true>;
+    shapes: ShapesSelect<false> | ShapesSelect<true>;
+    labs: LabsSelect<false> | LabsSelect<true>;
+    media: MediaSelect<false> | MediaSelect<true>;
     pages: PagesSelect<false> | PagesSelect<true>;
     posts: PostsSelect<false> | PostsSelect<true>;
-    media: MediaSelect<false> | MediaSelect<true>;
     categories: CategoriesSelect<false> | CategoriesSelect<true>;
-    users: UsersSelect<false> | UsersSelect<true>;
+    'audit-log': AuditLogSelect<false> | AuditLogSelect<true>;
     redirects: RedirectsSelect<false> | RedirectsSelect<true>;
     forms: FormsSelect<false> | FormsSelect<true>;
     'form-submissions': FormSubmissionsSelect<false> | FormSubmissionsSelect<true>;
@@ -106,16 +122,16 @@ export interface Config {
     'payload-migrations': PayloadMigrationsSelect<false> | PayloadMigrationsSelect<true>;
   };
   db: {
-    defaultIDType: string;
+    defaultIDType: number;
   };
   fallbackLocale: null;
   globals: {
-    header: Header;
-    footer: Footer;
+    'site-settings': SiteSetting;
+    'marketplace-settings': MarketplaceSetting;
   };
   globalsSelect: {
-    header: HeaderSelect<false> | HeaderSelect<true>;
-    footer: FooterSelect<false> | FooterSelect<true>;
+    'site-settings': SiteSettingsSelect<false> | SiteSettingsSelect<true>;
+    'marketplace-settings': MarketplaceSettingsSelect<false> | MarketplaceSettingsSelect<true>;
   };
   locale: null;
   widgets: {
@@ -152,83 +168,26 @@ export interface UserAuthOperations {
   };
 }
 /**
+ * Every stone on the site. Only Live, Reserved and Sold stones are public.
+ *
  * This interface was referenced by `Config`'s JSON-Schema
- * via the `definition` "pages".
+ * via the `definition` "stones".
  */
-export interface Page {
-  id: string;
-  title: string;
-  hero: {
-    type: 'none' | 'highImpact' | 'mediumImpact' | 'lowImpact';
-    richText?: {
-      root: {
-        type: string;
-        children: {
-          type: any;
-          version: number;
-          [k: string]: unknown;
-        }[];
-        direction: ('ltr' | 'rtl') | null;
-        format: 'left' | 'start' | 'center' | 'right' | 'end' | 'justify' | '';
-        indent: number;
-        version: number;
-      };
-      [k: string]: unknown;
-    } | null;
-    links?:
-      | {
-          link: {
-            type?: ('reference' | 'custom') | null;
-            newTab?: boolean | null;
-            reference?:
-              | ({
-                  relationTo: 'pages';
-                  value: string | Page;
-                } | null)
-              | ({
-                  relationTo: 'posts';
-                  value: string | Post;
-                } | null);
-            url?: string | null;
-            label: string;
-            /**
-             * Choose how the link should be rendered.
-             */
-            appearance?: ('default' | 'outline') | null;
-          };
-          id?: string | null;
-        }[]
-      | null;
-    media?: (string | null) | Media;
-  };
-  layout: (CallToActionBlock | ContentBlock | MediaBlock | ArchiveBlock | FormBlock)[];
-  meta?: {
-    title?: string | null;
-    /**
-     * Maximum upload file size: 12MB. Recommended file size for images is <500KB.
-     */
-    image?: (string | null) | Media;
-    description?: string | null;
-  };
-  publishedAt?: string | null;
+export interface Stone {
+  id: number;
   /**
-   * When enabled, the slug will auto-generate from the title field on save and autosave.
+   * Leave empty to fill automatically, e.g. "4.21 ct Oval Aquamarine".
    */
-  generateSlug?: boolean | null;
-  slug: string;
-  updatedAt: string;
-  createdAt: string;
-  _status?: ('draft' | 'published') | null;
-}
-/**
- * This interface was referenced by `Config`'s JSON-Schema
- * via the `definition` "posts".
- */
-export interface Post {
-  id: string;
-  title: string;
-  heroImage?: (string | null) | Media;
-  content: {
+  title?: string | null;
+  status: 'draft' | 'pending' | 'changes' | 'live' | 'paused' | 'reserved' | 'sold' | 'rejected' | 'hidden';
+  /**
+   * Empty = BALTORO.
+   */
+  seller?: (number | null) | SellerProfile;
+  featured?: boolean | null;
+  newArrival?: boolean | null;
+  shortDescription?: string | null;
+  description?: {
     root: {
       type: string;
       children: {
@@ -242,40 +201,277 @@ export interface Post {
       version: number;
     };
     [k: string]: unknown;
+  } | null;
+  /**
+   * Drag to reorder. The first photo is the cover.
+   */
+  images?: (number | Media)[] | null;
+  videos?: (number | Media)[] | null;
+  has360?: boolean | null;
+  lightingPair?: {
+    daylight?: (number | null) | Media;
+    warmLight?: (number | null) | Media;
   };
-  relatedPosts?: (string | Post)[] | null;
-  categories?: (string | Category)[] | null;
-  meta?: {
-    title?: string | null;
-    /**
-     * Maximum upload file size: 12MB. Recommended file size for images is <500KB.
-     */
-    image?: (string | null) | Media;
-    description?: string | null;
+  gemType: number | GemType;
+  /**
+   * e.g. Rubellite, Paraíba
+   */
+  variety?: string | null;
+  form: 'faceted' | 'cabochon' | 'rough' | 'specimen' | 'parcel' | 'bead' | 'carving';
+  shape?: (number | null) | Shape;
+  /**
+   * In words, e.g. "Medium sea blue"
+   */
+  colorName?: string | null;
+  /**
+   * Swatch color. Leave empty to use the gem type color.
+   */
+  colorHex?: string | null;
+  clarity?: ('loupe-clean' | 'eye-clean' | 'slightly-included' | 'included' | 'opaque') | null;
+  /**
+   * Optional, e.g. Transparent, Translucent
+   */
+  transparency?: string | null;
+  /**
+   * Carat weight, 2 decimals
+   */
+  carats?: number | null;
+  /**
+   * For rough and specimens
+   */
+  grams?: number | null;
+  dimensions?: {
+    length?: number | null;
+    width?: number | null;
+    depth?: number | null;
   };
-  publishedAt?: string | null;
-  authors?: (string | User)[] | null;
-  populatedAuthors?:
-    | {
-        id?: string | null;
-        name?: string | null;
-      }[]
-    | null;
+  /**
+   * Parcels & beads
+   */
+  pieces?: number | null;
+  /**
+   * How many available
+   */
+  quantity?: number | null;
+  nature: 'natural' | 'lab-created' | 'imitation';
+  /**
+   * Always shown to buyers. Choose "None" only if you are sure.
+   */
+  treatment: number | Treatment;
+  treatmentNotes?: string | null;
+  /**
+   * Leave empty if unknown. Never guess an origin.
+   */
+  origin?: (number | null) | Origin;
+  /**
+   * If the locality is not in the list
+   */
+  originCountry?: string | null;
+  mine?: string | null;
+  lab?: (number | null) | Lab;
+  reportNumber?: string | null;
+  /**
+   * Link to check the report on the lab website
+   */
+  reportUrl?: string | null;
+  certificatePdf?: (number | null) | Media;
+  inspection?: {
+    verified?: boolean | null;
+    date?: string | null;
+    inspector?: (number | null) | User;
+    notes?: string | null;
+    photos?: (number | Media)[] | null;
+  };
+  currency: 'USD' | 'PKR';
+  pricingUnit: 'stone' | 'carat' | 'gram' | 'kg' | 'lot';
+  price?: number | null;
+  priceOnRequest?: boolean | null;
+  compareAtPrice?: number | null;
+  acceptOffers?: boolean | null;
+  /**
+   * Never shown to buyers. Lower offers are declined automatically.
+   */
+  minimumOffer?: number | null;
+  trade?: {
+    tradeOnly?: boolean | null;
+    moq?: number | null;
+    tradePrice?: number | null;
+    tradePlusPrice?: number | null;
+  };
+  shipsFrom?: {
+    country?: string | null;
+    city?: string | null;
+  };
+  /**
+   * Created automatically.
+   */
+  sku?: string | null;
+  slug?: string | null;
+  /**
+   * Filled from the seller.
+   */
+  sellerUser?: (number | null) | User;
+  stats?: {
+    views?: number | null;
+    saves?: number | null;
+    messages?: number | null;
+    offers?: number | null;
+  };
+  /**
+   * Sample data. Delete all samples before launch.
+   */
+  isSample?: boolean | null;
+  updatedAt: string;
+  createdAt: string;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "seller-profiles".
+ */
+export interface SellerProfile {
+  id: number;
+  shopName: string;
   /**
    * When enabled, the slug will auto-generate from the title field on save and autosave.
    */
   generateSlug?: boolean | null;
   slug: string;
+  /**
+   * Tick only for BALTORO itself.
+   */
+  isHouse?: boolean | null;
+  /**
+   * The account that owns this shop. Empty for BALTORO.
+   */
+  user?: (number | null) | User;
+  status: 'active' | 'suspended' | 'banned';
+  level: 'new' | 'trusted';
+  verified?: boolean | null;
+  verifiedAt?: string | null;
+  location?: {
+    city?: string | null;
+    country?: string | null;
+  };
+  /**
+   * One short line under the shop name.
+   */
+  tagline?: string | null;
+  about?: string | null;
+  specialties?: (number | GemType)[] | null;
+  logo?: (number | null) | Media;
+  banner?: (number | null) | Media;
+  /**
+   * Calculated automatically from completed deals.
+   */
+  stats?: {
+    completedSales?: number | null;
+    ratingAverage?: number | null;
+    ratingCount?: number | null;
+    /**
+     * Typical reply time
+     */
+    responseHours?: number | null;
+  };
+  /**
+   * Sample data. Delete all samples before launch.
+   */
+  isSample?: boolean | null;
   updatedAt: string;
   createdAt: string;
-  _status?: ('draft' | 'published') | null;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "users".
+ */
+export interface User {
+  id: number;
+  name: string;
+  /**
+   * Phone / WhatsApp with country code. Required for sellers and at checkout.
+   */
+  phone?: string | null;
+  roles: ('owner' | 'staff' | 'buyer' | 'seller' | 'trade')[];
+  accountStatus: 'active' | 'suspended' | 'banned';
+  sellerProfile?: (number | null) | SellerProfile;
+  /**
+   * Only Owner and Staff can see this.
+   */
+  internalNotes?: string | null;
+  /**
+   * Sample data. Delete all samples before launch.
+   */
+  isSample?: boolean | null;
+  updatedAt: string;
+  createdAt: string;
+  email: string;
+  resetPasswordToken?: string | null;
+  resetPasswordExpiration?: string | null;
+  salt?: string | null;
+  hash?: string | null;
+  resetPasswordRequestedAt?: string | null;
+  _verified?: boolean | null;
+  _verificationToken?: string | null;
+  loginAttempts?: number | null;
+  lockUntil?: string | null;
+  sessions?:
+    | {
+        id: string;
+        createdAt?: string | null;
+        expiresAt: string;
+      }[]
+    | null;
+  password?: string | null;
+  collection: 'users';
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "gem-types".
+ */
+export interface GemType {
+  id: number;
+  name: string;
+  /**
+   * When enabled, the slug will auto-generate from the title field on save and autosave.
+   */
+  generateSlug?: boolean | null;
+  slug: string;
+  /**
+   * Optional, e.g. یاقوت
+   */
+  urduName?: string | null;
+  /**
+   * Hex color used for swatches and placeholder art, e.g. #7FCFD6.
+   */
+  color: string;
+  image?: (number | null) | Media;
+  /**
+   * Mohs hardness, e.g. 7.5–8
+   */
+  mohs?: string | null;
+  /**
+   * e.g. March
+   */
+  birthstone?: string | null;
+  /**
+   * One or two sentences for menus and stone pages.
+   */
+  summary?: string | null;
+  /**
+   * Lower numbers show first.
+   */
+  order?: number | null;
+  updatedAt: string;
+  createdAt: string;
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "media".
  */
 export interface Media {
-  id: string;
+  id: number;
+  /**
+   * Describe what is in the picture. Filled automatically for stone photos.
+   */
   alt?: string | null;
   caption?: {
     root: {
@@ -292,7 +488,8 @@ export interface Media {
     };
     [k: string]: unknown;
   } | null;
-  folder?: (string | null) | FolderInterface;
+  uploadedBy?: (number | null) | User;
+  folder?: (number | null) | FolderInterface;
   updatedAt: string;
   createdAt: string;
   url?: string | null;
@@ -345,14 +542,6 @@ export interface Media {
       filesize?: number | null;
       filename?: string | null;
     };
-    xlarge?: {
-      url?: string | null;
-      width?: number | null;
-      height?: number | null;
-      mimeType?: string | null;
-      filesize?: number | null;
-      filename?: string | null;
-    };
     og?: {
       url?: string | null;
       width?: number | null;
@@ -368,18 +557,18 @@ export interface Media {
  * via the `definition` "payload-folders".
  */
 export interface FolderInterface {
-  id: string;
+  id: number;
   name: string;
-  folder?: (string | null) | FolderInterface;
+  folder?: (number | null) | FolderInterface;
   documentsAndFolders?: {
     docs?: (
       | {
           relationTo?: 'payload-folders';
-          value: string | FolderInterface;
+          value: number | FolderInterface;
         }
       | {
           relationTo?: 'media';
-          value: string | Media;
+          value: number | Media;
         }
     )[];
     hasNextPage?: boolean;
@@ -391,20 +580,264 @@ export interface FolderInterface {
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "shapes".
+ */
+export interface Shape {
+  id: number;
+  name: string;
+  /**
+   * When enabled, the slug will auto-generate from the title field on save and autosave.
+   */
+  generateSlug?: boolean | null;
+  slug: string;
+  /**
+   * Which outline the placeholder drawing uses.
+   */
+  artShape:
+    | 'round'
+    | 'oval'
+    | 'cushion'
+    | 'emerald'
+    | 'pear'
+    | 'marquise'
+    | 'heart'
+    | 'trillion'
+    | 'square'
+    | 'baguette'
+    | 'asscher'
+    | 'radiant'
+    | 'fancy'
+    | 'freeform';
+  /**
+   * Lower numbers show first.
+   */
+  order?: number | null;
+  updatedAt: string;
+  createdAt: string;
+}
+/**
+ * Every listing must disclose its treatment.
+ *
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "treatments".
+ */
+export interface Treatment {
+  id: number;
+  name: string;
+  /**
+   * When enabled, the slug will auto-generate from the title field on save and autosave.
+   */
+  generateSlug?: boolean | null;
+  slug: string;
+  /**
+   * Tick for "None" (untreated). Powers the "untreated only" filter.
+   */
+  isNone?: boolean | null;
+  /**
+   * Plain-English explanation for buyers.
+   */
+  explanation?: string | null;
+  /**
+   * Lower numbers show first.
+   */
+  order?: number | null;
+  updatedAt: string;
+  createdAt: string;
+}
+/**
+ * Gem localities. Only add facts you can stand behind.
+ *
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "origins".
+ */
+export interface Origin {
+  id: number;
+  name: string;
+  /**
+   * When enabled, the slug will auto-generate from the title field on save and autosave.
+   */
+  generateSlug?: boolean | null;
+  slug: string;
+  country: string;
+  /**
+   * e.g. Gilgit-Baltistan
+   */
+  region?: string | null;
+  /**
+   * Position on the origin map, 0–100 from the left and from the top.
+   */
+  mapPosition?: {
+    x?: number | null;
+    y?: number | null;
+  };
+  story?: string | null;
+  photos?: (number | Media)[] | null;
+  /**
+   * Lower numbers show first.
+   */
+  order?: number | null;
+  updatedAt: string;
+  createdAt: string;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "labs".
+ */
+export interface Lab {
+  id: number;
+  name: string;
+  /**
+   * When enabled, the slug will auto-generate from the title field on save and autosave.
+   */
+  generateSlug?: boolean | null;
+  slug: string;
+  website?: string | null;
+  /**
+   * Report check link, with {report} where the report number goes. Leave empty if none.
+   */
+  verifyUrlTemplate?: string | null;
+  /**
+   * Lower numbers show first.
+   */
+  order?: number | null;
+  updatedAt: string;
+  createdAt: string;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "pages".
+ */
+export interface Page {
+  id: number;
+  title: string;
+  hero: {
+    type: 'none' | 'highImpact' | 'mediumImpact' | 'lowImpact';
+    richText?: {
+      root: {
+        type: string;
+        children: {
+          type: any;
+          version: number;
+          [k: string]: unknown;
+        }[];
+        direction: ('ltr' | 'rtl') | null;
+        format: 'left' | 'start' | 'center' | 'right' | 'end' | 'justify' | '';
+        indent: number;
+        version: number;
+      };
+      [k: string]: unknown;
+    } | null;
+    links?:
+      | {
+          link: {
+            type?: ('reference' | 'custom') | null;
+            newTab?: boolean | null;
+            reference?:
+              | ({
+                  relationTo: 'pages';
+                  value: number | Page;
+                } | null)
+              | ({
+                  relationTo: 'posts';
+                  value: number | Post;
+                } | null);
+            url?: string | null;
+            label: string;
+            /**
+             * Choose how the link should be rendered.
+             */
+            appearance?: ('default' | 'outline') | null;
+          };
+          id?: string | null;
+        }[]
+      | null;
+    media?: (number | null) | Media;
+  };
+  layout: (CallToActionBlock | ContentBlock | MediaBlock | ArchiveBlock | FormBlock)[];
+  meta?: {
+    title?: string | null;
+    /**
+     * Maximum upload file size: 12MB. Recommended file size for images is <500KB.
+     */
+    image?: (number | null) | Media;
+    description?: string | null;
+  };
+  publishedAt?: string | null;
+  /**
+   * When enabled, the slug will auto-generate from the title field on save and autosave.
+   */
+  generateSlug?: boolean | null;
+  slug: string;
+  updatedAt: string;
+  createdAt: string;
+  _status?: ('draft' | 'published') | null;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "posts".
+ */
+export interface Post {
+  id: number;
+  title: string;
+  heroImage?: (number | null) | Media;
+  content: {
+    root: {
+      type: string;
+      children: {
+        type: any;
+        version: number;
+        [k: string]: unknown;
+      }[];
+      direction: ('ltr' | 'rtl') | null;
+      format: 'left' | 'start' | 'center' | 'right' | 'end' | 'justify' | '';
+      indent: number;
+      version: number;
+    };
+    [k: string]: unknown;
+  };
+  relatedPosts?: (number | Post)[] | null;
+  categories?: (number | Category)[] | null;
+  meta?: {
+    title?: string | null;
+    /**
+     * Maximum upload file size: 12MB. Recommended file size for images is <500KB.
+     */
+    image?: (number | null) | Media;
+    description?: string | null;
+  };
+  publishedAt?: string | null;
+  authors?: (number | User)[] | null;
+  populatedAuthors?:
+    | {
+        id?: string | null;
+        name?: string | null;
+      }[]
+    | null;
+  /**
+   * When enabled, the slug will auto-generate from the title field on save and autosave.
+   */
+  generateSlug?: boolean | null;
+  slug: string;
+  updatedAt: string;
+  createdAt: string;
+  _status?: ('draft' | 'published') | null;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "categories".
  */
 export interface Category {
-  id: string;
+  id: number;
   title: string;
   /**
    * When enabled, the slug will auto-generate from the title field on save and autosave.
    */
   generateSlug?: boolean | null;
   slug: string;
-  parent?: (string | null) | Category;
+  parent?: (number | null) | Category;
   breadcrumbs?:
     | {
-        doc?: (string | null) | Category;
+        doc?: (number | null) | Category;
         url?: string | null;
         label?: string | null;
         id?: string | null;
@@ -412,33 +845,6 @@ export interface Category {
     | null;
   updatedAt: string;
   createdAt: string;
-}
-/**
- * This interface was referenced by `Config`'s JSON-Schema
- * via the `definition` "users".
- */
-export interface User {
-  id: string;
-  name?: string | null;
-  updatedAt: string;
-  createdAt: string;
-  email: string;
-  resetPasswordToken?: string | null;
-  resetPasswordExpiration?: string | null;
-  salt?: string | null;
-  hash?: string | null;
-  resetPasswordRequestedAt?: string | null;
-  loginAttempts?: number | null;
-  lockUntil?: string | null;
-  sessions?:
-    | {
-        id: string;
-        createdAt?: string | null;
-        expiresAt: string;
-      }[]
-    | null;
-  password?: string | null;
-  collection: 'users';
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
@@ -468,11 +874,11 @@ export interface CallToActionBlock {
           reference?:
             | ({
                 relationTo: 'pages';
-                value: string | Page;
+                value: number | Page;
               } | null)
             | ({
                 relationTo: 'posts';
-                value: string | Post;
+                value: number | Post;
               } | null);
           url?: string | null;
           label: string;
@@ -518,11 +924,11 @@ export interface ContentBlock {
           reference?:
             | ({
                 relationTo: 'pages';
-                value: string | Page;
+                value: number | Page;
               } | null)
             | ({
                 relationTo: 'posts';
-                value: string | Post;
+                value: number | Post;
               } | null);
           url?: string | null;
           label: string;
@@ -543,7 +949,7 @@ export interface ContentBlock {
  * via the `definition` "MediaBlock".
  */
 export interface MediaBlock {
-  media: string | Media;
+  media: number | Media;
   id?: string | null;
   blockName?: string | null;
   blockType: 'mediaBlock';
@@ -570,12 +976,12 @@ export interface ArchiveBlock {
   } | null;
   populateBy?: ('collection' | 'selection') | null;
   relationTo?: 'posts' | null;
-  categories?: (string | Category)[] | null;
+  categories?: (number | Category)[] | null;
   limit?: number | null;
   selectedDocs?:
     | {
         relationTo: 'posts';
-        value: string | Post;
+        value: number | Post;
       }[]
     | null;
   id?: string | null;
@@ -587,7 +993,7 @@ export interface ArchiveBlock {
  * via the `definition` "FormBlock".
  */
 export interface FormBlock {
-  form: string | Form;
+  form: number | Form;
   enableIntro?: boolean | null;
   introContent?: {
     root: {
@@ -613,7 +1019,7 @@ export interface FormBlock {
  * via the `definition` "forms".
  */
 export interface Form {
-  id: string;
+  id: number;
   title: string;
   fields?:
     | (
@@ -774,11 +1180,49 @@ export interface Form {
   createdAt: string;
 }
 /**
+ * Who changed what, and when. Entries can never be edited or deleted.
+ *
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "audit-log".
+ */
+export interface AuditLog {
+  id: number;
+  summary: string;
+  actor?: (number | null) | User;
+  /**
+   * e.g. "system: auto-accept job"
+   */
+  actorLabel?: string | null;
+  collectionSlug: string;
+  documentId: string;
+  field?: string | null;
+  before?:
+    | {
+        [k: string]: unknown;
+      }
+    | unknown[]
+    | string
+    | number
+    | boolean
+    | null;
+  after?:
+    | {
+        [k: string]: unknown;
+      }
+    | unknown[]
+    | string
+    | number
+    | boolean
+    | null;
+  updatedAt: string;
+  createdAt: string;
+}
+/**
  * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "redirects".
  */
 export interface Redirect {
-  id: string;
+  id: number;
   /**
    * You will need to rebuild the website when changing this field.
    */
@@ -788,11 +1232,11 @@ export interface Redirect {
     reference?:
       | ({
           relationTo: 'pages';
-          value: string | Page;
+          value: number | Page;
         } | null)
       | ({
           relationTo: 'posts';
-          value: string | Post;
+          value: number | Post;
         } | null);
     url?: string | null;
   };
@@ -804,8 +1248,8 @@ export interface Redirect {
  * via the `definition` "form-submissions".
  */
 export interface FormSubmission {
-  id: string;
-  form: string | Form;
+  id: number;
+  form: number | Form;
   submissionData?:
     | {
         field: string;
@@ -823,18 +1267,18 @@ export interface FormSubmission {
  * via the `definition` "search".
  */
 export interface Search {
-  id: string;
+  id: number;
   title?: string | null;
   priority?: number | null;
   doc: {
     relationTo: 'posts';
-    value: string | Post;
+    value: number | Post;
   };
   slug?: string | null;
   meta?: {
     title?: string | null;
     description?: string | null;
-    image?: (string | null) | Media;
+    image?: (number | null) | Media;
   };
   categories?:
     | {
@@ -852,7 +1296,7 @@ export interface Search {
  * via the `definition` "payload-kv".
  */
 export interface PayloadKv {
-  id: string;
+  id: number;
   key: string;
   data:
     | {
@@ -869,7 +1313,7 @@ export interface PayloadKv {
  * via the `definition` "payload-jobs".
  */
 export interface PayloadJob {
-  id: string;
+  id: number;
   /**
    * Input data provided to the job
    */
@@ -961,52 +1405,84 @@ export interface PayloadJob {
  * via the `definition` "payload-locked-documents".
  */
 export interface PayloadLockedDocument {
-  id: string;
+  id: number;
   document?:
     | ({
-        relationTo: 'pages';
-        value: string | Page;
+        relationTo: 'stones';
+        value: number | Stone;
       } | null)
     | ({
-        relationTo: 'posts';
-        value: string | Post;
-      } | null)
-    | ({
-        relationTo: 'media';
-        value: string | Media;
-      } | null)
-    | ({
-        relationTo: 'categories';
-        value: string | Category;
+        relationTo: 'seller-profiles';
+        value: number | SellerProfile;
       } | null)
     | ({
         relationTo: 'users';
-        value: string | User;
+        value: number | User;
+      } | null)
+    | ({
+        relationTo: 'gem-types';
+        value: number | GemType;
+      } | null)
+    | ({
+        relationTo: 'origins';
+        value: number | Origin;
+      } | null)
+    | ({
+        relationTo: 'treatments';
+        value: number | Treatment;
+      } | null)
+    | ({
+        relationTo: 'shapes';
+        value: number | Shape;
+      } | null)
+    | ({
+        relationTo: 'labs';
+        value: number | Lab;
+      } | null)
+    | ({
+        relationTo: 'media';
+        value: number | Media;
+      } | null)
+    | ({
+        relationTo: 'pages';
+        value: number | Page;
+      } | null)
+    | ({
+        relationTo: 'posts';
+        value: number | Post;
+      } | null)
+    | ({
+        relationTo: 'categories';
+        value: number | Category;
+      } | null)
+    | ({
+        relationTo: 'audit-log';
+        value: number | AuditLog;
       } | null)
     | ({
         relationTo: 'redirects';
-        value: string | Redirect;
+        value: number | Redirect;
       } | null)
     | ({
         relationTo: 'forms';
-        value: string | Form;
+        value: number | Form;
       } | null)
     | ({
         relationTo: 'form-submissions';
-        value: string | FormSubmission;
+        value: number | FormSubmission;
       } | null)
     | ({
         relationTo: 'search';
-        value: string | Search;
+        value: number | Search;
       } | null)
     | ({
         relationTo: 'payload-folders';
-        value: string | FolderInterface;
+        value: number | FolderInterface;
       } | null);
   globalSlug?: string | null;
   user: {
     relationTo: 'users';
-    value: string | User;
+    value: number | User;
   };
   updatedAt: string;
   createdAt: string;
@@ -1016,10 +1492,10 @@ export interface PayloadLockedDocument {
  * via the `definition` "payload-preferences".
  */
 export interface PayloadPreference {
-  id: string;
+  id: number;
   user: {
     relationTo: 'users';
-    value: string | User;
+    value: number | User;
   };
   key?: string | null;
   value?:
@@ -1039,11 +1515,341 @@ export interface PayloadPreference {
  * via the `definition` "payload-migrations".
  */
 export interface PayloadMigration {
-  id: string;
+  id: number;
   name?: string | null;
   batch?: number | null;
   updatedAt: string;
   createdAt: string;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "stones_select".
+ */
+export interface StonesSelect<T extends boolean = true> {
+  title?: T;
+  status?: T;
+  seller?: T;
+  featured?: T;
+  newArrival?: T;
+  shortDescription?: T;
+  description?: T;
+  images?: T;
+  videos?: T;
+  has360?: T;
+  lightingPair?:
+    | T
+    | {
+        daylight?: T;
+        warmLight?: T;
+      };
+  gemType?: T;
+  variety?: T;
+  form?: T;
+  shape?: T;
+  colorName?: T;
+  colorHex?: T;
+  clarity?: T;
+  transparency?: T;
+  carats?: T;
+  grams?: T;
+  dimensions?:
+    | T
+    | {
+        length?: T;
+        width?: T;
+        depth?: T;
+      };
+  pieces?: T;
+  quantity?: T;
+  nature?: T;
+  treatment?: T;
+  treatmentNotes?: T;
+  origin?: T;
+  originCountry?: T;
+  mine?: T;
+  lab?: T;
+  reportNumber?: T;
+  reportUrl?: T;
+  certificatePdf?: T;
+  inspection?:
+    | T
+    | {
+        verified?: T;
+        date?: T;
+        inspector?: T;
+        notes?: T;
+        photos?: T;
+      };
+  currency?: T;
+  pricingUnit?: T;
+  price?: T;
+  priceOnRequest?: T;
+  compareAtPrice?: T;
+  acceptOffers?: T;
+  minimumOffer?: T;
+  trade?:
+    | T
+    | {
+        tradeOnly?: T;
+        moq?: T;
+        tradePrice?: T;
+        tradePlusPrice?: T;
+      };
+  shipsFrom?:
+    | T
+    | {
+        country?: T;
+        city?: T;
+      };
+  sku?: T;
+  slug?: T;
+  sellerUser?: T;
+  stats?:
+    | T
+    | {
+        views?: T;
+        saves?: T;
+        messages?: T;
+        offers?: T;
+      };
+  isSample?: T;
+  updatedAt?: T;
+  createdAt?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "seller-profiles_select".
+ */
+export interface SellerProfilesSelect<T extends boolean = true> {
+  shopName?: T;
+  generateSlug?: T;
+  slug?: T;
+  isHouse?: T;
+  user?: T;
+  status?: T;
+  level?: T;
+  verified?: T;
+  verifiedAt?: T;
+  location?:
+    | T
+    | {
+        city?: T;
+        country?: T;
+      };
+  tagline?: T;
+  about?: T;
+  specialties?: T;
+  logo?: T;
+  banner?: T;
+  stats?:
+    | T
+    | {
+        completedSales?: T;
+        ratingAverage?: T;
+        ratingCount?: T;
+        responseHours?: T;
+      };
+  isSample?: T;
+  updatedAt?: T;
+  createdAt?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "users_select".
+ */
+export interface UsersSelect<T extends boolean = true> {
+  name?: T;
+  phone?: T;
+  roles?: T;
+  accountStatus?: T;
+  sellerProfile?: T;
+  internalNotes?: T;
+  isSample?: T;
+  updatedAt?: T;
+  createdAt?: T;
+  email?: T;
+  resetPasswordToken?: T;
+  resetPasswordExpiration?: T;
+  salt?: T;
+  hash?: T;
+  resetPasswordRequestedAt?: T;
+  _verified?: T;
+  _verificationToken?: T;
+  loginAttempts?: T;
+  lockUntil?: T;
+  sessions?:
+    | T
+    | {
+        id?: T;
+        createdAt?: T;
+        expiresAt?: T;
+      };
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "gem-types_select".
+ */
+export interface GemTypesSelect<T extends boolean = true> {
+  name?: T;
+  generateSlug?: T;
+  slug?: T;
+  urduName?: T;
+  color?: T;
+  image?: T;
+  mohs?: T;
+  birthstone?: T;
+  summary?: T;
+  order?: T;
+  updatedAt?: T;
+  createdAt?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "origins_select".
+ */
+export interface OriginsSelect<T extends boolean = true> {
+  name?: T;
+  generateSlug?: T;
+  slug?: T;
+  country?: T;
+  region?: T;
+  mapPosition?:
+    | T
+    | {
+        x?: T;
+        y?: T;
+      };
+  story?: T;
+  photos?: T;
+  order?: T;
+  updatedAt?: T;
+  createdAt?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "treatments_select".
+ */
+export interface TreatmentsSelect<T extends boolean = true> {
+  name?: T;
+  generateSlug?: T;
+  slug?: T;
+  isNone?: T;
+  explanation?: T;
+  order?: T;
+  updatedAt?: T;
+  createdAt?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "shapes_select".
+ */
+export interface ShapesSelect<T extends boolean = true> {
+  name?: T;
+  generateSlug?: T;
+  slug?: T;
+  artShape?: T;
+  order?: T;
+  updatedAt?: T;
+  createdAt?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "labs_select".
+ */
+export interface LabsSelect<T extends boolean = true> {
+  name?: T;
+  generateSlug?: T;
+  slug?: T;
+  website?: T;
+  verifyUrlTemplate?: T;
+  order?: T;
+  updatedAt?: T;
+  createdAt?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "media_select".
+ */
+export interface MediaSelect<T extends boolean = true> {
+  alt?: T;
+  caption?: T;
+  uploadedBy?: T;
+  folder?: T;
+  updatedAt?: T;
+  createdAt?: T;
+  url?: T;
+  thumbnailURL?: T;
+  filename?: T;
+  mimeType?: T;
+  filesize?: T;
+  width?: T;
+  height?: T;
+  focalX?: T;
+  focalY?: T;
+  sizes?:
+    | T
+    | {
+        thumbnail?:
+          | T
+          | {
+              url?: T;
+              width?: T;
+              height?: T;
+              mimeType?: T;
+              filesize?: T;
+              filename?: T;
+            };
+        square?:
+          | T
+          | {
+              url?: T;
+              width?: T;
+              height?: T;
+              mimeType?: T;
+              filesize?: T;
+              filename?: T;
+            };
+        small?:
+          | T
+          | {
+              url?: T;
+              width?: T;
+              height?: T;
+              mimeType?: T;
+              filesize?: T;
+              filename?: T;
+            };
+        medium?:
+          | T
+          | {
+              url?: T;
+              width?: T;
+              height?: T;
+              mimeType?: T;
+              filesize?: T;
+              filename?: T;
+            };
+        large?:
+          | T
+          | {
+              url?: T;
+              width?: T;
+              height?: T;
+              mimeType?: T;
+              filesize?: T;
+              filename?: T;
+            };
+        og?:
+          | T
+          | {
+              url?: T;
+              width?: T;
+              height?: T;
+              mimeType?: T;
+              filesize?: T;
+              filename?: T;
+            };
+      };
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
@@ -1213,100 +2019,6 @@ export interface PostsSelect<T extends boolean = true> {
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
- * via the `definition` "media_select".
- */
-export interface MediaSelect<T extends boolean = true> {
-  alt?: T;
-  caption?: T;
-  folder?: T;
-  updatedAt?: T;
-  createdAt?: T;
-  url?: T;
-  thumbnailURL?: T;
-  filename?: T;
-  mimeType?: T;
-  filesize?: T;
-  width?: T;
-  height?: T;
-  focalX?: T;
-  focalY?: T;
-  sizes?:
-    | T
-    | {
-        thumbnail?:
-          | T
-          | {
-              url?: T;
-              width?: T;
-              height?: T;
-              mimeType?: T;
-              filesize?: T;
-              filename?: T;
-            };
-        square?:
-          | T
-          | {
-              url?: T;
-              width?: T;
-              height?: T;
-              mimeType?: T;
-              filesize?: T;
-              filename?: T;
-            };
-        small?:
-          | T
-          | {
-              url?: T;
-              width?: T;
-              height?: T;
-              mimeType?: T;
-              filesize?: T;
-              filename?: T;
-            };
-        medium?:
-          | T
-          | {
-              url?: T;
-              width?: T;
-              height?: T;
-              mimeType?: T;
-              filesize?: T;
-              filename?: T;
-            };
-        large?:
-          | T
-          | {
-              url?: T;
-              width?: T;
-              height?: T;
-              mimeType?: T;
-              filesize?: T;
-              filename?: T;
-            };
-        xlarge?:
-          | T
-          | {
-              url?: T;
-              width?: T;
-              height?: T;
-              mimeType?: T;
-              filesize?: T;
-              filename?: T;
-            };
-        og?:
-          | T
-          | {
-              url?: T;
-              width?: T;
-              height?: T;
-              mimeType?: T;
-              filesize?: T;
-              filename?: T;
-            };
-      };
-}
-/**
- * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "categories_select".
  */
 export interface CategoriesSelect<T extends boolean = true> {
@@ -1327,27 +2039,19 @@ export interface CategoriesSelect<T extends boolean = true> {
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
- * via the `definition` "users_select".
+ * via the `definition` "audit-log_select".
  */
-export interface UsersSelect<T extends boolean = true> {
-  name?: T;
+export interface AuditLogSelect<T extends boolean = true> {
+  summary?: T;
+  actor?: T;
+  actorLabel?: T;
+  collectionSlug?: T;
+  documentId?: T;
+  field?: T;
+  before?: T;
+  after?: T;
   updatedAt?: T;
   createdAt?: T;
-  email?: T;
-  resetPasswordToken?: T;
-  resetPasswordExpiration?: T;
-  salt?: T;
-  hash?: T;
-  resetPasswordRequestedAt?: T;
-  loginAttempts?: T;
-  lockUntil?: T;
-  sessions?:
-    | T
-    | {
-        id?: T;
-        createdAt?: T;
-        expiresAt?: T;
-      };
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
@@ -1626,104 +2330,221 @@ export interface PayloadMigrationsSelect<T extends boolean = true> {
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
- * via the `definition` "header".
+ * via the `definition` "site-settings".
  */
-export interface Header {
-  id: string;
-  navItems?:
+export interface SiteSetting {
+  id: number;
+  brandName: string;
+  descriptor: string;
+  tagline: string;
+  heroIntro?: string | null;
+  /**
+   * Optional. Leave empty to use the built-in BALTORO wordmark.
+   */
+  logo?: (number | null) | Media;
+  /**
+   * International format, digits only, e.g. 923001234567
+   */
+  whatsapp?: string | null;
+  phone?: string | null;
+  email?: string | null;
+  address?: string | null;
+  /**
+   * Link to your WhatsApp channel (optional)
+   */
+  whatsappChannel?: string | null;
+  socials?:
     | {
-        link: {
-          type?: ('reference' | 'custom') | null;
-          newTab?: boolean | null;
-          reference?:
-            | ({
-                relationTo: 'pages';
-                value: string | Page;
-              } | null)
-            | ({
-                relationTo: 'posts';
-                value: string | Post;
-              } | null);
-          url?: string | null;
-          label: string;
-        };
+        network: 'instagram' | 'facebook' | 'youtube' | 'tiktok' | 'linkedin' | 'x' | 'pinterest';
+        url: string;
         id?: string | null;
       }[]
     | null;
+  announcement?: {
+    enabled?: boolean | null;
+    text?: string | null;
+    link?: string | null;
+  };
+  /**
+   * Short promises shown under the hero. Confirm each one is true before launch.
+   */
+  trustLine?:
+    | {
+        text: string;
+        id?: string | null;
+      }[]
+    | null;
+  /**
+   * Shown on the "How to pay" page. [ADD] bank, Payoneer, JazzCash details.
+   */
+  paymentMethods?: string | null;
+  shippingInfo?: string | null;
+  defaultCurrency?: ('USD' | 'EUR' | 'GBP' | 'AED' | 'HKD' | 'CNY' | 'THB' | 'INR' | 'PKR') | null;
+  /**
+   * Optional fixed rates (1 USD = …). Otherwise daily rates are used.
+   */
+  currencyOverrides?:
+    | {
+        currency: 'USD' | 'EUR' | 'GBP' | 'AED' | 'HKD' | 'CNY' | 'THB' | 'INR' | 'PKR';
+        perUsd: number;
+        id?: string | null;
+      }[]
+    | null;
+  watermark?: boolean | null;
+  heroMode?: ('gem' | 'video') | null;
+  heroVideo?: (number | null) | Media;
   updatedAt?: string | null;
   createdAt?: string | null;
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
- * via the `definition` "footer".
+ * via the `definition` "marketplace-settings".
  */
-export interface Footer {
-  id: string;
-  navItems?:
+export interface MarketplaceSetting {
+  id: number;
+  /**
+   * Stones are held this long while the buyer pays.
+   */
+  reservationHours: number;
+  /**
+   * Seller must ship within this many days of payment.
+   */
+  shipDeadlineDays: number;
+  /**
+   * Buyer inspection period, starting at delivery.
+   */
+  inspectionDays: number;
+  autoAccept?: boolean | null;
+  offerCheckoutHours?: number | null;
+  allowRouteB?: boolean | null;
+  /**
+   * % of the sale price. [CONFIRM] your real rate before launch.
+   */
+  commissionDefault: number;
+  /**
+   * New sellers (empty = default)
+   */
+  commissionNew?: number | null;
+  /**
+   * Trusted sellers (empty = default)
+   */
+  commissionTrusted?: number | null;
+  /**
+   * Different rate for a form, e.g. rough.
+   */
+  commissionByForm?:
     | {
-        link: {
-          type?: ('reference' | 'custom') | null;
-          newTab?: boolean | null;
-          reference?:
-            | ({
-                relationTo: 'pages';
-                value: string | Page;
-              } | null)
-            | ({
-                relationTo: 'posts';
-                value: string | Post;
-              } | null);
-          url?: string | null;
-          label: string;
-        };
+        form: string;
+        percent: number;
         id?: string | null;
       }[]
     | null;
+  naturalOnly?: boolean | null;
+  allowLabCreated?: boolean | null;
+  minPhotos?: number | null;
+  newSellerListingLimit?: number | null;
+  /**
+   * Recommended sort favors these.
+   */
+  defaultSortBoost?: {
+    video?: number | null;
+    verifiedSeller?: number | null;
+    baltoroVerified?: number | null;
+  };
+  maskContacts?: boolean | null;
+  /**
+   * Delete ID documents this many days after a seller leaves.
+   */
+  idRetentionDays?: number | null;
   updatedAt?: string | null;
   createdAt?: string | null;
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
- * via the `definition` "header_select".
+ * via the `definition` "site-settings_select".
  */
-export interface HeaderSelect<T extends boolean = true> {
-  navItems?:
+export interface SiteSettingsSelect<T extends boolean = true> {
+  brandName?: T;
+  descriptor?: T;
+  tagline?: T;
+  heroIntro?: T;
+  logo?: T;
+  whatsapp?: T;
+  phone?: T;
+  email?: T;
+  address?: T;
+  whatsappChannel?: T;
+  socials?:
     | T
     | {
-        link?:
-          | T
-          | {
-              type?: T;
-              newTab?: T;
-              reference?: T;
-              url?: T;
-              label?: T;
-            };
+        network?: T;
+        url?: T;
         id?: T;
       };
+  announcement?:
+    | T
+    | {
+        enabled?: T;
+        text?: T;
+        link?: T;
+      };
+  trustLine?:
+    | T
+    | {
+        text?: T;
+        id?: T;
+      };
+  paymentMethods?: T;
+  shippingInfo?: T;
+  defaultCurrency?: T;
+  currencyOverrides?:
+    | T
+    | {
+        currency?: T;
+        perUsd?: T;
+        id?: T;
+      };
+  watermark?: T;
+  heroMode?: T;
+  heroVideo?: T;
   updatedAt?: T;
   createdAt?: T;
   globalType?: T;
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
- * via the `definition` "footer_select".
+ * via the `definition` "marketplace-settings_select".
  */
-export interface FooterSelect<T extends boolean = true> {
-  navItems?:
+export interface MarketplaceSettingsSelect<T extends boolean = true> {
+  reservationHours?: T;
+  shipDeadlineDays?: T;
+  inspectionDays?: T;
+  autoAccept?: T;
+  offerCheckoutHours?: T;
+  allowRouteB?: T;
+  commissionDefault?: T;
+  commissionNew?: T;
+  commissionTrusted?: T;
+  commissionByForm?:
     | T
     | {
-        link?:
-          | T
-          | {
-              type?: T;
-              newTab?: T;
-              reference?: T;
-              url?: T;
-              label?: T;
-            };
+        form?: T;
+        percent?: T;
         id?: T;
       };
+  naturalOnly?: T;
+  allowLabCreated?: T;
+  minPhotos?: T;
+  newSellerListingLimit?: T;
+  defaultSortBoost?:
+    | T
+    | {
+        video?: T;
+        verifiedSeller?: T;
+        baltoroVerified?: T;
+      };
+  maskContacts?: T;
+  idRetentionDays?: T;
   updatedAt?: T;
   createdAt?: T;
   globalType?: T;
@@ -1749,16 +2570,16 @@ export interface TaskSchedulePublish {
     doc?:
       | ({
           relationTo: 'pages';
-          value: string | Page;
+          value: number | Page;
         } | null)
       | ({
           relationTo: 'posts';
-          value: string | Post;
+          value: number | Post;
         } | null);
     global?: string | null;
     user?: {
       relationTo: 'users';
-      value: string | User;
+      value: number | User;
     } | null;
   };
   output?: unknown;

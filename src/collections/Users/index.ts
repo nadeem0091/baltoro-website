@@ -1,25 +1,99 @@
 import type { CollectionConfig } from 'payload'
 
-import { authenticated } from '../../access/authenticated'
+import {
+  anyone,
+  isStaffUser,
+  ownerField,
+  ownerOnly,
+  ROLES,
+  staffField,
+  staffOrSelf,
+} from '@/access'
 
 export const Users: CollectionConfig = {
   slug: 'users',
-  access: {
-    admin: authenticated,
-    create: authenticated,
-    delete: authenticated,
-    read: authenticated,
-    update: authenticated,
-  },
   admin: {
-    defaultColumns: ['name', 'email'],
+    group: 'People',
+    defaultColumns: ['name', 'email', 'roles', 'accountStatus'],
     useAsTitle: 'name',
   },
-  auth: true,
+  auth: {
+    verify: true,
+    maxLoginAttempts: 5,
+    lockTime: 15 * 60 * 1000,
+    tokenExpiration: 60 * 60 * 24 * 7,
+    cookies: { sameSite: 'Lax', secure: process.env.NODE_ENV === 'production' },
+  },
+  access: {
+    // Only Owner and Staff can open /admin. Buyers and sellers use /account.
+    admin: ({ req: { user } }) => isStaffUser(user),
+    create: anyone, // public sign-up; roles are locked by field access below
+    read: staffOrSelf(),
+    update: staffOrSelf(),
+    delete: ownerOnly,
+  },
+  hooks: {
+    beforeChange: [
+      async ({ req, operation, data }) => {
+        // The very first account becomes the Owner (created at /admin).
+        if (operation === 'create') {
+          const { totalDocs } = await req.payload.count({ collection: 'users', overrideAccess: true })
+          if (totalDocs === 0) data.roles = ['owner']
+        }
+        return data
+      },
+    ],
+  },
   fields: [
+    { name: 'name', type: 'text', required: true },
     {
-      name: 'name',
+      name: 'phone',
       type: 'text',
+      admin: { description: 'Phone / WhatsApp with country code. Required for sellers and at checkout.' },
+    },
+    {
+      name: 'roles',
+      type: 'select',
+      hasMany: true,
+      defaultValue: ['buyer'],
+      required: true,
+      saveToJWT: true,
+      options: ROLES.map((r) => ({ label: r[0].toUpperCase() + r.slice(1), value: r })),
+      access: { create: ownerField, update: ownerField },
+    },
+    {
+      name: 'accountStatus',
+      type: 'select',
+      defaultValue: 'active',
+      required: true,
+      saveToJWT: true,
+      options: [
+        { label: 'Active', value: 'active' },
+        { label: 'Suspended', value: 'suspended' },
+        { label: 'Banned', value: 'banned' },
+      ],
+      access: { create: staffField, update: staffField },
+      admin: { position: 'sidebar' },
+    },
+    {
+      name: 'sellerProfile',
+      type: 'relationship',
+      relationTo: 'seller-profiles',
+      access: { create: staffField, update: staffField },
+      admin: { position: 'sidebar' },
+    },
+    {
+      name: 'internalNotes',
+      type: 'textarea',
+      access: { read: staffField, create: staffField, update: staffField },
+      admin: { description: 'Only Owner and Staff can see this.' },
+    },
+    {
+      name: 'isSample',
+      type: 'checkbox',
+      defaultValue: false,
+      access: { create: staffField, update: staffField, read: staffField },
+      admin: { position: 'sidebar', description: 'Sample data. Delete all samples before launch.' },
     },
   ],
   timestamps: true,

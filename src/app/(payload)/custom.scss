@@ -1,0 +1,33 @@
+// BALTORO admin: dark, calm, gold accent (spec 12)
+:root,
+html[data-theme='dark'] {
+  --theme-bg: #0a0a0c;
+  --theme-elevation-0: #0a0a0c;
+  --theme-elevation-50: #121216;
+  --theme-elevation-100: #1d1d22;
+  --theme-elevation-150: #26262c;
+  --theme-success-500: #c6a15b;
+  --font-body: 'Jost', system-ui, sans-serif;
+  --font-serif: 'Cormorant Garamond', Georgia, serif;
+}
+
+.baltoro-admin-monogram {
+  width: 64px;
+  height: 64px;
+}
+.baltoro-admin-wordmark {
+  width: 220px;
+  height: auto;
+}
+.baltoro-admin-icon {
+  width: 26px;
+  height: 26px;
+}
+
+// Primary buttons in gold with dark text (contrast AA)
+.btn--style-primary {
+  --bg-color: #c6a15b;
+  --color: #0a0a0c;
+  --hover-bg: #d7b574;
+  --hover-color: #0a0a0c;
+}

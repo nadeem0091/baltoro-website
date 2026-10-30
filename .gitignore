@@ -24,3 +24,4 @@ node_modules/
 # Local env & editor
 .env*.local
 .claude/settings.local.json
+*.tsbuildinfo

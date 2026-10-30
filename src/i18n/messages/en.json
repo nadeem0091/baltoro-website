@@ -1,0 +1,71 @@
+{
+  "common": {
+    "skipToContent": "Skip to content",
+    "close": "Close",
+    "menu": "Menu",
+    "search": "Search",
+    "account": "Account",
+    "wishlist": "Wishlist",
+    "cart": "Bag",
+    "messages": "Messages",
+    "currency": "Currency: {code}",
+    "approximatePrices": "Prices in other currencies are approximate.",
+    "placeholder": "Add in Site Settings"
+  },
+  "nav": {
+    "collection": "Collection",
+    "sellers": "Sellers",
+    "trade": "Trade",
+    "sell": "Sell",
+    "story": "Our Story",
+    "guide": "Gem Guide",
+    "allStones": "All stones",
+    "byGem": "By gem",
+    "byColor": "By color",
+    "byForm": "By form",
+    "browseAll": "Browse all stones",
+    "browseAllNote": "Faceted, rough, specimens and parcels from BALTORO and verified sellers.",
+    "privateViewing": "Private viewing",
+    "contact": "Contact"
+  },
+  "footer": {
+    "shop": "Shop",
+    "marketplace": "Marketplace",
+    "house": "BALTORO",
+    "policies": "Policies",
+    "secureDeal": "Secure Deal",
+    "sellOnBaltoro": "Sell on BALTORO",
+    "sellToBaltoro": "Sell to BALTORO",
+    "shipping": "Shipping",
+    "returns": "Returns",
+    "authenticity": "Authenticity",
+    "treatments": "Treatment disclosure",
+    "privacy": "Privacy",
+    "terms": "Terms",
+    "whatsapp": "WhatsApp",
+    "email": "Email",
+    "phone": "Phone",
+    "visit": "Address",
+    "rights": "© {year} {brand}"
+  },
+  "stone": {
+    "soldBy": "Sold by {shop}",
+    "soldByHouse": "BALTORO",
+    "priceOnRequest": "Price on request",
+    "perUnit": {
+      "stone": "",
+      "carat": "/ ct",
+      "gram": "/ g",
+      "kg": "/ kg",
+      "lot": "/ lot"
+    },
+    "status": {
+      "sold": "Sold",
+      "reserved": "Reserved"
+    },
+    "untreated": "Untreated",
+    "originUnknown": "Origin unknown",
+    "pieces": "{count} pcs",
+    "sample": "Sample"
+  }
+}

@@ -1,224 +1,433 @@
 @import 'tailwindcss';
 @import 'tw-animate-css';
 
-@config '../../../tailwind.config.mjs';
+@plugin '@tailwindcss/typography';
 
-@custom-variant dark (&:is([data-theme='dark'] *));
-@custom-variant sm (@media (width >= theme(--breakpoint-sm)));
-@custom-variant md (@media (width >= theme(--breakpoint-md)));
-@custom-variant lg (@media (width >= theme(--breakpoint-lg)));
-@custom-variant xl (@media (width >= theme(--breakpoint-xl)));
-@custom-variant 2xl (@media (width >= theme(--breakpoint-2xl)));
+/* ─────────────────────────────────────────────────────────────────────
+   BALTORO design tokens: "The Vault in the Mountain"
+   Brand colors live on :root as plain variables (spec 4.2) and are mapped
+   into Tailwind below. Tailwind's default palette is removed on purpose,
+   so off-brand colors can't creep in.
+   ───────────────────────────────────────────────────────────────────── */
 
-@layer base {
-  h1,
-  h2,
-  h3,
-  h4,
-  h5,
-  h6 {
-    font-weight: unset;
-    font-size: unset;
+:root {
+  --obsidian: #0a0a0c;
+  --basalt: #121216;
+  --graphite: #1d1d22;
+  --ivory: #f3eee5;
+  --mist: #a9a9b4;
+  --gold: #c6a15b;
+  --gold-deep: #7a5c26;
+  --glacier: #9fd8df;
+
+  /* Derived, used for hairlines and quiet text */
+  --hairline: color-mix(in oklab, var(--gold) 20%, transparent);
+  --hairline-ivory: color-mix(in oklab, var(--ivory) 10%, transparent);
+  --mist-dim: #8a8a96; /* 5.4:1 on obsidian: smallest secondary text */
+  --ink: #17161a; /* text on ivory surfaces */
+  --ink-soft: #4a4740; /* secondary text on ivory, 7.9:1 */
+
+  /* Gem colors: swatches and glows only */
+  --gem-ruby: #9b1b30;
+  --gem-sapphire: #1f4fa3;
+  --gem-emerald: #0f7a4f;
+  --gem-aquamarine: #7fcfd6;
+  --gem-pink-tourmaline: #d9548a;
+  --gem-peridot: #9dba3a;
+  --gem-spinel: #c2335a;
+  --gem-imperial-topaz: #d98a3d;
+  --gem-amethyst: #6e3fa3;
+  --gem-citrine: #e3a428;
+  --gem-garnet: #7a1e2b;
+
+  --ease-gem: cubic-bezier(0.22, 1, 0.36, 1);
+  --announce-h: 2.25rem;
+  --bar-h: 4rem;
+  --nav-h: 0rem;
+  --header-total: calc(var(--announce-h) + var(--bar-h) + var(--nav-h));
+  --gutter: clamp(1.25rem, 0.6rem + 2.6vw, 3rem);
+  --facet: 10px;
+
+  color-scheme: dark;
+}
+
+@media (width >= 64rem) {
+  :root {
+    --bar-h: 4.25rem;
+    --nav-h: 2.75rem;
   }
 }
 
-@plugin "@tailwindcss/typography";
-
-@source inline("lg:col-span-4");
-@source inline("lg:col-span-6");
-@source inline("lg:col-span-8");
-@source inline("lg:col-span-12");
-@source inline("border-border");
-@source inline("bg-card");
-@source inline("border-error");
-@source inline("bg-error/30");
-@source inline("border-success");
-@source inline("bg-success/30");
-@source inline("border-warning");
-@source inline("bg-warning/30");
+/* No announcement bar → header sits at the very top */
+.no-announce {
+  --announce-h: 0rem;
+}
 
 @theme {
+  --color-*: initial;
+  --color-transparent: transparent;
+  --color-current: currentColor;
+  --color-black: #000;
+  --color-white: #fff;
+  --color-error: #e5877a;
+  --color-success: #8fcfa4;
+
+  --font-*: initial;
+  --font-display: var(--font-cormorant), 'Cormorant Garamond', 'Iowan Old Style', Georgia, serif;
+  --font-sans: var(--font-jost), 'Jost', 'Futura', 'Avenir Next', sans-serif;
+  --font-mono: var(--font-plex-mono), 'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace;
+
+  /* Fluid type scale. Display sizes use tight leading (spec 4.3). */
+  --text-hero: clamp(3.4rem, 1.2rem + 8.6vw, 9rem);
+  --text-hero--line-height: 0.95;
+  --text-d1: clamp(2.6rem, 1.5rem + 4.4vw, 5.75rem);
+  --text-d1--line-height: 0.98;
+  --text-d2: clamp(2.1rem, 1.5rem + 2.5vw, 3.9rem);
+  --text-d2--line-height: 1.02;
+  --text-d3: clamp(1.6rem, 1.3rem + 1.2vw, 2.4rem);
+  --text-d3--line-height: 1.05;
+  --text-lede: clamp(1.15rem, 1.05rem + 0.45vw, 1.375rem);
+  --text-lede--line-height: 1.5;
+  --text-body: clamp(1.0625rem, 1.03rem + 0.12vw, 1.125rem);
+  --text-body--line-height: 1.6;
+  --text-small: 0.9375rem;
+  --text-small--line-height: 1.5;
+  --text-micro: 0.75rem;
+  --text-micro--line-height: 1.4;
+
+  --tracking-label: 0.2em;
+  --tracking-wordmark: 0.24em;
+
+  --ease-gem: cubic-bezier(0.22, 1, 0.36, 1);
+
   --breakpoint-sm: 40rem;
   --breakpoint-md: 48rem;
   --breakpoint-lg: 64rem;
   --breakpoint-xl: 80rem;
-  --breakpoint-2xl: 86rem;
-  --font-mono: var(--font-geist-mono);
-  --font-sans: var(--font-geist-sans);
-}
-
-@layer utilities {
-  .container {
-    width: 100%;
-    margin-inline: auto;
-    padding-inline: 1rem;
-  }
-
-  @variant sm {
-    .container {
-      max-width: var(--breakpoint-sm);
-    }
-  }
-
-  @variant md {
-    .container {
-      max-width: var(--breakpoint-md);
-      padding-inline: 2rem;
-    }
-  }
-
-  @variant lg {
-    .container {
-      max-width: var(--breakpoint-lg);
-    }
-  }
-
-  @variant xl {
-    .container {
-      max-width: var(--breakpoint-xl);
-    }
-  }
-
-  @variant 2xl {
-    .container {
-      max-width: var(--breakpoint-2xl);
-    }
-  }
-}
-
-:root {
-  --background: oklch(100% 0 0deg);
-  --foreground: oklch(14.5% 0 0deg);
-  --card: oklch(96.5% 0.005 265deg);
-  --card-foreground: oklch(14.5% 0 0deg);
-  --popover: oklch(100% 0 0deg);
-  --popover-foreground: oklch(14.5% 0 0deg);
-  --primary: oklch(20.5% 0 0deg);
-  --primary-foreground: oklch(98.5% 0 0deg);
-  --secondary: oklch(97% 0 0deg);
-  --secondary-foreground: oklch(20.5% 0 0deg);
-  --muted: oklch(97% 0 0deg);
-  --muted-foreground: oklch(55.6% 0 0deg);
-  --accent: oklch(97% 0 0deg);
-  --accent-foreground: oklch(20.5% 0 0deg);
-  --destructive: oklch(57.7% 0.245 27.325deg);
-  --destructive-foreground: oklch(57.7% 0.245 27.325deg);
-  --border: oklch(92.2% 0 0deg);
-  --input: oklch(92.2% 0 0deg);
-  --ring: oklch(70.8% 0 0deg);
-  --chart-1: oklch(64.6% 0.222 41.116deg);
-  --chart-2: oklch(60% 0.118 184.704deg);
-  --chart-3: oklch(39.8% 0.07 227.392deg);
-  --chart-4: oklch(82.8% 0.189 84.429deg);
-  --chart-5: oklch(76.9% 0.188 70.08deg);
-  --radius: 0.625rem;
-  --sidebar: oklch(98.5% 0 0deg);
-  --sidebar-foreground: oklch(14.5% 0 0deg);
-  --sidebar-primary: oklch(20.5% 0 0deg);
-  --sidebar-primary-foreground: oklch(98.5% 0 0deg);
-  --sidebar-accent: oklch(97% 0 0deg);
-  --sidebar-accent-foreground: oklch(20.5% 0 0deg);
-  --sidebar-border: oklch(92.2% 0 0deg);
-  --sidebar-ring: oklch(70.8% 0 0deg);
-  --success: oklch(78% 0.08 200deg);
-  --warning: oklch(89% 0.1 75deg);
-  --error: oklch(75% 0.15 25deg);
-}
-
-[data-theme='dark'] {
-  --background: oklch(14.5% 0 0deg);
-  --foreground: oklch(98.5% 0 0deg);
-  --card: oklch(17% 0 0deg);
-  --card-foreground: oklch(98.5% 0 0deg);
-  --popover: oklch(14.5% 0 0deg);
-  --popover-foreground: oklch(98.5% 0 0deg);
-  --primary: oklch(98.5% 0 0deg);
-  --primary-foreground: oklch(20.5% 0 0deg);
-  --secondary: oklch(26.9% 0 0deg);
-  --secondary-foreground: oklch(98.5% 0 0deg);
-  --muted: oklch(26.9% 0 0deg);
-  --muted-foreground: oklch(70.8% 0 0deg);
-  --accent: oklch(26.9% 0 0deg);
-  --accent-foreground: oklch(98.5% 0 0deg);
-  --destructive: oklch(39.6% 0.141 25.723deg);
-  --destructive-foreground: oklch(63.7% 0.237 25.331deg);
-  --border: oklch(26.9% 0 0deg);
-  --input: oklch(26.9% 0 0deg);
-  --ring: oklch(43.9% 0 0deg);
-  --chart-1: oklch(48.8% 0.243 264.376deg);
-  --chart-2: oklch(69.6% 0.17 162.48deg);
-  --chart-3: oklch(76.9% 0.188 70.08deg);
-  --chart-4: oklch(62.7% 0.265 303.9deg);
-  --chart-5: oklch(64.5% 0.246 16.439deg);
-  --sidebar: oklch(20.5% 0 0deg);
-  --sidebar-foreground: oklch(98.5% 0 0deg);
-  --sidebar-primary: oklch(48.8% 0.243 264.376deg);
-  --sidebar-primary-foreground: oklch(98.5% 0 0deg);
-  --sidebar-accent: oklch(26.9% 0 0deg);
-  --sidebar-accent-foreground: oklch(98.5% 0 0deg);
-  --sidebar-border: oklch(26.9% 0 0deg);
-  --sidebar-ring: oklch(43.9% 0 0deg);
-  --success: oklch(28% 0.1 200deg);
-  --warning: oklch(35% 0.08 70deg);
-  --error: oklch(45% 0.1 25deg);
+  --breakpoint-2xl: 90rem;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --color-card: var(--card);
-  --color-card-foreground: var(--card-foreground);
-  --color-popover: var(--popover);
-  --color-popover-foreground: var(--popover-foreground);
-  --color-primary: var(--primary);
-  --color-primary-foreground: var(--primary-foreground);
-  --color-secondary: var(--secondary);
-  --color-secondary-foreground: var(--secondary-foreground);
-  --color-muted: var(--muted);
-  --color-muted-foreground: var(--muted-foreground);
-  --color-accent: var(--accent);
-  --color-accent-foreground: var(--accent-foreground);
-  --color-destructive: var(--destructive);
-  --color-destructive-foreground: var(--destructive-foreground);
-  --color-border: var(--border);
-  --color-input: var(--input);
-  --color-ring: var(--ring);
-  --color-chart-1: var(--chart-1);
-  --color-chart-2: var(--chart-2);
-  --color-chart-3: var(--chart-3);
-  --color-chart-4: var(--chart-4);
-  --color-chart-5: var(--chart-5);
-  --radius-sm: calc(var(--radius) - 4px);
-  --radius-md: calc(var(--radius) - 2px);
-  --radius-lg: var(--radius);
-  --radius-xl: calc(var(--radius) + 4px);
-  --color-sidebar: var(--sidebar);
-  --color-sidebar-foreground: var(--sidebar-foreground);
-  --color-sidebar-primary: var(--sidebar-primary);
-  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
-  --color-sidebar-accent: var(--sidebar-accent);
-  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
-  --color-sidebar-border: var(--sidebar-border);
-  --color-sidebar-ring: var(--sidebar-ring);
-  --color-success: var(--success);
-  --color-warning: var(--warning);
-  --color-error: var(--error);
+  --color-obsidian: var(--obsidian);
+  --color-basalt: var(--basalt);
+  --color-graphite: var(--graphite);
+  --color-ivory: var(--ivory);
+  --color-mist: var(--mist);
+  --color-mist-dim: var(--mist-dim);
+  --color-gold: var(--gold);
+  --color-gold-deep: var(--gold-deep);
+  --color-glacier: var(--glacier);
+  --color-ink: var(--ink);
+  --color-ink-soft: var(--ink-soft);
+  --color-hairline: var(--hairline);
+  --color-hairline-ivory: var(--hairline-ivory);
+
+  /* Aliases so the few template form components stay on-brand until Phase 7 */
+  --color-background: var(--obsidian);
+  --color-foreground: var(--ivory);
+  --color-card: var(--basalt);
+  --color-card-foreground: var(--ivory);
+  --color-popover: var(--basalt);
+  --color-popover-foreground: var(--ivory);
+  --color-primary: var(--gold);
+  --color-primary-foreground: var(--obsidian);
+  --color-secondary: var(--graphite);
+  --color-secondary-foreground: var(--ivory);
+  --color-muted: var(--basalt);
+  --color-muted-foreground: var(--mist);
+  --color-accent: var(--graphite);
+  --color-accent-foreground: var(--ivory);
+  --color-border: var(--graphite);
+  --color-input: var(--graphite);
+  --color-ring: var(--glacier);
+  --color-destructive: #e5877a;
 }
+
+/* ── Base ─────────────────────────────────────────────────────────── */
 
 @layer base {
-  * {
-    @apply border-border outline-ring/50;
+  *,
+  ::before,
+  ::after {
+    border-color: var(--graphite);
   }
+
+  html {
+    background: var(--obsidian);
+    -webkit-text-size-adjust: 100%;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
   body {
-    @apply bg-background text-foreground min-h-[100vh] flex flex-col;
+    min-height: 100dvh;
+    display: flex;
+    flex-direction: column;
+    background: var(--obsidian);
+    color: var(--ivory);
+    font-family: var(--font-sans);
+    font-size: var(--text-body);
+    line-height: 1.6;
+    font-weight: 400;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    font-weight: 300;
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  ::selection {
+    background: color-mix(in oklab, var(--gold) 45%, transparent);
+    color: var(--ivory);
+  }
+
+  a {
+    color: inherit;
+    text-decoration: none;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--glacier);
+    outline-offset: 3px;
+  }
+
+  /* Ivory reading surface (Gem Guide, Journal, policies, rhythm on Home) */
+  .surface-ivory {
+    background: var(--ivory);
+    color: var(--ink);
+    color-scheme: light;
+  }
+  .surface-ivory :focus-visible {
+    outline-color: var(--gold-deep);
   }
 }
 
-html {
-  opacity: 0;
+/* ── Brand utilities ──────────────────────────────────────────────── */
+
+@utility container-x {
+  width: 100%;
+  max-width: 90rem;
+  margin-inline: auto;
+  padding-inline: var(--gutter);
 }
 
-html[data-theme='dark'],
-html[data-theme='light'] {
-  opacity: initial;
+/* Small-caps label: wide tracking, used only where it names something */
+@utility label {
+  font-family: var(--font-sans);
+  font-size: var(--text-micro);
+  line-height: 1.4;
+  font-weight: 500;
+  letter-spacing: var(--tracking-label);
+  text-transform: uppercase;
+}
+
+@utility data {
+  font-family: var(--font-mono);
+  font-feature-settings: 'tnum' 1, 'zero' 1;
+  letter-spacing: 0;
+}
+
+@utility hairline {
+  height: 1px;
+  background: var(--hairline);
+  border: 0;
+}
+
+/* The facet: a 45° chamfer on the top-right corner (spec 4.4).
+   clip-path also clips borders and outlines, so framed variants draw the
+   border with two clipped layers and focus is shown inside the shape. */
+@utility facet {
+  clip-path: polygon(
+    0 0,
+    calc(100% - var(--facet)) 0,
+    100% var(--facet),
+    100% 100%,
+    0 100%
+  );
+}
+
+@utility facet-frame {
+  position: relative;
+  isolation: isolate;
+  clip-path: polygon(
+    0 0,
+    calc(100% - var(--facet)) 0,
+    100% var(--facet),
+    100% 100%,
+    0 100%
+  );
+  background: var(--facet-border, var(--hairline));
+
+  &::before {
+    content: '';
+    position: absolute;
+    inset: var(--facet-bw, 1px);
+    z-index: -1;
+    background: var(--facet-fill, var(--obsidian));
+    clip-path: polygon(
+      0 0,
+      calc(100% - var(--facet) + var(--facet-bw, 1px) * 0.42) 0,
+      100% calc(var(--facet) - var(--facet-bw, 1px) * 0.42),
+      100% 100%,
+      0 100%
+    );
+    transition: background-color 400ms var(--ease-gem);
+  }
+}
+
+/* Spotlight: a single soft light behind a stone */
+@utility spotlight {
+  background:
+    radial-gradient(
+      ellipse 60% 55% at 50% 44%,
+      color-mix(in oklab, var(--glow, var(--glacier)) 26%, transparent) 0%,
+      color-mix(in oklab, var(--glow, var(--glacier)) 7%, transparent) 42%,
+      transparent 72%
+    ),
+    radial-gradient(ellipse 120% 90% at 50% 0%, #17171c 0%, var(--obsidian) 70%);
+}
+
+/* Visually hidden but available to screen readers */
+@utility sr-only-focusable {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  &:focus-visible {
+    width: auto;
+    height: auto;
+    clip-path: none;
+  }
+}
+
+/* ── Texture ──────────────────────────────────────────────────────── */
+
+/* Film grain: one tiny tiled SVG, no blend modes (cheap on phones) */
+.grain::after {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  pointer-events: none;
+  opacity: 0.05;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 1.4 -.35'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+.contours {
+  background-image: url('/brand/contours-ivory.svg');
+  background-size: cover;
+  background-position: center;
+}
+
+/* Specular sheen that follows the cursor across a stone card (SheenListener) */
+[data-sheen]::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 600ms var(--ease-gem);
+  background: radial-gradient(
+    circle 240px at var(--mx, 50%) var(--my, 30%),
+    rgb(255 250 240 / 0.13),
+    transparent 70%
+  );
+}
+@media (hover: hover) and (pointer: fine) {
+  [data-sheen]:hover::after {
+    opacity: 1;
+  }
+}
+
+/* ── Motion ───────────────────────────────────────────────────────── */
+
+/* Page-load sequence (spec 4.6): wordmark → headline lines rise → media settles.
+   Pure CSS so it never waits for JavaScript. */
+@keyframes rise {
+  from {
+    transform: translateY(105%);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+@keyframes fade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+@keyframes settle {
+  from {
+    transform: scale(1.06);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.intro-line {
+  display: block;
+  overflow: hidden;
+  padding-block-end: 0.08em;
+  margin-block-end: -0.08em;
+}
+.intro-line > span {
+  display: block;
+  animation: rise 900ms var(--ease-gem) both;
+  animation-delay: calc(250ms + var(--i, 0) * 110ms);
+}
+.intro-fade {
+  animation: fade 900ms var(--ease-gem) both;
+  animation-delay: calc(500ms + var(--i, 0) * 110ms);
+}
+.intro-settle {
+  animation: settle 1400ms var(--ease-gem) both;
+  animation-delay: 150ms;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  ::before,
+  ::after {
+    animation-duration: 1ms !important;
+    animation-delay: 0ms !important;
+    transition-duration: 1ms !important;
+    scroll-behavior: auto !important;
+  }
+  .intro-line > span,
+  .intro-settle {
+    animation-name: fade;
+  }
+}
+
+/* Lenis */
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+.lenis.lenis-stopped {
+  overflow: hidden;
 }

@@ -1,0 +1,149 @@
+import type { GlobalConfig } from 'payload'
+
+import { ownerOnly, staffOnly } from '@/access'
+import { revalidateGlobal } from './revalidate'
+
+/** Rules of the marketplace. Read by server code only (never sent raw to browsers). */
+export const MarketplaceSettings: GlobalConfig = {
+  slug: 'marketplace-settings',
+  label: 'Marketplace Settings',
+  admin: { group: 'Settings' },
+  access: { read: staffOnly, update: ownerOnly },
+  hooks: { afterChange: [revalidateGlobal('marketplace-settings')] },
+  fields: [
+    {
+      type: 'tabs',
+      tabs: [
+        {
+          label: 'Secure Deal',
+          fields: [
+            {
+              type: 'row',
+              fields: [
+                {
+                  name: 'reservationHours',
+                  type: 'number',
+                  required: true,
+                  defaultValue: 48,
+                  min: 1,
+                  admin: { description: 'Stones are held this long while the buyer pays.' },
+                },
+                {
+                  name: 'shipDeadlineDays',
+                  type: 'number',
+                  required: true,
+                  defaultValue: 5,
+                  min: 1,
+                  admin: { description: 'Seller must ship within this many days of payment.' },
+                },
+              ],
+            },
+            {
+              type: 'row',
+              fields: [
+                {
+                  name: 'inspectionDays',
+                  type: 'number',
+                  required: true,
+                  defaultValue: 7,
+                  min: 1,
+                  admin: { description: 'Buyer inspection period, starting at delivery.' },
+                },
+                { name: 'autoAccept', type: 'checkbox', defaultValue: true },
+              ],
+            },
+            {
+              type: 'row',
+              fields: [
+                { name: 'offerCheckoutHours', type: 'number', defaultValue: 48, min: 1 },
+                { name: 'allowRouteB', type: 'checkbox', label: 'Allow Route B (Trusted sellers ship direct)', defaultValue: false },
+              ],
+            },
+          ],
+        },
+        {
+          label: 'Commission',
+          fields: [
+            {
+              name: 'commissionDefault',
+              type: 'number',
+              required: true,
+              defaultValue: 10,
+              min: 0,
+              max: 100,
+              admin: { description: '% of the sale price. [CONFIRM] your real rate before launch.' },
+            },
+            {
+              type: 'row',
+              fields: [
+                { name: 'commissionNew', type: 'number', min: 0, max: 100, admin: { description: 'New sellers (empty = default)' } },
+                { name: 'commissionTrusted', type: 'number', min: 0, max: 100, admin: { description: 'Trusted sellers (empty = default)' } },
+              ],
+            },
+            {
+              name: 'commissionByForm',
+              type: 'array',
+              admin: { description: 'Different rate for a form, e.g. rough.' },
+              fields: [
+                {
+                  type: 'row',
+                  fields: [
+                    { name: 'form', type: 'text', required: true },
+                    { name: 'percent', type: 'number', required: true, min: 0, max: 100 },
+                  ],
+                },
+              ],
+            },
+          ],
+        },
+        {
+          label: 'Listings',
+          fields: [
+            {
+              type: 'row',
+              fields: [
+                { name: 'naturalOnly', type: 'checkbox', defaultValue: true, label: 'Natural stones only' },
+                { name: 'allowLabCreated', type: 'checkbox', defaultValue: false, label: 'Allow clearly labeled lab-created' },
+              ],
+            },
+            {
+              type: 'row',
+              fields: [
+                { name: 'minPhotos', type: 'number', defaultValue: 3, min: 1 },
+                { name: 'newSellerListingLimit', type: 'number', defaultValue: 20, min: 1 },
+              ],
+            },
+            {
+              name: 'defaultSortBoost',
+              type: 'group',
+              admin: { description: 'Recommended sort favors these.' },
+              fields: [
+                {
+                  type: 'row',
+                  fields: [
+                    { name: 'video', type: 'number', defaultValue: 3 },
+                    { name: 'verifiedSeller', type: 'number', defaultValue: 2 },
+                    { name: 'baltoroVerified', type: 'number', defaultValue: 4 },
+                  ],
+                },
+              ],
+            },
+          ],
+        },
+        {
+          label: 'Messages & privacy',
+          fields: [
+            { name: 'maskContacts', type: 'checkbox', defaultValue: true, label: 'Mask phone numbers, emails and links until a deal is paid' },
+            {
+              name: 'idRetentionDays',
+              type: 'number',
+              defaultValue: 365,
+              min: 30,
+              admin: { description: 'Delete ID documents this many days after a seller leaves.' },
+            },
+          ],
+        },
+      ],
+    },
+  ],
+}

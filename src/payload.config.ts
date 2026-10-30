@@ -9,8 +9,12 @@ import { Media } from './collections/Media'
 import { Pages } from './collections/Pages'
 import { Posts } from './collections/Posts'
 import { Users } from './collections/Users'
-import { Footer } from './Footer/config'
-import { Header } from './Header/config'
+import { AuditLog } from './collections/AuditLog'
+import { GemTypes, Labs, Origins, Shapes, Treatments } from './collections/catalog'
+import { SellerProfiles } from './collections/SellerProfiles'
+import { Stones } from './collections/Stones'
+import { MarketplaceSettings } from './globals/MarketplaceSettings'
+import { SiteSettings } from './globals/SiteSettings'
 import { plugins } from './plugins'
 import { defaultLexical } from '@/fields/defaultLexical'
 import { getServerSideURL } from './utilities/getURL'
@@ -21,13 +25,17 @@ const dirname = path.dirname(filename)
 export default buildConfig({
   admin: {
     components: {
-      // The `BeforeLogin` component renders a message that you see while logging into your admin panel.
-      // Feel free to delete this at any time. Simply remove the line below.
       beforeLogin: ['@/components/BeforeLogin'],
-      // The `BeforeDashboard` component renders the 'welcome' block that you see after logging into your admin panel.
-      // Feel free to delete this at any time. Simply remove the line below.
-      beforeDashboard: ['@/components/BeforeDashboard'],
+      graphics: {
+        Logo: '@/components/admin/Graphics#AdminLogo',
+        Icon: '@/components/admin/Graphics#AdminIcon',
+      },
     },
+    meta: {
+      titleSuffix: ' · BALTORO admin',
+      icons: [{ rel: 'icon', type: 'image/svg+xml', url: '/favicon.svg' }],
+    },
+    theme: 'dark',
     importMap: {
       baseDir: path.resolve(dirname),
     },
@@ -62,9 +70,25 @@ export default buildConfig({
       connectionString: process.env.DATABASE_URL || '',
     },
   }),
-  collections: [Pages, Posts, Media, Categories, Users],
+  collections: [
+    Stones,
+    SellerProfiles,
+    Users,
+    GemTypes,
+    Origins,
+    Treatments,
+    Shapes,
+    Labs,
+    Media,
+    Pages,
+    Posts,
+    Categories,
+    AuditLog,
+  ],
+  serverURL: getServerSideURL(),
   cors: [getServerSideURL()].filter(Boolean),
-  globals: [Header, Footer],
+  csrf: [getServerSideURL()].filter(Boolean),
+  globals: [SiteSettings, MarketplaceSettings],
   plugins,
   secret: process.env.PAYLOAD_SECRET,
   sharp,

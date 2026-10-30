@@ -1,53 +1,100 @@
-import type { Metadata } from 'next'
-
-import { cn } from '@/utilities/ui'
-import { GeistMono } from 'geist/font/mono'
-import { GeistSans } from 'geist/font/sans'
+import type { Metadata, Viewport } from 'next'
+import localFont from 'next/font/local'
+import { NextIntlClientProvider } from 'next-intl'
+import { getLocale, getTranslations } from 'next-intl/server'
 import React from 'react'
 
-import { AdminBar } from '@/components/AdminBar'
-import { Footer } from '@/Footer/Component'
-import { Header } from '@/Header/Component'
-import { Providers } from '@/providers'
-import { InitTheme } from '@/providers/Theme/InitTheme'
+import { AnnouncementBar } from '@/components/layout/AnnouncementBar'
+import { Footer } from '@/components/layout/Footer'
+import { Header } from '@/components/layout/Header'
+import { SheenListener } from '@/components/motion/SheenListener'
+import { SmoothScroll } from '@/components/motion/SmoothScroll'
+import { getSiteSettings } from '@/lib/settings'
+import { getServerSideURL } from '@/utilities/getURL'
 import { mergeOpenGraph } from '@/utilities/mergeOpenGraph'
-import { draftMode } from 'next/headers'
+import { cn } from '@/utilities/ui'
 
 import './globals.css'
-import { getServerSideURL } from '@/utilities/getURL'
+
+// Fonts are bundled with the site (SIL OFL): no request to Google at build or view time.
+const display = localFont({
+  src: [
+    { path: '../fonts/cormorant-garamond-latin-wght-normal.woff2', weight: '300 700', style: 'normal' },
+    { path: '../fonts/cormorant-garamond-latin-wght-italic.woff2', weight: '300 700', style: 'italic' },
+  ],
+  variable: '--font-cormorant',
+  display: 'swap',
+  fallback: ['Georgia', 'serif'],
+})
+const sans = localFont({
+  src: '../fonts/jost-latin-wght-normal.woff2',
+  weight: '100 900',
+  variable: '--font-jost',
+  display: 'swap',
+  fallback: ['Futura', 'Avenir Next', 'sans-serif'],
+})
+const mono = localFont({
+  src: [
+    { path: '../fonts/ibm-plex-mono-latin-400-normal.woff2', weight: '400', style: 'normal' },
+    { path: '../fonts/ibm-plex-mono-latin-500-normal.woff2', weight: '500', style: 'normal' },
+  ],
+  variable: '--font-plex-mono',
+  display: 'swap',
+  fallback: ['Consolas', 'monospace'],
+})
 
 export default async function RootLayout({ children }: { children: React.ReactNode }) {
-  const { isEnabled } = await draftMode()
+  const [settings, locale, t] = await Promise.all([getSiteSettings(), getLocale(), getTranslations('common')])
+  const announce = Boolean(settings.announcement?.enabled && settings.announcement.text)
 
   return (
-    <html className={cn(GeistSans.variable, GeistMono.variable)} lang="en" suppressHydrationWarning>
-      <head>
-        <InitTheme />
-        <link href="/favicon.ico" rel="icon" sizes="32x32" />
-        <link href="/favicon.svg" rel="icon" type="image/svg+xml" />
-      </head>
-      <body>
-        <Providers>
-          <AdminBar
-            adminBarProps={{
-              preview: isEnabled,
-            }}
-          />
-
-          <Header />
-          {children}
-          <Footer />
-        </Providers>
+    <html
+      lang={locale}
+      dir="ltr"
+      className={cn(display.variable, sans.variable, mono.variable, !announce && 'no-announce')}
+    >
+      <body className="grain">
+        <a
+          href="#main"
+          className="sr-only-focusable fixed top-3 left-3 z-[70] bg-gold px-4 py-2 text-obsidian"
+        >
+          {t('skipToContent')}
+        </a>
+        <NextIntlClientProvider>
+          <SmoothScroll>
+            <AnnouncementBar announcement={settings.announcement} />
+            <Header />
+            <main id="main" className="flex-1 pt-[var(--header-total)]">
+              {children}
+            </main>
+            <Footer />
+          </SmoothScroll>
+        </NextIntlClientProvider>
+        <SheenListener />
       </body>
     </html>
   )
 }
 
-export const metadata: Metadata = {
-  metadataBase: new URL(getServerSideURL()),
-  openGraph: mergeOpenGraph(),
-  twitter: {
-    card: 'summary_large_image',
-    creator: '@payloadcms',
-  },
+export async function generateMetadata(): Promise<Metadata> {
+  const settings = await getSiteSettings()
+  const title = `${settings.brandName} · ${settings.descriptor}`
+  return {
+    metadataBase: new URL(getServerSideURL()),
+    title: { default: title, template: `%s · ${settings.brandName}` },
+    description: settings.heroIntro ?? undefined,
+    icons: {
+      icon: [
+        { url: '/favicon.ico', sizes: '48x48' },
+        { url: '/favicon.svg', type: 'image/svg+xml' },
+      ],
+      apple: '/apple-touch-icon.png',
+    },
+    openGraph: mergeOpenGraph({ siteName: settings.brandName }),
+  }
+}
+
+export const viewport: Viewport = {
+  themeColor: '#0A0A0C',
+  colorScheme: 'dark',
 }

@@ -27,3 +27,13 @@ Newest at the bottom. Each entry: what we chose, why, and what we gave up.
 **Package manager: npm.** Nothing extra to install on the owner's Windows laptop.
 
 **Default staff permissions.** Only the Owner role can confirm payments, issue refunds, release payouts, change settings, and view ID documents or payout details. Staff handle stones, moderation, messages, and receiving/inspecting/shipping steps. This can be changed later.
+
+## 2026-10-30: Phase 1 (in progress)
+
+**Fonts are bundled, not loaded from Google.** Downloads from fonts.gstatic.com timed out on the owner's connection and broke the dev server. Cormorant Garamond, Jost and IBM Plex Mono (SIL OFL) now live in `src/app/fonts` via `next/font/local`. This is also faster and keeps visitor data from Google.
+
+**Logo outlines are generated from fonts** (`scripts/brand/build-type.mjs`, HarfBuzz shaping). The Urdu بلتورو is correctly shaped Nastaliq as an inline SVG path, so no Nastaliq web font is loaded.
+
+**Template content access tightened.** The template allowed any signed-in user to edit pages, posts and media. All of it is now staff-only (media: staff, or sellers for their own uploads).
+
+**Mid-phase checks.** Typecheck passes; lint not yet re-run.

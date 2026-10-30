@@ -1,4 +1,4 @@
-import type { CollectionConfig } from 'payload'
+import type { Access, CollectionConfig } from 'payload'
 
 import {
   FixedToolbarFeature,
@@ -8,26 +8,41 @@ import {
 import path from 'path'
 import { fileURLToPath } from 'url'
 
-import { anyone } from '../access/anyone'
-import { authenticated } from '../access/authenticated'
+import { anyone, isSellerUser, isStaffUser, staffField } from '@/access'
 
 const filename = fileURLToPath(import.meta.url)
 const dirname = path.dirname(filename)
 
+const staffOrUploader: Access = ({ req: { user } }) => {
+  if (isStaffUser(user)) return true
+  if (!user || !isSellerUser(user)) return false
+  return { uploadedBy: { equals: user.id } }
+}
+
+// Local storage for now; moves to Cloudinary once the account is connected (Phase 1).
 export const Media: CollectionConfig = {
   slug: 'media',
   folders: true,
+  admin: { group: 'Content' },
   access: {
-    create: authenticated,
-    delete: authenticated,
+    create: ({ req: { user } }) => isStaffUser(user) || isSellerUser(user),
+    delete: staffOrUploader,
     read: anyone,
-    update: authenticated,
+    update: staffOrUploader,
+  },
+  hooks: {
+    beforeChange: [
+      ({ req, operation, data }) => {
+        if (operation === 'create' && req.user) data.uploadedBy = req.user.id
+        return data
+      },
+    ],
   },
   fields: [
     {
       name: 'alt',
       type: 'text',
-      //required: true,
+      admin: { description: 'Describe what is in the picture. Filled automatically for stone photos.' },
     },
     {
       name: 'caption',
@@ -38,44 +53,26 @@ export const Media: CollectionConfig = {
         },
       }),
     },
+    {
+      name: 'uploadedBy',
+      type: 'relationship',
+      relationTo: 'users',
+      access: { create: () => false, update: () => false, read: staffField },
+      admin: { readOnly: true, position: 'sidebar' },
+    },
   ],
   upload: {
-    // Upload to the public/media directory in Next.js making them publicly accessible even outside of Payload
     staticDir: path.resolve(dirname, '../../public/media'),
     adminThumbnail: 'thumbnail',
     focalPoint: true,
+    mimeTypes: ['image/jpeg', 'image/png', 'image/webp', 'image/avif', 'image/heic', 'image/heif', 'video/mp4', 'video/quicktime', 'application/pdf'],
     imageSizes: [
-      {
-        name: 'thumbnail',
-        width: 300,
-      },
-      {
-        name: 'square',
-        width: 500,
-        height: 500,
-      },
-      {
-        name: 'small',
-        width: 600,
-      },
-      {
-        name: 'medium',
-        width: 900,
-      },
-      {
-        name: 'large',
-        width: 1400,
-      },
-      {
-        name: 'xlarge',
-        width: 1920,
-      },
-      {
-        name: 'og',
-        width: 1200,
-        height: 630,
-        crop: 'center',
-      },
+      { name: 'thumbnail', width: 300 },
+      { name: 'square', width: 500, height: 500 },
+      { name: 'small', width: 600 },
+      { name: 'medium', width: 900 },
+      { name: 'large', width: 1400 },
+      { name: 'og', width: 1200, height: 630, crop: 'center' },
     ],
   },
 }
