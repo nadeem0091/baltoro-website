@@ -1,0 +1,29 @@
+# Decisions log
+
+Newest at the bottom. Each entry: what we chose, why, and what we gave up.
+
+## 2026-10-30: Phase 0
+
+**Stack versions (checked on npm 2026-10-30).** Next.js 16.4.3, React 19.3.1, Payload 3.92.1 (v4 is still beta, so not used), Tailwind 4.3.3, TypeScript 5.7.3 (the version Payload's template is tested with; TS 7 is too new), GSAP 3.15, Motion 14.8, Lenis 1.3.27, three 0.187 + R3F 9.8 + drei 10.7, next-intl 4.14, zod 4.6, @react-pdf/renderer 4.9.
+
+**Node.js ≥ 24.22.1 required.** Payload 3.92 requires `^22.23.4 || >=24.22.1`. The owner's laptop had 24.18.0 and needs an update.
+
+**Starting template: Payload "website" template, copied from the v3.92.1 tag.** It gives us SEO, redirects, search, live preview, on-demand revalidation and Lexical rich text. Its visual layer (Geist font, shadcn styling, theme switcher) will be replaced with the BALTORO design system. The interactive `create-payload-app` CLI could not run in this environment, so the template was copied from the official repo at the same version and switched to Postgres by hand.
+
+**No Payload ecommerce plugin.** It assumes card checkout (Stripe-style). Secure Deal needs orders split into per-seller deals, manual payment confirmation, inspection, inspection periods and payouts, so `orders`/`deals` are custom collections driven by our own state machine in `src/domain/deal`.
+
+**Database: PostgreSQL on Neon.** Serverless, free tier to start, database branches for testing, works from Windows with no local install. Docker isn't needed for development.
+
+**Public media: Cloudinary.** One service handles images (AVIF/WebP, sizes, watermark overlays) and phone video (HEVC/MOV transcoding, posters, adaptive streaming), plus resumable chunked uploads for slow mobile internet. The alternative (Mux for video + S3/R2 for images + Next image optimization) means two services and more glue code. Payload has no official Cloudinary adapter, so we write a small adapter of our own. Originals are protected with Cloudinary "strict transformations", and EXIF/GPS is stripped before upload.
+
+**Private files: Cloudflare R2 private bucket** via `@payloadcms/storage-s3`, with signed short-lived URLs, used only by private collections (ID documents, payment proofs, payout details).
+
+**No extra services for search and rate limiting.** Postgres full-text search + trigram for instant search; a Postgres table for rate limits. Fewer accounts for the owner to manage.
+
+**Currency rates: open.er-api.com** (free, daily, covers PKR and AED; requires attribution). Frankfurter/ECB doesn't cover PKR/AED.
+
+**Analytics: Umami Cloud** (cookieless, so no consent banner needed).
+
+**Package manager: npm.** Nothing extra to install on the owner's Windows laptop.
+
+**Default staff permissions.** Only the Owner role can confirm payments, issue refunds, release payouts, change settings, and view ID documents or payout details. Staff handle stones, moderation, messages, and receiving/inspecting/shipping steps. This can be changed later.
