@@ -19,7 +19,7 @@ const staffOrUploader: Access = ({ req: { user } }) => {
   return { uploadedBy: { equals: user.id } }
 }
 
-// Local storage for now; moves to Cloudinary once the account is connected (Phase 1).
+// Files are stored on Cloudinary (see payload.config plugins and src/lib/cloudinary).
 export const Media: CollectionConfig = {
   slug: 'media',
   folders: true,
@@ -63,16 +63,15 @@ export const Media: CollectionConfig = {
   ],
   upload: {
     staticDir: path.resolve(dirname, '../../public/media'),
-    adminThumbnail: 'thumbnail',
+    adminThumbnail: ({ doc }) =>
+      typeof doc.url === 'string' && doc.url.includes('res.cloudinary.com')
+        ? doc.url.replace('/upload/', '/upload/c_fill,w_240,h_240,f_auto,q_auto/').replace(/\.(mp4|mov)$/i, '.jpg')
+        : (doc.url as string),
     focalPoint: true,
     mimeTypes: ['image/jpeg', 'image/png', 'image/webp', 'image/avif', 'image/heic', 'image/heif', 'video/mp4', 'video/quicktime', 'application/pdf'],
-    imageSizes: [
-      { name: 'thumbnail', width: 300 },
-      { name: 'square', width: 500, height: 500 },
-      { name: 'small', width: 600 },
-      { name: 'medium', width: 900 },
-      { name: 'large', width: 1400 },
-      { name: 'og', width: 1200, height: 630, crop: 'center' },
-    ],
+    // Sizes and formats come from Cloudinary on delivery, so Payload stores one file.
+    // resizeOptions makes sharp re-encode the original, which strips EXIF/GPS metadata.
+    resizeOptions: { width: 5000, height: 5000, fit: 'inside', withoutEnlargement: true },
+    imageSizes: [],
   },
 }

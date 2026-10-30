@@ -5,8 +5,12 @@ import tsconfigPaths from 'vite-tsconfig-paths'
 export default defineConfig({
   plugins: [tsconfigPaths(), react()],
   test: {
-    environment: 'jsdom',
+    environment: 'node',
     setupFiles: ['./vitest.setup.ts'],
-    include: ['tests/int/**/*.int.spec.ts'],
+    include: ['tests/unit/**/*.test.ts', 'tests/int/**/*.int.spec.ts'],
+    // Integration tests talk to the real database; keep them sequential and patient
+    fileParallelism: false,
+    testTimeout: 120_000,
+    hookTimeout: 300_000,
   },
 })

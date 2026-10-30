@@ -36,4 +36,12 @@ Newest at the bottom. Each entry: what we chose, why, and what we gave up.
 
 **Template content access tightened.** The template allowed any signed-in user to edit pages, posts and media. All of it is now staff-only (media: staff, or sellers for their own uploads).
 
-**Mid-phase checks.** Typecheck passes; lint not yet re-run.
+**Cloudinary connected through our own adapter** (`src/lib/cloudinary`). Payload stores one file per upload; sizes and AVIF/WebP come from Cloudinary on delivery through a next/image loader, so images are never processed twice. Verified end to end: a test photo carrying GPS EXIF arrived on Cloudinary with no EXIF (sharp re-encodes the original via `resizeOptions`). Videos are transcoded to MP4 with a poster at upload. Still open for Phase 2: stripping GPS from phone *video* originals, and Cloudinary "strict transformations" (an account setting).
+
+**Database schema changes in development** are pushed automatically. When a change could lose data, Payload asks a question that scripts cannot answer, which made scripts hang. Before launch (Phase 9) we switch to proper migration files for production.
+
+**Security fix: first-user rule.** "The first account becomes Owner" now applies only to the admin's create-first-user screen. The seed script had accidentally made a sample seller an Owner; that was corrected in the database and a test now guards it.
+
+**Sitemap generation removed until Phase 8.** The template's sitemap step pointed at sitemaps that no longer exist; Phase 8 (SEO) builds the real ones.
+
+**Phase 1 checks.** Typecheck, lint, 18 tests (money + access control against the real database) and the production build all pass. Screenshots at 390/768/1440 are in `docs/screenshots/phase-1`; two phone-width overflow bugs in the stone card were found from them and fixed.

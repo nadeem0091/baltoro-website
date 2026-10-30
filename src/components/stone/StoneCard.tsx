@@ -5,6 +5,7 @@ import { getTranslations } from 'next-intl/server'
 import { BaltoroStoneMark, BaltoroVerifiedMark, VerifiedSellerMark } from '@/components/brand/Marks'
 import { Tag } from '@/components/ui/Tag'
 import { formatMoney } from '@/domain/money'
+import { cloudinaryLoader } from '@/lib/cloudinary/loader'
 import { keySpecs } from '@/lib/format'
 import type { StoneCardView } from '@/lib/views/stone'
 import { cn } from '@/utilities/ui'
@@ -29,7 +30,7 @@ export async function StoneCard({ stone, priority, className }: Props) {
   const href = `/stones/${stone.slug}`
 
   return (
-    <article className={cn('group relative', className)}>
+    <article className={cn('group relative min-w-0', className)}>
       <Link href={href} className="block focus-visible:outline-none">
         <div
           data-sheen
@@ -40,6 +41,7 @@ export async function StoneCard({ stone, priority, className }: Props) {
           <div className="absolute inset-0 transition-transform duration-[900ms] ease-gem group-hover:scale-[1.035]">
             {stone.image ? (
               <Image
+                loader={cloudinaryLoader}
                 src={stone.image.url}
                 alt={stone.image.alt}
                 fill
@@ -68,7 +70,7 @@ export async function StoneCard({ stone, priority, className }: Props) {
           </div>
         </div>
 
-        <div className="mt-4 grid gap-1.5">
+        <div className="mt-4 grid grid-cols-[minmax(0,1fr)] gap-1.5">
           <div className="flex items-start justify-between gap-3">
             <h3 className="font-display text-[1.3rem] leading-[1.1] text-ivory sm:text-[1.5rem]">
               {stone.title}
@@ -86,8 +88,8 @@ export async function StoneCard({ stone, priority, className }: Props) {
             <span className="truncate">{stone.origin ?? t('originUnknown')}</span>
           </div>
 
-          <div className="mt-1.5 flex items-end justify-between gap-3 border-t border-hairline pt-3">
-            <p className="data text-[0.95rem] text-ivory">
+          <div className="mt-1.5 flex flex-col items-start gap-1.5 border-t border-hairline pt-3 sm:flex-row sm:items-end sm:justify-between sm:gap-3">
+            <p className="data shrink-0 text-[0.95rem] text-ivory">
               {stone.price ? (
                 <>
                   {formatMoney(stone.price.minor, stone.price.currency)}
@@ -99,7 +101,7 @@ export async function StoneCard({ stone, priority, className }: Props) {
                 </span>
               )}
             </p>
-            <p className="flex min-w-0 items-center gap-1.5 text-[0.75rem] text-mist">
+            <p className="flex max-w-full min-w-0 items-center gap-1.5 text-[0.75rem] text-mist">
               {stone.seller.isHouse ? (
                 <>
                   <BaltoroStoneMark className="block size-3.5 shrink-0" />

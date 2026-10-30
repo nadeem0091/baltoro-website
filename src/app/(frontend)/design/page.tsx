@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import Image from 'next/image'
 
 import { BaltoroStoneMark, BaltoroVerifiedMark, VerifiedSellerMark } from '@/components/brand/Marks'
 import { Monogram } from '@/components/brand/Monogram'
@@ -88,13 +89,13 @@ export default async function DesignPage() {
             <Monogram className="size-32" />
           </div>
           <div className="grid gap-8">
-            <Wordmark className="h-7 w-auto text-ivory" />
+            <Wordmark className="h-7 w-auto max-w-full text-ivory" />
             <Wordmark className="h-4 w-auto text-gold" />
             <div className="flex items-end gap-6">
               <Monogram className="size-4" />
               <Monogram className="size-6" />
               <Monogram className="size-10" />
-              <img src="/favicon.svg" alt="Favicon" className="size-8" />
+              <Image src="/favicon.svg" alt="Favicon" width={32} height={32} unoptimized />
             </div>
           </div>
           <div className="grid gap-4">

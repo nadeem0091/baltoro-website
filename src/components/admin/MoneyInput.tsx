@@ -3,7 +3,7 @@
 import type { NumberFieldClientComponent } from 'payload'
 
 import { FieldDescription, FieldError, FieldLabel, useField, useFormFields } from '@payloadcms/ui'
-import { useEffect, useState } from 'react'
+import { useState } from 'react'
 
 import { parseMajorInput } from '@/domain/money'
 
@@ -23,10 +23,12 @@ export const MoneyInput: NumberFieldClientComponent = (props) => {
   const [text, setText] = useState(toDisplay(value))
   const [invalid, setInvalid] = useState(false)
 
-  useEffect(() => {
-    // Keep the text in sync if the value changes elsewhere (e.g. duplicate stone)
-    setText((current) => (parseMajorInput(current) === value ? current : toDisplay(value)))
-  }, [value])
+  // Keep the text in sync if the value changes elsewhere (e.g. duplicate stone)
+  const [syncedValue, setSyncedValue] = useState(value)
+  if (value !== syncedValue) {
+    setSyncedValue(value)
+    if (parseMajorInput(text) !== value) setText(toDisplay(value))
+  }
 
   return (
     <div className={`field-type number${showError || invalid ? ' error' : ''}`} style={{ flex: 1 }}>

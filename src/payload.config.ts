@@ -15,6 +15,7 @@ import { SellerProfiles } from './collections/SellerProfiles'
 import { Stones } from './collections/Stones'
 import { MarketplaceSettings } from './globals/MarketplaceSettings'
 import { SiteSettings } from './globals/SiteSettings'
+import { deleteSamplesEndpoint } from './endpoints/samples'
 import { plugins } from './plugins'
 import { defaultLexical } from '@/fields/defaultLexical'
 import { getServerSideURL } from './utilities/getURL'
@@ -26,6 +27,7 @@ export default buildConfig({
   admin: {
     components: {
       beforeLogin: ['@/components/BeforeLogin'],
+      beforeDashboard: ['@/components/admin/SampleDataNotice#SampleDataNotice'],
       graphics: {
         Logo: '@/components/admin/Graphics#AdminLogo',
         Icon: '@/components/admin/Graphics#AdminIcon',
@@ -89,6 +91,7 @@ export default buildConfig({
   cors: [getServerSideURL()].filter(Boolean),
   csrf: [getServerSideURL()].filter(Boolean),
   globals: [SiteSettings, MarketplaceSettings],
+  endpoints: [deleteSamplesEndpoint],
   plugins,
   secret: process.env.PAYLOAD_SECRET,
   sharp,

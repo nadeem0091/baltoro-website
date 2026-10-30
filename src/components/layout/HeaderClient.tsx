@@ -82,10 +82,12 @@ export function HeaderClient({ brand, currency, gemTypes, spectrum, forms, whats
   }, [])
 
   // Close menus when the route changes
-  useEffect(() => {
+  const [routePath, setRoutePath] = useState(pathname)
+  if (pathname !== routePath) {
+    setRoutePath(pathname)
     setMegaOpen(false)
     setMobileOpen(false)
-  }, [pathname])
+  }
 
   // Mobile menu: lock scroll, focus the dialog, restore focus on close
   useEffect(() => {

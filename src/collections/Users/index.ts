@@ -35,8 +35,10 @@ export const Users: CollectionConfig = {
   hooks: {
     beforeChange: [
       async ({ req, operation, data }) => {
-        // The very first account becomes the Owner (created at /admin).
-        if (operation === 'create') {
+        // The very first account becomes the Owner, but only when it is created on the
+        // admin "create first user" screen. Scripts and public sign-ups never get Owner.
+        const path = req.url ? new URL(req.url, 'http://local').pathname : ''
+        if (operation === 'create' && path.endsWith('/users/first-register')) {
           const { totalDocs } = await req.payload.count({ collection: 'users', overrideAccess: true })
           if (totalDocs === 0) data.roles = ['owner']
         }

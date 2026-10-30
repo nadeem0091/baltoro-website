@@ -3,6 +3,7 @@ import { nestedDocsPlugin } from '@payloadcms/plugin-nested-docs'
 import { redirectsPlugin } from '@payloadcms/plugin-redirects'
 import { seoPlugin } from '@payloadcms/plugin-seo'
 import { searchPlugin } from '@payloadcms/plugin-search'
+import { cloudStoragePlugin } from '@payloadcms/plugin-cloud-storage'
 import { Plugin } from 'payload'
 import { revalidateRedirects } from '@/hooks/revalidateRedirects'
 import { GenerateTitle, GenerateURL } from '@payloadcms/plugin-seo/types'
@@ -12,6 +13,7 @@ import { beforeSyncWithSearch } from '@/search/beforeSync'
 
 import { Page, Post } from '@/payload-types'
 import { getServerSideURL } from '@/utilities/getURL'
+import { cloudinaryAdapter, cloudinaryConfigured } from '@/lib/cloudinary/adapter'
 
 const generateTitle: GenerateTitle<Post | Page> = ({ doc }) => {
   return doc?.title ? `${doc.title} · BALTORO` : 'BALTORO'
@@ -24,6 +26,12 @@ const generateURL: GenerateURL<Post | Page> = ({ doc }) => {
 }
 
 export const plugins: Plugin[] = [
+  cloudStoragePlugin({
+    enabled: cloudinaryConfigured,
+    collections: {
+      media: { adapter: cloudinaryAdapter, disableLocalStorage: true, disablePayloadAccessControl: true },
+    },
+  }),
   redirectsPlugin({
     collections: ['pages', 'posts'],
     overrides: {

@@ -20,8 +20,9 @@ export function SmoothScroll({ children }: { children: ReactNode }) {
     const reduced = window.matchMedia('(prefers-reduced-motion: reduce)')
     if (reduced.matches) return
     const instance = new Lenis({ autoRaf: true, lerp: 0.11, anchors: true })
-    setLenis(instance)
+    const frame = requestAnimationFrame(() => setLenis(instance))
     return () => {
+      cancelAnimationFrame(frame)
       instance.destroy()
       setLenis(null)
     }

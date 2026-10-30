@@ -36,12 +36,14 @@ export function formatMoney(
   opts: { locale?: string; maximumFractionDigits?: number } = {},
 ): string {
   const value = fromMinor(minor)
+  // Whole amounts show no decimals ($1,850); anything else shows both ($1,250.50)
+  const digits = opts.maximumFractionDigits ?? (minor % 100 === 0 ? 0 : MINOR_DIGITS)
   return new Intl.NumberFormat(opts.locale ?? 'en-US', {
     style: 'currency',
     currency,
     currencyDisplay: 'narrowSymbol',
-    minimumFractionDigits: 0,
-    maximumFractionDigits: opts.maximumFractionDigits ?? (value % 1 === 0 ? 0 : 2),
+    minimumFractionDigits: digits,
+    maximumFractionDigits: digits,
   }).format(value)
 }
 
