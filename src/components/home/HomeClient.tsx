@@ -3,6 +3,8 @@
 import Link from 'next/link'
 import { useActionState, useState } from 'react'
 
+import { Turnstile } from '@/components/ui/Form'
+
 import { subscribe, type SubscribeState } from '@/app/(frontend)/actions/newsletter'
 import { GemArt } from '@/components/stone/GemArt'
 import { formatMoney } from '@/domain/money'
@@ -108,6 +110,8 @@ export function SpectrumExplorer({
 
 export function NewsletterForm() {
   const [state, action, pending] = useActionState<SubscribeState, FormData>(subscribe, { status: 'idle', message: '' })
+  // The security check loads only once someone starts typing, so the home page stays light
+  const [engaged, setEngaged] = useState(false)
   if (state.status === 'ok') {
     return (
       <p role="status" className="font-display text-[1.5rem] text-ivory">
@@ -130,6 +134,7 @@ export function NewsletterForm() {
           placeholder="Your email"
           aria-invalid={state.status === 'error' || undefined}
           aria-describedby={state.status === 'error' ? 'newsletter-error' : undefined}
+          onFocus={() => setEngaged(true)}
           className="h-14 min-w-0 flex-1 border border-graphite bg-obsidian px-4 text-ivory placeholder:text-mist-dim focus:border-gold focus:outline-none"
         />
         {/* Trap for bots: hidden from people and screen readers */}
@@ -142,6 +147,7 @@ export function NewsletterForm() {
           {pending ? 'Signing up…' : 'Sign up'}
         </button>
       </div>
+      {engaged ? <Turnstile /> : null}
       {state.status === 'error' ? (
         <p id="newsletter-error" className="text-[0.875rem] text-error">
           {state.message}

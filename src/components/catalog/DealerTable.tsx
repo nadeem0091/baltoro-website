@@ -1,7 +1,7 @@
-﻿import Link from 'next/link'
+import Link from 'next/link'
 
 import { BaltoroVerifiedMark, VerifiedSellerMark } from '@/components/brand/Marks'
-import { formatMoney } from '@/domain/money'
+import { Price } from '@/components/layout/SiteState'
 import { formatDimensions } from '@/lib/format'
 import { toQueryString, type CatalogFilters, type FixedFilter, type SortKey } from '@/lib/catalog/filters'
 import { stoneHref } from '@/lib/links'
@@ -38,7 +38,7 @@ export function DealerTable({
             <th scope="col" className={th}>Stone</th>
             <th scope="col" className={th} aria-sort={ariaSort('carat-asc', 'carat-desc')}>
               <Link scroll={false} href={sortLink('carat-asc', 'carat-desc')} className="hover:text-ivory">
-                Weight {filters.sort === 'carat-asc' ? 'â†‘' : filters.sort === 'carat-desc' ? 'â†“' : ''}
+                Weight {filters.sort === 'carat-asc' ? '↑' : filters.sort === 'carat-desc' ? '↓' : ''}
               </Link>
             </th>
             <th scope="col" className={th}>Size</th>
@@ -48,7 +48,7 @@ export function DealerTable({
             <th scope="col" className={th}>Seller</th>
             <th scope="col" className={cn(th, 'text-end')} aria-sort={ariaSort('price-asc', 'price-desc')}>
               <Link scroll={false} href={sortLink('price-asc', 'price-desc')} className="hover:text-ivory">
-                Price {filters.sort === 'price-asc' ? 'â†‘' : filters.sort === 'price-desc' ? 'â†“' : ''}
+                Price {filters.sort === 'price-asc' ? '↑' : filters.sort === 'price-desc' ? '↓' : ''}
               </Link>
             </th>
             <th scope="col" className={cn(th, 'text-end')}>Per ct</th>
@@ -69,14 +69,14 @@ export function DealerTable({
                 </Link>
               </td>
               <td className="data px-3 py-3 whitespace-nowrap">
-                {s.carats ? `${s.carats.toFixed(2)} ct` : s.grams ? `${s.grams} g` : 'â€”'}
-                {s.pieces && s.pieces > 1 ? <span className="text-mist"> Â· {s.pieces} pcs</span> : null}
+                {s.carats ? `${s.carats.toFixed(2)} ct` : s.grams ? `${s.grams} g` : '—'}
+                {s.pieces && s.pieces > 1 ? <span className="text-mist"> · {s.pieces} pcs</span> : null}
               </td>
               <td className="data px-3 py-3 whitespace-nowrap text-mist">
-                {formatDimensions(s.dimensions) ?? 'â€”'}
-                {s.shapeName ? ` Â· ${s.shapeName}` : ''}
+                {formatDimensions(s.dimensions) ?? '—'}
+                {s.shapeName ? ` · ${s.shapeName}` : ''}
               </td>
-              <td className="min-w-[10rem] px-3 py-3 text-mist">{s.colorName ?? "â€”"}</td>
+              <td className="min-w-[10rem] px-3 py-3 text-mist">{s.colorName ?? "—"}</td>
               <td className={cn('px-3 py-3 whitespace-nowrap', s.treatment.isNone ? 'text-glacier' : 'text-mist')}>
                 {s.treatment.isNone ? 'Untreated' : s.treatment.name}
               </td>
@@ -88,13 +88,13 @@ export function DealerTable({
                 </span>
               </td>
               <td className="data px-3 py-3 text-end whitespace-nowrap text-ivory">
-                {s.price ? formatMoney(s.price.minor, s.price.currency) : 'On request'}
+                {s.price ? <Price minor={s.price.minor} currency={s.price.currency} /> : 'On request'}
                 {s.price && s.price.unit !== 'stone' ? (
                   <span className="text-mist"> / {s.price.unit === 'carat' ? 'ct' : s.price.unit}</span>
                 ) : null}
               </td>
               <td className="data px-3 py-3 text-end whitespace-nowrap text-mist">
-                {s.perCarat && s.price ? formatMoney(s.perCarat, s.price.currency) : 'â€”'}
+                {s.perCarat && s.price ? <Price minor={s.perCarat} currency={s.price.currency} /> : '—'}
               </td>
             </tr>
           ))}

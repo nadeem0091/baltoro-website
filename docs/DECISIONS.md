@@ -84,4 +84,30 @@ Newest at the bottom. Each entry: what we chose, why, and what we gave up.
 
 **Local builds and stale servers.** On Windows, a production server left running while rebuilding rewrote cached pages with old file names (unstyled pages). Always stop servers before `npm run build`.
 
+## 2026-10-30: Phase 4 (Accounts & buying)
+
+**Secure Deal rulebook** (`src/domain/deal.ts`): one table lists every allowed step, who may take it, and whether it applies to BALTORO stones, other sellers, Route A or B. The deal service (`src/lib/commerce/deal-service.ts`) is the only code that moves a deal: it checks the rulebook, applies the change with compare-and-set (two clicks can't both win), writes the audit log, updates stone status (reserved → sold, or back to live) and notifies people. Unit tests cover the rules; an integration test walks a real order end to end, including auto-accept with a simulated clock.
+
+**Only the Owner confirms payments, rejects proofs and records refunds and payouts.** Staff can ship, mark delivered and inspect.
+
+**Orders and deals:** one order per currency (what the buyer pays), split into one deal per seller. Prices, shipping, commission and payouts are computed on the server from the server's copy of each stone; the bag cookie holds only stone ids.
+
+**Checkout of other sellers' stones is off** (Marketplace Settings → "Allow checkout of stones from other sellers") until Phase 5 builds the seller side.
+
+**Shipping fees:** a table in Marketplace Settings (countries, value band, fee in USD). If no rule matches, the order waits for the owner's quote ("awaiting quote") instead of inventing a fee; the reservation clock still runs.
+
+**Reservations, deadlines, reminders, auto-accept and daily rates** run in one scheduled job (`tick`, every 5 minutes) through Payload's job queue. On a normal server the queue runs itself; on Vercel a platform cron will call the jobs endpoint (Phase 9).
+
+**Sign-in uses Payload's own session cookie**, set by server actions; the admin and the site share it. Google sign-in is not added: it does not integrate cleanly with Payload 3 auth without a custom strategy, and email + password with verification covers launch.
+
+**Bot and abuse protection:** Turnstile on sign-up, password reset and newsletter (Cloudflare's test keys until the owner's keys are set; production refuses forms without a real secret). Rate limits are stored in Postgres (`rate-limits`). The newsletter loads Turnstile only after someone focuses the field, to keep the home page light.
+
+**Private files:** payment proofs are a private upload collection: Cloudflare R2 with 5-minute signed links once configured; until then a non-public folder (`private-uploads/`, git-ignored). Payload checks read access on every download; only the Owner and the uploader can open a proof.
+
+**Per-visitor state without losing caching:** public pages stay cached for everyone; the header asks `/next/me` (no-store) for sign-in state, bag count and unread notifications. The display currency is chosen in the header and stored in the browser; converted prices show "≈" and a note that you pay in the stone's own currency.
+
+**Sequential numbers** for orders and stone SKUs come from a `counters` collection with compare-and-set increments, seeded from the highest existing number. Counting documents was unsafe after deletions (duplicates).
+
+**WhatsApp:** a quiet corner button to BALTORO only, hidden on stone pages (which have "Ask on WhatsApp" with the SKU) and in the account and checkout flow.
+
 **Phase 1 checks.** Typecheck, lint, 18 tests (money + access control against the real database) and the production build all pass. Screenshots at 390/768/1440 are in `docs/screenshots/phase-1`; two phone-width overflow bugs in the stone card were found from them and fixed.

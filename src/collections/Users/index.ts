@@ -9,6 +9,8 @@ import {
   staffField,
   staffOrSelf,
 } from '@/access'
+import { DISPLAY_CURRENCIES } from '@/domain/money'
+import { forgotPasswordEmail, verifyEmail } from '@/lib/email/templates'
 
 export const Users: CollectionConfig = {
   slug: 'users',
@@ -18,7 +20,15 @@ export const Users: CollectionConfig = {
     useAsTitle: 'name',
   },
   auth: {
-    verify: true,
+    verify: {
+      generateEmailSubject: () => 'Confirm your email for BALTORO',
+      generateEmailHTML: ({ token, user }) => verifyEmail({ token: token ?? '', name: (user as { name?: string })?.name }),
+    },
+    forgotPassword: {
+      expiration: 60 * 60 * 1000,
+      generateEmailSubject: () => 'Reset your BALTORO password',
+      generateEmailHTML: (args) => forgotPasswordEmail({ token: args?.token ?? '' }),
+    },
     maxLoginAttempts: 5,
     lockTime: 15 * 60 * 1000,
     tokenExpiration: 60 * 60 * 24 * 7,
@@ -83,6 +93,41 @@ export const Users: CollectionConfig = {
       relationTo: 'seller-profiles',
       access: { create: staffField, update: staffField },
       admin: { position: 'sidebar' },
+    },
+    {
+      name: 'displayCurrency',
+      type: 'select',
+      defaultValue: 'USD',
+      options: DISPLAY_CURRENCIES.map((c) => ({ label: c, value: c })),
+    },
+    {
+      name: 'wishlist',
+      type: 'relationship',
+      relationTo: 'stones',
+      hasMany: true,
+      admin: { description: 'Saved stones' },
+    },
+    {
+      name: 'addresses',
+      type: 'array',
+      maxRows: 10,
+      fields: [
+        { name: 'label', type: 'text', admin: { description: 'e.g. Home, Studio' } },
+        { name: 'name', type: 'text', required: true },
+        { name: 'line1', type: 'text', required: true },
+        { name: 'line2', type: 'text' },
+        {
+          type: 'row',
+          fields: [
+            { name: 'city', type: 'text', required: true },
+            { name: 'region', type: 'text' },
+            { name: 'postalCode', type: 'text' },
+          ],
+        },
+        { name: 'country', type: 'text', required: true },
+        { name: 'phone', type: 'text', required: true },
+        { name: 'isDefault', type: 'checkbox', defaultValue: false },
+      ],
     },
     {
       name: 'internalNotes',

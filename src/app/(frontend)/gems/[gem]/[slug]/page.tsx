@@ -14,7 +14,8 @@ import {
   PriceBlock,
   SoldByCard,
 } from '@/components/stone/StonePageParts'
-import { ButtonLink } from '@/components/ui/Button'
+import { addToCart } from '@/app/(frontend)/actions/buying'
+import { Button, ButtonLink } from '@/components/ui/Button'
 import { getStoneBySlug, getStoneNeighbours } from '@/lib/catalog/stone'
 import { gemHref, stoneHref } from '@/lib/links'
 import { getPublicMarketplaceFacts, getSiteSettings } from '@/lib/settings'
@@ -231,9 +232,12 @@ export default async function StonePage({ params }: Props) {
             <PriceBlock s={s} compact />
           </div>
           {s.status === 'live' ? (
-            <ButtonLink href={`/cart?add=${s.sku}`} className="shrink-0 px-5">
-              Buy
-            </ButtonLink>
+            <form action={addToCart} className="shrink-0">
+              <input type="hidden" name="sku" value={s.sku} />
+              <Button type="submit" className="px-5">
+                Buy
+              </Button>
+            </form>
           ) : s.status === 'sold' ? (
             <ButtonLink href={`/collection?gem=${s.gem.slug}`} variant="secondary" className="shrink-0 px-4">
               Similar stones

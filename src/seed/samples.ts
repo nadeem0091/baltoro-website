@@ -95,6 +95,32 @@ const STONES: S[] = [
 
 export async function deleteSamples(payload: Payload) {
   const counts: Record<string, number> = {}
+  // First everything that belongs to sample accounts or sample stones: orders, deals, proofs, notifications…
+  const sampleUsers = (
+    await payload.find({ collection: 'users', where: { isSample: { equals: true } }, limit: 1000, depth: 0, overrideAccess: true })
+  ).docs.map((u) => u.id)
+  const sampleStones = (
+    await payload.find({ collection: 'stones', where: { isSample: { equals: true } }, limit: 5000, depth: 0, overrideAccess: true })
+  ).docs.map((s) => s.id)
+  if (sampleUsers.length || sampleStones.length) {
+    const orders = await payload.find({
+      collection: 'orders',
+      where: { or: [{ buyer: { in: sampleUsers } }, { 'items.stone': { in: sampleStones } }] },
+      limit: 1000,
+      depth: 0,
+      overrideAccess: true,
+    })
+    const orderIds = orders.docs.map((o) => o.id)
+    if (orderIds.length) {
+      await payload.delete({ collection: 'payment-proofs', where: { order: { in: orderIds } }, overrideAccess: true })
+      await payload.delete({ collection: 'deals', where: { order: { in: orderIds } }, overrideAccess: true })
+      counts.orders = (await payload.delete({ collection: 'orders', where: { id: { in: orderIds } }, overrideAccess: true })).docs.length
+    }
+    if (sampleUsers.length) {
+      for (const collection of ['notifications', 'saved-searches'] as const)
+        await payload.delete({ collection, where: { user: { in: sampleUsers } }, overrideAccess: true })
+    }
+  }
   for (const collection of ['stones', 'seller-profiles', 'users'] as const) {
     const res = await payload.delete({
       collection,

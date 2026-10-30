@@ -4,6 +4,7 @@ import { redirectsPlugin } from '@payloadcms/plugin-redirects'
 import { seoPlugin } from '@payloadcms/plugin-seo'
 import { searchPlugin } from '@payloadcms/plugin-search'
 import { cloudStoragePlugin } from '@payloadcms/plugin-cloud-storage'
+import { s3Storage } from '@payloadcms/storage-s3'
 import { Plugin } from 'payload'
 import { revalidateRedirects } from '@/hooks/revalidateRedirects'
 import { GenerateTitle, GenerateURL } from '@payloadcms/plugin-seo/types'
@@ -25,7 +26,27 @@ const generateURL: GenerateURL<Post | Page> = ({ doc }) => {
   return doc?.slug ? `${url}/${doc.slug}` : url
 }
 
+const r2Configured = Boolean(
+  process.env.R2_ACCOUNT_ID && process.env.R2_ACCESS_KEY_ID && process.env.R2_SECRET_ACCESS_KEY && process.env.R2_PRIVATE_BUCKET,
+)
+
 export const plugins: Plugin[] = [
+  // Private files (payment proofs, ID documents): Cloudflare R2, private bucket, signed short-lived links
+  s3Storage({
+    enabled: r2Configured,
+    collections: {
+      'payment-proofs': { prefix: 'payment-proofs', signedDownloads: { shouldUseSignedURL: () => true, expiresIn: 300 } },
+    },
+    bucket: process.env.R2_PRIVATE_BUCKET || '',
+    config: {
+      endpoint: `https://${process.env.R2_ACCOUNT_ID}.r2.cloudflarestorage.com`,
+      region: 'auto',
+      credentials: {
+        accessKeyId: process.env.R2_ACCESS_KEY_ID || '',
+        secretAccessKey: process.env.R2_SECRET_ACCESS_KEY || '',
+      },
+    },
+  }),
   cloudStoragePlugin({
     enabled: cloudinaryConfigured,
     collections: {

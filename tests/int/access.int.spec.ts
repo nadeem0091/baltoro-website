@@ -117,6 +117,44 @@ describe('stones', () => {
   })
 })
 
+describe('orders and payment proofs', () => {
+  it('a buyer’s order and payment proof are invisible to everyone else', async () => {
+    const order = await payload.create({
+      collection: 'orders',
+      overrideAccess: true,
+      data: { orderNumber: `TEST-ACCESS-${Date.now()}`, status: 'awaiting_payment', buyer: buyer.id, currency: 'USD', total: 1000 },
+    })
+    const sharp = (await import('sharp')).default
+    const png = await sharp({ create: { width: 8, height: 8, channels: 3, background: '#000' } }).png().toBuffer()
+    const proof = await payload.create({
+      collection: 'payment-proofs',
+      overrideAccess: true,
+      data: { order: order.id, uploadedBy: buyer.id },
+      file: { data: png, mimetype: 'image/png', name: `test-proof-${Date.now()}.png`, size: png.length },
+    })
+    try {
+      // The buyer sees their own
+      expect((await payload.find({ collection: 'payment-proofs', ...asUser(buyer) })).docs.map((d) => d.id)).toContain(proof.id)
+      expect((await payload.find({ collection: 'orders', ...asUser(buyer) })).docs.map((d) => d.id)).toContain(order.id)
+      // A seller, another buyer's account or a visitor sees nothing
+      for (const other of [sellerA, sellerB]) {
+        const proofs = await payload.find({ collection: 'payment-proofs', ...asUser(other) }).catch(() => ({ docs: [] }))
+        expect(proofs.docs.map((d) => d.id)).not.toContain(proof.id)
+        const orders = await payload.find({ collection: 'orders', ...asUser(other) }).catch(() => ({ docs: [] }))
+        expect(orders.docs.map((d) => d.id)).not.toContain(order.id)
+      }
+      await expect(payload.find({ collection: 'payment-proofs', overrideAccess: false })).rejects.toThrow()
+      // Nobody can create proofs or orders through the API
+      await expect(
+        payload.create({ collection: 'orders', ...asUser(buyer), data: { orderNumber: 'X', status: 'paid', buyer: buyer.id, currency: 'USD' } }),
+      ).rejects.toThrow()
+    } finally {
+      await payload.delete({ collection: 'payment-proofs', id: proof.id, overrideAccess: true })
+      await payload.delete({ collection: 'orders', id: order.id, overrideAccess: true })
+    }
+  })
+})
+
 describe('users and system data', () => {
   it('a buyer cannot give themselves more roles', async () => {
     const updated = await payload.update({

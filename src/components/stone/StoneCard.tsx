@@ -3,8 +3,8 @@ import Link from 'next/link'
 import { getTranslations } from 'next-intl/server'
 
 import { BaltoroStoneMark, BaltoroVerifiedMark, VerifiedSellerMark } from '@/components/brand/Marks'
+import { Price } from '@/components/layout/SiteState'
 import { Tag } from '@/components/ui/Tag'
-import { formatMoney } from '@/domain/money'
 import { cloudinaryLoader } from '@/lib/cloudinary/loader'
 import { keySpecs } from '@/lib/format'
 import { stoneHref } from '@/lib/links'
@@ -92,10 +92,7 @@ export async function StoneCard({ stone, priority, className }: Props) {
           <div className="mt-1.5 flex flex-col items-start gap-1.5 border-t border-hairline pt-3 sm:flex-row sm:items-end sm:justify-between sm:gap-3">
             <p className="data shrink-0 text-[0.95rem] text-ivory">
               {stone.price ? (
-                <>
-                  {formatMoney(stone.price.minor, stone.price.currency)}
-                  {unit ? <span className="ms-1 text-mist">{unit}</span> : null}
-                </>
+                <Price minor={stone.price.minor} currency={stone.price.currency} unit={unit || undefined} />
               ) : (
                 <span className="font-sans text-[0.8125rem] tracking-[0.08em] text-mist">
                   {t('priceOnRequest')}

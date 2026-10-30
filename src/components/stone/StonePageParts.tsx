@@ -2,9 +2,12 @@ import Link from 'next/link'
 
 import { BaltoroStoneMark, BaltoroVerifiedMark, VerifiedSellerMark } from '@/components/brand/Marks'
 import { Monogram } from '@/components/brand/Monogram'
-import { ButtonLink } from '@/components/ui/Button'
+import { toggleWishlist } from '@/app/(frontend)/actions/account'
+import { addToCart } from '@/app/(frontend)/actions/buying'
+import { Button, ButtonLink } from '@/components/ui/Button'
 import { Icon } from '@/components/ui/Icon'
 import { Tag } from '@/components/ui/Tag'
+import { Price } from '@/components/layout/SiteState'
 import { formatMoney } from '@/domain/money'
 import { formatCarats, formatDimensions, formatGrams } from '@/lib/format'
 import { gemHref, originHref, sellerHref } from '@/lib/links'
@@ -32,14 +35,15 @@ export function PriceBlock({ s, compact = false }: { s: StoneDetailView; compact
   return (
     <div>
       <p className={compact ? 'data text-[1.0625rem] text-ivory' : 'data text-[1.75rem] leading-tight text-ivory'}>
-        {formatMoney(s.price.minor, s.price.currency)}
-        {UNIT[s.price.unit] ? <span className="ms-1.5 text-[0.6em] text-mist">{UNIT[s.price.unit]}</span> : null}
+        <Price minor={s.price.minor} currency={s.price.currency} unit={UNIT[s.price.unit] || undefined} />
         {s.compareAt && !compact ? (
           <s className="ms-3 text-[0.55em] text-mist-dim">{formatMoney(s.compareAt, s.price.currency)}</s>
         ) : null}
       </p>
       {!compact && s.perCarat && s.price.unit !== 'carat' ? (
-        <p className="data mt-1 text-[0.8125rem] text-mist">{formatMoney(s.perCarat, s.price.currency)} per carat</p>
+        <p className="data mt-1 text-[0.8125rem] text-mist">
+          <Price minor={s.perCarat} currency={s.price.currency} /> per carat
+        </p>
       ) : null}
     </div>
   )
@@ -59,9 +63,12 @@ export function Actions({ s, whatsapp, url, inspectionDays }: { s: StoneDetailVi
       <div id="primary-actions" className="grid gap-3">
         {s.status === 'live' ? (
           <>
-            <ButtonLink href={`/cart?add=${s.sku}`} size="lg" className="w-full">
-              Buy with Secure Deal
-            </ButtonLink>
+            <form action={addToCart}>
+              <input type="hidden" name="sku" value={s.sku} />
+              <Button type="submit" size="lg" className="w-full">
+                Buy with Secure Deal
+              </Button>
+            </form>
             {s.acceptOffers ? (
               <ButtonLink href={`/account/offers/new?stone=${s.sku}`} variant="secondary" size="lg" className="w-full">
                 Make an offer
@@ -121,12 +128,13 @@ export function Actions({ s, whatsapp, url, inspectionDays }: { s: StoneDetailVi
       </ul>
 
       <div className="flex items-center gap-6 border-t border-hairline pt-2">
-        <Link
-          href={`/account/wishlist?add=${s.sku}`}
-          className="inline-flex h-11 items-center gap-2 text-[0.8125rem] text-mist hover:text-ivory"
-        >
-          <Icon name="heart" size={20} /> Save
-        </Link>
+        <form action={toggleWishlist}>
+          <input type="hidden" name="sku" value={s.sku} />
+          <input type="hidden" name="back" value={url.replace(/^https?:\/\/[^/]+/, '')} />
+          <button type="submit" className="inline-flex h-11 items-center gap-2 text-[0.8125rem] text-mist hover:text-ivory">
+            <Icon name="heart" size={20} /> Save
+          </button>
+        </form>
         <ShareButton title={s.title} />
       </div>
 

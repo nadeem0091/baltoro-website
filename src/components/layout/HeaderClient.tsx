@@ -6,6 +6,8 @@ import { useCallback, useEffect, useId, useRef, useState } from 'react'
 
 import { Wordmark } from '@/components/brand/Wordmark'
 import { useLenis } from '@/components/motion/SmoothScroll'
+import { CurrencyMenu } from '@/components/layout/CurrencyMenu'
+import { useSiteState } from '@/components/layout/SiteState'
 import { Icon } from '@/components/ui/Icon'
 import type { MenuGemType } from '@/lib/queries'
 import { cn } from '@/utilities/ui'
@@ -63,6 +65,7 @@ export function HeaderClient({ brand, currency, gemTypes, spectrum, forms, whats
   const pathname = usePathname()
   const overlay = pathname === '/'
   const lenis = useLenis()
+  const me = useSiteState()?.me
   const [scrolled, setScrolled] = useState(false)
   const [megaOpen, setMegaOpen] = useState(false)
   const [mobileOpen, setMobileOpen] = useState(false)
@@ -172,14 +175,7 @@ export function HeaderClient({ brand, currency, gemTypes, spectrum, forms, whats
               <Icon name="search" size={20} />
               <span className="text-[0.75rem] tracking-[0.2em] uppercase">{labels.search}</span>
             </Link>
-            <button
-              type="button"
-              className={cn(iconButton, 'hidden w-auto gap-2 px-2 lg:inline-flex')}
-              aria-label={labels.currency}
-            >
-              <Icon name="globe" size={18} />
-              <span className="data text-[0.75rem] tracking-[0.12em]">{currency}</span>
-            </button>
+            <CurrencyMenu fallback={currency} className="hidden lg:block" />
           </div>
 
           <Link href="/" className="block px-2 py-3 text-ivory" aria-label={`${brand}, home`}>
@@ -191,13 +187,30 @@ export function HeaderClient({ brand, currency, gemTypes, spectrum, forms, whats
               <Icon name="heart" />
               <span className="sr-only">{labels.wishlist}</span>
             </Link>
-            <Link href="/account" className={cn(iconButton, 'hidden sm:inline-flex')}>
+            <Link
+              href={me?.signedIn ? '/account' : '/account/sign-in'}
+              className={cn(iconButton, 'relative hidden sm:inline-flex')}
+            >
               <Icon name="user" />
-              <span className="sr-only">{labels.account}</span>
+              {me?.unread ? (
+                <span aria-hidden className="absolute end-2.5 top-2.5 size-1.5 rotate-45 bg-gold" />
+              ) : null}
+              <span className="sr-only">
+                {me?.signedIn ? labels.account : 'Sign in'}
+                {me?.unread ? `, ${me.unread} new notifications` : ''}
+              </span>
             </Link>
-            <Link href="/cart" className={cn(iconButton, '-me-3')}>
+            <Link href="/cart" className={cn(iconButton, 'relative -me-3')}>
               <Icon name="bag" />
-              <span className="sr-only">{labels.cart}</span>
+              {me?.cartCount ? (
+                <span aria-hidden className="data absolute end-1 top-1.5 min-w-4 text-center text-[0.625rem] text-gold">
+                  {me.cartCount}
+                </span>
+              ) : null}
+              <span className="sr-only">
+                {labels.cart}
+                {me?.cartCount ? `, ${me.cartCount} ${me.cartCount === 1 ? 'stone' : 'stones'}` : ''}
+              </span>
             </Link>
           </div>
         </div>
@@ -385,7 +398,7 @@ export function HeaderClient({ brand, currency, gemTypes, spectrum, forms, whats
               </Link>
             </li>
             <li>
-              <Link href="/account" className="inline-flex items-center gap-2.5">
+              <Link href={me?.signedIn ? '/account' : '/account/sign-in'} className="inline-flex items-center gap-2.5">
                 <Icon name="user" size={18} /> {labels.account}
               </Link>
             </li>
@@ -395,9 +408,7 @@ export function HeaderClient({ brand, currency, gemTypes, spectrum, forms, whats
               </Link>
             </li>
             <li>
-              <span className="inline-flex items-center gap-2.5">
-                <Icon name="globe" size={18} /> <span className="data">{currency}</span>
-              </span>
+              <CurrencyMenu fallback={currency} />
             </li>
             <li>
               <Link href="/private-viewing">{labels.privateViewing}</Link>

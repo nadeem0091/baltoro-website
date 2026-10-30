@@ -46,6 +46,12 @@ Next.js 16 App Router + React 19 + TypeScript (strict) · Payload CMS 3 (in the 
 - Never hard-code options the owner may want to change (gem types, treatments, labs, shapes, fees): they come from collections or settings.
 - Images: fixed aspect ratios (4:5 cards, 1:1 thumbs), dark stage, faceted SVG placeholder when there is no photo. Never a broken image.
 
+## Windows gotchas (learned the hard way)
+- Never edit source files with PowerShell `Get-Content`/`Set-Content`: Windows PowerShell 5 reads UTF-8 as ANSI and garbles characters (it broke `DealerTable.tsx` once). Use the editor or Node.
+- In Git Bash, never put backticks or `${…}` inside `node -e "…"` replacements: the shell eats them. Use the editor for template strings.
+- The file system ignores letter case: `Button.tsx` and `button.tsx` are the same file here but not on Linux. Rename with `git mv`.
+- Stop any running `next start`/`next dev` before `npm run build`, or old pages get re-cached with stale file names.
+
 ## Security rules (never cut corners)
 - **Access control:** every collection and every sensitive field has explicit Payload access functions from `src/access`. Sellers see only their own listings, deals, offers, payouts and messages. Buyers see only their own. Prove it with tests that hit the raw `/api` as different users.
 - **Public data goes through "safe view" mappers** that pick allowed fields. Never send raw Payload docs to the browser. Trade prices, minimum offers, third-party contact details and buyer addresses must never appear in page source, sitemaps, JSON-LD or OG images.
@@ -55,3 +61,4 @@ Next.js 16 App Router + React 19 + TypeScript (strict) · Payload CMS 3 (in the 
 - Strip EXIF/GPS from every upload. Validate upload type and size.
 - Email verification before buying, messaging or selling. Rate limits on auth, messages, offers and forms. Turnstile on public forms. Secure headers (CSP, HSTS).
 - Secrets only in `.env` (keep `.env.example` current). Never commit `.env`.
+- **Integration tests write to the database.** Never run them against the production database. Tests create and delete only their own data, and any simulated clock (`runScheduledChecks(payload, future, { orderIds })`) must be scoped to the test's own orders.

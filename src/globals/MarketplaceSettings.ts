@@ -53,6 +53,33 @@ export const MarketplaceSettings: GlobalConfig = {
               ],
             },
             {
+              name: 'marketplaceCheckout',
+              type: 'checkbox',
+              defaultValue: false,
+              label: 'Allow checkout of stones from other sellers',
+              admin: { description: 'Off until the marketplace launches (Phase 5). BALTORO stones can always be bought.' },
+            },
+            {
+              name: 'shippingFees',
+              type: 'array',
+              label: 'Insured shipping fees (BALTORO ships)',
+              admin: {
+                description:
+                  'First matching row wins. Countries: comma-separated codes like US, GB, AE, or * for everywhere else. If nothing matches, the buyer gets a shipping quote from you before paying.',
+              },
+              fields: [
+                {
+                  type: 'row',
+                  fields: [
+                    { name: 'zone', type: 'text', required: true, admin: { description: 'e.g. USA & Canada' } },
+                    { name: 'countries', type: 'text', required: true },
+                    { name: 'upToValueUsd', type: 'number', min: 0, admin: { description: 'Order value up to (USD). Empty = any.' } },
+                    { name: 'feeUsd', type: 'number', required: true, min: 0, admin: { description: 'Fee in USD' } },
+                  ],
+                },
+              ],
+            },
+            {
               type: 'row',
               fields: [
                 { name: 'offerCheckoutHours', type: 'number', defaultValue: 48, min: 1 },

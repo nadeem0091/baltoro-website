@@ -26,3 +26,19 @@ export const getPublicMarketplaceFacts = unstable_cache(
   ['marketplace-public-facts'],
   { tags: ['global_marketplace-settings'] },
 )
+
+/** Display rates per USD for the currency switcher (owner overrides win). Cached; no live fetch here. */
+export const getDisplayRates = unstable_cache(
+  async (): Promise<Record<string, number>> => {
+    const payload = await getPayload({ config: configPromise })
+    const [stored, site] = await Promise.all([
+      payload.findGlobal({ slug: 'currency-rates', overrideAccess: true, depth: 0 }),
+      payload.findGlobal({ slug: 'site-settings', overrideAccess: true, depth: 0 }),
+    ])
+    const rates: Record<string, number> = { ...((stored.rates as Record<string, number> | null) ?? {}) }
+    for (const o of site.currencyOverrides ?? []) if (o.currency && o.perUsd > 0) rates[o.currency] = o.perUsd
+    return { ...rates, USD: 1 }
+  },
+  ['display-rates'],
+  { tags: ['global_currency-rates', 'global_site-settings'], revalidate: 3600 },
+)

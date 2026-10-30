@@ -67,6 +67,9 @@ export interface Config {
   };
   blocks: {};
   collections: {
+    orders: Order;
+    deals: Deal;
+    'payment-proofs': PaymentProof;
     stones: Stone;
     'seller-profiles': SellerProfile;
     users: User;
@@ -78,6 +81,10 @@ export interface Config {
     media: Media;
     testimonials: Testimonial;
     subscribers: Subscriber;
+    'saved-searches': SavedSearch;
+    notifications: Notification;
+    'rate-limits': RateLimit;
+    counters: Counter;
     pages: Page;
     posts: Post;
     categories: Category;
@@ -99,6 +106,9 @@ export interface Config {
     };
   };
   collectionsSelect: {
+    orders: OrdersSelect<false> | OrdersSelect<true>;
+    deals: DealsSelect<false> | DealsSelect<true>;
+    'payment-proofs': PaymentProofsSelect<false> | PaymentProofsSelect<true>;
     stones: StonesSelect<false> | StonesSelect<true>;
     'seller-profiles': SellerProfilesSelect<false> | SellerProfilesSelect<true>;
     users: UsersSelect<false> | UsersSelect<true>;
@@ -110,6 +120,10 @@ export interface Config {
     media: MediaSelect<false> | MediaSelect<true>;
     testimonials: TestimonialsSelect<false> | TestimonialsSelect<true>;
     subscribers: SubscribersSelect<false> | SubscribersSelect<true>;
+    'saved-searches': SavedSearchesSelect<false> | SavedSearchesSelect<true>;
+    notifications: NotificationsSelect<false> | NotificationsSelect<true>;
+    'rate-limits': RateLimitsSelect<false> | RateLimitsSelect<true>;
+    counters: CountersSelect<false> | CountersSelect<true>;
     pages: PagesSelect<false> | PagesSelect<true>;
     posts: PostsSelect<false> | PostsSelect<true>;
     categories: CategoriesSelect<false> | CategoriesSelect<true>;
@@ -134,12 +148,14 @@ export interface Config {
     'marketplace-settings': MarketplaceSetting;
     'our-story': OurStory;
     'currency-rates': CurrencyRate;
+    'payload-jobs-stats': PayloadJobsStat;
   };
   globalsSelect: {
     'site-settings': SiteSettingsSelect<false> | SiteSettingsSelect<true>;
     'marketplace-settings': MarketplaceSettingsSelect<false> | MarketplaceSettingsSelect<true>;
     'our-story': OurStorySelect<false> | OurStorySelect<true>;
     'currency-rates': CurrencyRatesSelect<false> | CurrencyRatesSelect<true>;
+    'payload-jobs-stats': PayloadJobsStatsSelect<false> | PayloadJobsStatsSelect<true>;
   };
   locale: null;
   widgets: {
@@ -148,6 +164,8 @@ export interface Config {
   user: User;
   jobs: {
     tasks: {
+      tick: TaskTick;
+      savedSearchAlert: TaskSavedSearchAlert;
       schedulePublish: TaskSchedulePublish;
       inline: {
         input: unknown;
@@ -174,6 +192,342 @@ export interface UserAuthOperations {
     email: string;
     password: string;
   };
+}
+/**
+ * Payments from buyers. Use the buttons on each deal to move it forward.
+ *
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "orders".
+ */
+export interface Order {
+  id: number;
+  orderNumber?: string | null;
+  /**
+   * Follows its deals.
+   */
+  status:
+    | 'awaiting_quote'
+    | 'awaiting_payment'
+    | 'payment_review'
+    | 'paid'
+    | 'preparing'
+    | 'awaiting_shipment'
+    | 'shipped_to_baltoro'
+    | 'received_at_baltoro'
+    | 'inspected'
+    | 'inspection_failed'
+    | 'shipped_to_buyer'
+    | 'delivered'
+    | 'accepted'
+    | 'disputed'
+    | 'payout_due'
+    | 'completed'
+    | 'refund_due'
+    | 'refunded'
+    | 'cancelled';
+  buyer: number | User;
+  currency: string;
+  items?:
+    | {
+        stone: number | Stone;
+        sku?: string | null;
+        title?: string | null;
+        unit?: string | null;
+        quantity?: number | null;
+        unitPrice?: number | null;
+        lineTotal?: number | null;
+        id?: string | null;
+      }[]
+    | null;
+  subtotal?: number | null;
+  shippingFee?: number | null;
+  /**
+   * False until BALTORO sets the shipping cost.
+   */
+  shippingQuoted?: boolean | null;
+  total?: number | null;
+  deals?: (number | Deal)[] | null;
+  shippingAddress?: {
+    name?: string | null;
+    line1?: string | null;
+    line2?: string | null;
+    city?: string | null;
+    region?: string | null;
+    postalCode?: string | null;
+    country?: string | null;
+    phone?: string | null;
+  };
+  payment?: {
+    method?: string | null;
+    reference?: string | null;
+    proofs?: (number | PaymentProof)[] | null;
+    confirmedAt?: string | null;
+    confirmedBy?: (number | null) | User;
+  };
+  reservedUntil?: string | null;
+  timeline?:
+    | {
+        at: string;
+        action: string;
+        from?: string | null;
+        to?: string | null;
+        by?: string | null;
+        note?: string | null;
+        id?: string | null;
+      }[]
+    | null;
+  internalNotes?: string | null;
+  updatedAt: string;
+  createdAt: string;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "users".
+ */
+export interface User {
+  id: number;
+  name: string;
+  /**
+   * Phone / WhatsApp with country code. Required for sellers and at checkout.
+   */
+  phone?: string | null;
+  roles: ('owner' | 'staff' | 'buyer' | 'seller' | 'trade')[];
+  accountStatus: 'active' | 'suspended' | 'banned';
+  sellerProfile?: (number | null) | SellerProfile;
+  displayCurrency?: ('USD' | 'EUR' | 'GBP' | 'AED' | 'HKD' | 'CNY' | 'THB' | 'INR' | 'PKR') | null;
+  /**
+   * Saved stones
+   */
+  wishlist?: (number | Stone)[] | null;
+  addresses?:
+    | {
+        /**
+         * e.g. Home, Studio
+         */
+        label?: string | null;
+        name: string;
+        line1: string;
+        line2?: string | null;
+        city: string;
+        region?: string | null;
+        postalCode?: string | null;
+        country: string;
+        phone: string;
+        isDefault?: boolean | null;
+        id?: string | null;
+      }[]
+    | null;
+  /**
+   * Only Owner and Staff can see this.
+   */
+  internalNotes?: string | null;
+  /**
+   * Sample data. Delete all samples before launch.
+   */
+  isSample?: boolean | null;
+  updatedAt: string;
+  createdAt: string;
+  email: string;
+  resetPasswordToken?: string | null;
+  resetPasswordExpiration?: string | null;
+  salt?: string | null;
+  hash?: string | null;
+  resetPasswordRequestedAt?: string | null;
+  _verified?: boolean | null;
+  _verificationToken?: string | null;
+  loginAttempts?: number | null;
+  lockUntil?: string | null;
+  sessions?:
+    | {
+        id: string;
+        createdAt?: string | null;
+        expiresAt: string;
+      }[]
+    | null;
+  password?: string | null;
+  collection: 'users';
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "seller-profiles".
+ */
+export interface SellerProfile {
+  id: number;
+  shopName: string;
+  /**
+   * When enabled, the slug will auto-generate from the title field on save and autosave.
+   */
+  generateSlug?: boolean | null;
+  slug: string;
+  /**
+   * Tick only for BALTORO itself.
+   */
+  isHouse?: boolean | null;
+  /**
+   * The account that owns this shop. Empty for BALTORO.
+   */
+  user?: (number | null) | User;
+  status: 'active' | 'suspended' | 'banned';
+  level: 'new' | 'trusted';
+  verified?: boolean | null;
+  verifiedAt?: string | null;
+  location?: {
+    city?: string | null;
+    country?: string | null;
+  };
+  /**
+   * One short line under the shop name.
+   */
+  tagline?: string | null;
+  about?: string | null;
+  specialties?: (number | GemType)[] | null;
+  logo?: (number | null) | Media;
+  banner?: (number | null) | Media;
+  /**
+   * Calculated automatically from completed deals.
+   */
+  stats?: {
+    completedSales?: number | null;
+    ratingAverage?: number | null;
+    ratingCount?: number | null;
+    /**
+     * Typical reply time
+     */
+    responseHours?: number | null;
+  };
+  /**
+   * Sample data. Delete all samples before launch.
+   */
+  isSample?: boolean | null;
+  updatedAt: string;
+  createdAt: string;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "gem-types".
+ */
+export interface GemType {
+  id: number;
+  name: string;
+  /**
+   * When enabled, the slug will auto-generate from the title field on save and autosave.
+   */
+  generateSlug?: boolean | null;
+  slug: string;
+  /**
+   * Optional, e.g. یاقوت
+   */
+  urduName?: string | null;
+  /**
+   * Hex color used for swatches and placeholder art, e.g. #7FCFD6.
+   */
+  color: string;
+  /**
+   * Usual color family
+   */
+  colorFamily?:
+    | (
+        | 'red'
+        | 'pink'
+        | 'orange'
+        | 'yellow'
+        | 'green'
+        | 'yellow-green'
+        | 'blue-green'
+        | 'blue'
+        | 'purple'
+        | 'brown'
+        | 'colorless'
+        | 'black'
+        | 'multicolor'
+      )
+    | null;
+  image?: (number | null) | Media;
+  /**
+   * Mohs hardness, e.g. 7.5–8
+   */
+  mohs?: string | null;
+  /**
+   * e.g. March
+   */
+  birthstone?: string | null;
+  /**
+   * One or two sentences for menus and stone pages.
+   */
+  summary?: string | null;
+  /**
+   * Lower numbers show first.
+   */
+  order?: number | null;
+  updatedAt: string;
+  createdAt: string;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "media".
+ */
+export interface Media {
+  id: number;
+  /**
+   * Describe what is in the picture. Filled automatically for stone photos.
+   */
+  alt?: string | null;
+  caption?: {
+    root: {
+      type: string;
+      children: {
+        type: any;
+        version: number;
+        [k: string]: unknown;
+      }[];
+      direction: ('ltr' | 'rtl') | null;
+      format: 'left' | 'start' | 'center' | 'right' | 'end' | 'justify' | '';
+      indent: number;
+      version: number;
+    };
+    [k: string]: unknown;
+  } | null;
+  uploadedBy?: (number | null) | User;
+  _objectKey?: string | null;
+  folder?: (number | null) | FolderInterface;
+  updatedAt: string;
+  createdAt: string;
+  url?: string | null;
+  thumbnailURL?: string | null;
+  filename?: string | null;
+  mimeType?: string | null;
+  filesize?: number | null;
+  width?: number | null;
+  height?: number | null;
+  focalX?: number | null;
+  focalY?: number | null;
+  sizes?: {};
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "payload-folders".
+ */
+export interface FolderInterface {
+  id: number;
+  name: string;
+  folder?: (number | null) | FolderInterface;
+  documentsAndFolders?: {
+    docs?: (
+      | {
+          relationTo?: 'payload-folders';
+          value: number | FolderInterface;
+        }
+      | {
+          relationTo?: 'media';
+          value: number | Media;
+        }
+    )[];
+    hasNextPage?: boolean;
+    totalDocs?: number;
+  };
+  folderType?: 'media'[] | null;
+  updatedAt: string;
+  createdAt: string;
 }
 /**
  * Every stone on the site. Only Live, Reserved and Sold stones are public.
@@ -362,232 +716,6 @@ export interface Stone {
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
- * via the `definition` "seller-profiles".
- */
-export interface SellerProfile {
-  id: number;
-  shopName: string;
-  /**
-   * When enabled, the slug will auto-generate from the title field on save and autosave.
-   */
-  generateSlug?: boolean | null;
-  slug: string;
-  /**
-   * Tick only for BALTORO itself.
-   */
-  isHouse?: boolean | null;
-  /**
-   * The account that owns this shop. Empty for BALTORO.
-   */
-  user?: (number | null) | User;
-  status: 'active' | 'suspended' | 'banned';
-  level: 'new' | 'trusted';
-  verified?: boolean | null;
-  verifiedAt?: string | null;
-  location?: {
-    city?: string | null;
-    country?: string | null;
-  };
-  /**
-   * One short line under the shop name.
-   */
-  tagline?: string | null;
-  about?: string | null;
-  specialties?: (number | GemType)[] | null;
-  logo?: (number | null) | Media;
-  banner?: (number | null) | Media;
-  /**
-   * Calculated automatically from completed deals.
-   */
-  stats?: {
-    completedSales?: number | null;
-    ratingAverage?: number | null;
-    ratingCount?: number | null;
-    /**
-     * Typical reply time
-     */
-    responseHours?: number | null;
-  };
-  /**
-   * Sample data. Delete all samples before launch.
-   */
-  isSample?: boolean | null;
-  updatedAt: string;
-  createdAt: string;
-}
-/**
- * This interface was referenced by `Config`'s JSON-Schema
- * via the `definition` "users".
- */
-export interface User {
-  id: number;
-  name: string;
-  /**
-   * Phone / WhatsApp with country code. Required for sellers and at checkout.
-   */
-  phone?: string | null;
-  roles: ('owner' | 'staff' | 'buyer' | 'seller' | 'trade')[];
-  accountStatus: 'active' | 'suspended' | 'banned';
-  sellerProfile?: (number | null) | SellerProfile;
-  /**
-   * Only Owner and Staff can see this.
-   */
-  internalNotes?: string | null;
-  /**
-   * Sample data. Delete all samples before launch.
-   */
-  isSample?: boolean | null;
-  updatedAt: string;
-  createdAt: string;
-  email: string;
-  resetPasswordToken?: string | null;
-  resetPasswordExpiration?: string | null;
-  salt?: string | null;
-  hash?: string | null;
-  resetPasswordRequestedAt?: string | null;
-  _verified?: boolean | null;
-  _verificationToken?: string | null;
-  loginAttempts?: number | null;
-  lockUntil?: string | null;
-  sessions?:
-    | {
-        id: string;
-        createdAt?: string | null;
-        expiresAt: string;
-      }[]
-    | null;
-  password?: string | null;
-  collection: 'users';
-}
-/**
- * This interface was referenced by `Config`'s JSON-Schema
- * via the `definition` "gem-types".
- */
-export interface GemType {
-  id: number;
-  name: string;
-  /**
-   * When enabled, the slug will auto-generate from the title field on save and autosave.
-   */
-  generateSlug?: boolean | null;
-  slug: string;
-  /**
-   * Optional, e.g. یاقوت
-   */
-  urduName?: string | null;
-  /**
-   * Hex color used for swatches and placeholder art, e.g. #7FCFD6.
-   */
-  color: string;
-  /**
-   * Usual color family
-   */
-  colorFamily?:
-    | (
-        | 'red'
-        | 'pink'
-        | 'orange'
-        | 'yellow'
-        | 'green'
-        | 'yellow-green'
-        | 'blue-green'
-        | 'blue'
-        | 'purple'
-        | 'brown'
-        | 'colorless'
-        | 'black'
-        | 'multicolor'
-      )
-    | null;
-  image?: (number | null) | Media;
-  /**
-   * Mohs hardness, e.g. 7.5–8
-   */
-  mohs?: string | null;
-  /**
-   * e.g. March
-   */
-  birthstone?: string | null;
-  /**
-   * One or two sentences for menus and stone pages.
-   */
-  summary?: string | null;
-  /**
-   * Lower numbers show first.
-   */
-  order?: number | null;
-  updatedAt: string;
-  createdAt: string;
-}
-/**
- * This interface was referenced by `Config`'s JSON-Schema
- * via the `definition` "media".
- */
-export interface Media {
-  id: number;
-  /**
-   * Describe what is in the picture. Filled automatically for stone photos.
-   */
-  alt?: string | null;
-  caption?: {
-    root: {
-      type: string;
-      children: {
-        type: any;
-        version: number;
-        [k: string]: unknown;
-      }[];
-      direction: ('ltr' | 'rtl') | null;
-      format: 'left' | 'start' | 'center' | 'right' | 'end' | 'justify' | '';
-      indent: number;
-      version: number;
-    };
-    [k: string]: unknown;
-  } | null;
-  uploadedBy?: (number | null) | User;
-  _objectKey?: string | null;
-  folder?: (number | null) | FolderInterface;
-  updatedAt: string;
-  createdAt: string;
-  url?: string | null;
-  thumbnailURL?: string | null;
-  filename?: string | null;
-  mimeType?: string | null;
-  filesize?: number | null;
-  width?: number | null;
-  height?: number | null;
-  focalX?: number | null;
-  focalY?: number | null;
-  sizes?: {};
-}
-/**
- * This interface was referenced by `Config`'s JSON-Schema
- * via the `definition` "payload-folders".
- */
-export interface FolderInterface {
-  id: number;
-  name: string;
-  folder?: (number | null) | FolderInterface;
-  documentsAndFolders?: {
-    docs?: (
-      | {
-          relationTo?: 'payload-folders';
-          value: number | FolderInterface;
-        }
-      | {
-          relationTo?: 'media';
-          value: number | Media;
-        }
-    )[];
-    hasNextPage?: boolean;
-    totalDocs?: number;
-  };
-  folderType?: 'media'[] | null;
-  updatedAt: string;
-  createdAt: string;
-}
-/**
- * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "shapes".
  */
 export interface Shape {
@@ -712,6 +840,131 @@ export interface Lab {
   createdAt: string;
 }
 /**
+ * Each deal shows the steps you can take right now at the top.
+ *
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "deals".
+ */
+export interface Deal {
+  id: number;
+  dealNumber?: string | null;
+  status:
+    | 'awaiting_quote'
+    | 'awaiting_payment'
+    | 'payment_review'
+    | 'paid'
+    | 'preparing'
+    | 'awaiting_shipment'
+    | 'shipped_to_baltoro'
+    | 'received_at_baltoro'
+    | 'inspected'
+    | 'inspection_failed'
+    | 'shipped_to_buyer'
+    | 'delivered'
+    | 'accepted'
+    | 'disputed'
+    | 'payout_due'
+    | 'completed'
+    | 'refund_due'
+    | 'refunded'
+    | 'cancelled';
+  order: number | Order;
+  buyer: number | User;
+  seller: number | SellerProfile;
+  sellerUser?: (number | null) | User;
+  isHouse?: boolean | null;
+  route?: ('A' | 'B') | null;
+  currency: string;
+  items?:
+    | {
+        stone: number | Stone;
+        sku?: string | null;
+        title?: string | null;
+        unit?: string | null;
+        quantity?: number | null;
+        unitPrice?: number | null;
+        lineTotal?: number | null;
+        id?: string | null;
+      }[]
+    | null;
+  subtotal?: number | null;
+  shippingFee?: number | null;
+  total?: number | null;
+  commission?: number | null;
+  payoutDue?: number | null;
+  shippingAddress?: {
+    name?: string | null;
+    line1?: string | null;
+    line2?: string | null;
+    city?: string | null;
+    region?: string | null;
+    postalCode?: string | null;
+    country?: string | null;
+    phone?: string | null;
+  };
+  tracking?: {
+    carrier?: string | null;
+    number?: string | null;
+    url?: string | null;
+  };
+  dates?: {
+    paidAt?: string | null;
+    shipBy?: string | null;
+    shippedAt?: string | null;
+    deliveredAt?: string | null;
+    reminderAt?: string | null;
+    reminderSent?: boolean | null;
+    inspectionEndsAt?: string | null;
+    acceptedAt?: string | null;
+    completedAt?: string | null;
+  };
+  problem?: {
+    description?: string | null;
+    reportedAt?: string | null;
+    resolution?: string | null;
+  };
+  timeline?:
+    | {
+        at: string;
+        action: string;
+        from?: string | null;
+        to?: string | null;
+        by?: string | null;
+        note?: string | null;
+        id?: string | null;
+      }[]
+    | null;
+  internalNotes?: string | null;
+  updatedAt: string;
+  createdAt: string;
+}
+/**
+ * Private. Only you (Owner) and the buyer who uploaded it can open these.
+ *
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "payment-proofs".
+ */
+export interface PaymentProof {
+  id: number;
+  order: number | Order;
+  uploadedBy: number | User;
+  note?: string | null;
+  prefix?: string | null;
+  _objectKey?: string | null;
+  updatedAt: string;
+  createdAt: string;
+  url?: string | null;
+  thumbnailURL?: string | null;
+  filename?: string | null;
+  mimeType?: string | null;
+  filesize?: number | null;
+  width?: number | null;
+  height?: number | null;
+  focalX?: number | null;
+  focalY?: number | null;
+  sizes?: {};
+}
+/**
  * Only add words a real client gave you, with their permission.
  *
  * This interface was referenced by `Config`'s JSON-Schema
@@ -747,7 +1000,64 @@ export interface Subscriber {
   email: string;
   status?: ('pending' | 'subscribed' | 'unsubscribed') | null;
   source?: string | null;
+  token?: string | null;
+  confirmedAt?: string | null;
   interests?: (number | GemType)[] | null;
+  updatedAt: string;
+  createdAt: string;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "saved-searches".
+ */
+export interface SavedSearch {
+  id: number;
+  user: number | User;
+  name: string;
+  /**
+   * Collection filters, as in the page address
+   */
+  query: string;
+  active?: boolean | null;
+  lastNotifiedAt?: string | null;
+  updatedAt: string;
+  createdAt: string;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "notifications".
+ */
+export interface Notification {
+  id: number;
+  user: number | User;
+  type: string;
+  title: string;
+  body?: string | null;
+  link?: string | null;
+  readAt?: string | null;
+  updatedAt: string;
+  createdAt: string;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "rate-limits".
+ */
+export interface RateLimit {
+  id: number;
+  key: string;
+  count: number;
+  resetAt: string;
+  updatedAt: string;
+  createdAt: string;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "counters".
+ */
+export interface Counter {
+  id: number;
+  key: string;
+  value: number;
   updatedAt: string;
   createdAt: string;
 }
@@ -1408,7 +1718,7 @@ export interface PayloadJob {
     | {
         executedAt: string;
         completedAt: string;
-        taskSlug: 'inline' | 'schedulePublish';
+        taskSlug: 'inline' | 'tick' | 'savedSearchAlert' | 'schedulePublish';
         taskID: string;
         input?:
           | {
@@ -1441,10 +1751,19 @@ export interface PayloadJob {
         id?: string | null;
       }[]
     | null;
-  taskSlug?: ('inline' | 'schedulePublish') | null;
+  taskSlug?: ('inline' | 'tick' | 'savedSearchAlert' | 'schedulePublish') | null;
   queue?: string | null;
   waitUntil?: string | null;
   processing?: boolean | null;
+  meta?:
+    | {
+        [k: string]: unknown;
+      }
+    | unknown[]
+    | string
+    | number
+    | boolean
+    | null;
   updatedAt: string;
   createdAt: string;
 }
@@ -1455,6 +1774,18 @@ export interface PayloadJob {
 export interface PayloadLockedDocument {
   id: number;
   document?:
+    | ({
+        relationTo: 'orders';
+        value: number | Order;
+      } | null)
+    | ({
+        relationTo: 'deals';
+        value: number | Deal;
+      } | null)
+    | ({
+        relationTo: 'payment-proofs';
+        value: number | PaymentProof;
+      } | null)
     | ({
         relationTo: 'stones';
         value: number | Stone;
@@ -1498,6 +1829,22 @@ export interface PayloadLockedDocument {
     | ({
         relationTo: 'subscribers';
         value: number | Subscriber;
+      } | null)
+    | ({
+        relationTo: 'saved-searches';
+        value: number | SavedSearch;
+      } | null)
+    | ({
+        relationTo: 'notifications';
+        value: number | Notification;
+      } | null)
+    | ({
+        relationTo: 'rate-limits';
+        value: number | RateLimit;
+      } | null)
+    | ({
+        relationTo: 'counters';
+        value: number | Counter;
       } | null)
     | ({
         relationTo: 'pages';
@@ -1576,6 +1923,177 @@ export interface PayloadMigration {
   batch?: number | null;
   updatedAt: string;
   createdAt: string;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "orders_select".
+ */
+export interface OrdersSelect<T extends boolean = true> {
+  orderNumber?: T;
+  status?: T;
+  buyer?: T;
+  currency?: T;
+  items?:
+    | T
+    | {
+        stone?: T;
+        sku?: T;
+        title?: T;
+        unit?: T;
+        quantity?: T;
+        unitPrice?: T;
+        lineTotal?: T;
+        id?: T;
+      };
+  subtotal?: T;
+  shippingFee?: T;
+  shippingQuoted?: T;
+  total?: T;
+  deals?: T;
+  shippingAddress?:
+    | T
+    | {
+        name?: T;
+        line1?: T;
+        line2?: T;
+        city?: T;
+        region?: T;
+        postalCode?: T;
+        country?: T;
+        phone?: T;
+      };
+  payment?:
+    | T
+    | {
+        method?: T;
+        reference?: T;
+        proofs?: T;
+        confirmedAt?: T;
+        confirmedBy?: T;
+      };
+  reservedUntil?: T;
+  timeline?:
+    | T
+    | {
+        at?: T;
+        action?: T;
+        from?: T;
+        to?: T;
+        by?: T;
+        note?: T;
+        id?: T;
+      };
+  internalNotes?: T;
+  updatedAt?: T;
+  createdAt?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "deals_select".
+ */
+export interface DealsSelect<T extends boolean = true> {
+  dealNumber?: T;
+  status?: T;
+  order?: T;
+  buyer?: T;
+  seller?: T;
+  sellerUser?: T;
+  isHouse?: T;
+  route?: T;
+  currency?: T;
+  items?:
+    | T
+    | {
+        stone?: T;
+        sku?: T;
+        title?: T;
+        unit?: T;
+        quantity?: T;
+        unitPrice?: T;
+        lineTotal?: T;
+        id?: T;
+      };
+  subtotal?: T;
+  shippingFee?: T;
+  total?: T;
+  commission?: T;
+  payoutDue?: T;
+  shippingAddress?:
+    | T
+    | {
+        name?: T;
+        line1?: T;
+        line2?: T;
+        city?: T;
+        region?: T;
+        postalCode?: T;
+        country?: T;
+        phone?: T;
+      };
+  tracking?:
+    | T
+    | {
+        carrier?: T;
+        number?: T;
+        url?: T;
+      };
+  dates?:
+    | T
+    | {
+        paidAt?: T;
+        shipBy?: T;
+        shippedAt?: T;
+        deliveredAt?: T;
+        reminderAt?: T;
+        reminderSent?: T;
+        inspectionEndsAt?: T;
+        acceptedAt?: T;
+        completedAt?: T;
+      };
+  problem?:
+    | T
+    | {
+        description?: T;
+        reportedAt?: T;
+        resolution?: T;
+      };
+  timeline?:
+    | T
+    | {
+        at?: T;
+        action?: T;
+        from?: T;
+        to?: T;
+        by?: T;
+        note?: T;
+        id?: T;
+      };
+  internalNotes?: T;
+  updatedAt?: T;
+  createdAt?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "payment-proofs_select".
+ */
+export interface PaymentProofsSelect<T extends boolean = true> {
+  order?: T;
+  uploadedBy?: T;
+  note?: T;
+  prefix?: T;
+  _objectKey?: T;
+  updatedAt?: T;
+  createdAt?: T;
+  url?: T;
+  thumbnailURL?: T;
+  filename?: T;
+  mimeType?: T;
+  filesize?: T;
+  width?: T;
+  height?: T;
+  focalX?: T;
+  focalY?: T;
+  sizes?: T | {};
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
@@ -1725,6 +2243,23 @@ export interface UsersSelect<T extends boolean = true> {
   roles?: T;
   accountStatus?: T;
   sellerProfile?: T;
+  displayCurrency?: T;
+  wishlist?: T;
+  addresses?:
+    | T
+    | {
+        label?: T;
+        name?: T;
+        line1?: T;
+        line2?: T;
+        city?: T;
+        region?: T;
+        postalCode?: T;
+        country?: T;
+        phone?: T;
+        isDefault?: T;
+        id?: T;
+      };
   internalNotes?: T;
   isSample?: T;
   updatedAt?: T;
@@ -1875,7 +2410,57 @@ export interface SubscribersSelect<T extends boolean = true> {
   email?: T;
   status?: T;
   source?: T;
+  token?: T;
+  confirmedAt?: T;
   interests?: T;
+  updatedAt?: T;
+  createdAt?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "saved-searches_select".
+ */
+export interface SavedSearchesSelect<T extends boolean = true> {
+  user?: T;
+  name?: T;
+  query?: T;
+  active?: T;
+  lastNotifiedAt?: T;
+  updatedAt?: T;
+  createdAt?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "notifications_select".
+ */
+export interface NotificationsSelect<T extends boolean = true> {
+  user?: T;
+  type?: T;
+  title?: T;
+  body?: T;
+  link?: T;
+  readAt?: T;
+  updatedAt?: T;
+  createdAt?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "rate-limits_select".
+ */
+export interface RateLimitsSelect<T extends boolean = true> {
+  key?: T;
+  count?: T;
+  resetAt?: T;
+  updatedAt?: T;
+  createdAt?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "counters_select".
+ */
+export interface CountersSelect<T extends boolean = true> {
+  key?: T;
+  value?: T;
   updatedAt?: T;
   createdAt?: T;
 }
@@ -2309,6 +2894,7 @@ export interface PayloadJobsSelect<T extends boolean = true> {
   queue?: T;
   waitUntil?: T;
   processing?: T;
+  meta?: T;
   updatedAt?: T;
   createdAt?: T;
 }
@@ -2443,6 +3029,31 @@ export interface MarketplaceSetting {
    */
   inspectionDays: number;
   autoAccept?: boolean | null;
+  /**
+   * Off until the marketplace launches (Phase 5). BALTORO stones can always be bought.
+   */
+  marketplaceCheckout?: boolean | null;
+  /**
+   * First matching row wins. Countries: comma-separated codes like US, GB, AE, or * for everywhere else. If nothing matches, the buyer gets a shipping quote from you before paying.
+   */
+  shippingFees?:
+    | {
+        /**
+         * e.g. USA & Canada
+         */
+        zone: string;
+        countries: string;
+        /**
+         * Order value up to (USD). Empty = any.
+         */
+        upToValueUsd?: number | null;
+        /**
+         * Fee in USD
+         */
+        feeUsd: number;
+        id?: string | null;
+      }[]
+    | null;
   offerCheckoutHours?: number | null;
   allowRouteB?: boolean | null;
   /**
@@ -2533,6 +3144,24 @@ export interface CurrencyRate {
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "payload-jobs-stats".
+ */
+export interface PayloadJobsStat {
+  id: number;
+  stats?:
+    | {
+        [k: string]: unknown;
+      }
+    | unknown[]
+    | string
+    | number
+    | boolean
+    | null;
+  updatedAt?: string | null;
+  createdAt?: string | null;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "site-settings_select".
  */
 export interface SiteSettingsSelect<T extends boolean = true> {
@@ -2592,6 +3221,16 @@ export interface MarketplaceSettingsSelect<T extends boolean = true> {
   shipDeadlineDays?: T;
   inspectionDays?: T;
   autoAccept?: T;
+  marketplaceCheckout?: T;
+  shippingFees?:
+    | T
+    | {
+        zone?: T;
+        countries?: T;
+        upToValueUsd?: T;
+        feeUsd?: T;
+        id?: T;
+      };
   offerCheckoutHours?: T;
   allowRouteB?: T;
   commissionDefault?: T;
@@ -2654,6 +3293,16 @@ export interface CurrencyRatesSelect<T extends boolean = true> {
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "payload-jobs-stats_select".
+ */
+export interface PayloadJobsStatsSelect<T extends boolean = true> {
+  stats?: T;
+  updatedAt?: T;
+  createdAt?: T;
+  globalType?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "collections_widget".
  */
 export interface CollectionsWidget {
@@ -2661,6 +3310,24 @@ export interface CollectionsWidget {
     [k: string]: unknown;
   };
   width: 'full';
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "TaskTick".
+ */
+export interface TaskTick {
+  input?: unknown;
+  output?: unknown;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "TaskSavedSearchAlert".
+ */
+export interface TaskSavedSearchAlert {
+  input: {
+    stoneId: number;
+  };
+  output?: unknown;
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema

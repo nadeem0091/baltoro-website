@@ -10,6 +10,7 @@ import { ActiveChips } from './ActiveChips'
 import { CatalogProvider, PendingResults } from './CatalogProvider'
 import { DealerTable } from './DealerTable'
 import { FilterPanel } from './FilterPanel'
+import { SaveSearch } from './SaveSearch'
 import { MobileFilters, SortSelect, ViewToggle } from './Toolbar'
 
 type Props = {
@@ -56,8 +57,16 @@ export async function CollectionView({ filters, fixed = {}, basePath, title, int
                 <ViewToggle />
               </div>
             </div>
-            <div className="mb-8">
+            <div className="mb-8 grid gap-4">
               <ActiveChips filters={filters} fixed={fixed} options={options} basePath={basePath} />
+              {active || Object.values(fixed).some((v) => v?.length) ? (
+                <SaveSearch
+                  // Saved with the page's fixed filter included, so /gems/ruby alerts are about rubies
+                  query={toQueryString({ ...filters, page: 1, view: 'gallery', sort: 'recommended' }).replace(/^\?/, '')}
+                  suggestedName={title}
+                  path={basePath + toQueryString(filters, {}, fixed)}
+                />
+              ) : null}
             </div>
 
             <PendingResults>

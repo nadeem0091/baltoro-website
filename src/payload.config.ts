@@ -1,4 +1,5 @@
 import { postgresAdapter } from '@payloadcms/db-postgres'
+import { resendAdapter } from '@payloadcms/email-resend'
 import sharp from 'sharp'
 import path from 'path'
 import { buildConfig, PayloadRequest } from 'payload'
@@ -13,6 +14,9 @@ import { AuditLog } from './collections/AuditLog'
 import { GemTypes, Labs, Origins, Shapes, Treatments } from './collections/catalog'
 import { SellerProfiles } from './collections/SellerProfiles'
 import { Stones } from './collections/Stones'
+import { Deals } from './collections/commerce/Deals'
+import { Orders } from './collections/commerce/Orders'
+import { Notifications, PaymentProofs, RateLimits, SavedSearches } from './collections/commerce/Private'
 import { Subscribers } from './collections/Subscribers'
 import { Testimonials } from './collections/Testimonials'
 import { CurrencyRates } from './globals/CurrencyRates'
@@ -20,6 +24,8 @@ import { MarketplaceSettings } from './globals/MarketplaceSettings'
 import { OurStory } from './globals/OurStory'
 import { SiteSettings } from './globals/SiteSettings'
 import { deleteSamplesEndpoint } from './endpoints/samples'
+import { runScheduledChecks, savedSearchAlerts } from './lib/commerce/scheduled'
+import { Counters } from './lib/counters'
 import { plugins } from './plugins'
 import { defaultLexical } from '@/fields/defaultLexical'
 import { getServerSideURL } from './utilities/getURL'
@@ -71,6 +77,14 @@ export default buildConfig({
   },
   // This config helps us configure global or default features that the other editors can inherit
   editor: defaultLexical,
+  // Email: Resend when the key is set; otherwise messages are printed in the server log
+  email: process.env.RESEND_API_KEY
+    ? resendAdapter({
+        apiKey: process.env.RESEND_API_KEY,
+        defaultFromAddress: process.env.EMAIL_FROM || 'onboarding@resend.dev',
+        defaultFromName: 'BALTORO',
+      })
+    : undefined,
   db: postgresAdapter({
     pool: {
       connectionString: process.env.DATABASE_URL || '',
@@ -82,6 +96,9 @@ export default buildConfig({
     },
   }),
   collections: [
+    Orders,
+    Deals,
+    PaymentProofs,
     Stones,
     SellerProfiles,
     Users,
@@ -93,6 +110,10 @@ export default buildConfig({
     Media,
     Testimonials,
     Subscribers,
+    SavedSearches,
+    Notifications,
+    RateLimits,
+    Counters,
     Pages,
     Posts,
     Categories,
@@ -125,6 +146,26 @@ export default buildConfig({
         return authHeader === `Bearer ${secret}`
       },
     },
-    tasks: [],
+    tasks: [
+      {
+        // Reservations, shipping deadlines, inspection reminders, auto-accept, currency rates
+        slug: 'tick',
+        schedule: [{ cron: '*/5 * * * *', queue: 'default' }],
+        handler: async ({ req }) => {
+          const report = await runScheduledChecks(req.payload)
+          return { output: report }
+        },
+      },
+      {
+        slug: 'savedSearchAlert',
+        inputSchema: [{ name: 'stoneId', type: 'number', required: true }],
+        handler: async ({ input, req }) => {
+          const sent = await savedSearchAlerts(req.payload, (input as { stoneId: number }).stoneId)
+          return { output: { sent } }
+        },
+      },
+    ],
+    // On a normal server the queue runs itself; on Vercel a cron calls /api/payload-jobs/run instead
+    autoRun: process.env.VERCEL ? [] : [{ cron: '* * * * *', queue: 'default', limit: 20 }],
   },
 })

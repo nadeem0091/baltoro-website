@@ -10,6 +10,7 @@ import { APIError } from 'payload'
 import { isStaffUser } from '@/access'
 import { rankScore, totalUsdMinor } from '@/domain/pricing'
 import { audit } from '@/lib/audit'
+import { maxSuffix, nextCounter } from '@/lib/counters'
 import { getRates } from '@/lib/currency'
 import { STONE_FORMS } from '@/components/stone/gem-art-options'
 
@@ -145,8 +146,18 @@ export const prepareStone: CollectionBeforeValidateHook = async ({ data, origina
 
   if (operation === 'create' && !merged.sku) {
     const code = (gem ?? 'GM').replace(/[^A-Za-z]/g, '').slice(0, 2).toUpperCase() || 'GM'
-    const { totalDocs } = await req.payload.count({ collection: 'stones', overrideAccess: true, req })
-    data.sku = `BAL-${code}-${String(totalDocs + 1).padStart(5, '0')}`
+    const n = await nextCounter(req.payload, 'stone-sku', async () => {
+      const existing = await req.payload.find({
+        collection: 'stones',
+        limit: 100000,
+        depth: 0,
+        select: { sku: true },
+        overrideAccess: true,
+        req,
+      })
+      return maxSuffix(existing.docs.map((d) => d.sku))
+    })
+    data.sku = `BAL-${code}-${String(n).padStart(5, '0')}`
   }
 
   if (!merged.title && gem) {
@@ -170,6 +181,10 @@ export const prepareStone: CollectionBeforeValidateHook = async ({ data, origina
 
 export const auditStatusChange: CollectionAfterChangeHook = async ({ doc, previousDoc, operation, req }) => {
   if (operation === 'update' && previousDoc?.status === doc.status) return doc
+  // A stone just went live: queue saved-search alerts (spec 9.2), unless it is only coming back from a reservation
+  if (doc.status === 'live' && previousDoc?.status !== 'reserved' && !doc.isSample) {
+    await req.payload.jobs.queue({ task: 'savedSearchAlert', input: { stoneId: doc.id }, req })
+  }
   await audit(req.payload, req, {
     summary:
       operation === 'create'

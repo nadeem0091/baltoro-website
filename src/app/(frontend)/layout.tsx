@@ -9,7 +9,9 @@ import { Footer } from '@/components/layout/Footer'
 import { Header } from '@/components/layout/Header'
 import { SheenListener } from '@/components/motion/SheenListener'
 import { SmoothScroll } from '@/components/motion/SmoothScroll'
-import { getSiteSettings } from '@/lib/settings'
+import { SiteStateProvider } from '@/components/layout/SiteState'
+import { WhatsAppButton } from '@/components/layout/WhatsAppButton'
+import { getDisplayRates, getSiteSettings } from '@/lib/settings'
 import { getServerSideURL } from '@/utilities/getURL'
 import { mergeOpenGraph } from '@/utilities/mergeOpenGraph'
 import { cn } from '@/utilities/ui'
@@ -44,7 +46,12 @@ const mono = localFont({
 })
 
 export default async function RootLayout({ children }: { children: React.ReactNode }) {
-  const [settings, locale, t] = await Promise.all([getSiteSettings(), getLocale(), getTranslations('common')])
+  const [settings, locale, t, rates] = await Promise.all([
+    getSiteSettings(),
+    getLocale(),
+    getTranslations('common'),
+    getDisplayRates(),
+  ])
   const announce = Boolean(settings.announcement?.enabled && settings.announcement.text)
 
   return (
@@ -61,6 +68,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
           {t('skipToContent')}
         </a>
         <NextIntlClientProvider>
+          <SiteStateProvider rates={rates} defaultCurrency={settings.defaultCurrency ?? 'USD'}>
           <SmoothScroll>
             <AnnouncementBar announcement={settings.announcement} />
             <Header />
@@ -68,7 +76,9 @@ export default async function RootLayout({ children }: { children: React.ReactNo
               {children}
             </main>
             <Footer />
+            {settings.whatsapp ? <WhatsAppButton number={settings.whatsapp} /> : null}
           </SmoothScroll>
+          </SiteStateProvider>
         </NextIntlClientProvider>
         <SheenListener />
       </body>
