@@ -22,9 +22,24 @@ await page.addStyleTag({
             body *{visibility:hidden!important} canvas{visibility:visible!important}
             html,body{background:transparent!important}`,
 })
-const canvas = page.locator('canvas').first()
-const png = await canvas.screenshot({ omitBackground: true })
-const { width, height } = await sharp(png).metadata()
-await sharp(png).webp({ quality: 88, alphaQuality: 90 }).toFile(out)
+// The canvas may still be fading in: capture it fully opaque
+await page.evaluate(() => {
+  for (let el = document.querySelector('canvas'); el; el = el.parentElement) {
+    el.style.setProperty('transition', 'none', 'important')
+    el.style.setProperty('opacity', '1', 'important')
+  }
+})
+await page.waitForTimeout(100)
+const clip = await page.locator('canvas').first().boundingBox()
+const png = await page.screenshot({ clip, omitBackground: true })
+// The software renderer leaves a faint white haze (alpha ~2-14) over the empty background,
+// which shows as a light box on the dark page: clear it and rescale the alpha above it.
+const HAZE = 16
+const { data, info } = await sharp(png).ensureAlpha().raw().toBuffer({ resolveWithObject: true })
+for (let i = 3; i < data.length; i += 4) {
+  data[i] = data[i] <= HAZE ? 0 : Math.round(((data[i] - HAZE) * 255) / (255 - HAZE))
+}
+const { width, height } = info
+await sharp(data, { raw: info }).webp({ quality: 88, alphaQuality: 90 }).toFile(out)
 console.log(`saved ${out} (${width}x${height})`)
 await browser.close()
