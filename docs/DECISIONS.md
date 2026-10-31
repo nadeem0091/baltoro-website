@@ -218,3 +218,32 @@ Newest at the bottom. Each entry: what we chose, why, and what we gave up.
 **Schema check.** `npm run db:check` (and `:production`) asks Drizzle what it would change, without changing anything. Drizzle re-reports every numeric column default on each run, even when the database already has it; those lines are filtered out as noise.
 
 **Live database commands** (`npm run migrate:production` and friends) run on the owner's computer through `scripts/production.mjs`, which reads `vercel-production.env`. Migrations do not run automatically during Vercel builds, so a live migration always follows a backup branch and is checked by hand.
+
+## 2026-11-01: Update 02+03, Part A (launch fixes and performance)
+
+**Why the score was 64.** Lighthouse's test browser has no graphics card and draws WebGL in software (SwiftShader). The hero's glass material then ran on the CPU: one script took 29 s of processor time in our baseline run. The 3D scene now starts only when the browser reports real graphics hardware (`failIfMajorPerformanceCaveat`, and the GPU name is not SwiftShader, llvmpipe or "Basic Render"), after the page has loaded and the browser is idle. It also has to prove itself: the first frames are timed and, if they are slow, the 3D is dropped for that visit and the still picture stays. Otherwise it renders on demand at 30 fps, at most 1.5× pixel ratio, pauses off screen or in a hidden tab, and phones get a lighter material (fewer samples, no back-face pass, no chromatic aberration). `?gem3d=force` skips the checks, only for `scripts/capture-hero-poster.mjs`.
+
+**Lighter pages.** Listing pages carried every gem drawing inline (up to 800 polygons) and React sends page content twice (HTML plus its own data copy). Now:
+- gem drawings are cached SVG files at `/art/v1/…` (same drawing code; bump `ART_VERSION` when it changes);
+- the monogram and trust marks are drawn once per page in a hidden sprite (`BrandSprite`) and reused with `<use>`; the large wordmark and Urdu outlines live in the cached `/marks.svg?v=1`;
+- client components get only the message sections they use (`ClientMessages`): the account area, the Sell form;
+- the header's mega menu, the phone menu and the phone filter sheet are built the first time they open;
+- markup repeated on every card or filter row uses short CSS classes (`tag`, `card-*`, `check-*`) instead of long utility lists.
+Collection page: 615 KB → 169 KB raw (83 KB of it HTML markup, the rest React's page data), 21 KB compressed. Stone page: 240 KB → 106 KB.
+
+**Not inlined: critical CSS.** Next.js can only inline the whole stylesheet, which would add about 100 KB to every page and undo the work above. The CSS stays one cached file (Lighthouse estimated 150 ms for it).
+
+**Source maps** for browser code are on (`productionBrowserSourceMaps`). They contain only client code, which is public anyway.
+
+**Fixed while measuring:** stone cards showed no keyboard focus ring (the focus style keyed off the `<article>`, which never takes focus).
+
+**Launch fixes:**
+- The footer shows only contact details that are filled in. Admin pages show a gold banner listing the missing ones, and a red "Sample data is still live" banner while sample stones, shops or accounts exist.
+- "Delete all sample data" now also removes conversations, offers, reviews, payouts and reports tied to sample shops or sample stones (before, some were only removed when sample *accounts* existed), and refreshes the public pages.
+- Sample shops carry a "Sample" tag on the home page, the sellers list and their storefront.
+- Home H1 has real spaces between its animated lines; the storefront H1 holds only the shop name (the Verified Seller mark sits beside it).
+- The Gem Guide lists only published guides plus one "More guides coming soon" line; the Journal page returns 404 (and leaves the sitemap) until the first story is published.
+- The 404 page has a search box (a plain form, works without JavaScript) and links to the Collection and the Gem Guide.
+- The phone Buy bar was checked with a Playwright test at 390 px (`tests/e2e/launch-fixes.e2e.spec.ts`); it slides in and out as specified. A real-phone check is still on the owner's list.
+
+**Playwright config:** runs against `npm start` (it said `pnpm dev`) and uses the installed headless browser.

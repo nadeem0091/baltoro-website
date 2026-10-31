@@ -308,6 +308,163 @@
     radial-gradient(ellipse 120% 90% at 50% 0%, #17171c 0%, var(--obsidian) 70%);
 }
 
+/* Short names for markup that repeats many times on listing pages (Update 02+03 A1):
+   the same look as the utility lists they replace, sent once in CSS instead of per item. */
+
+/* Small faceted label (Tag): treatment, nature, status */
+@utility tag {
+  display: inline-flex;
+  height: 1.5rem;
+  align-items: center;
+  padding-inline: 0.625rem;
+  font-size: 0.6875rem;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  --facet: 6px;
+  --facet-fill: var(--obsidian);
+}
+@utility tag-quiet {
+  color: var(--mist);
+  --facet-border: var(--graphite);
+}
+@utility tag-gold {
+  color: var(--gold);
+  --facet-border: color-mix(in oklab, var(--gold) 45%, transparent);
+}
+@utility tag-glacier {
+  color: var(--glacier);
+  --facet-border: color-mix(in oklab, var(--glacier) 40%, transparent);
+}
+@utility tag-solid {
+  color: var(--obsidian);
+  --facet-border: var(--ivory);
+  --facet-fill: var(--ivory);
+}
+
+/* Stone card picture frame; when its link has keyboard focus, a glacier frame shows */
+@utility card-frame {
+  position: relative;
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+  --facet: 18px;
+  --facet-border: var(--hairline);
+  --facet-fill: var(--basalt);
+  :focus-visible > & {
+    --facet-border: var(--glacier);
+    --facet-bw: 2px;
+  }
+}
+
+/* Stone card parts (StoneCard): written once here instead of on every card */
+@utility card-zoom {
+  position: absolute;
+  inset: 0;
+  transition: transform 900ms var(--ease-gem);
+  :where(.group):hover & {
+    transform: scale(1.035);
+  }
+}
+@utility card-vignette {
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at center, transparent 55%, rgba(0, 0, 0, 0.38));
+}
+@utility card-body {
+  margin-top: 1rem;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0.375rem;
+}
+@utility card-title {
+  font-family: var(--font-display);
+  font-size: 1.3rem;
+  line-height: 1.1;
+  color: var(--ivory);
+  @media (width >= 40rem) {
+    font-size: 1.5rem;
+  }
+}
+@utility card-specs {
+  font-size: 0.8125rem;
+  line-height: 1.375;
+  color: var(--mist);
+}
+@utility card-tags {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.375rem 0.625rem;
+  font-size: 0.8125rem;
+  color: var(--mist);
+}
+@utility card-foot {
+  margin-top: 0.375rem;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.375rem;
+  border-top: 1px solid var(--hairline);
+  padding-top: 0.75rem;
+  @media (width >= 40rem) {
+    flex-direction: row;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 0.75rem;
+  }
+}
+@utility card-seller {
+  display: flex;
+  max-width: 100%;
+  min-width: 0;
+  align-items: center;
+  gap: 0.375rem;
+  font-size: 0.75rem;
+  color: var(--mist);
+}
+
+/* Filter checkbox row: <label class="check-row"><input class="sr-only"><span class="check-box">tick</span>… */
+@utility check-row {
+  display: flex;
+  min-height: 2.25rem;
+  cursor: pointer;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 0.9375rem;
+  color: var(--mist);
+  &:hover,
+  &:has(:checked) {
+    color: var(--ivory);
+  }
+}
+@utility check-box {
+  display: grid;
+  width: 1rem;
+  height: 1rem;
+  flex-shrink: 0;
+  place-items: center;
+  border: 1px solid color-mix(in oklab, var(--mist) 50%, transparent);
+  color: var(--obsidian);
+  transition: color 300ms, background-color 300ms, border-color 300ms;
+  & > svg {
+    width: 0.75rem;
+    height: 0.75rem;
+    visibility: hidden;
+  }
+  input:checked + & {
+    border-color: var(--gold);
+    background: var(--gold);
+  }
+  input:checked + & > svg {
+    visibility: visible;
+  }
+  input:focus-visible + & {
+    outline: 2px solid var(--glacier);
+    outline-offset: 2px;
+  }
+}
+
 /* Visually hidden but available to screen readers */
 @utility sr-only-focusable {
   position: absolute;

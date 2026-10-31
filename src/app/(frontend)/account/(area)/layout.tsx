@@ -4,6 +4,7 @@ import { redirect } from 'next/navigation'
 import type { ReactNode } from 'react'
 
 import { signOut } from '@/app/(frontend)/actions/account'
+import { ClientMessages } from '@/i18n/ClientMessages'
 import { currentUser } from '@/lib/security'
 
 /** Buyer area (spec 9.2): calm, functional, larger tap targets. */
@@ -57,7 +58,9 @@ export default async function AccountLayout({ children }: { children: ReactNode 
           </button>
         </form>
       </aside>
-      <div className="min-w-0 lg:col-span-9">{children}</div>
+      <div className="min-w-0 lg:col-span-9">
+        <ClientMessages sections={['common', 'account', 'stone', 'market', 'selling']}>{children}</ClientMessages>
+      </div>
     </div>
   )
 }

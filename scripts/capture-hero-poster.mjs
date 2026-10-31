@@ -10,7 +10,8 @@ const out = 'public/brand/hero-gem-poster.webp'
 const browser = await chromium.launch({ args: ['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] })
 const context = await browser.newContext({ viewport: { width: 1440, height: 900 }, deviceScaleFactor: 2, reducedMotion: 'no-preference' })
 const page = await context.newPage()
-await page.goto(base + '/', { waitUntil: 'load', timeout: 180_000 })
+// gem3d=force: this browser draws in software, which the site normally refuses for 3D
+await page.goto(base + '/?gem3d=force', { waitUntil: 'load', timeout: 180_000 })
 
 // The species label appears on the scene's first frame
 await page.locator('p[aria-live="polite"]', { hasText: 'Aquamarine' }).first().waitFor({ timeout: 120_000 })

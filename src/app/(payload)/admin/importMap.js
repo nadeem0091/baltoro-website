@@ -29,9 +29,10 @@ import { BlocksFeatureClient as BlocksFeatureClient_e70f5e05f09f93e00b997edb1ef0
 import { LinkToDoc as LinkToDoc_aead06e4cbf6b2620c5c51c9ab283634 } from '@payloadcms/plugin-search/client'
 import { ReindexButton as ReindexButton_aead06e4cbf6b2620c5c51c9ab283634 } from '@payloadcms/plugin-search/client'
 import { FolderTypeField as FolderTypeField_2b8867833a34864a02ddf429b0728a40 } from '@payloadcms/next/client'
+import { LiveSiteWarnings as LiveSiteWarnings_d5fbef5c147bd9284dc211d6cc1b07fb } from '@/components/admin/LiveSiteWarnings'
 import { AdminIcon as AdminIcon_e60daefd9ca0ae7722c67ce9a39e1dd6 } from '@/components/admin/Graphics'
 import { AdminLogo as AdminLogo_e60daefd9ca0ae7722c67ce9a39e1dd6 } from '@/components/admin/Graphics'
-import { SampleDataNotice as SampleDataNotice_8b9e137c4f65cad1c27d15fcb2ee7e8f } from '@/components/admin/SampleDataNotice'
+import { SampleDataPanel as SampleDataPanel_d5fbef5c147bd9284dc211d6cc1b07fb } from '@/components/admin/LiveSiteWarnings'
 import { Queues as Queues_ea5768015c69369d53b29ed9c60e6dc8 } from '@/components/admin/Queues'
 import { default as default_8a7ab0eb7ab5c511aba12e68480bfe5e } from '@/components/BeforeLogin'
 import { CollectionCards as CollectionCards_f9c02e79a4aed9a3924487c0cd4cafb1 } from '@payloadcms/next/rsc'
@@ -70,9 +71,10 @@ export const importMap = {
   "@payloadcms/plugin-search/client#LinkToDoc": LinkToDoc_aead06e4cbf6b2620c5c51c9ab283634,
   "@payloadcms/plugin-search/client#ReindexButton": ReindexButton_aead06e4cbf6b2620c5c51c9ab283634,
   "@payloadcms/next/client#FolderTypeField": FolderTypeField_2b8867833a34864a02ddf429b0728a40,
+  "@/components/admin/LiveSiteWarnings#LiveSiteWarnings": LiveSiteWarnings_d5fbef5c147bd9284dc211d6cc1b07fb,
   "@/components/admin/Graphics#AdminIcon": AdminIcon_e60daefd9ca0ae7722c67ce9a39e1dd6,
   "@/components/admin/Graphics#AdminLogo": AdminLogo_e60daefd9ca0ae7722c67ce9a39e1dd6,
-  "@/components/admin/SampleDataNotice#SampleDataNotice": SampleDataNotice_8b9e137c4f65cad1c27d15fcb2ee7e8f,
+  "@/components/admin/LiveSiteWarnings#SampleDataPanel": SampleDataPanel_d5fbef5c147bd9284dc211d6cc1b07fb,
   "@/components/admin/Queues#Queues": Queues_ea5768015c69369d53b29ed9c60e6dc8,
   "@/components/BeforeLogin#default": default_8a7ab0eb7ab5c511aba12e68480bfe5e,
   "@payloadcms/next/rsc#CollectionCards": CollectionCards_f9c02e79a4aed9a3924487c0cd4cafb1,

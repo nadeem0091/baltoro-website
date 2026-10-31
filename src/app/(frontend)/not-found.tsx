@@ -1,5 +1,6 @@
 import { GemArt } from '@/components/stone/GemArt'
 import { ButtonLink } from '@/components/ui/Button'
+import { Icon } from '@/components/ui/Icon'
 
 export default function NotFound() {
   return (
@@ -11,10 +12,27 @@ export default function NotFound() {
           The page may have moved, or the stone may have been sold and archived. The collection is the best place to
           start again.
         </p>
+        {/* A plain form: works without JavaScript, rendered on the server (A7) */}
+        <form role="search" action="/search" className="mt-10 flex max-w-[34rem] items-center border-b border-gold/50 focus-within:border-gold">
+          <label htmlFor="not-found-search" className="sr-only">
+            Search stones, gems, origins and sellers
+          </label>
+          <Icon name="search" size={22} className="shrink-0 text-mist" />
+          <input
+            id="not-found-search"
+            name="q"
+            type="search"
+            placeholder="Search stones, gems, origins"
+            className="h-14 min-w-0 flex-1 bg-transparent px-3 text-[1.0625rem] text-ivory placeholder:text-mist-dim focus:outline-none"
+          />
+          <button type="submit" className="label h-14 px-2 text-gold hover:text-ivory">
+            Search
+          </button>
+        </form>
         <div className="mt-10 flex flex-wrap gap-3">
           <ButtonLink href="/collection">Explore the Collection</ButtonLink>
-          <ButtonLink href="/" variant="secondary">
-            Home
+          <ButtonLink href="/gem-guide" variant="secondary">
+            Gem Guide
           </ButtonLink>
         </div>
       </div>

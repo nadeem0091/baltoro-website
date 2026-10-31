@@ -53,6 +53,7 @@ export function MobileActionBar({ watchId, children }: { watchId: string; childr
   }, [watchId])
   return (
     <div
+      data-mobile-action-bar
       className={
         'fixed inset-x-0 bottom-0 z-30 border-t border-hairline bg-obsidian/92 px-4 pt-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] backdrop-blur-md transition-transform duration-500 ease-gem lg:hidden ' +
         (show ? 'translate-y-0 opacity-100' : 'pointer-events-none translate-y-full opacity-0')

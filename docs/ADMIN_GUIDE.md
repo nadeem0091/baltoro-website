@@ -130,13 +130,15 @@ The seller sees the payment and the reference in their **Earnings**.
 
 **Settings → Site Settings** → tab **Contact** → **WhatsApp** (digits only, with country code, for example `923001234567`) → **Save**. The site updates within seconds. Email, phone, address and social links are on the same tab.
 
+An empty field is simply not shown on the site. While any of WhatsApp, email, phone or address is empty, a gold bar at the top of every admin page lists what is missing.
+
 ## Marketplace rules
 
 **Settings → Marketplace Settings**: reservation hours, ship deadline, inspection days, commission, shipping fee table, natural-only, minimum photos, message masking, and how long ID documents are kept. **Allow checkout of stones from other sellers** turns the marketplace on.
 
 ## Before launch
 
-**Delete all sample data**: dashboard → **Sample data** box → **Delete all sample data**. Your own stones and accounts are not touched.
+**Delete all sample data**: dashboard → **Sample data** box → **Delete all sample data**. This removes every sample stone, sample shop and sample account, with their orders, messages, offers, reviews and payouts. Your own stones and accounts are not touched. Until it is done, a red bar at the top of every admin page says **Sample data is still live**.
 
 ---
 

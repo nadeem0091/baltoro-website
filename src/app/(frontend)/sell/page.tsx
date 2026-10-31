@@ -5,6 +5,7 @@ import Link from 'next/link'
 import { getPayload } from 'payload'
 
 import { SellOfferForm } from '@/components/sell/SellOfferForm'
+import { ClientMessages } from '@/i18n/ClientMessages'
 import { JsonLd } from '@/components/seo/JsonLd'
 import { STONE_FORMS } from '@/components/stone/gem-art-options'
 import { ButtonLink } from '@/components/ui/Button'
@@ -168,7 +169,9 @@ export default async function SellPage() {
           </ul>
         </div>
         <div className="min-w-0 lg:col-span-8">
-          <SellOfferForm gems={gems.docs.map((g) => ({ id: g.id, name: g.name }))} forms={STONE_FORMS.map((f) => ({ value: f.value, label: f.label }))} />
+          <ClientMessages sections={['sell']}>
+            <SellOfferForm gems={gems.docs.map((g) => ({ id: g.id, name: g.name }))} forms={STONE_FORMS.map((f) => ({ value: f.value, label: f.label }))} />
+          </ClientMessages>
         </div>
       </section>
     </div>

@@ -61,7 +61,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     page('/sell', 0.6),
     page('/our-story', 0.6),
     page('/gem-guide', 0.6),
-    page('/journal', 0.5),
+    ...(journal.length ? [page('/journal', 0.5)] : []),
     page('/secure-deal', 0.6),
     page('/how-to-pay', 0.4),
     page('/private-viewing', 0.4),

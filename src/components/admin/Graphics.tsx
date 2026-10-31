@@ -5,13 +5,13 @@ import { Wordmark } from '@/components/brand/Wordmark'
 export function AdminLogo() {
   return (
     <div style={{ display: 'grid', justifyItems: 'center', gap: 18, color: '#F3EEE5' }}>
-      <Monogram className="baltoro-admin-monogram" />
-      <Wordmark className="baltoro-admin-wordmark" />
+      <Monogram inline className="baltoro-admin-monogram" />
+      <Wordmark inline className="baltoro-admin-wordmark" />
     </div>
   )
 }
 
 /** Admin navigation icon */
 export function AdminIcon() {
-  return <Monogram className="baltoro-admin-icon" />
+  return <Monogram inline className="baltoro-admin-icon" />
 }

@@ -46,7 +46,30 @@ const COLUMNS = [
 
 export async function Footer() {
   const [settings, t] = await Promise.all([getSiteSettings(), getTranslations()])
-  const placeholder = <span className="text-mist-dim italic">{t('common.placeholder')}</span>
+  const whatsapp = settings.whatsapp?.replace(/D/g, '')
+  const contacts = [
+    whatsapp && {
+      key: 'whatsapp',
+      value: (
+        <a className="data text-ivory hover:text-gold" href={`https://wa.me/${whatsapp}`} rel="noopener">
+          +{whatsapp}
+        </a>
+      ),
+    },
+    settings.email && {
+      key: 'email',
+      value: (
+        <a className="text-ivory hover:text-gold" href={`mailto:${settings.email}`}>
+          {settings.email}
+        </a>
+      ),
+    },
+    settings.phone && { key: 'phone', value: <span className="data text-ivory">{settings.phone}</span> },
+    settings.address && {
+      key: 'visit',
+      value: <span className="whitespace-pre-line text-ivory">{settings.address}</span>,
+    },
+  ].filter((c): c is { key: string; value: React.JSX.Element } => Boolean(c))
   const year = new Date().getFullYear()
 
   return (
@@ -82,44 +105,17 @@ export async function Footer() {
           ))}
         </nav>
 
-        <address className="grid gap-6 border-t border-hairline pt-10 text-[0.9375rem] not-italic sm:grid-cols-2 lg:col-span-12 lg:grid-cols-4">
-          <div>
-            <p className="label mb-2 text-mist">{t('footer.whatsapp')}</p>
-            {settings.whatsapp ? (
-              <a
-                className="data text-ivory hover:text-gold"
-                href={`https://wa.me/${settings.whatsapp.replace(/\D/g, '')}`}
-                rel="noopener"
-              >
-                +{settings.whatsapp.replace(/\D/g, '')}
-              </a>
-            ) : (
-              placeholder
-            )}
-          </div>
-          <div>
-            <p className="label mb-2 text-mist">{t('footer.email')}</p>
-            {settings.email ? (
-              <a className="text-ivory hover:text-gold" href={`mailto:${settings.email}`}>
-                {settings.email}
-              </a>
-            ) : (
-              placeholder
-            )}
-          </div>
-          <div>
-            <p className="label mb-2 text-mist">{t('footer.phone')}</p>
-            {settings.phone ? <span className="data text-ivory">{settings.phone}</span> : placeholder}
-          </div>
-          <div>
-            <p className="label mb-2 text-mist">{t('footer.visit')}</p>
-            {settings.address ? (
-              <span className="whitespace-pre-line text-ivory">{settings.address}</span>
-            ) : (
-              placeholder
-            )}
-          </div>
-        </address>
+        {/* Only the contact details that are filled in: never an admin hint on the public site */}
+        {contacts.length > 0 ? (
+          <address className="grid gap-6 border-t border-hairline pt-10 text-[0.9375rem] not-italic sm:grid-cols-2 lg:col-span-12 lg:grid-cols-4">
+            {contacts.map((c) => (
+              <div key={c.key}>
+                <p className="label mb-2 text-mist">{t(`footer.${c.key}`)}</p>
+                {c.value}
+              </div>
+            ))}
+          </address>
+        ) : null}
 
         <div className="flex flex-col gap-4 border-t border-hairline pt-8 text-[0.8125rem] text-mist-dim sm:flex-row sm:items-center sm:justify-between lg:col-span-12">
           <p>{t('footer.rights', { year, brand: settings.brandName })}</p>

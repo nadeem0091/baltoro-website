@@ -59,6 +59,8 @@ const nextConfig: NextConfig = {
     return [{ source: '/:path*', headers: securityHeaders }]
   },
   poweredByHeader: false,
+  // Readable stack traces for browser errors (Update 02+03 A1). Only client code, which is public anyway
+  productionBrowserSourceMaps: true,
   // Docker builds set NEXT_OUTPUT=standalone (see Dockerfile); Vercel and local builds don't need it
   ...(process.env.NEXT_OUTPUT === 'standalone' ? { output: 'standalone' as const } : {}),
   // Temporarily required on Windows until Next.js fixes Turbopack Sass resolution.

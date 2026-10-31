@@ -8,6 +8,7 @@ import { ReviewList, Stars } from '@/components/marketplace/Reviews'
 import { ShopMark } from '@/components/marketplace/SellerCard'
 import { StoneCard } from '@/components/stone/StoneCard'
 import { ButtonLink } from '@/components/ui/Button'
+import { Tag } from '@/components/ui/Tag'
 import { parseFilters } from '@/lib/catalog/filters'
 import { getCatalogPage } from '@/lib/catalog/queries'
 import { getStorefront } from '@/lib/marketplace/directory'
@@ -58,10 +59,11 @@ export default async function StorefrontPage({ params }: Props) {
           <div className="flex items-end gap-5 lg:col-span-8">
             <ShopMark seller={s} size={96} />
             <div className="min-w-0 pb-1">
-              <h1 className="flex flex-wrap items-center gap-3 text-d2 text-ivory">
-                <span>{s.shopName}</span>
+              <div className="flex flex-wrap items-center gap-3">
+                <h1 className="text-d2 text-ivory">{s.shopName}</h1>
                 {s.verified ? <VerifiedSellerMark className="size-7" /> : null}
-              </h1>
+                {s.isSample ? <Tag tone="quiet">Sample</Tag> : null}
+              </div>
               <p className="mt-2 text-mist">
                 {[s.city, s.country].filter(Boolean).join(', ')}
                 {s.verified ? <span className="ms-3 text-glacier">Verified Seller</span> : null}

@@ -1,6 +1,5 @@
 import type { Metadata, Viewport } from 'next'
 import localFont from 'next/font/local'
-import { NextIntlClientProvider } from 'next-intl'
 import { getLocale, getTranslations } from 'next-intl/server'
 import React from 'react'
 
@@ -8,6 +7,8 @@ import { Analytics } from '@/components/layout/Analytics'
 import { AnnouncementBar } from '@/components/layout/AnnouncementBar'
 import { Footer } from '@/components/layout/Footer'
 import { Header } from '@/components/layout/Header'
+import { BrandSprite } from '@/components/brand/Sprite'
+import { ClientMessages } from '@/i18n/ClientMessages'
 import { SheenListener } from '@/components/motion/SheenListener'
 import { SmoothScroll } from '@/components/motion/SmoothScroll'
 import { SiteStateProvider } from '@/components/layout/SiteState'
@@ -62,13 +63,15 @@ export default async function RootLayout({ children }: { children: React.ReactNo
       className={cn(display.variable, sans.variable, mono.variable, !announce && 'no-announce')}
     >
       <body className="grain">
+        <BrandSprite />
         <a
           href="#main"
           className="sr-only-focusable fixed top-3 left-3 z-[70] bg-gold px-4 py-2 text-obsidian"
         >
           {t('skipToContent')}
         </a>
-        <NextIntlClientProvider>
+        {/* Public pages: only the shared texts; areas with translated forms add theirs */}
+        <ClientMessages sections={['common']}>
           <SiteStateProvider rates={rates} defaultCurrency={settings.defaultCurrency ?? 'USD'}>
           <SmoothScroll>
             <AnnouncementBar announcement={settings.announcement} />
@@ -80,7 +83,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
             {settings.whatsapp ? <WhatsAppButton number={settings.whatsapp} /> : null}
           </SmoothScroll>
           </SiteStateProvider>
-        </NextIntlClientProvider>
+        </ClientMessages>
         <SheenListener />
         <Analytics />
       </body>

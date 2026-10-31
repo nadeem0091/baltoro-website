@@ -75,6 +75,10 @@ export function MobileFilters({ options, total, activeCount }: { options: FacetO
   const lenis = useLenis()
   const dialog = useRef<HTMLDialogElement>(null)
   const { pending } = useCatalog()
+  // The desktop sidebar already has the filters; on phones they are built on first open,
+  // so the page does not carry them twice (Update 02+03 A1)
+  const [built, setBuilt] = useState(false)
+  if (open && !built) setBuilt(true)
 
   useEffect(() => {
     const d = dialog.current
@@ -117,7 +121,7 @@ export function MobileFilters({ options, total, activeCount }: { options: FacetO
             </button>
           </div>
           <div className="flex-1 overflow-y-auto px-5" data-lenis-prevent>
-            <FilterPanel options={options} />
+            {built ? <FilterPanel options={options} /> : null}
           </div>
           <div className="shrink-0 border-t border-hairline p-4">
             <button

@@ -27,7 +27,7 @@ export default async function Image({ params }: { params: Promise<{ slug: string
 
   const art = s
     ? s.media.find((m) => m.kind === 'image')?.url.replace('/upload/', '/upload/f_jpg,q_auto,c_fill,w_520,h_630/') ??
-      `data:image/svg+xml;base64,${Buffer.from(gemArtSvg({ form: s.form, shape: s.art.shape, color: s.art.color, seed: s.sku })).toString('base64')}`
+      `data:image/svg+xml;base64,${Buffer.from(gemArtSvg({ form: s.form, shape: s.art.shape, color: s.art.color, seed: s.sku }, { glow: false })).toString('base64')}`
     : null
   const wordmark = `data:image/svg+xml;base64,${Buffer.from(
     `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${WORDMARK.width} ${WORDMARK.height}"><path fill="#F3EEE5" d="${WORDMARK.d}"/></svg>`,

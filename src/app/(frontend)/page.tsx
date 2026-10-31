@@ -11,6 +11,7 @@ import { HeroGem } from '@/components/three/HeroGem'
 import { getServerSideURL } from '@/utilities/getURL'
 import { ButtonLink } from '@/components/ui/Button'
 import { Icon } from '@/components/ui/Icon'
+import { Tag } from '@/components/ui/Tag'
 import { SPECTRUM } from '@/domain/colors'
 import { getStoneCards } from '@/lib/queries'
 import {
@@ -161,6 +162,8 @@ export default async function HomePage() {
                     {line}
                     {i === headline.length - 1 ? '.' : ''}
                   </span>
+                  {/* A real space, so the heading reads "Born where the mountains meet." (A4) */}
+                  {i < headline.length - 1 ? ' ' : null}
                 </span>
               ))}
             </h1>
@@ -333,6 +336,7 @@ export default async function HomePage() {
                       <p className="truncate font-display text-[1.5rem] leading-tight text-ivory group-hover:text-gold">{s.name}</p>
                       {s.location ? <p className="text-[0.8125rem] text-mist">{s.location}</p> : null}
                     </div>
+                    {s.isSample ? <Tag tone="quiet" className="ms-auto self-start">Sample</Tag> : null}
                   </div>
                   {s.tagline ? <p className="mt-5 text-[0.9375rem] text-mist">{s.tagline}</p> : null}
                   <p className="data mt-6 text-[0.8125rem] text-mist">

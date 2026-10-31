@@ -80,6 +80,7 @@ export type FeaturedSeller = {
   logo: string | null
   count: number
   specialties: string[]
+  isSample: boolean
 }
 
 /** Verified sellers with stones on sale; the section hides when there are none. */
@@ -92,7 +93,7 @@ export const getFeaturedSellers = unstable_cache(
       depth: 1,
       limit: 6,
       where: { and: [{ verified: { equals: true } }, { isHouse: { not_equals: true } }] },
-      select: { shopName: true, slug: true, tagline: true, location: true, logo: true, specialties: true },
+      select: { shopName: true, slug: true, tagline: true, location: true, logo: true, specialties: true, isSample: true },
       populate: { media: { url: true }, 'gem-types': { name: true } },
     })
     const withCounts = await Promise.all(
@@ -110,6 +111,7 @@ export const getFeaturedSellers = unstable_cache(
           logo: typeof s.logo === 'object' && s.logo?.url ? s.logo.url : null,
           count: totalDocs,
           specialties: (s.specialties ?? []).map((g) => (typeof g === 'object' ? g.name : '')).filter(Boolean),
+          isSample: Boolean(s.isSample),
         }
       }),
     )

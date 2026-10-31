@@ -43,7 +43,8 @@ export default buildConfig({
   admin: {
     components: {
       beforeLogin: ['@/components/BeforeLogin'],
-      beforeDashboard: ['@/components/admin/SampleDataNotice#SampleDataNotice', '@/components/admin/Queues#Queues'],
+      header: ['@/components/admin/LiveSiteWarnings#LiveSiteWarnings'],
+      beforeDashboard: ['@/components/admin/LiveSiteWarnings#SampleDataPanel', '@/components/admin/Queues#Queues'],
       graphics: {
         Logo: '@/components/admin/Graphics#AdminLogo',
         Icon: '@/components/admin/Graphics#AdminIcon',

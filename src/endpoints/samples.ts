@@ -1,3 +1,4 @@
+import { revalidateTag } from 'next/cache'
 import type { Endpoint } from 'payload'
 
 import { isOwnerUser } from '@/access'
@@ -13,6 +14,8 @@ export const deleteSamplesEndpoint: Endpoint = {
       return Response.json({ error: 'Only the Owner can delete sample data.' }, { status: 403 })
     }
     const counts = await deleteSamples(req.payload)
+    // The deletes skip per-document refreshes: refresh the public pages once
+    for (const tag of ['stones', 'seller-profiles', 'reviews']) revalidateTag(tag, 'max')
     await audit(req.payload, req, {
       summary: `Sample data deleted (${counts.stones} stones, ${counts['seller-profiles']} sellers, ${counts.users} users)`,
       collectionSlug: 'stones',

@@ -462,6 +462,7 @@ export type SellerCardView = {
   banner: string | null
   about: string | null
   responseHours: number | null
+  isSample: boolean
   id: number
 }
 
@@ -487,6 +488,7 @@ export function toSellerCard(s: SellerProfile): SellerCardView {
     banner: obj<Media>(s.banner)?.url ?? null,
     about: s.about ?? null,
     responseHours: s.stats?.responseHours ?? null,
+    isSample: Boolean(s.isSample),
   }
 }
 
@@ -495,6 +497,7 @@ export const SELLER_CARD_SELECT = {
   shopName: true,
   tagline: true,
   location: true,
+  isSample: true,
   verified: true,
   verifiedAt: true,
   level: true,

@@ -2,6 +2,7 @@ import Image from 'next/image'
 import Link from 'next/link'
 
 import { VerifiedSellerMark } from '@/components/brand/Marks'
+import { Tag } from '@/components/ui/Tag'
 import type { SellerCardView } from '@/lib/marketplace/views'
 
 import { Stars } from './Reviews'
@@ -32,6 +33,7 @@ export function SellerCard({ seller }: { seller: SellerCardView }) {
           <p className="truncate font-display text-[1.5rem] leading-tight text-ivory group-hover:text-gold">{seller.shopName}</p>
           <p className="truncate text-[0.875rem] text-mist">{[seller.city, seller.country].filter(Boolean).join(', ')}</p>
         </div>
+        {seller.isSample ? <Tag tone="quiet" className="ms-auto self-start">Sample</Tag> : null}
       </div>
       {seller.tagline ? <p className="text-[0.9375rem] text-ivory/90">{seller.tagline}</p> : null}
       <div className="flex flex-wrap items-center gap-x-5 gap-y-2 text-[0.8125rem] text-mist">

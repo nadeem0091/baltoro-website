@@ -9,8 +9,7 @@
     "cart": "Bag",
     "messages": "Messages",
     "currency": "Currency: {code}",
-    "approximatePrices": "Prices in other currencies are approximate.",
-    "placeholder": "Add in Site Settings"
+    "approximatePrices": "Prices in other currencies are approximate."
   },
   "nav": {
     "collection": "Collection",

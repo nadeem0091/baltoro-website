@@ -1,5 +1,5 @@
 import { randomBytes } from 'node:crypto'
-import type { Payload } from 'payload'
+import type { CollectionSlug, Payload, Where } from 'payload'
 
 import { seedCatalog } from './catalog'
 
@@ -93,65 +93,71 @@ const STONES: S[] = [
   { gem: 'Tourmaline', form: 'faceted', shape: 'Baguette', carats: 1.1, dims: [9.6, 4.1, 3.4], colorName: 'Raspberry red', colorFamily: 'red', colorHex: '#B0204E', clarity: 'eye-clean', treatment: 'None', variety: 'Rubellite', price: 410, seller: 'mira', short: 'A slim rubellite baguette.' },
 ]
 
+/** Every sample stone, shop and account, and everything that hangs off them (Update 02+03 A3). */
 export async function deleteSamples(payload: Payload) {
   const counts: Record<string, number> = {}
-  // First everything that belongs to sample accounts or sample stones: orders, deals, proofs, notifications…
-  const sampleUsers = (
-    await payload.find({ collection: 'users', where: { isSample: { equals: true } }, limit: 1000, depth: 0, overrideAccess: true })
-  ).docs.map((u) => u.id)
-  const sampleStones = (
-    await payload.find({ collection: 'stones', where: { isSample: { equals: true } }, limit: 5000, depth: 0, overrideAccess: true })
-  ).docs.map((s) => s.id)
-  if (sampleUsers.length || sampleStones.length) {
-    const orders = await payload.find({
-      collection: 'orders',
-      where: { or: [{ buyer: { in: sampleUsers } }, { 'items.stone': { in: sampleStones } }] },
-      limit: 1000,
-      depth: 0,
-      overrideAccess: true,
-    })
-    const orderIds = orders.docs.map((o) => o.id)
-    if (orderIds.length) {
-      await payload.delete({ collection: 'payment-proofs', where: { order: { in: orderIds } }, overrideAccess: true })
-      await payload.delete({ collection: 'deals', where: { order: { in: orderIds } }, overrideAccess: true })
-      counts.orders = (await payload.delete({ collection: 'orders', where: { id: { in: orderIds } }, overrideAccess: true })).docs.length
-    }
-    if (sampleUsers.length) {
-      for (const collection of ['notifications', 'saved-searches', 'seller-applications', 'id-documents', 'payout-methods'] as const)
-        await payload.delete({
-          collection,
-          where: collection === 'id-documents' ? { uploadedBy: { in: sampleUsers } } : { user: { in: sampleUsers } },
-          overrideAccess: true,
-        })
-      // Marketplace activity of sample accounts or on sample stones
-      const threads = await payload.find({
-        collection: 'threads',
-        where: { or: [{ buyer: { in: sampleUsers } }, { sellerUser: { in: sampleUsers } }, { stone: { in: sampleStones } }] },
-        limit: 5000,
-        depth: 0,
-        overrideAccess: true,
-      })
-      const threadIds = threads.docs.map((t) => t.id)
-      if (threadIds.length) {
-        await payload.delete({ collection: 'messages', where: { thread: { in: threadIds } }, overrideAccess: true })
-        await payload.delete({ collection: 'threads', where: { id: { in: threadIds } }, overrideAccess: true })
-      }
-      await payload.delete({ collection: 'offers', where: { or: [{ buyer: { in: sampleUsers } }, { stone: { in: sampleStones } }] }, overrideAccess: true })
-      await payload.delete({ collection: 'reviews', where: { or: [{ author: { in: sampleUsers } }, { buyer: { in: sampleUsers } }] }, overrideAccess: true })
-      await payload.delete({ collection: 'payouts', where: { sellerUser: { in: sampleUsers } }, overrideAccess: true })
-      await payload.delete({ collection: 'reports', where: { reporter: { in: sampleUsers } }, overrideAccess: true })
-    }
+  const ids = async (collection: 'users' | 'stones' | 'seller-profiles') =>
+    (
+      await payload.find({ collection, where: { isSample: { equals: true } }, limit: 5000, depth: 0, overrideAccess: true })
+    ).docs.map((d) => d.id)
+  const users = await ids('users')
+  const stones = await ids('stones')
+  const shops = await ids('seller-profiles')
+
+  // "field is one of these ids" for each non-empty list, or null when there is nothing to match
+  const anyOf = (pairs: [string, (number | string)[]][]): Where | null => {
+    const or = pairs.filter(([, list]) => list.length > 0).map(([field, list]) => ({ [field]: { in: list } }))
+    return or.length ? { or } : null
   }
+  const remove = async (collection: CollectionSlug, where: Where | null) => {
+    if (!where) return 0
+    const res = await payload.delete({ collection, where, overrideAccess: true, context: { disableRevalidate: true } })
+    counts[collection] = (counts[collection] ?? 0) + res.docs.length
+    return res.docs.length
+  }
+
+  // Orders (with their deals and payment proofs) by sample buyers or for sample stones
+  const orderWhere = anyOf([['buyer', users], ['items.stone', stones]])
+  if (orderWhere) {
+    const orderIds = (await payload.find({ collection: 'orders', where: orderWhere, limit: 5000, depth: 0, overrideAccess: true })).docs.map(
+      (o) => o.id,
+    )
+    await remove('payment-proofs', anyOf([['order', orderIds]]))
+    await remove('deals', anyOf([['order', orderIds]]))
+    await remove('orders', anyOf([['id', orderIds]]))
+  }
+
+  // Conversations with a sample account, about a sample stone or with a sample shop
+  const threadWhere = anyOf([['buyer', users], ['sellerUser', users], ['stone', stones], ['seller', shops]])
+  if (threadWhere) {
+    const threadIds = (await payload.find({ collection: 'threads', where: threadWhere, limit: 5000, depth: 0, overrideAccess: true })).docs.map(
+      (t) => t.id,
+    )
+    await remove('messages', anyOf([['thread', threadIds]]))
+    await remove('threads', anyOf([['id', threadIds]]))
+  }
+
+  await remove('offers', anyOf([['buyer', users], ['stone', stones], ['seller', shops]]))
+  await remove('reviews', anyOf([['author', users], ['buyer', users], ['seller', shops]]))
+  await remove('payouts', anyOf([['sellerUser', users], ['seller', shops]]))
+  await remove('reports', anyOf([['reporter', users], ['user', users], ['stone', stones], ['seller', shops]]))
+  for (const collection of ['notifications', 'saved-searches', 'seller-applications', 'payout-methods'] as const) {
+    await remove(collection, anyOf([['user', users]]))
+  }
+  await remove('id-documents', anyOf([['uploadedBy', users]]))
+
   for (const collection of ['stones', 'seller-profiles', 'users'] as const) {
-    const res = await payload.delete({
-      collection,
-      where: { isSample: { equals: true } },
-      overrideAccess: true,
-      context: { disableRevalidate: true },
-    })
-    counts[collection] = res.docs.length
+    counts[collection] = await remove(collection, { isSample: { equals: true } })
   }
   return counts
+}
+
+/** How much sample data is still in the database (for the admin banner). */
+export async function countSamples(payload: Payload) {
+  const count = async (collection: 'users' | 'stones' | 'seller-profiles') =>
+    (await payload.count({ collection, where: { isSample: { equals: true } }, overrideAccess: true })).totalDocs
+  const [stones, shops, users] = await Promise.all([count('stones'), count('seller-profiles'), count('users')])
+  return { stones, shops, users, total: stones + shops + users }
 }
 
 export async function seedSamples(payload: Payload) {

@@ -2,6 +2,7 @@
 
 import { useEffect, useId, useRef, useState, type ReactNode } from 'react'
 
+import { SPRITE, SpriteIcon } from '@/components/brand/Sprite'
 import { STONE_FORMS } from '@/components/stone/gem-art-options'
 import { COLOR_FAMILIES } from '@/domain/colors'
 import type { CatalogFilters } from '@/lib/catalog/filters'
@@ -36,20 +37,15 @@ function Check({
   children: ReactNode
 }) {
   return (
-    <label className="group/check flex min-h-9 cursor-pointer items-center gap-3 text-[0.9375rem] text-mist hover:text-ivory has-[:checked]:text-ivory">
+    <label className="check-row">
       <input
         type="checkbox"
-        className="peer sr-only"
+        className="sr-only"
         checked={checked}
         onChange={(e) => onChange(e.target.checked)}
       />
-      <span
-        aria-hidden
-        className="grid size-4 shrink-0 place-items-center border border-mist/50 transition-colors peer-checked:border-gold peer-checked:bg-gold peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-glacier"
-      >
-        <svg viewBox="0 0 12 12" className={cn('size-3 text-obsidian', !checked && 'invisible')}>
-          <path d="m2.5 6.2 2.3 2.3 4.7-5" fill="none" stroke="currentColor" strokeWidth="1.6" />
-        </svg>
+      <span aria-hidden className="check-box">
+        <SpriteIcon id={SPRITE.check} viewBox="0 0 12 12" />
       </span>
       <span className="flex min-w-0 items-center gap-2">{children}</span>
     </label>

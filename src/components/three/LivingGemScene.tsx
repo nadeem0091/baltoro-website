@@ -1,8 +1,8 @@
 'use client'
 
 import { Environment, Lightformer, MeshTransmissionMaterial } from '@react-three/drei'
-import { Canvas, useFrame } from '@react-three/fiber'
-import { useMemo, useRef } from 'react'
+import { Canvas, useFrame, useThree } from '@react-three/fiber'
+import { useEffect, useMemo, useRef } from 'react'
 import * as THREE from 'three'
 
 import { brilliantGeometry } from './brilliant'
@@ -15,7 +15,42 @@ export const SPECIES = [
   { name: 'Sapphire', tint: '#D7E3FF', color: '#2F62C8', ior: 1.76, depth: 1.0 },
 ] as const
 
-function Gem({ species, onReady }: { species: number; onReady: () => void }) {
+const FPS = 30
+// Frame-time check: skip the first frames (shader compile), then time a few more
+const WARMUP_FRAMES = 3
+const SAMPLE_FRAMES = 8
+const SLOW_FRAME_MS = 80
+
+/** Renders on demand at most 30 times a second, only while visible and the tab is shown. */
+function FrameDriver({ active }: { active: boolean }) {
+  const invalidate = useThree((s) => s.invalidate)
+  useEffect(() => {
+    if (!active) return
+    let raf = 0
+    let last = 0
+    const loop = (t: number) => {
+      raf = requestAnimationFrame(loop)
+      if (document.hidden || t - last < 1000 / FPS - 2) return
+      last = t
+      invalidate()
+    }
+    raf = requestAnimationFrame(loop)
+    return () => cancelAnimationFrame(raf)
+  }, [active, invalidate])
+  return null
+}
+
+function Gem({
+  species,
+  lite,
+  onReady,
+  onSlow,
+}: {
+  species: number
+  lite: boolean
+  onReady: () => void
+  onSlow: () => void
+}) {
   const mesh = useRef<THREE.Mesh>(null)
   const light = useRef<THREE.PointLight>(null)
   const material = useRef<THREE.MeshPhysicalMaterial & { color: THREE.Color; attenuationColor: THREE.Color }>(null)
@@ -23,6 +58,7 @@ function Gem({ species, onReady }: { species: number; onReady: () => void }) {
   const target = useMemo(() => new THREE.Color(), [])
   const tint = useMemo(() => new THREE.Color(), [])
   const ready = useRef(false)
+  const timing = useRef({ frames: 0, last: 0, gaps: [] as number[] })
 
   useFrame((state, delta) => {
     const m = mesh.current
@@ -44,9 +80,19 @@ function Gem({ species, onReady }: { species: number; onReady: () => void }) {
       mat.ior = THREE.MathUtils.damp(mat.ior, SPECIES[species].ior, 3, delta)
       mat.attenuationDistance = THREE.MathUtils.damp(mat.attenuationDistance, SPECIES[species].depth, 3, delta)
     }
+    // Show the canvas only once frames are known to be quick enough on this device
     if (!ready.current) {
-      ready.current = true
-      onReady()
+      const t = timing.current
+      const now = performance.now()
+      t.frames += 1
+      if (t.frames > WARMUP_FRAMES) t.gaps.push(now - t.last)
+      t.last = now
+      if (t.gaps.length >= SAMPLE_FRAMES) {
+        ready.current = true
+        const median = [...t.gaps].sort((a, b) => a - b)[Math.floor(t.gaps.length / 2)]
+        if (median > SLOW_FRAME_MS) onSlow()
+        else onReady()
+      }
     }
   })
 
@@ -60,8 +106,8 @@ function Gem({ species, onReady }: { species: number; onReady: () => void }) {
           thickness={0.85}
           roughness={0}
           ior={SPECIES[0].ior}
-          chromaticAberration={0.07}
-          anisotropicBlur={0.05}
+          chromaticAberration={lite ? 0 : 0.07}
+          anisotropicBlur={lite ? 0 : 0.05}
           distortion={0}
           color={SPECIES[0].tint}
           attenuationColor={SPECIES[0].color}
@@ -69,9 +115,10 @@ function Gem({ species, onReady }: { species: number; onReady: () => void }) {
           clearcoat={1}
           clearcoatRoughness={0}
           envMapIntensity={2.6}
-          samples={6}
-          resolution={512}
-          backside
+          // Phones: fewer samples, a smaller buffer and no second (back faces) pass
+          samples={lite ? 3 : 6}
+          resolution={lite ? 256 : 512}
+          backside={!lite}
           backsideThickness={0.4}
         />
       </mesh>
@@ -107,16 +154,20 @@ function Backdrop() {
 export default function LivingGemScene({
   species,
   active,
+  lite,
   onReady,
+  onSlow,
 }: {
   species: number
   active: boolean
+  lite: boolean
   onReady: () => void
+  onSlow: () => void
 }) {
   return (
     <Canvas
-      frameloop={active ? 'always' : 'never'}
-      dpr={[1, 1.75]}
+      frameloop="demand"
+      dpr={lite ? 1 : [1, 1.5]}
       camera={{ position: [0, 0, 5], fov: 30 }}
       gl={{ antialias: true, alpha: true, powerPreference: 'high-performance' }}
       aria-hidden
@@ -142,7 +193,8 @@ export default function LivingGemScene({
         ))}
       </Environment>
       <Backdrop />
-      <Gem species={species} onReady={onReady} />
+      <FrameDriver active={active} />
+      <Gem species={species} lite={lite} onReady={onReady} onSlow={onSlow} />
     </Canvas>
   )
 }
