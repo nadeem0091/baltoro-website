@@ -249,3 +249,13 @@ Collection page: 615 KB → 169 KB raw (83 KB of it HTML markup, the rest React'
 - The phone Buy bar was checked with a Playwright test at 390 px (`tests/e2e/launch-fixes.e2e.spec.ts`); it slides in and out as specified. A real-phone check is still on the owner's list.
 
 **Playwright config:** runs against `npm start` (it said `pnpm dev`) and uses the installed headless browser.
+
+**Cached listing and stone pages (after the first Part A deploy).** On the live site, the collection, every gem, color, form and origin listing, stone pages and storefronts were rebuilt for every visitor (`Cache-Control: private, no-store`), about 0.8 s before the first byte from Pakistan. Now:
+- Stone pages and storefronts have an empty `generateStaticParams`, so each is built on its first visit and then served from the CDN. Saving a stone or shop refreshes them through the existing cache tags.
+- Listing pages read their filters from the query (`?gem=ruby`), which Next.js never caches. `src/proxy.ts` rewrites them to the internal route `/l/[kind]/[key]/[query]` with the filters normalized into the path:
+  - unknown parameters such as `utm_…` are dropped;
+  - the order is fixed and defaults are left out;
+  - so each real filter combination is one cached page.
+- The browser keeps the public address. `/l/` is in robots.txt and the canonical links point to the public addresses.
+- The five listing pages now live in `src/components/catalog/Listings.tsx`.
+- After an edit, the first visitor may still see the old version for one page view while it rebuilds (stale-while-revalidate).

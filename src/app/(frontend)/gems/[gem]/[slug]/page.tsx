@@ -26,6 +26,12 @@ type Props = { params: Promise<{ gem: string; slug: string }> }
 
 export const revalidate = 600
 
+// No stone pages are built ahead: each is built on its first visit, then served from the
+// cache (CDN) and refreshed when the stone changes (Update 02+03 A1)
+export async function generateStaticParams() {
+  return []
+}
+
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params
   const s = await getStoneBySlug(slug)

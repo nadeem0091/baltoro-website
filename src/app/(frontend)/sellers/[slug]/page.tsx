@@ -15,6 +15,13 @@ import { getStorefront } from '@/lib/marketplace/directory'
 
 type Props = { params: Promise<{ slug: string }> }
 
+export const revalidate = 600
+
+// Each storefront is built on its first visit, then served from the cache (Update 02+03 A1)
+export async function generateStaticParams() {
+  return []
+}
+
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params
   const data = /^[a-z0-9-]{1,60}$/.test(slug) ? await getStorefront(slug) : null

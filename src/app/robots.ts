@@ -10,7 +10,7 @@ export default function robots(): MetadataRoute.Robots {
       {
         userAgent: '*',
         allow: '/',
-        disallow: ['/admin', '/api', '/account', '/cart', '/next', '/search', '/trade/catalog', '/trade/stones', '/trade/quote', '/trade/price-list', '/trade/apply', '/gem-guide/*/preview'],
+        disallow: ['/admin', '/api', '/l/', '/account', '/cart', '/next', '/search', '/trade/catalog', '/trade/stones', '/trade/quote', '/trade/price-list', '/trade/apply', '/gem-guide/*/preview'],
       },
     ],
     sitemap: `${base}/sitemap.xml`,
