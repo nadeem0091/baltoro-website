@@ -3,7 +3,12 @@ import type { ReactNode } from 'react'
 
 import { StoneCard } from '@/components/stone/StoneCard'
 import { ButtonLink } from '@/components/ui/Button'
-import { hasActiveFilters, toQueryString, type CatalogFilters, type FixedFilter } from '@/lib/catalog/filters'
+import {
+  hasActiveFilters,
+  toQueryString,
+  type CatalogFilters,
+  type FixedFilter,
+} from '@/lib/catalog/filters'
 import { getCatalogPage, getFacetOptions } from '@/lib/catalog/queries'
 
 import { ActiveChips } from './ActiveChips'
@@ -23,10 +28,21 @@ type Props = {
 }
 
 /** The collection: shared by /collection and every landing page (gem, color, origin, form). */
-export async function CollectionView({ filters, fixed = {}, basePath, title, intro, aside }: Props) {
+export async function CollectionView({
+  filters,
+  fixed = {},
+  basePath,
+  title,
+  intro,
+  aside,
+}: Props) {
   const [page, options] = await Promise.all([getCatalogPage(filters), getFacetOptions()])
   const active = hasActiveFilters(filters, fixed)
-  const activeCount = (toQueryString({ ...filters, sort: 'recommended', view: 'gallery', page: 1 }, {}, fixed).match(/[?&]/g) ?? []).length
+  const activeCount = (
+    toQueryString({ ...filters, sort: 'recommended', view: 'gallery', page: 1 }, {}, fixed).match(
+      /[?&]/g,
+    ) ?? []
+  ).length
 
   return (
     <CatalogProvider filters={filters} fixed={fixed} basePath={basePath}>
@@ -41,7 +57,10 @@ export async function CollectionView({ filters, fixed = {}, basePath, title, int
 
         <div className="grid gap-10 pt-8 lg:grid-cols-12 lg:gap-12">
           <aside className="hidden lg:col-span-3 lg:block" aria-label="Filters">
-            <div className="sticky top-[calc(var(--bar-h)+var(--nav-h)+1.5rem)] max-h-[calc(100dvh-var(--bar-h)-var(--nav-h)-3rem)] overflow-y-auto pe-2" data-lenis-prevent>
+            <div
+              className="sticky top-[calc(var(--bar-h)+var(--nav-h)+1.5rem)] max-h-[calc(100dvh-var(--bar-h)-var(--nav-h)-3rem)] overflow-y-auto pe-2"
+              data-lenis-prevent
+            >
               <FilterPanel options={options} />
             </div>
           </aside>
@@ -62,7 +81,12 @@ export async function CollectionView({ filters, fixed = {}, basePath, title, int
               {active || Object.values(fixed).some((v) => v?.length) ? (
                 <SaveSearch
                   // Saved with the page's fixed filter included, so /gems/ruby alerts are about rubies
-                  query={toQueryString({ ...filters, page: 1, view: 'gallery', sort: 'recommended' }).replace(/^\?/, '')}
+                  query={toQueryString({
+                    ...filters,
+                    page: 1,
+                    view: 'gallery',
+                    sort: 'recommended',
+                  }).replace(/^\?/, '')}
                   suggestedName={title}
                   path={basePath + toQueryString(filters, {}, fixed)}
                 />
@@ -74,7 +98,8 @@ export async function CollectionView({ filters, fixed = {}, basePath, title, int
                 <div className="grid justify-items-start gap-6 border border-hairline px-6 py-16 sm:px-12">
                   <h2 className="text-d3 text-ivory">No stones match these filters yet.</h2>
                   <p className="max-w-[52ch] text-mist">
-                    New stones arrive regularly. Widen the search, or ask us to look for the stone you have in mind.
+                    New stones arrive regularly. Widen the search, or ask us to look for the stone
+                    you have in mind.
                   </p>
                   <div className="flex flex-wrap gap-3">
                     {active ? (
@@ -86,15 +111,24 @@ export async function CollectionView({ filters, fixed = {}, basePath, title, int
                   </div>
                 </div>
               ) : filters.view === 'dealer' ? (
-                <DealerTable stones={page.stones} filters={filters} fixed={fixed} basePath={basePath} />
+                <DealerTable
+                  stones={page.stones}
+                  filters={filters}
+                  fixed={fixed}
+                  basePath={basePath}
+                />
               ) : (
-                <ul className="grid grid-cols-2 gap-x-4 gap-y-12 md:grid-cols-3 lg:gap-x-8 lg:gap-y-16">
-                  {page.stones.map((s, i) => (
-                    <li key={s.id} className="min-w-0">
-                      <StoneCard stone={s} priority={i < 3} />
-                    </li>
-                  ))}
-                </ul>
+                <>
+                  {/* Keeps heading levels in order for screen readers: H1, then this, then each stone's H3 */}
+                  <h2 className="sr-only">Stones</h2>
+                  <ul className="grid grid-cols-2 gap-x-4 gap-y-12 md:grid-cols-3 lg:gap-x-8 lg:gap-y-16">
+                    {page.stones.map((s, i) => (
+                      <li key={s.id} className="min-w-0">
+                        <StoneCard stone={s} priority={i < 3} />
+                      </li>
+                    ))}
+                  </ul>
+                </>
               )}
 
               {page.shown < page.total ? (

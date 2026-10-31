@@ -36,3 +36,33 @@ Accessibility 100 (collection 98), Best Practices 100, SEO 100.
 | Collection | 615 KB |
 | Gem page `/gems/aquamarine` | 311 KB |
 | Stone | 240 KB |
+
+## 1 Nov 2026, after Part A (local production build, this computer)
+
+| Page | Device | Perf | FCP | LCP | TBT | CLS | Weight |
+|---|---|---|---|---|---|---|---|
+| Home | mobile | 64 | 1.8 s | 5.2 s | 553 ms | 0 | 662 KB |
+| Home | desktop | 95 | 0.5 s | 1.2 s | 93 ms | 0 | 698 KB |
+| Collection | mobile | 64 | 1.6 s | 4.7 s | 773 ms | 0 | 539 KB |
+| Collection | desktop | 97 | 0.3 s | 1.1 s | 101 ms | 0 | 642 KB |
+| Stone | mobile | 72 | 1.1 s | 4.6 s | 360 ms | 0 | 486 KB |
+| Stone | desktop | 98 | 0.3 s | 1.1 s | 74 ms | 0 | 597 KB |
+
+No "loaded too slowly" warning. Accessibility 100 (collection 98 → fixed afterwards: a hidden "Stones" H2 now sits between the H1 and the cards' H3s), Best Practices 100, SEO 100.
+
+Every mobile run carried Lighthouse's warning "The tested device appears to have a slower CPU than Lighthouse expects", so the mobile numbers above are pessimistic. The real check is PageSpeed Insights on the live site after deploy.
+
+**HTML size (raw / gzip):**
+
+| Page | Before | After (raw) | After (gzip) | HTML markup only |
+|---|---|---|---|---|
+| Home | 464 KB | 176 KB | 26 KB | 72 KB |
+| Collection | 615 KB | 169 KB | 21 KB | 83 KB |
+| Gem page | 311 KB | 107 KB | 17 KB | 57 KB |
+| Stone | 240 KB | 106 KB | 20 KB | 42 KB |
+
+"HTML markup only" leaves out React's own copy of the page data, which Next.js always sends alongside.
+
+**What is left on mobile:**
+- React and Next.js start-up (one 228 KB script, about 1 s on a throttled phone). It can't be removed.
+- The home headline is the largest paint. It waits for the display font and for the intro "rise" animation (spec 4.6). Shortening or dropping that animation would bring LCP down; that is a design decision for the owner.

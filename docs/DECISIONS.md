@@ -221,7 +221,7 @@ Newest at the bottom. Each entry: what we chose, why, and what we gave up.
 
 ## 2026-11-01: Update 02+03, Part A (launch fixes and performance)
 
-**Why the score was 64.** Lighthouse's test browser has no graphics card and draws WebGL in software (SwiftShader). The hero's glass material then ran on the CPU: one script took 29 s of processor time in our baseline run. The 3D scene now starts only when the browser reports real graphics hardware (`failIfMajorPerformanceCaveat`, and the GPU name is not SwiftShader, llvmpipe or "Basic Render"), after the page has loaded and the browser is idle. It also has to prove itself: the first frames are timed and, if they are slow, the 3D is dropped for that visit and the still picture stays. Otherwise it renders on demand at 30 fps, at most 1.5× pixel ratio, pauses off screen or in a hidden tab, and phones get a lighter material (fewer samples, no back-face pass, no chromatic aberration). `?gem3d=force` skips the checks, only for `scripts/capture-hero-poster.mjs`.
+**Why the score was 64.** Lighthouse's test browser has no graphics card and draws WebGL in software (SwiftShader). The hero's glass material then ran on the CPU: one script took 29 s of processor time in our baseline run. The 3D scene now starts only when the browser reports real graphics hardware (`failIfMajorPerformanceCaveat`, and the GPU name is not SwiftShader, llvmpipe or "Basic Render"), and only after the visitor first moves, touches, scrolls or types (then when the browser is idle). Even on a real graphics card, loading the 3D library is seconds of work on a phone, and the still picture is the same gem, so nothing is lost by waiting. It also has to prove itself: the first frames are timed and, if they are slow, the 3D is dropped for that visit and the still picture stays. Otherwise it renders on demand at 30 fps, at most 1.5× pixel ratio, pauses off screen or in a hidden tab, and phones get a lighter material (fewer samples, no back-face pass, no chromatic aberration). `?gem3d=force` skips the checks, only for `scripts/capture-hero-poster.mjs`.
 
 **Lighter pages.** Listing pages carried every gem drawing inline (up to 800 polygons) and React sends page content twice (HTML plus its own data copy). Now:
 - gem drawings are cached SVG files at `/art/v1/…` (same drawing code; bump `ART_VERSION` when it changes);
@@ -232,6 +232,8 @@ Newest at the bottom. Each entry: what we chose, why, and what we gave up.
 Collection page: 615 KB → 169 KB raw (83 KB of it HTML markup, the rest React's page data), 21 KB compressed. Stone page: 240 KB → 106 KB.
 
 **Not inlined: critical CSS.** Next.js can only inline the whole stylesheet, which would add about 100 KB to every page and undo the work above. The CSS stays one cached file (Lighthouse estimated 150 ms for it).
+
+**Lenis** (smooth scroll) is loaded only on mouse/trackpad devices: it leaves touch scrolling native anyway, so phones no longer download it.
 
 **Source maps** for browser code are on (`productionBrowserSourceMaps`). They contain only client code, which is public anyway.
 

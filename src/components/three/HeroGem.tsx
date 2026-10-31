@@ -47,9 +47,9 @@ function isLightDevice() {
 }
 
 /**
- * The Living Gem. The poster (server-rendered drawing) is always there, so
- * the headline stays the LCP and nothing depends on WebGL. On capable
- * devices the 3D scene loads after first paint and fades in over it.
+ * The Living Gem. The poster (a still of the scene) is always there, so nothing
+ * depends on WebGL. On capable devices the 3D scene wakes on the first interaction
+ * and fades in over it.
  */
 export function HeroGem({ poster }: { poster: ReactNode }) {
   const wrap = useRef<HTMLDivElement>(null)
