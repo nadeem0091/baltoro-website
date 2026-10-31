@@ -66,3 +66,24 @@ Every mobile run carried Lighthouse's warning "The tested device appears to have
 **What is left on mobile:**
 - React and Next.js start-up (one 228 KB script, about 1 s on a throttled phone). It can't be removed.
 - The home headline is the largest paint. It waits for the display font and for the intro "rise" animation (spec 4.6). Shortening or dropping that animation would bring LCP down; that is a design decision for the owner.
+
+## 1 Nov 2026, after Part A (live site, this computer, same method as "before")
+
+| Page | Device | Perf (before → after) | LCP | TBT (before → after) | CLS |
+|---|---|---|---|---|---|
+| Home | mobile | 26 → 56 | 6.2 s | 13,528 → 682 ms | 0 |
+| Home | desktop | 39 → 74 | 3.5 s | 1,991 → 77 ms | 0 |
+| Collection | mobile | 39 → 58 | 5.8 s | 1,256 → 646 ms | 0 |
+| Collection | desktop | 82 → 71 | 3.5 s | 96 → 91 ms | 0 |
+| Stone | mobile | 56 → 45 | 6.7 s | 626 → 1,352 ms | 0 |
+| Stone | desktop | 77 → 82 | 2.4 s | 114 → 60 ms | 0 |
+
+Accessibility 100 on all three (collection was 98), Best Practices 100, SEO 100, no "loaded too slowly" warning. The live runs vary a lot between runs (stone mobile 45–48, desktop 68–83), more than the local ones.
+
+**Why live is slower than the local build:** server response time.
+- The servers (Vercel `iad1`) and the database (Neon `us-east-1`) are in the US. From this computer in Pakistan, requests go through Vercel's Singapore edge.
+- The home page is cached at the edge: about 0.5 s to the first byte.
+- The collection and stone pages are built on every visit (cache MISS): about 0.8 s.
+- PageSpeed Insights tests from Google's servers, much closer to the US, so its numbers should be better than these. Its free API had used up its daily limit, so it couldn't be run here.
+
+**Next step for speed:** let the edge cache the collection and stone pages too. Today they are rebuilt for every visitor. This is the biggest remaining gain for visitors far from the US.
