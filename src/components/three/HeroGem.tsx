@@ -36,8 +36,17 @@ export function HeroGem({ poster }: { poster: ReactNode }) {
   const wrap = useRef<HTMLDivElement>(null)
   const [enabled, setEnabled] = useState(false)
   const [ready, setReady] = useState(false)
+  const [posterGone, setPosterGone] = useState(false)
   const [visible, setVisible] = useState(true)
   const [species, setSpecies] = useState(0)
+
+  // The poster is a still of this same scene: keep it fully visible under the canvas while
+  // the canvas fades in, then remove it, so the gem never dims or jumps
+  useEffect(() => {
+    if (!ready) return
+    const t = window.setTimeout(() => setPosterGone(true), 1300)
+    return () => window.clearTimeout(t)
+  }, [ready])
 
   useEffect(() => {
     if (!canRun3D()) return
@@ -65,7 +74,7 @@ export function HeroGem({ poster }: { poster: ReactNode }) {
 
   return (
     <div ref={wrap} className="relative aspect-[4/5] w-full">
-      <div className={cn('absolute inset-0 transition-opacity duration-[1200ms] ease-gem', ready && 'opacity-0')}>
+      <div className={cn('absolute inset-0', posterGone && 'invisible')}>
         {poster}
       </div>
       {enabled ? (

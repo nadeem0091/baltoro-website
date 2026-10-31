@@ -1,3 +1,4 @@
+import Image from 'next/image'
 import Link from 'next/link'
 
 import { OriginMap } from '@/components/brand/OriginMap'
@@ -96,14 +97,16 @@ export default async function HomePage() {
     { title: 'The seller is paid', body: 'Only when you accept the stone, or when the inspection period ends without a report.' },
   ]
 
+  // A still of the 3D gem's first frame (scripts/capture-hero-poster.mjs), so the switch to live 3D is seamless
   const poster = (
-    <GemArt
-      form="faceted"
-      shape="oval"
-      color="#7FCFD6"
-      seed="hero-aquamarine"
-      label="An oval aquamarine in a single beam of light"
-      className="h-full w-full drop-shadow-[0_40px_80px_rgba(127,207,214,0.18)]"
+    <Image
+      src="/brand/hero-gem-poster.webp"
+      alt="A brilliant-cut aquamarine in a single beam of light"
+      fill
+      priority
+      quality={80}
+      sizes="(min-width: 1024px) 40vw, 90vw"
+      className="object-contain"
     />
   )
 

@@ -71,8 +71,10 @@ const nextConfig: NextConfig = {
       {
         pathname: '/api/media/file/**',
       },
+      // Brand pictures shipped with the site (e.g. the hero gem poster)
+      { pathname: '/brand/**' },
     ],
-    qualities: [100],
+    qualities: [80, 100],
     remotePatterns: [
       { protocol: 'https', hostname: 'res.cloudinary.com' },
       ...[NEXT_PUBLIC_SERVER_URL /* 'https://example.com' */].map((item) => {
