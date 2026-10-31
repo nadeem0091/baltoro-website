@@ -18,6 +18,7 @@ export function SortSelect() {
       <span className="label hidden text-mist sm:inline">Sort</span>
       <span className="relative">
         <select
+          aria-label="Sort stones"
           value={filters.sort}
           onChange={(e) => update({ sort: e.target.value as SortKey, page: filters.page })}
           className="h-11 appearance-none border border-graphite bg-obsidian ps-3 pe-9 text-[0.875rem] text-ivory focus:border-gold focus:outline-none"

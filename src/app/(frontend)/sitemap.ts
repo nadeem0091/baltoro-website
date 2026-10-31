@@ -1,0 +1,82 @@
+import configPromise from '@payload-config'
+import type { MetadataRoute } from 'next'
+import { getPayload } from 'payload'
+
+import { STONE_FORMS } from '@/components/stone/gem-art-options'
+import { COLOR_FAMILIES } from '@/domain/colors'
+import { getGuideIndex } from '@/lib/guide'
+import { getJournal } from '@/lib/journal'
+import { colorHref, formHref, gemHref, originHref, sellerHref, stoneHref } from '@/lib/links'
+import { getPolicies } from '@/lib/policies'
+import { getServerSideURL } from '@/utilities/getURL'
+
+export const revalidate = 3600
+
+/**
+ * sitemap.xml (spec 13). Built as an anonymous visitor, so it can only list
+ * what the public may see: no trade-only stones, no account or trade pages,
+ * no prices of any kind, no draft guides or policies.
+ */
+export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
+  const base = getServerSideURL()
+  const payload = await getPayload({ config: configPromise })
+  const [stones, gems, origins, sellers, guides, journal, policies] = await Promise.all([
+    payload.find({
+      collection: 'stones',
+      overrideAccess: false,
+      where: { status: { in: ['live', 'reserved', 'sold'] } },
+      depth: 1,
+      limit: 5000,
+      pagination: false,
+      select: { slug: true, gemType: true, updatedAt: true },
+      populate: { 'gem-types': { slug: true } },
+    }),
+    payload.find({ collection: 'gem-types', overrideAccess: false, depth: 0, limit: 200, pagination: false, select: { slug: true } }),
+    payload.find({ collection: 'origins', overrideAccess: false, depth: 0, limit: 200, pagination: false, select: { slug: true } }),
+    payload.find({
+      collection: 'seller-profiles',
+      overrideAccess: false,
+      where: { and: [{ isHouse: { not_equals: true } }, { status: { equals: 'active' } }] },
+      depth: 0,
+      limit: 1000,
+      pagination: false,
+      select: { slug: true, updatedAt: true },
+    }),
+    getGuideIndex(),
+    getJournal(500),
+    getPolicies(),
+  ])
+
+  const page = (path: string, priority = 0.5, lastModified?: string): MetadataRoute.Sitemap[number] => ({
+    url: base + path,
+    priority,
+    ...(lastModified ? { lastModified } : {}),
+  })
+
+  return [
+    page('/', 1),
+    page('/collection', 0.9),
+    page('/sellers', 0.6),
+    page('/trade', 0.6),
+    page('/sell', 0.6),
+    page('/our-story', 0.6),
+    page('/gem-guide', 0.6),
+    page('/journal', 0.5),
+    page('/secure-deal', 0.6),
+    page('/how-to-pay', 0.4),
+    page('/private-viewing', 0.4),
+    page('/contact', 0.4),
+    page('/policies', 0.3),
+    ...gems.docs.map((g) => page(gemHref(g.slug as string), 0.8)),
+    ...COLOR_FAMILIES.map((c) => page(colorHref(c.value), 0.6)),
+    ...origins.docs.map((o) => page(originHref(o.slug as string), 0.6)),
+    ...STONE_FORMS.map((f) => page(formHref(f.slug), 0.6)),
+    ...stones.docs
+      .filter((s) => s.slug && typeof s.gemType === 'object' && s.gemType?.slug)
+      .map((s) => page(stoneHref({ slug: s.slug!, gem: { slug: (s.gemType as { slug: string }).slug } }), 0.7, s.updatedAt)),
+    ...sellers.docs.map((s) => page(sellerHref(s.slug), 0.5, s.updatedAt)),
+    ...guides.filter((g) => g.status === 'published').map((g) => page(`/gem-guide/${g.slug}`, 0.6)),
+    ...journal.map((p) => page(`/journal/${p.slug}`, 0.5, p.publishedAt ?? undefined)),
+    ...policies.filter((p) => !p.draft).map((p) => page(`/policies/${p.slug}`, 0.2, p.updatedAt)),
+  ]
+}

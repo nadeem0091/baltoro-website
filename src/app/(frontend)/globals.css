@@ -205,6 +205,13 @@
     outline-offset: 3px;
   }
 
+  /* Links inside running text are underlined, not told apart by color alone (WCAG 1.4.1) */
+  :where(p) a:where(:not([class*='facet-frame'])) {
+    text-decoration-line: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 4px;
+  }
+
   /* Ivory reading surface (Gem Guide, Journal, policies, rhythm on Home) */
   .surface-ivory {
     background: var(--ivory);

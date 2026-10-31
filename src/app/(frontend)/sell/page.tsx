@@ -5,6 +5,7 @@ import Link from 'next/link'
 import { getPayload } from 'payload'
 
 import { SellOfferForm } from '@/components/sell/SellOfferForm'
+import { JsonLd } from '@/components/seo/JsonLd'
 import { STONE_FORMS } from '@/components/stone/gem-art-options'
 import { ButtonLink } from '@/components/ui/Button'
 
@@ -33,8 +34,15 @@ export default async function SellPage() {
     shipDays: settings.shipDeadlineDays ?? 3,
   }
 
+  const faqLd = {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: FAQ.map((q) => ({ '@type': 'Question', name: t(`faq.items.${q}.q`), acceptedAnswer: { '@type': 'Answer', text: t(`faq.items.${q}.a`, values) } })),
+  }
+
   return (
     <div className="pb-24">
+      <JsonLd data={faqLd} />
       <header className="container-x pt-12 pb-12 lg:pt-20">
         <h1 className="max-w-[16ch] text-d1 text-ivory">{t('title')}</h1>
         <p className="mt-6 max-w-[56ch] text-lede text-mist">{t('intro')}</p>

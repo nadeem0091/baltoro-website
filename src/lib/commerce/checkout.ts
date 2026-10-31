@@ -113,7 +113,11 @@ export async function checkout(
     const unit = tradeUnit(s)
     return unit === null ? null : linePrice({ ...s, price: unit })
   }
-  const priceOf = (s: Stone) => offerPrices.get(s.id)?.price ?? tradeLine(s) ?? linePrice(s)
+  // The buyer always pays the lowest price they are entitled to: agreed (offer or quote), trade, or listed
+  const priceOf = (s: Stone) => {
+    const options = [offerPrices.get(s.id)?.price, tradeLine(s), linePrice(s)].filter((n): n is number => typeof n === 'number')
+    return options.length ? Math.min(...options) : null
+  }
 
   for (const s of found.docs) {
     const seller = s.seller as SellerProfile
@@ -162,15 +166,20 @@ export async function checkout(
 
       const dealDrafts = await Promise.all([...bySeller.values()].map(async (group) => {
         const seller = group[0].seller as SellerProfile
-        const items = group.map((s) => ({
-          stone: s.id,
-          sku: s.sku ?? '',
-          title: (s.title ?? '') + (offerPrices.has(s.id) ? ' (agreed price)' : tradeLine(s) !== null ? ' (trade price)' : ''),
-          unit: offerPrices.has(s.id) ? 'stone' : s.pricingUnit,
-          quantity: 1,
-          unitPrice: offerPrices.get(s.id)?.price ?? tradeUnit(s) ?? s.price ?? 0,
-          lineTotal: priceOf(s)!,
-        }))
+        const items = group.map((s) => {
+          const total = priceOf(s)!
+          // Say on the order which price applied
+          const source = total === offerPrices.get(s.id)?.price ? 'agreed' : total === tradeLine(s) && total !== linePrice(s) ? 'trade' : 'listed'
+          return {
+            stone: s.id,
+            sku: s.sku ?? '',
+            title: (s.title ?? '') + (source === 'agreed' ? ' (agreed price)' : source === 'trade' ? ' (trade price)' : ''),
+            unit: source === 'agreed' ? 'stone' : s.pricingUnit,
+            quantity: 1,
+            unitPrice: source === 'agreed' ? total : source === 'trade' ? tradeUnit(s)! : (s.price ?? 0),
+            lineTotal: total,
+          }
+        })
         const subtotal = items.reduce((n, i) => n + i.lineTotal, 0)
         let shippingFee = 0
         let quoted = true

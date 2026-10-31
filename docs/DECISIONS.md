@@ -177,3 +177,20 @@ Newest at the bottom. Each entry: what we chose, why, and what we gave up.
 **Search** now also finds published guides, Journal stories and policies.
 
 **Policy and guide text** is rendered by a tiny formatter that never interprets HTML, so text pasted in the admin cannot inject markup.
+
+## 2026-10-31: Phase 8 (Polish & hardening)
+
+**Security review, findings fixed:**
+- ID-document retention was promised (Privacy, Seller Agreement) but not done. Now a daily step deletes identity and business documents `idRetentionDays` after an application is rejected or a shop is banned (Marketplace Settings, default 365). Active and suspended sellers keep theirs. Each run is written to the audit log.
+- Checkout now charges the lowest price a buyer is entitled to (agreed offer or quote, trade price, or listed price) and says on the order line which one applied. Before, an agreed price could win even when the buyer's trade price was lower.
+- Stone cards crashed when a stone had a real photo (Phase 6 fix), and dealer tables widened phone pages (Phase 6 fix).
+
+**Secure headers:** Content-Security-Policy allowing only what the site uses (Cloudinary, Turnstile, the private R2 bucket, Umami when switched on), `nosniff`, a strict referrer policy, same-origin framing, a Permissions-Policy that turns off camera, microphone, location and payment APIs, and no `X-Powered-By`. HSTS and `upgrade-insecure-requests` are sent only when `NEXT_PUBLIC_SERVER_URL` is https, so local testing keeps working. Inline scripts are allowed because Next.js and the Payload admin need them; nonces would make every page dynamic and lose caching.
+
+**SEO:** `sitemap.xml` built as an anonymous visitor (so it can only list public pages: no trade-only stones, prices, drafts or account pages); `robots.txt` keeps private and per-person pages out; structured data for the Organization (home), Product + Offer and breadcrumbs (stones, already), Article (published guides), BlogPosting (Journal) and FAQPage (Sell hub). Draft policies are `noindex` until reviewed.
+
+**Accessibility:** an axe-core audit (`node scripts/a11y-audit.mjs <url>`) of 21 public pages at phone and desktop width now reports no WCAG 2.2 AA issues. Fixed: links inside text are underlined (not color alone), the sort menu has a label, two low-contrast texts on ivory, a definition list, and unknown addresses now show the BALTORO 404 inside the site (with the page language set).
+
+**Analytics:** Umami (as planned in Phase 0): cookieless, so no consent banner. Off until `NEXT_PUBLIC_UMAMI_WEBSITE_ID` is set. Query strings are never sent (reset links carry tokens there) and only the real domain is counted.
+
+**Owner account:** because sample accounts exist, Payload's "create first user" screen no longer appears. `npm run create-owner` creates the Owner (or gives the Owner role to an existing non-sample account), asking for the password in the terminal with hidden input.

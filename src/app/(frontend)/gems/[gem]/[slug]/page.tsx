@@ -58,7 +58,7 @@ function jsonLd(s: StoneDetailView, siteUrl: string) {
       category: s.gem.name,
       description: s.shortDescription ?? keySpecLine(s),
       image: s.media.filter((m) => m.kind === 'image').map((m) => m.url),
-      brand: { '@type': 'Brand', name: s.seller.isHouse ? 'BALTORO' : s.seller.name },
+      brand: { '@type': 'Brand', name: s.seller.name },
       additionalProperty: [
         { '@type': 'PropertyValue', name: 'Treatment', value: s.treatment.isNone ? 'None' : s.treatment.name },
         { '@type': 'PropertyValue', name: 'Nature', value: s.nature },

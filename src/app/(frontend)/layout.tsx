@@ -4,6 +4,7 @@ import { NextIntlClientProvider } from 'next-intl'
 import { getLocale, getTranslations } from 'next-intl/server'
 import React from 'react'
 
+import { Analytics } from '@/components/layout/Analytics'
 import { AnnouncementBar } from '@/components/layout/AnnouncementBar'
 import { Footer } from '@/components/layout/Footer'
 import { Header } from '@/components/layout/Header'
@@ -81,6 +82,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
           </SiteStateProvider>
         </NextIntlClientProvider>
         <SheenListener />
+        <Analytics />
       </body>
     </html>
   )

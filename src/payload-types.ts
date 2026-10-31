@@ -4125,7 +4125,7 @@ export interface MarketplaceSetting {
   };
   maskContacts?: boolean | null;
   /**
-   * Delete ID documents this many days after a seller leaves.
+   * Delete ID and business documents this many days after an application is rejected or a shop is banned. Active and suspended sellers keep theirs.
    */
   idRetentionDays?: number | null;
   updatedAt?: string | null;

@@ -32,7 +32,7 @@ export default async function GemGuidePage() {
             const live = g.status === 'published'
             const inner = (
               <>
-                <span className="block h-1.5 w-10" style={{ background: g.color }} aria-hidden />
+                <span className={live ? 'block h-1.5 w-10' : 'block h-1.5 w-10 opacity-40'} style={{ background: g.color }} aria-hidden />
                 <span className="mt-5 block font-display text-[1.75rem] leading-tight text-[var(--ink)]">{g.name}</span>
                 <span className="mt-1 block text-[0.875rem] text-[var(--ink-soft)]">
                   {live ? [g.mohs ? `${g.mohs} Mohs` : null, g.birthstone].filter(Boolean).join(', ') || 'Read the guide' : 'Guide in preparation'}
@@ -46,7 +46,7 @@ export default async function GemGuidePage() {
                     {inner}
                   </Link>
                 ) : (
-                  <div className="min-h-40 p-6 opacity-60">{inner}</div>
+                  <div className="min-h-40 p-6">{inner}</div>
                 )}
               </li>
             )

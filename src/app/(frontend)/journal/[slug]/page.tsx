@@ -5,6 +5,8 @@ import Link from 'next/link'
 import { notFound } from 'next/navigation'
 
 import RichText from '@/components/RichText'
+import { JsonLd } from '@/components/seo/JsonLd'
+import { getServerSideURL } from '@/utilities/getURL'
 import { getJournal, getStory } from '@/lib/journal'
 import type { Media } from '@/payload-types'
 
@@ -33,8 +35,24 @@ export default async function StoryPage({ params }: Props) {
   const hero = story.heroImage && typeof story.heroImage === 'object' ? (story.heroImage as Media) : null
   const date = story.publishedAt ? new Date(story.publishedAt).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' }) : null
 
+  const url = `${getServerSideURL()}/journal/${story.slug}`
   return (
     <article className="surface-ivory">
+      {!draft ? (
+        <JsonLd
+          data={{
+            '@context': 'https://schema.org',
+            '@type': 'BlogPosting',
+            headline: story.title,
+            description: story.meta?.description ?? undefined,
+            datePublished: story.publishedAt ?? undefined,
+            dateModified: story.updatedAt,
+            image: hero?.url ? [hero.url] : undefined,
+            url,
+            mainEntityOfPage: url,
+          }}
+        />
+      ) : null}
       {draft ? <p className="bg-[var(--gold-deep)] px-4 py-2 text-center text-[0.875rem] text-ivory">Preview: this story may not be published yet.</p> : null}
       <header className="container-x max-w-[56rem] pt-14 pb-10 lg:pt-20">
         <Link href="/journal" className="text-[0.875rem] text-[var(--gold-deep)] underline-offset-4 hover:underline">

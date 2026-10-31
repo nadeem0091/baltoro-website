@@ -1,11 +1,13 @@
 import Link from 'next/link'
 
 import { OriginMap } from '@/components/brand/OriginMap'
+import { JsonLd } from '@/components/seo/JsonLd'
 import { NewsletterForm, SpectrumExplorer } from '@/components/home/HomeClient'
 import { GemArt } from '@/components/stone/GemArt'
 import type { GemArtShape } from '@/components/stone/gem-art'
 import { StoneCard } from '@/components/stone/StoneCard'
 import { HeroGem } from '@/components/three/HeroGem'
+import { getServerSideURL } from '@/utilities/getURL'
 import { ButtonLink } from '@/components/ui/Button'
 import { Icon } from '@/components/ui/Icon'
 import { SPECTRUM } from '@/domain/colors'
@@ -105,8 +107,22 @@ export default async function HomePage() {
     />
   )
 
+  const site = getServerSideURL()
+  const organization = {
+    '@context': 'https://schema.org',
+    '@type': 'Organization',
+    name: settings.brandName,
+    description: settings.descriptor,
+    slogan: settings.tagline,
+    url: site,
+    logo: `${site}/icon-512.png`,
+    sameAs: (settings.socials ?? []).map((x) => x.url).filter(Boolean),
+    ...(settings.email ? { email: settings.email } : {}),
+  }
+
   return (
     <>
+      <JsonLd data={organization} />
       {/* ── Hero: Living Gem or the owner's own video ─────────────── */}
       <section className="relative -mt-[var(--header-total)] overflow-hidden" style={{ ['--glow' as string]: '#7FCFD6' }}>
         {heroVideo?.url ? (

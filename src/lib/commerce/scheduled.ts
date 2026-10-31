@@ -4,6 +4,7 @@ import { refreshRates } from '@/lib/currency'
 import { parseFilters, toWhere } from '@/lib/catalog/filters'
 
 import { expireOffers } from '@/lib/marketplace/conversations'
+import { purgeIdDocuments } from '@/lib/marketplace/retention'
 
 import { act, DealError } from './deal-service'
 import { notifyUser } from './notify'
@@ -112,7 +113,11 @@ export async function runScheduledChecks(
 
   // 5. Daily currency rates (refreshRates is a no-op if the service is down)
   const rates = await payload.findGlobal({ slug: 'currency-rates', overrideAccess: true, depth: 0 })
-  if (!rates.fetchedAt || now.getTime() - new Date(rates.fetchedAt).getTime() > 24 * 3600_000) await refreshRates(payload)
+  if (!rates.fetchedAt || now.getTime() - new Date(rates.fetchedAt).getTime() > 24 * 3600_000) {
+    await refreshRates(payload)
+    // 6. Once a day, alongside the rates: delete ID documents past their retention period
+    await purgeIdDocuments(payload, now).catch((e) => payload.logger.error({ err: e }, 'ID document retention failed'))
+  }
 
   return report
 }

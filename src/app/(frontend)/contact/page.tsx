@@ -43,8 +43,8 @@ export default async function ContactPage({ searchParams }: Props) {
               <dd className="mt-1 whitespace-pre-line text-ivory">{settings.address}</dd>
             </div>
           ) : null}
-          {!channels.length && !settings.address ? <p className="text-[0.9375rem] text-mist-dim italic">Contact details: add in Site Settings.</p> : null}
         </dl>
+        {!channels.length && !settings.address ? <p className="mt-2 text-[0.9375rem] text-mist-dim italic">Contact details: add in Site Settings.</p> : null}
         <p className="mt-10 max-w-[36ch] text-[0.9375rem] text-mist">
           Want to see stones live?{' '}
           <Link href="/private-viewing" className="text-glacier underline-offset-4 hover:underline">

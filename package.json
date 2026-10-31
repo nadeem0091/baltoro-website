@@ -22,7 +22,8 @@
     "samples:delete": "cross-env NODE_OPTIONS=--no-deprecation SEED_MODE=delete payload run src/seed/run.ts",
     "brand:build": "node scripts/brand/build-assets.mjs",
     "reindex": "cross-env NODE_OPTIONS=--no-deprecation payload run src/seed/reindex.ts",
-    "seed:content": "cross-env NODE_OPTIONS=--no-deprecation SEED_MODE=content payload run src/seed/run.ts"
+    "seed:content": "cross-env NODE_OPTIONS=--no-deprecation SEED_MODE=content payload run src/seed/run.ts",
+    "create-owner": "cross-env NODE_OPTIONS=--no-deprecation payload run src/seed/create-owner.ts"
   },
   "dependencies": {
     "@gsap/react": "^2.1.2",
@@ -72,6 +73,7 @@
     "zod": "^4.6.7"
   },
   "devDependencies": {
+    "@axe-core/playwright": "^4.14.0",
     "@eslint/eslintrc": "^3.2.0",
     "@playwright/test": "1.63.0",
     "@tailwindcss/postcss": "^4.1.18",

@@ -166,7 +166,7 @@ export const MarketplaceSettings: GlobalConfig = {
               type: 'number',
               defaultValue: 365,
               min: 30,
-              admin: { description: 'Delete ID documents this many days after a seller leaves.' },
+              admin: { description: 'Delete ID and business documents this many days after an application is rejected or a shop is banned. Active and suspended sellers keep theirs.' },
             },
           ],
         },

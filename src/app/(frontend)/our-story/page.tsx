@@ -33,7 +33,7 @@ function WithPlaceholders({ text }: { text: string }) {
     <>
       {text.split(/(\[OWNER:[^\]]*\])/g).map((part, i) =>
         part.startsWith('[OWNER') ? (
-          <span key={i} className="mt-3 block border border-dashed border-gold/50 px-3 py-2 text-[0.9375rem] text-gold italic">
+          <span key={i} className="mt-3 block border border-dashed border-current px-3 py-2 text-[0.9375rem] italic opacity-80">
             {part}
           </span>
         ) : (
