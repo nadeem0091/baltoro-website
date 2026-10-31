@@ -4,6 +4,8 @@ BALTORO is a fine & wholesale gemstone house from Gilgit-Baltistan, Pakistan, an
 
 **Before starting any phase or feature, re-read the relevant section of `docs/BUILD_SPEC.md`.** Log every important choice in `docs/DECISIONS.md`.
 
+Update 02+03 (launch fixes, sub-types, colors, origins map, Gem Guide, new features): read `docs/UPDATE_02_03.md` before working on these areas.
+
 ## Working with the owner
 - The owner is not a professional developer. Explain in simple English (Roman Urdu is fine). Give click-by-click steps for any account setup.
 - Ask only about accounts/credentials or real business decisions. Decide everything else and log it.
