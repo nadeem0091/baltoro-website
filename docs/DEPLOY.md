@@ -74,6 +74,7 @@ Run it three times, one for each. Never share them.
 5. Click **Deploy**. The first build takes a few minutes.
 6. **Domain:** Project → **Settings → Domains → Add**, type your domain. Vercel shows a DNS record; add it in Cloudflare (**DNS → Records**, cloud **grey**). Wait until Vercel shows a green tick.
 7. **Scheduled jobs:** the file `vercel.json` already asks Vercel to run the site's job every 5 minutes (reservations, deadlines, reminders, auto-accept, currency rates, deleting old ID documents). Vercel sends your `CRON_SECRET` with each call. Check it under **Settings → Cron Jobs**.
+   - **On the free Hobby plan** Vercel runs it only once a day. Add a free 5-minute schedule at https://cron-job.org: URL `https://your-domain/api/payload-jobs/run?allQueues=true`, every 5 minutes, with the header `Authorization: Bearer YOUR_CRON_SECRET`. Note: Vercel Hobby is for non-commercial use; use Pro for the real launch.
 8. Open `https://your-domain/admin` and create your Owner account (see "Your Owner account" below).
 
 Every time you push to GitHub, Vercel builds and publishes the new version.
