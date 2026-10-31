@@ -24,7 +24,16 @@
     "reindex": "cross-env NODE_OPTIONS=--no-deprecation payload run src/seed/reindex.ts",
     "seed:content": "cross-env NODE_OPTIONS=--no-deprecation SEED_MODE=content payload run src/seed/run.ts",
     "create-owner": "cross-env NODE_OPTIONS=--no-deprecation payload run src/seed/create-owner.ts",
-    "create-owner:production": "node scripts/create-owner-production.mjs"
+    "create-owner:production": "node scripts/production.mjs run src/seed/create-owner.ts",
+    "db:check": "cross-env NODE_OPTIONS=--no-deprecation payload run src/db/schema-check.ts",
+    "db:baseline": "cross-env NODE_OPTIONS=--no-deprecation payload run src/db/baseline.ts",
+    "migrate": "cross-env NODE_OPTIONS=--no-deprecation payload migrate",
+    "migrate:create": "cross-env NODE_OPTIONS=--no-deprecation payload migrate:create",
+    "migrate:status": "cross-env NODE_OPTIONS=--no-deprecation payload migrate:status",
+    "db:check:production": "node scripts/production.mjs run src/db/schema-check.ts",
+    "db:baseline:production": "node scripts/production.mjs run src/db/baseline.ts",
+    "migrate:status:production": "node scripts/production.mjs migrate:status",
+    "migrate:production": "node scripts/production.mjs migrate"
   },
   "dependencies": {
     "@gsap/react": "^2.1.2",

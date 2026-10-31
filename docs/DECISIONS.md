@@ -208,3 +208,13 @@ Newest at the bottom. Each entry: what we chose, why, and what we gave up.
 **Guides:** `README.md` (setup on Windows, every setting and where to get it, commands, tests), `docs/ADMIN_GUIDE.md` (the jobs in spec 12, with the exact button names), `docs/SELLER_GUIDE.md` (short sentences, ready for Urdu translation), `docs/LAUNCH_CHECKLIST.md`.
 
 **Not tested here:** the Docker image (Docker is not installed on this computer) and the Vercel deployment. Both follow the official Next.js and Payload setups; the checklist includes a live end-to-end test order.
+
+## 2026-10-31: Update 02+03, step 0 (migration files)
+
+**Migration files everywhere.** Automatic schema push is off (`push: false`), in development too, so every table change is a reviewed file in `src/migrations` with `up` and `down`, tested on the development branch before it runs on the live one.
+
+**Baseline.** `20261031_184458_baseline` is the whole schema as it was on 31 Oct 2026. Existing databases are only *marked* as having it (`npm run db:baseline`, which first checks that the tables match the code). Its `down` refuses to run: undoing it would drop every table, so the way back from a disaster is a Neon backup branch.
+
+**Schema check.** `npm run db:check` (and `:production`) asks Drizzle what it would change, without changing anything. Drizzle re-reports every numeric column default on each run, even when the database already has it; those lines are filtered out as noise.
+
+**Live database commands** (`npm run migrate:production` and friends) run on the owner's computer through `scripts/production.mjs`, which reads `vercel-production.env`. Migrations do not run automatically during Vercel builds, so a live migration always follows a backup branch and is checked by hand.

@@ -92,6 +92,10 @@ export default buildConfig({
       })
     : undefined,
   db: postgresAdapter({
+    // Schema changes go through migration files (src/migrations, each with up and down),
+    // in development too, so every change is tested here before it runs on the live database
+    push: false,
+    migrationDir: path.resolve(dirname, 'migrations'),
     pool: {
       connectionString: process.env.DATABASE_URL || '',
       // Unstable networks: keep connections alive and drop idle ones before Neon's pooler does

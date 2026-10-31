@@ -133,3 +133,37 @@ pg_dump "YOUR_PRODUCTION_DATABASE_URL" --format=custom --file=baltoro-backup.dum
 ```
 
 Run it once a day (Windows: Task Scheduler; Linux: `crontab -e`). Keep the files somewhere safe and private: they contain customers' details.
+
+---
+
+## Database changes (migration files)
+
+Since Update 02+03, every change to the database's tables is a **migration file** in `src/migrations` (each one can be undone). Nothing changes the tables automatically any more, not even on your computer.
+
+**One time, on the live database** (before the first new migration):
+
+```bash
+npm run db:check:production
+```
+
+It only reads. It should say "The database matches the code". Then:
+
+```bash
+npm run db:baseline:production
+```
+
+This marks the live database as already having the starting migration (`baseline`). It refuses if the tables differ from the code.
+
+**Each time a new migration file arrives:**
+
+1. Make a backup branch in Neon: https://console.neon.tech → your project → **Branches** → **New branch** → parent: **production** → name: `backup-YYYY-MM-DD` (today's date) → **Create**.
+2. Run the migration on the live database:
+
+   ```bash
+   npm run migrate:production
+   ```
+
+3. Check: `npm run migrate:status:production` shows every file with **Ran: Yes**, and `npm run db:check:production` says the database matches the code.
+4. If something looks wrong, tell Claude. Each file can be undone, and the backup branch has the data from before.
+
+Delete old backup branches after a few weeks (Neon's free plan has a branch limit).
