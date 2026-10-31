@@ -26,3 +26,9 @@ node_modules/
 .claude/settings.local.json
 *.tsbuildinfo
 /private-uploads/
+
+# Never upload settings or keys (only the empty template is shared)
+.env.*
+!.env.example
+*.pem
+*.key
