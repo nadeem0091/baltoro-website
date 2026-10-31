@@ -23,7 +23,8 @@
     "brand:build": "node scripts/brand/build-assets.mjs",
     "reindex": "cross-env NODE_OPTIONS=--no-deprecation payload run src/seed/reindex.ts",
     "seed:content": "cross-env NODE_OPTIONS=--no-deprecation SEED_MODE=content payload run src/seed/run.ts",
-    "create-owner": "cross-env NODE_OPTIONS=--no-deprecation payload run src/seed/create-owner.ts"
+    "create-owner": "cross-env NODE_OPTIONS=--no-deprecation payload run src/seed/create-owner.ts",
+    "create-owner:production": "node scripts/create-owner-production.mjs"
   },
   "dependencies": {
     "@gsap/react": "^2.1.2",
