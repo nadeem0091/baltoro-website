@@ -1,0 +1,6 @@
+# Replace baltoro.example with your domain (and www if you use it).
+# Caddy gets the HTTPS certificate by itself once the domain points to this server.
+baltoro.example, www.baltoro.example {
+	encode zstd gzip
+	reverse_proxy app:3000
+}

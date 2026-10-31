@@ -1,0 +1,35 @@
+# BALTORO on a VPS: the site plus Caddy, which gets and renews the HTTPS
+# certificate automatically. See docs/DEPLOY.md.
+#   1. Put your domain in Caddyfile and your settings in .env
+#   2. DOCKER_BUILDKIT=1 docker compose build --secret id=env,src=.env   (or: docker build, see Dockerfile)
+#   3. docker compose up -d
+services:
+  app:
+    image: baltoro
+    build:
+      context: .
+      secrets: [env]
+    env_file: .env
+    restart: unless-stopped
+    volumes:
+      - private-uploads:/app/private-uploads
+  caddy:
+    image: caddy:2-alpine
+    restart: unless-stopped
+    ports:
+      - '80:80'
+      - '443:443'
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy-data:/data
+      - caddy-config:/config
+    depends_on: [app]
+
+secrets:
+  env:
+    file: .env
+
+volumes:
+  private-uploads:
+  caddy-data:
+  caddy-config:

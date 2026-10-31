@@ -59,6 +59,8 @@ const nextConfig: NextConfig = {
     return [{ source: '/:path*', headers: securityHeaders }]
   },
   poweredByHeader: false,
+  // Docker builds set NEXT_OUTPUT=standalone (see Dockerfile); Vercel and local builds don't need it
+  ...(process.env.NEXT_OUTPUT === 'standalone' ? { output: 'standalone' as const } : {}),
   // Temporarily required on Windows until Next.js fixes Turbopack Sass resolution.
   // See: https://github.com/vercel/next.js/issues/86431
   sassOptions: {

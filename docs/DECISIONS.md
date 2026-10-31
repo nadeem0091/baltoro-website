@@ -194,3 +194,17 @@ Newest at the bottom. Each entry: what we chose, why, and what we gave up.
 **Analytics:** Umami (as planned in Phase 0): cookieless, so no consent banner. Off until `NEXT_PUBLIC_UMAMI_WEBSITE_ID` is set. Query strings are never sent (reset links carry tokens there) and only the real domain is counted.
 
 **Owner account:** because sample accounts exist, Payload's "create first user" screen no longer appears. `npm run create-owner` creates the Owner (or gives the Owner role to an existing non-sample account), asking for the password in the terminal with hidden input.
+
+## 2026-10-31: Phase 9 (Launch kit)
+
+**Two ways to go live**, both in `docs/DEPLOY.md`: Vercel Pro (recommended: no server to maintain; `vercel.json` runs the 5-minute job through Vercel Cron with `CRON_SECRET`) or a VPS with Docker (`Dockerfile` builds a standalone image, reading `.env` only as a build secret so no password is stored in the image; `docker-compose.yml` adds Caddy for automatic HTTPS; jobs run inside the server).
+
+**The job runner** (`/api/payload-jobs/run`) now accepts only BALTORO staff or the cron secret. Before, any signed-in user could trigger it. A placeholder secret (`change-me`) is refused.
+
+**Live data stays apart from tests:** the guide sets up a separate Neon `production` branch, because the database tests write data.
+
+**Admin dashboard** gets the big "+ Add a stone" button the spec asks for.
+
+**Guides:** `README.md` (setup on Windows, every setting and where to get it, commands, tests), `docs/ADMIN_GUIDE.md` (the jobs in spec 12, with the exact button names), `docs/SELLER_GUIDE.md` (short sentences, ready for Urdu translation), `docs/LAUNCH_CHECKLIST.md`.
+
+**Not tested here:** the Docker image (Docker is not installed on this computer) and the Vercel deployment. Both follow the official Next.js and Payload setups; the checklist includes a live end-to-end test order.

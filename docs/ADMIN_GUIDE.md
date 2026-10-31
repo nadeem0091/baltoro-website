@@ -1,0 +1,151 @@
+# BALTORO admin guide
+
+Simple steps for the jobs you do most. The admin is at **your-domain/admin**. It works on your phone.
+
+When you sign in, the **dashboard** shows a big **+ Add a stone** button and **Needs attention**: everything waiting for you (payments, applications, listings, disputes, payouts…). Tap a line to open that list.
+
+---
+
+## Add a stone (about 2 minutes, from your phone)
+
+1. Dashboard → **+ Add a stone**.
+2. Tab **Photos & video**: tap **Images** and choose photos (the first one is the cover). Add a video the same way under **Videos**.
+3. Tab **What it is**: choose the **gem type** and **form** (faceted, rough…).
+4. Tab **Size**: type the weight (carats, or grams for rough and specimens).
+5. Tab **Nature & treatment**: choose **natural** and the **treatment** (choose "None" if untreated).
+6. Tab **Price**: type the price, or tick **Price on request**.
+7. Tab **Basics**: set **Status** to **Live**, then tap **Save**.
+
+The title, SKU, photo descriptions and SEO are filled in for you. Everything else is optional. The stone appears on the site within seconds.
+
+**Upload a video:** same as photos (tab **Photos & video → Videos**). Short is best: 10 to 30 seconds, turning the stone slowly in daylight. Phone videos are converted for every browser by themselves. On a weak connection, wait for the progress bar to finish before saving.
+
+---
+
+## Approve a seller
+
+1. Dashboard → **Seller applications** (or **Marketplace → Seller applications**).
+2. Open the application. Look at:
+   - the **ID document** and the **selfie holding it** (same person, readable),
+   - the **payout account name** (should match the ID),
+   - the **about** text (honest, sensible).
+3. In the **Decision** box at the top:
+   - **Approve seller**: their shop opens with the Verified Seller mark, as a **New** seller.
+   - **Ask for more information**: write what you need. They can send the application again.
+   - **Reject**: write a short reason. They see it.
+
+ID documents are private: only you (the Owner) can open them; staff cannot.
+
+**Make a seller Trusted** (listings go live without review; Route B if you allow it): **People → Sellers** → open the shop → **Level: Trusted** → **Save**.
+
+**Suspend or ban:** same place, **Status**. A suspended or banned shop's stones disappear from the site.
+
+---
+
+## Review a listing
+
+New sellers' listings wait for you.
+
+1. Dashboard → **Listings to review**.
+2. Open the stone. The **Listing review** box at the top shows any **automatic checks** (photo copied from another seller, price far from similar stones, new account with an expensive stone).
+3. Check the photos, weight, measurements, nature and treatment.
+4. Choose **Approve and publish**, **Ask for changes** (write what to change) or **Reject** (write why).
+
+The seller gets an email either way.
+
+---
+
+## Confirm a payment
+
+Only you (the Owner) can do this.
+
+1. Dashboard → **Payments to confirm**.
+2. Open the order. Open the **payment proof** and check your bank, JazzCash or Payoneer: has the money really arrived?
+3. If yes: **Confirm payment received**. If not: **Payment not found** and write a short note for the buyer.
+
+After confirming: BALTORO stones move to **preparing**; other sellers are told to ship.
+
+**If no shipping fee matched** the buyer's country, the order waits for you: open it → **Set shipping cost** → type the fee.
+
+---
+
+## Receive and inspect a stone (sellers' stones)
+
+1. Dashboard → **Stones arriving**. When the parcel comes, open the deal → **Received at BALTORO**.
+2. Compare the stone with the listing: photos, weight, measurements, stated treatment.
+3. **Inspection passed**, or **Inspection failed** with a note (the buyer is refunded and the stone goes back to the seller).
+
+## Ship to the buyer
+
+Open the deal (dashboard → **Ready to ship to buyer**) → **Mark shipped to buyer** → type the courier and tracking number. When it arrives: **Mark delivered**. The buyer's inspection period starts then.
+
+---
+
+## Release a payout
+
+When a buyer accepts (or the inspection period ends without a problem), the deal shows **payout due**.
+
+1. Dashboard → **Seller payouts due** → open the deal. It shows the amount to pay (price minus commission).
+2. Send the money to the seller's payout account (**People → Sellers** → their shop → Payout method; only you can see it).
+3. Back in the deal: **Record payout sent** → type the payment reference.
+
+The seller sees the payment and the reference in their **Earnings**.
+
+---
+
+## Handle a dispute
+
+1. Dashboard → **Open disputes** → open the deal.
+2. Read the buyer's report, look at their photos or video, the listing, the inspection notes and the messages (**Marketplace → Threads**).
+3. Decide:
+   - **Resolve: release to seller**: the stone matches its listing; the seller will be paid.
+   - **Resolve: refund buyer**: write the reason. Ask the buyer to send the stone back insured. When you have refunded them: **Record refund sent** with the reference.
+
+---
+
+## Trade (wholesale)
+
+- **Trade applications:** dashboard → **Trade applications** → open one → choose the **Trade tier** → **Approve trade access** (or ask for more, or reject).
+- **Tiers:** **Trade → Trade tiers**. Two exist: Trade and Trade Plus. You can add more, and set an optional discount for BALTORO's own stones.
+- **Trade prices on your stones:** open a stone → tab **Trade** → add a price per tier, an MOQ, or tick **Trade only**.
+- **Quote requests for BALTORO:** dashboard → **Quote requests for BALTORO** → open one → **Open this request on the site** → type a price per stone → **Send quote**.
+
+## Sell to BALTORO offers, messages and viewings
+
+**Inbox** in the menu:
+- **Sell-to-BALTORO offers:** stones offered to you, with photos (private). Set the **Status** as you go: New → Reviewing → Offer made → Bought or Declined.
+- **Inquiries:** contact messages and private-viewing requests. Viewing times are shown in your time zone. Set **Status** to Answered when done.
+
+---
+
+## Gem Guide and policies
+
+- **Gem Guide:** **Catalog setup → Gem types** → open a gem → **Gem Guide**. Read the draft, tap **Preview this guide on the site**, correct anything, then set **Status: Published**.
+- **Policies:** **Content → Policies**. They are drafts for your lawyer. Fill in every "To be added: …" (shown as `[OWNER: …]` in the admin). Numbers in `{braces}` come from Marketplace Settings automatically: don't type numbers there. When checked, set **Review: Reviewed**.
+- **Journal:** **Content → Posts** → **Create new**. Use **Preview**, then **Publish**.
+
+---
+
+## Change the WhatsApp number (and other contact details)
+
+**Settings → Site Settings** → tab **Contact** → **WhatsApp** (digits only, with country code, for example `923001234567`) → **Save**. The site updates within seconds. Email, phone, address and social links are on the same tab.
+
+## Marketplace rules
+
+**Settings → Marketplace Settings**: reservation hours, ship deadline, inspection days, commission, shipping fee table, natural-only, minimum photos, message masking, and how long ID documents are kept. **Allow checkout of stones from other sellers** turns the marketplace on.
+
+## Before launch
+
+**Delete all sample data**: dashboard → **Sample data** box → **Delete all sample data**. Your own stones and accounts are not touched.
+
+---
+
+## Photo and video tips for gems
+
+- **Daylight**, near a window, not in direct sun. Avoid yellow room lights.
+- **Clean** the stone first (a soft cloth).
+- A plain **white or light grey** background for cut stones; dark for bright, light-colored stones.
+- Show **face up, side, and back**. Once, a ruler or coin beside it for size.
+- **No filters**, no color editing. Buyers return stones that look different from the photos.
+- **Video:** hold the phone still, turn the stone slowly, 10 to 30 seconds. Show inclusions honestly.
+- For rough and specimens: a few angles and one close-up of the best crystal face.

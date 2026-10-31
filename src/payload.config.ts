@@ -32,6 +32,7 @@ import { runScheduledChecks, savedSearchAlerts } from './lib/commerce/scheduled'
 import { Counters } from './lib/counters'
 import { tradeArrivalAlerts } from './lib/trade/quotes'
 import { plugins } from './plugins'
+import { isStaffUser } from './access'
 import { defaultLexical } from '@/fields/defaultLexical'
 import { getServerSideURL } from './utilities/getURL'
 
@@ -141,15 +142,12 @@ export default buildConfig({
   jobs: {
     access: {
       run: ({ req }: { req: PayloadRequest }): boolean => {
-        // Allow logged in users to execute this endpoint (default)
-        if (req.user) return true
+        // BALTORO staff may run jobs from the admin; no other signed-in user may
+        if (isStaffUser(req.user)) return true
 
+        // The scheduler (Vercel Cron or the server's own cron) sends the secret
         const secret = process.env.CRON_SECRET
-        if (!secret) return false
-
-        // If there is no logged in user, then check
-        // for the Vercel Cron secret to be present as an
-        // Authorization header:
+        if (!secret || secret === 'change-me') return false
         const authHeader = req.headers.get('authorization')
         return authHeader === `Bearer ${secret}`
       },

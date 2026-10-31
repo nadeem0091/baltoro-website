@@ -1,5 +1,6 @@
 'use client'
 
+import Link from 'next/link'
 import { useEffect, useState } from 'react'
 
 type Queue = { key: string; label: string; count: number; href: string }
@@ -24,6 +25,27 @@ export function Queues() {
 
   return (
     <div style={{ marginBottom: '2rem' }}>
+      {/* The most common job, one tap from the dashboard (spec 12) */}
+      <Link
+        href="/admin/collections/stones/create"
+        style={{
+          display: 'flex',
+          alignItems: 'center',
+          justifyContent: 'center',
+          minHeight: 64,
+          marginBottom: '1.5rem',
+          background: '#C6A15B',
+          color: '#0A0A0C',
+          fontSize: 15,
+          fontWeight: 600,
+          letterSpacing: '0.14em',
+          textTransform: 'uppercase',
+          textDecoration: 'none',
+          clipPath: 'polygon(0 0, calc(100% - 14px) 0, 100% 14px, 100% 100%, 0 100%)',
+        }}
+      >
+        + Add a stone
+      </Link>
       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'baseline', flexWrap: 'wrap', gap: 12 }}>
         <h2 style={{ margin: 0, fontSize: 20, fontWeight: 400 }}>Needs attention</h2>
         {data.owner ? (
