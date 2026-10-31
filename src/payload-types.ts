@@ -97,6 +97,10 @@ export interface Config {
     'trade-tiers': TradeTier;
     'trade-applications': TradeApplication;
     'quote-requests': QuoteRequest;
+    policies: Policy;
+    inquiries: Inquiry;
+    'sell-offer-photos': SellOfferPhoto;
+    'sell-offers': SellOffer;
     pages: Page;
     posts: Post;
     categories: Category;
@@ -148,6 +152,10 @@ export interface Config {
     'trade-tiers': TradeTiersSelect<false> | TradeTiersSelect<true>;
     'trade-applications': TradeApplicationsSelect<false> | TradeApplicationsSelect<true>;
     'quote-requests': QuoteRequestsSelect<false> | QuoteRequestsSelect<true>;
+    policies: PoliciesSelect<false> | PoliciesSelect<true>;
+    inquiries: InquiriesSelect<false> | InquiriesSelect<true>;
+    'sell-offer-photos': SellOfferPhotosSelect<false> | SellOfferPhotosSelect<true>;
+    'sell-offers': SellOffersSelect<false> | SellOffersSelect<true>;
     pages: PagesSelect<false> | PagesSelect<true>;
     posts: PostsSelect<false> | PostsSelect<true>;
     categories: CategoriesSelect<false> | CategoriesSelect<true>;
@@ -492,6 +500,26 @@ export interface GemType {
    * One or two sentences for menus and stone pages.
    */
   summary?: string | null;
+  /**
+   * The Gem Guide page for this gem. Plain text: leave a blank line between paragraphs.
+   */
+  guide?: {
+    status?: ('none' | 'draft' | 'published') | null;
+    /**
+     * Mineral, e.g. Beryl
+     */
+    species?: string | null;
+    overview?: string | null;
+    colors?: string | null;
+    origins?: string | null;
+    treatments?: string | null;
+    care?: string | null;
+    buying?: string | null;
+    /**
+     * Where the facts come from (shown small at the end).
+     */
+    sources?: string | null;
+  };
   /**
    * Lower numbers show first.
    */
@@ -1472,6 +1500,150 @@ export interface TradeApplication {
   createdAt: string;
 }
 /**
+ * Shipping, returns, terms and the marketplace rules. Plain text: "## " starts a heading, "- " a bullet. Numbers in {braces} come from Marketplace Settings. [OWNER: …] marks text only you can fill in.
+ *
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "policies".
+ */
+export interface Policy {
+  id: number;
+  title: string;
+  slug: string;
+  /**
+   * Drafts show on the site with a "draft" note, so links keep working.
+   */
+  review: 'draft' | 'reviewed';
+  group?: ('buying' | 'marketplace' | 'legal') | null;
+  /**
+   * One sentence shown in the policy list.
+   */
+  summary?: string | null;
+  body: string;
+  updatedAt: string;
+  createdAt: string;
+}
+/**
+ * Contact messages and private-viewing requests from the site.
+ *
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "inquiries".
+ */
+export interface Inquiry {
+  id: number;
+  type: 'contact' | 'viewing';
+  status?: ('new' | 'answered' | 'closed') | null;
+  subject?: string | null;
+  name: string;
+  email: string;
+  /**
+   * Phone or WhatsApp
+   */
+  phone?: string | null;
+  country?: string | null;
+  /**
+   * Stone SKUs mentioned
+   */
+  stones?: string | null;
+  message?: string | null;
+  viewing?: {
+    platform?: ('whatsapp' | 'zoom' | 'google-meet') | null;
+    /**
+     * The visitor's time zone
+     */
+    timezone?: string | null;
+    /**
+     * Preferred times, shown in your time zone in the admin.
+     */
+    slots?:
+      | {
+          at?: string | null;
+          id?: string | null;
+        }[]
+      | null;
+  };
+  /**
+   * If the visitor was signed in
+   */
+  user?: (number | null) | User;
+  /**
+   * Internal notes (never shown to the visitor).
+   */
+  notes?: string | null;
+  updatedAt: string;
+  createdAt: string;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "sell-offer-photos".
+ */
+export interface SellOfferPhoto {
+  id: number;
+  prefix?: string | null;
+  _objectKey?: string | null;
+  updatedAt: string;
+  createdAt: string;
+  url?: string | null;
+  thumbnailURL?: string | null;
+  filename?: string | null;
+  mimeType?: string | null;
+  filesize?: number | null;
+  width?: number | null;
+  height?: number | null;
+  focalX?: number | null;
+  focalY?: number | null;
+  sizes?: {};
+}
+/**
+ * Stones offered to BALTORO by miners, dealers and collectors (spec 11).
+ *
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "sell-offers".
+ */
+export interface SellOffer {
+  id: number;
+  status: 'new' | 'reviewing' | 'offer_made' | 'bought' | 'declined';
+  summary?: string | null;
+  name: string;
+  /**
+   * WhatsApp or phone
+   */
+  phone: string;
+  email?: string | null;
+  country?: string | null;
+  /**
+   * Region, valley or city
+   */
+  region?: string | null;
+  gemType?: (number | null) | GemType;
+  /**
+   * If the gem is not in the list
+   */
+  gemOther?: string | null;
+  form?: string | null;
+  /**
+   * Approximate weight, as written
+   */
+  weight?: string | null;
+  quantity?: string | null;
+  /**
+   * Optional, as written
+   */
+  askingPrice?: string | null;
+  notes?: string | null;
+  photos?: (number | SellOfferPhoto)[] | null;
+  /**
+   * Video link the seller sent, if any. Open with care.
+   */
+  videoLink?: string | null;
+  user?: (number | null) | User;
+  /**
+   * Never shown to the seller.
+   */
+  internalNotes?: string | null;
+  updatedAt: string;
+  createdAt: string;
+}
+/**
  * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "pages".
  */
@@ -2305,6 +2477,22 @@ export interface PayloadLockedDocument {
         value: number | QuoteRequest;
       } | null)
     | ({
+        relationTo: 'policies';
+        value: number | Policy;
+      } | null)
+    | ({
+        relationTo: 'inquiries';
+        value: number | Inquiry;
+      } | null)
+    | ({
+        relationTo: 'sell-offer-photos';
+        value: number | SellOfferPhoto;
+      } | null)
+    | ({
+        relationTo: 'sell-offers';
+        value: number | SellOffer;
+      } | null)
+    | ({
         relationTo: 'pages';
         value: number | Page;
       } | null)
@@ -2779,6 +2967,19 @@ export interface GemTypesSelect<T extends boolean = true> {
   mohs?: T;
   birthstone?: T;
   summary?: T;
+  guide?:
+    | T
+    | {
+        status?: T;
+        species?: T;
+        overview?: T;
+        colors?: T;
+        origins?: T;
+        treatments?: T;
+        care?: T;
+        buying?: T;
+        sources?: T;
+      };
   order?: T;
   updatedAt?: T;
   createdAt?: T;
@@ -3202,6 +3403,97 @@ export interface QuoteRequestsSelect<T extends boolean = true> {
   reply?: T;
   validUntil?: T;
   quotedAt?: T;
+  updatedAt?: T;
+  createdAt?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "policies_select".
+ */
+export interface PoliciesSelect<T extends boolean = true> {
+  title?: T;
+  slug?: T;
+  review?: T;
+  group?: T;
+  summary?: T;
+  body?: T;
+  updatedAt?: T;
+  createdAt?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "inquiries_select".
+ */
+export interface InquiriesSelect<T extends boolean = true> {
+  type?: T;
+  status?: T;
+  subject?: T;
+  name?: T;
+  email?: T;
+  phone?: T;
+  country?: T;
+  stones?: T;
+  message?: T;
+  viewing?:
+    | T
+    | {
+        platform?: T;
+        timezone?: T;
+        slots?:
+          | T
+          | {
+              at?: T;
+              id?: T;
+            };
+      };
+  user?: T;
+  notes?: T;
+  updatedAt?: T;
+  createdAt?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "sell-offer-photos_select".
+ */
+export interface SellOfferPhotosSelect<T extends boolean = true> {
+  prefix?: T;
+  _objectKey?: T;
+  updatedAt?: T;
+  createdAt?: T;
+  url?: T;
+  thumbnailURL?: T;
+  filename?: T;
+  mimeType?: T;
+  filesize?: T;
+  width?: T;
+  height?: T;
+  focalX?: T;
+  focalY?: T;
+  sizes?: T | {};
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "sell-offers_select".
+ */
+export interface SellOffersSelect<T extends boolean = true> {
+  status?: T;
+  summary?: T;
+  name?: T;
+  phone?: T;
+  email?: T;
+  country?: T;
+  region?: T;
+  gemType?: T;
+  gemOther?: T;
+  form?: T;
+  weight?: T;
+  quantity?: T;
+  askingPrice?: T;
+  notes?: T;
+  photos?: T;
+  videoLink?: T;
+  user?: T;
+  internalNotes?: T;
   updatedAt?: T;
   createdAt?: T;
 }

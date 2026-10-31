@@ -613,5 +613,153 @@
         "sending": "Sending…"
       }
     }
+  },
+  "sell": {
+    "title": "Sell your stones",
+    "intro": "Two ways to sell. List your stones on BALTORO and reach buyers worldwide, or sell them to BALTORO directly.",
+    "pathsLabel": "Two ways to sell",
+    "paths": {
+      "list": {
+        "title": "Open a seller account",
+        "text": "List your stones on BALTORO. Buyers worldwide pay BALTORO, and you are paid after they accept the stone.",
+        "points": [
+          "Free to open. {percent}% commission only when you sell.",
+          "Add a stone from your phone in a few minutes.",
+          "Every sale protected by Secure Deal."
+        ],
+        "cta": "Apply to sell"
+      },
+      "direct": {
+        "title": "Sell to BALTORO",
+        "text": "For miners, dealers and collectors who want a direct offer from BALTORO for their stones.",
+        "points": [
+          "Send photos and a few details.",
+          "BALTORO replies on WhatsApp or by email.",
+          "No account needed."
+        ],
+        "cta": "Offer your stones"
+      }
+    },
+    "how": {
+      "title": "How selling works",
+      "intro": "Simple steps, from your phone.",
+      "steps": {
+        "apply": {
+          "title": "Apply",
+          "text": "Tell us about your shop, add your CNIC or passport, and choose how you want to be paid. Your documents stay private."
+        },
+        "approved": {
+          "title": "Get approved",
+          "text": "BALTORO checks every seller by hand. Approved shops carry the Verified Seller mark."
+        },
+        "list": {
+          "title": "List your stones",
+          "text": "Add photos, video, weight, size, nature and treatment, and your price. You see what you will receive before you publish."
+        },
+        "sold": {
+          "title": "Ship when paid",
+          "text": "When a buyer has paid BALTORO, you ship within {shipDays} days. New sellers ship to BALTORO, and we inspect the stone before it goes to the buyer."
+        },
+        "paid": {
+          "title": "Get paid",
+          "text": "After delivery the buyer has {inspectionDays} days to inspect. When they accept, BALTORO pays you and you see the payment reference in your seller area."
+        }
+      }
+    },
+    "must": {
+      "title": "What every seller must disclose",
+      "nature": {
+        "title": "Nature",
+        "text": "Natural or lab-created. Imitations are never allowed."
+      },
+      "treatment": {
+        "title": "Treatment",
+        "text": "Every treatment you know of: heated, oiled, filled. If you do not know, say so."
+      },
+      "photos": {
+        "title": "Real photos",
+        "text": "Your own photos and video of the actual stone, in daylight, without filters."
+      },
+      "measure": {
+        "title": "Weight and size",
+        "text": "Weight in carats or grams, and measurements in millimeters for cut stones."
+      }
+    },
+    "protect": {
+      "title": "Protection for sellers",
+      "p1": "Buyers pay BALTORO before you ship, so you never send a stone without payment. A buyer can only report a problem within {inspectionDays} days of delivery, with evidence, and BALTORO decides fairly from the listing, the inspection and the messages.",
+      "p2": "Contact details stay hidden in messages until a deal is paid, so buyers cannot be taken off the platform, and neither can you.",
+      "more": "Read the full terms:",
+      "agreement": "Seller Agreement",
+      "and": "and",
+      "fees": "Fees"
+    },
+    "faq": {
+      "title": "Questions sellers ask",
+      "items": {
+        "cost": {
+          "q": "What does it cost?",
+          "a": "Opening a shop and listing stones is free. BALTORO keeps a commission of {percent}% when a stone sells (new sellers). You see the exact amount you will receive before you publish."
+        },
+        "where": {
+          "q": "Who buys on BALTORO?",
+          "a": "Collectors, jewelers, designers and dealers worldwide. Approved trade buyers can also see trade prices you set."
+        },
+        "pakistan": {
+          "q": "Can I sell from Pakistan?",
+          "a": "Yes. You can price in rupees or dollars, and be paid by bank account, JazzCash, Easypaisa, Payoneer or international wire."
+        },
+        "ship": {
+          "q": "How do I ship?",
+          "a": "As a new seller you ship to BALTORO, insured and with tracking. We inspect the stone and ship it on to the buyer."
+        },
+        "paid": {
+          "q": "When am I paid?",
+          "a": "After the buyer accepts the stone, or when the {inspectionDays}-day inspection period ends without a problem."
+        },
+        "urdu": {
+          "q": "Is the seller area available in Urdu?",
+          "a": "An Urdu version is coming. Meanwhile, the help pages use very simple English, and you can message us on WhatsApp."
+        }
+      }
+    },
+    "direct": {
+      "title": "Sell directly to BALTORO",
+      "intro": "Miners, dealers and collectors: send us your stones for a direct offer. Rough, specimens, parcels or cut stones.",
+      "points": [
+        "Clear photos in daylight help us most.",
+        "Add a video link if you have one, or send the video on WhatsApp.",
+        "We reply on WhatsApp or by email."
+      ]
+    },
+    "form": {
+      "name": "Your name",
+      "phone": "WhatsApp or phone",
+      "phoneHint": "With country code, for example +92 300 1234567.",
+      "email": "Email (optional)",
+      "region": "Region, valley or city",
+      "regionHint": "For example: Shigar Valley, Skardu.",
+      "gem": "Gem",
+      "gemOtherOption": "Not in the list",
+      "gemOther": "Gem name, if not in the list",
+      "form": "Form",
+      "choose": "Choose…",
+      "weight": "Approximate weight",
+      "weightHint": "For example: 12 ct, 250 g, 2 kg.",
+      "quantity": "Quantity",
+      "askingPrice": "Asking price (optional)",
+      "askingPriceHint": "In any currency, for example PKR 150,000.",
+      "notes": "Anything else",
+      "notesPlaceholder": "Where it was mined, treatment if any, how many pieces…",
+      "photos": "Photos (up to 6)",
+      "photosHint": "Daylight, close-up, with a ruler or coin for size.",
+      "photosChosen": "{count, plural, one {# photo} other {# photos}} chosen",
+      "video": "Video link (optional)",
+      "videoHint": "A link to a video on Google Drive, Dropbox or YouTube. You can also send the video on WhatsApp.",
+      "consent": "BALTORO may contact me on WhatsApp, phone or email about these stones.",
+      "submit": "Send to BALTORO",
+      "sending": "Sending…",
+      "thanksTitle": "Thank you"
+    }
   }
 }

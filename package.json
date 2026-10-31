@@ -21,7 +21,8 @@
     "seed": "cross-env NODE_OPTIONS=--no-deprecation payload run src/seed/run.ts",
     "samples:delete": "cross-env NODE_OPTIONS=--no-deprecation SEED_MODE=delete payload run src/seed/run.ts",
     "brand:build": "node scripts/brand/build-assets.mjs",
-    "reindex": "cross-env NODE_OPTIONS=--no-deprecation payload run src/seed/reindex.ts"
+    "reindex": "cross-env NODE_OPTIONS=--no-deprecation payload run src/seed/reindex.ts",
+    "seed:content": "cross-env NODE_OPTIONS=--no-deprecation SEED_MODE=content payload run src/seed/run.ts"
   },
   "dependencies": {
     "@gsap/react": "^2.1.2",

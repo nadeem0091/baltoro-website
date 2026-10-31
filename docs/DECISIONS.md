@@ -159,3 +159,21 @@ Newest at the bottom. Each entry: what we chose, why, and what we gave up.
 **Old trade price columns kept.** Phase 1 had two fixed fields (`tradePrice`, `tradePlusPrice`). They are kept hidden and unused instead of being dropped, so no data is deleted; a later migration can remove them.
 
 **Tests:** `server-only` is aliased to an empty module in Vitest so server data code can be tested directly.
+
+## 2026-10-31: Phase 7 (Sell hub, Gem Guide, Journal, policies, contact)
+
+**Sell hub** (`/sell`): one page, two paths (spec 11). "Open a seller account" explains steps, disclosure, protection and FAQ, with the commission and deadlines read live from Marketplace Settings. "Sell to BALTORO" (`/sell#direct`) is a short form that needs no account. Photos (up to 6) are shrunk in the browser first (weak connections), sent with the form and stored in a private, staff-only collection (R2 when configured); sharp re-encodes them, so no EXIF/GPS is kept. Videos are a link (or sent on WhatsApp): uploading video through a public form is too heavy for slow connections and hosting limits. Submissions arrive in the admin as New / Reviewing / Offer made / Bought / Declined and email the Owner. All Sell hub text is in `en.json` (`sell`), ready for Urdu.
+
+**Gem Guide** lives on each gem type (admin: Gem types → Gem Guide), as plain-text sections (about, colors, origins, treatments, care, buying tips). 14 drafts were written from standard gemology, conservative, with Pakistan named only where the brief's origin facts allow it. They start as **Draft (not on the site)**; the Owner previews each one ("Preview this guide on the site", staff only) and switches it to Published.
+
+**Policies** are a collection of plain-text pages ("## " heading, "- " bullet), so the Owner and a lawyer can edit them without code. 12 drafts describe how the site really works, and numbers like the inspection period are written as `{inspectionDays}` so they always match Marketplace Settings. Facts only the Owner can give appear as visible "To be added: …" placeholders (legal name, governing law, returns terms). Drafts are shown on the site with a "draft, being reviewed" note and are not indexed by search engines: checkout and seller sign-up link to them, so they must exist. When reviewed, the Owner sets "Reviewed".
+
+**Journal** uses the existing Posts collection at `/journal` on the ivory reading surface; only published posts appear, and the admin's preview button opens drafts. No stories were invented.
+
+**Contact and private viewing** go to one staff-only inbox (`inquiries`) and email the team. The viewing form shows the visitor's own time zone and the matching Pakistan time for each slot; times are stored in UTC with the visitor's zone. No business hours are promised.
+
+**All public forms** use a hidden bot field, a rate limit per connection, and Turnstile.
+
+**Search** now also finds published guides, Journal stories and policies.
+
+**Policy and guide text** is rendered by a tiny formatter that never interprets HTML, so text pasted in the admin cannot inject markup.

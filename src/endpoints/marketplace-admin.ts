@@ -110,7 +110,7 @@ export const marketplaceAdminEndpoints: Endpoint[] = [
       const user = staffUser(req)
       if (!user) return json({ error: 'Forbidden' }, 403)
       const p = req.payload
-      const defs: { key: string; label: string; slug: 'deals' | 'stones' | 'seller-applications' | 'reports' | 'orders' | 'trade-applications' | 'quote-requests'; where: Where; ownerOnly?: boolean }[] = [
+      const defs: { key: string; label: string; slug: 'deals' | 'stones' | 'seller-applications' | 'reports' | 'orders' | 'trade-applications' | 'quote-requests' | 'sell-offers' | 'inquiries'; where: Where; ownerOnly?: boolean }[] = [
         { key: 'payments', label: 'Payments to confirm', slug: 'orders', where: { status: { equals: 'payment_review' } }, ownerOnly: true },
         { key: 'quotes', label: 'Shipping quotes to set', slug: 'orders', where: { status: { equals: 'awaiting_quote' } } },
         { key: 'applications', label: 'Seller applications', slug: 'seller-applications', where: { status: { equals: 'submitted' } } },
@@ -121,6 +121,9 @@ export const marketplaceAdminEndpoints: Endpoint[] = [
         { key: 'inspect', label: 'Stones to inspect', slug: 'deals', where: { status: { equals: 'received_at_baltoro' } } },
         { key: 'ship', label: 'Ready to ship to buyer', slug: 'deals', where: { status: { in: ['preparing', 'inspected'] } } },
         { key: 'disputes', label: 'Open disputes', slug: 'deals', where: { status: { equals: 'disputed' } } },
+        { key: 'sellOffers', label: 'Stones offered to BALTORO', slug: 'sell-offers', where: { status: { equals: 'new' } } },
+        { key: 'viewings', label: 'Private viewing requests', slug: 'inquiries', where: { and: [{ type: { equals: 'viewing' } }, { status: { equals: 'new' } }] } },
+        { key: 'messages', label: 'Contact messages', slug: 'inquiries', where: { and: [{ type: { equals: 'contact' } }, { status: { equals: 'new' } }] } },
         { key: 'reports', label: 'Reports to review', slug: 'reports', where: { status: { in: ['open', 'reviewing'] } } },
         { key: 'payouts', label: 'Seller payouts due', slug: 'deals', where: { status: { equals: 'payout_due' } }, ownerOnly: true },
         { key: 'refunds', label: 'Refunds due', slug: 'deals', where: { status: { equals: 'refund_due' } }, ownerOnly: true },

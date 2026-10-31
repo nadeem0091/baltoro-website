@@ -83,6 +83,34 @@ export const GemTypes = choiceList(
       type: 'textarea',
       admin: { description: 'One or two sentences for menus and stone pages.' },
     },
+    {
+      // Gem Guide page (spec 6). Drafted for review; only "Published" guides show on the site.
+      name: 'guide',
+      type: 'group',
+      label: 'Gem Guide',
+      admin: { description: 'The Gem Guide page for this gem. Plain text: leave a blank line between paragraphs.' },
+      fields: [
+        { name: 'preview', type: 'ui', admin: { components: { Field: '@/components/admin/GuidePreviewLink#GuidePreviewLink' } } },
+        {
+          name: 'status',
+          type: 'select',
+          defaultValue: 'none',
+          options: [
+            { label: 'No guide', value: 'none' },
+            { label: 'Draft (not on the site)', value: 'draft' },
+            { label: 'Published', value: 'published' },
+          ],
+        },
+        { name: 'species', type: 'text', admin: { description: 'Mineral, e.g. Beryl' } },
+        { name: 'overview', type: 'textarea' },
+        { name: 'colors', type: 'textarea' },
+        { name: 'origins', type: 'textarea' },
+        { name: 'treatments', type: 'textarea' },
+        { name: 'care', type: 'textarea' },
+        { name: 'buying', type: 'textarea', label: 'Buying tips' },
+        { name: 'sources', type: 'text', admin: { description: 'Where the facts come from (shown small at the end).' } },
+      ],
+    },
   ],
 )
 

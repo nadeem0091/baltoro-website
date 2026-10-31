@@ -44,16 +44,28 @@ export async function cleanupTestAccounts(payload: Payload, emailPrefix: string,
       depth: 0,
       overrideAccess: true,
     })
+    // Records that point at deals go first (payouts, reviews, threads), then deals, then orders
+    const dealIds = orders.docs.length
+      ? (await payload.find({ collection: 'deals', where: { order: { in: orders.docs.map((o) => o.id) } }, limit: 500, depth: 0, overrideAccess: true })).docs.map((d) => d.id)
+      : []
+    const threads = (
+      await payload.find({
+        collection: 'threads',
+        where: { or: [{ buyer: { in: q } }, { sellerUser: { in: q } }, ...(dealIds.length ? [{ deal: { in: dealIds } }] : [])] },
+        limit: 200,
+        depth: 0,
+        overrideAccess: true,
+      })
+    ).docs.map((t) => t.id)
+    if (threads.length) await del('messages', { thread: { in: threads } })
+    if (threads.length) await del('threads', { id: { in: threads } })
+    await del('payouts', { or: [{ sellerUser: { in: q } }, ...(dealIds.length ? [{ deal: { in: dealIds } }] : [])] })
+    await del('reviews', { or: [{ author: { in: q } }, { buyer: { in: q } }, ...(dealIds.length ? [{ deal: { in: dealIds } }] : [])] })
     for (const o of orders.docs) {
       await del('deals', { order: { equals: o.id } })
       await del('payment-proofs', { order: { equals: o.id } })
       await payload.delete({ collection: 'orders', id: o.id, overrideAccess: true }).catch(() => null)
     }
-    const threads = (await payload.find({ collection: 'threads', where: { or: [{ buyer: { in: q } }, { sellerUser: { in: q } }] }, limit: 200, depth: 0, overrideAccess: true })).docs.map((t) => t.id)
-    if (threads.length) await del('messages', { thread: { in: threads } })
-    await del('threads', { or: [{ buyer: { in: q } }, { sellerUser: { in: q } }] })
-    await del('payouts', { sellerUser: { in: q } })
-    await del('reviews', { or: [{ author: { in: q } }, { buyer: { in: q } }] })
     await del('offers', { or: [{ buyer: { in: q } }, { sellerUser: { in: q } }] })
     await del('quote-requests', { or: [{ buyer: { in: q } }, { sellerUser: { in: q } }] })
     await del('reports', { reporter: { in: q } })

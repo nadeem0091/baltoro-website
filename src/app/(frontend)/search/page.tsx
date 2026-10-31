@@ -6,6 +6,9 @@ import { SearchBox } from '@/components/catalog/SearchBox'
 import { StoneCard } from '@/components/stone/StoneCard'
 import { ButtonLink } from '@/components/ui/Button'
 import { search } from '@/lib/catalog/search'
+import { getGuideIndex } from '@/lib/guide'
+import { getJournal } from '@/lib/journal'
+import { getPolicies } from '@/lib/policies'
 import { gemHref, originHref, sellerHref } from '@/lib/links'
 
 type Props = { searchParams: Promise<Record<string, string | string[] | undefined>> }
@@ -15,11 +18,16 @@ export const metadata: Metadata = { title: 'Search', robots: { index: false, fol
 export default async function SearchPage({ searchParams }: Props) {
   const raw = (await searchParams).q
   const q = (Array.isArray(raw) ? raw[0] : raw) ?? ''
-  const r = await search(q)
+  const [r, guides, stories, policies] = await Promise.all([search(q), getGuideIndex(), getJournal(100), getPolicies()])
+  const needle = r.q.toLowerCase()
+  const hit = (text: string | null | undefined) => needle.length >= 2 && Boolean(text?.toLowerCase().includes(needle))
   const quick = [
     ...r.gems.map((g) => ({ href: gemHref(g.slug), label: g.name, kind: 'Gem', color: g.color, verified: false })),
     ...r.origins.map((o) => ({ href: originHref(o.slug), label: o.name, kind: 'Origin', color: null, verified: false })),
     ...r.sellers.map((s) => ({ href: sellerHref(s.slug), label: s.name, kind: 'Seller', color: null, verified: s.verified })),
+    ...guides.filter((g) => g.status === 'published' && hit(g.name)).map((g) => ({ href: `/gem-guide/${g.slug}`, label: g.name, kind: 'Guide', color: g.color, verified: false })),
+    ...stories.filter((p) => hit(p.title) || hit(p.description)).slice(0, 5).map((p) => ({ href: `/journal/${p.slug}`, label: p.title, kind: 'Journal', color: null, verified: false })),
+    ...policies.filter((p) => hit(p.title) || hit(p.summary)).slice(0, 5).map((p) => ({ href: `/policies/${p.slug}`, label: p.title, kind: 'Policy', color: null, verified: false })),
   ]
 
   return (
@@ -30,7 +38,7 @@ export default async function SearchPage({ searchParams }: Props) {
       {r.q.length >= 2 ? (
         <div className="mt-12 grid gap-14">
           {quick.length ? (
-            <ul className="flex flex-wrap gap-2" aria-label="Gems, origins and sellers">
+            <ul className="flex flex-wrap gap-2" aria-label="Gems, origins, sellers, guides and policies">
               {quick.map((x) => (
                 <li key={x.href}>
                   <Link

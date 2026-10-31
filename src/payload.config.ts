@@ -17,6 +17,7 @@ import { Stones } from './collections/Stones'
 import { Deals } from './collections/commerce/Deals'
 import { MARKETPLACE_COLLECTIONS } from './collections/marketplace'
 import { TRADE_COLLECTIONS } from './collections/trade'
+import { CONTENT_COLLECTIONS } from './collections/content'
 import { Orders } from './collections/commerce/Orders'
 import { Notifications, PaymentProofs, RateLimits, SavedSearches } from './collections/commerce/Private'
 import { Subscribers } from './collections/Subscribers'
@@ -120,6 +121,7 @@ export default buildConfig({
     Counters,
     ...MARKETPLACE_COLLECTIONS,
     ...TRADE_COLLECTIONS,
+    ...CONTENT_COLLECTIONS,
     Pages,
     Posts,
     Categories,
