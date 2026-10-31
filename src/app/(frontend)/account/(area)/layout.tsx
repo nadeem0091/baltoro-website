@@ -12,12 +12,15 @@ export default async function AccountLayout({ children }: { children: ReactNode 
   if (!user) redirect('/account/sign-in?next=/account')
   const t = await getTranslations('account.nav')
   const isSeller = Boolean(user.roles?.includes('seller'))
+  const isTrade = Boolean(user.roles?.includes('trade'))
 
   const nav = [
     { href: '/account', label: t('overview') },
     { href: '/account/orders', label: t('orders') },
     { href: '/account/messages', label: t('messages') },
     { href: '/account/offers', label: t('offers') },
+    ...(isTrade || isSeller ? [{ href: '/account/quotes', label: t('quotes') }] : []),
+    ...(isTrade ? [{ href: '/trade/catalog', label: t('tradeCatalog') }] : []),
     { href: '/account/wishlist', label: t('wishlist') },
     { href: '/account/searches', label: t('searches') },
     { href: '/account/notifications', label: t('notifications') },

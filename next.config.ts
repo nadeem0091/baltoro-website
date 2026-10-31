@@ -52,6 +52,7 @@ const nextConfig: NextConfig = {
   // Fonts read from disk by the Gem Passport PDF and share images must ship with those routes
   outputFileTracingIncludes: {
     '/passport/[sku]': ['./src/assets/fonts/**'],
+    '/trade/price-list.pdf': ['./src/assets/fonts/**'],
     '/gems/[gem]/[slug]/opengraph-image*': ['./src/assets/fonts/**'],
   },
   redirects,

@@ -16,6 +16,7 @@ import { SellerProfiles } from './collections/SellerProfiles'
 import { Stones } from './collections/Stones'
 import { Deals } from './collections/commerce/Deals'
 import { MARKETPLACE_COLLECTIONS } from './collections/marketplace'
+import { TRADE_COLLECTIONS } from './collections/trade'
 import { Orders } from './collections/commerce/Orders'
 import { Notifications, PaymentProofs, RateLimits, SavedSearches } from './collections/commerce/Private'
 import { Subscribers } from './collections/Subscribers'
@@ -28,6 +29,7 @@ import { marketplaceAdminEndpoints } from './endpoints/marketplace-admin'
 import { deleteSamplesEndpoint } from './endpoints/samples'
 import { runScheduledChecks, savedSearchAlerts } from './lib/commerce/scheduled'
 import { Counters } from './lib/counters'
+import { tradeArrivalAlerts } from './lib/trade/quotes'
 import { plugins } from './plugins'
 import { defaultLexical } from '@/fields/defaultLexical'
 import { getServerSideURL } from './utilities/getURL'
@@ -117,6 +119,7 @@ export default buildConfig({
     RateLimits,
     Counters,
     ...MARKETPLACE_COLLECTIONS,
+    ...TRADE_COLLECTIONS,
     Pages,
     Posts,
     Categories,
@@ -163,8 +166,11 @@ export default buildConfig({
         slug: 'savedSearchAlert',
         inputSchema: [{ name: 'stoneId', type: 'number', required: true }],
         handler: async ({ input, req }) => {
-          const sent = await savedSearchAlerts(req.payload, (input as { stoneId: number }).stoneId)
-          return { output: { sent } }
+          const { stoneId } = input as { stoneId: number }
+          const sent = await savedSearchAlerts(req.payload, stoneId)
+          // Trade buyers' new-arrival emails by gem type (spec 10)
+          const trade = await tradeArrivalAlerts(req.payload, stoneId)
+          return { output: { sent: sent + trade } }
         },
       },
     ],

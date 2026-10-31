@@ -16,13 +16,15 @@ const payloadP = () => getPayload({ config: configPromise })
 
 export async function addToCart(form: FormData) {
   const sku = String(form.get('sku') ?? '')
-  const payload = await payloadP()
+  const [payload, user] = await Promise.all([payloadP(), currentUser()])
+  // As the visitor: trade-only stones can be added only by trade buyers
   const res = await payload.find({
     collection: 'stones',
     where: { and: [{ sku: { equals: sku } }, { status: { equals: 'live' } }] },
     limit: 1,
     depth: 0,
     overrideAccess: false,
+    ...(user ? { user: { ...user, collection: 'users' as const } } : {}),
   })
   if (res.docs[0]) await writeCart([...(await readCart()), res.docs[0].id])
   redirect('/cart')

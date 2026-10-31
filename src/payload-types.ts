@@ -94,6 +94,9 @@ export interface Config {
     reviews: Review;
     reports: Report;
     payouts: Payout;
+    'trade-tiers': TradeTier;
+    'trade-applications': TradeApplication;
+    'quote-requests': QuoteRequest;
     pages: Page;
     posts: Post;
     categories: Category;
@@ -142,6 +145,9 @@ export interface Config {
     reviews: ReviewsSelect<false> | ReviewsSelect<true>;
     reports: ReportsSelect<false> | ReportsSelect<true>;
     payouts: PayoutsSelect<false> | PayoutsSelect<true>;
+    'trade-tiers': TradeTiersSelect<false> | TradeTiersSelect<true>;
+    'trade-applications': TradeApplicationsSelect<false> | TradeApplicationsSelect<true>;
+    'quote-requests': QuoteRequestsSelect<false> | QuoteRequestsSelect<true>;
     pages: PagesSelect<false> | PagesSelect<true>;
     posts: PostsSelect<false> | PostsSelect<true>;
     categories: CategoriesSelect<false> | CategoriesSelect<true>;
@@ -312,6 +318,14 @@ export interface User {
   roles: ('owner' | 'staff' | 'buyer' | 'seller' | 'trade')[];
   accountStatus: 'active' | 'suspended' | 'banned';
   sellerProfile?: (number | null) | SellerProfile;
+  /**
+   * Wholesale price level (with the Trade role).
+   */
+  tradeTier?: (number | null) | TradeTier;
+  /**
+   * Gem types this trade buyer wants new-arrival emails for. They change it on the site.
+   */
+  tradeAlerts?: (number | GemType)[] | null;
   displayCurrency?: ('USD' | 'EUR' | 'GBP' | 'AED' | 'HKD' | 'CNY' | 'THB' | 'INR' | 'PKR') | null;
   /**
    * Saved stones
@@ -575,6 +589,34 @@ export interface PayoutMethod {
   createdAt: string;
 }
 /**
+ * Wholesale price levels. A buyer in a higher tier also gets the prices of lower tiers when that is cheaper.
+ *
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "trade-tiers".
+ */
+export interface TradeTier {
+  id: number;
+  name: string;
+  /**
+   * Short code, e.g. trade or trade-plus
+   */
+  slug: string;
+  /**
+   * 1 = basic trade, 2 = better, and so on.
+   */
+  rank: number;
+  /**
+   * For BALTORO's own stones without a trade price: this % off the listed price. Leave empty for none. Never applied to other sellers' stones.
+   */
+  houseDiscountPercent?: number | null;
+  /**
+   * What this tier gets. Shown to approved trade buyers.
+   */
+  description?: string | null;
+  updatedAt: string;
+  createdAt: string;
+}
+/**
  * Every stone on the site. Only Live, Reserved and Sold stones are public.
  *
  * This interface was referenced by `Config`'s JSON-Schema
@@ -724,6 +766,16 @@ export interface Stone {
     moq?: number | null;
     tradePrice?: number | null;
     tradePlusPrice?: number | null;
+    /**
+     * Price per trade tier, in the same unit as the listed price (per stone, per carat…).
+     */
+    prices?:
+      | {
+          tier: number | TradeTier;
+          price: number;
+          id?: string | null;
+        }[]
+      | null;
   };
   shipsFrom?: {
     country?: string | null;
@@ -1168,7 +1220,7 @@ export interface SellerApplication {
  */
 export interface IdDocument {
   id: number;
-  purpose: 'id' | 'selfie' | 'business';
+  purpose: 'id' | 'selfie' | 'business' | 'trade';
   uploadedBy: number | User;
   prefix?: string | null;
   _objectKey?: string | null;
@@ -1254,6 +1306,10 @@ export interface Offer {
    */
   acceptedPrice?: number | null;
   acceptedUntil?: string | null;
+  /**
+   * Set when this price came from a trade quote
+   */
+  quote?: (number | null) | QuoteRequest;
   history?:
     | {
         at?: string | null;
@@ -1263,6 +1319,50 @@ export interface Offer {
         id?: string | null;
       }[]
     | null;
+  updatedAt: string;
+  createdAt: string;
+}
+/**
+ * Quotes are answered on the site: open the request link shown in each record.
+ *
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "quote-requests".
+ */
+export interface QuoteRequest {
+  id: number;
+  number: string;
+  status: 'open' | 'quoted' | 'declined' | 'withdrawn';
+  buyer: number | User;
+  seller: number | SellerProfile;
+  sellerUser?: (number | null) | User;
+  isHouse?: boolean | null;
+  /**
+   * The buyer's note
+   */
+  note?: string | null;
+  items?:
+    | {
+        stone: number | Stone;
+        sku?: string | null;
+        title?: string | null;
+        /**
+         * Quantity or size the buyer needs
+         */
+        request?: string | null;
+        /**
+         * Total for this listing, in the stone currency
+         */
+        quotedPrice?: number | null;
+        currency?: string | null;
+        id?: string | null;
+      }[]
+    | null;
+  /**
+   * The seller's message with the quote
+   */
+  reply?: string | null;
+  validUntil?: string | null;
+  quotedAt?: string | null;
   updatedAt: string;
   createdAt: string;
 }
@@ -1334,6 +1434,40 @@ export interface Payout {
   reference: string;
   paidAt: string;
   recordedBy?: (number | null) | User;
+  updatedAt: string;
+  createdAt: string;
+}
+/**
+ * Approve with a tier, reject, or ask for more information with the panel at the top.
+ *
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "trade-applications".
+ */
+export interface TradeApplication {
+  id: number;
+  status: 'submitted' | 'more_info' | 'approved' | 'rejected';
+  user: number | User;
+  businessName: string;
+  businessType?: ('jeweler' | 'designer' | 'dealer' | 'cutter' | 'manufacturer' | 'retailer') | null;
+  country?: string | null;
+  /**
+   * Website or social media page
+   */
+  website?: string | null;
+  /**
+   * Expected monthly volume, as the applicant wrote it
+   */
+  monthlyVolume?: string | null;
+  gems?: (number | GemType)[] | null;
+  message?: string | null;
+  documents?: (number | IdDocument)[] | null;
+  tier?: (number | null) | TradeTier;
+  /**
+   * Shown to the applicant.
+   */
+  decisionNote?: string | null;
+  decidedAt?: string | null;
+  internalNotes?: string | null;
   updatedAt: string;
   createdAt: string;
 }
@@ -2159,6 +2293,18 @@ export interface PayloadLockedDocument {
         value: number | Payout;
       } | null)
     | ({
+        relationTo: 'trade-tiers';
+        value: number | TradeTier;
+      } | null)
+    | ({
+        relationTo: 'trade-applications';
+        value: number | TradeApplication;
+      } | null)
+    | ({
+        relationTo: 'quote-requests';
+        value: number | QuoteRequest;
+      } | null)
+    | ({
         relationTo: 'pages';
         value: number | Page;
       } | null)
@@ -2481,6 +2627,13 @@ export interface StonesSelect<T extends boolean = true> {
         moq?: T;
         tradePrice?: T;
         tradePlusPrice?: T;
+        prices?:
+          | T
+          | {
+              tier?: T;
+              price?: T;
+              id?: T;
+            };
       };
   shipsFrom?:
     | T
@@ -2570,6 +2723,8 @@ export interface UsersSelect<T extends boolean = true> {
   roles?: T;
   accountStatus?: T;
   sellerProfile?: T;
+  tradeTier?: T;
+  tradeAlerts?: T;
   displayCurrency?: T;
   wishlist?: T;
   addresses?:
@@ -2914,6 +3069,7 @@ export interface OffersSelect<T extends boolean = true> {
   expiresAt?: T;
   acceptedPrice?: T;
   acceptedUntil?: T;
+  quote?: T;
   history?:
     | T
     | {
@@ -2982,6 +3138,70 @@ export interface PayoutsSelect<T extends boolean = true> {
   reference?: T;
   paidAt?: T;
   recordedBy?: T;
+  updatedAt?: T;
+  createdAt?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "trade-tiers_select".
+ */
+export interface TradeTiersSelect<T extends boolean = true> {
+  name?: T;
+  slug?: T;
+  rank?: T;
+  houseDiscountPercent?: T;
+  description?: T;
+  updatedAt?: T;
+  createdAt?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "trade-applications_select".
+ */
+export interface TradeApplicationsSelect<T extends boolean = true> {
+  status?: T;
+  user?: T;
+  businessName?: T;
+  businessType?: T;
+  country?: T;
+  website?: T;
+  monthlyVolume?: T;
+  gems?: T;
+  message?: T;
+  documents?: T;
+  tier?: T;
+  decisionNote?: T;
+  decidedAt?: T;
+  internalNotes?: T;
+  updatedAt?: T;
+  createdAt?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "quote-requests_select".
+ */
+export interface QuoteRequestsSelect<T extends boolean = true> {
+  number?: T;
+  status?: T;
+  buyer?: T;
+  seller?: T;
+  sellerUser?: T;
+  isHouse?: T;
+  note?: T;
+  items?:
+    | T
+    | {
+        stone?: T;
+        sku?: T;
+        title?: T;
+        request?: T;
+        quotedPrice?: T;
+        currency?: T;
+        id?: T;
+      };
+  reply?: T;
+  validUntil?: T;
+  quotedAt?: T;
   updatedAt?: T;
   createdAt?: T;
 }

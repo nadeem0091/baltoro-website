@@ -137,3 +137,25 @@ Newest at the bottom. Each entry: what we chose, why, and what we gave up.
 **Translations:** all seller-area and marketplace strings are in `en.json` (namespaces `account`, `selling`, `market`), ready for Urdu. `node scripts/check-i18n.mjs` checks no key is missing.
 
 **Server action uploads** (payment proofs, ID documents) allow up to 12 MB per request (`next.config.ts`); each action still checks type and size. Note for Vercel: its functions accept about 4.5 MB per request, which is why the browser shrinks photos first.
+
+## 2026-10-30: Phase 6 (Trade portal)
+
+**Trade tiers are a collection the Owner manages** (`trade-tiers`: name, rank, optional description). Two starting tiers, "Trade" and "Trade Plus", are created by the seed with no discounts; the Owner sets everything else. A buyer in a higher tier also gets a lower tier's price when that is cheaper, never the other way round.
+
+**Trade prices live on each stone, per tier** (Trade tab → Trade prices), in the same unit as the listed price. Sellers can set their own in the listing wizard (optional). A tier's optional "house discount" applies only to BALTORO's own stones that have no trade price; it is never applied to other sellers' stones, because it would cut their payout without their agreement. A "trade price" that is not below the listed price is ignored.
+
+**Trade prices never leave the server raw.** The stone's trade fields stay readable only by its seller and staff (the trade buyer cannot read them through the API either). The trade catalog, trade stone page, bag, checkout and price lists compute the one price for the signed-in buyer's tier on the server; other tiers' prices never reach the browser. Public pages, sitemaps (Phase 8), structured data and share images use the public safe views, which have no trade fields.
+
+**Trade-only stones** are hidden by the stones access rule from everyone except approved trade buyers, their seller and staff. Public catalog pages are computed as an anonymous visitor, so they never include them; checkout refuses them for non-trade buyers.
+
+**Checkout charges trade prices automatically** to approved trade buyers (the order line says "trade price"). Commission is taken from the price actually paid.
+
+**Quote requests** (the "request-a-quote basket"): trade buyers collect stones in a quote list (a cookie of stone ids, like the bag) and send one request, which is split into one request per seller. The seller (or BALTORO staff for BALTORO's own stones) answers on the site with a total price per listing and a validity period. Each answered price is stored as an accepted offer for that buyer, so the existing checkout applies it with no new payment path. Listings are still sold whole; "quantity or size you need" is a note to the seller.
+
+**Price lists** (CSV and PDF) are generated on request for the signed-in trade buyer only, with the catalog's filters, never cached, marked confidential and named for the buyer.
+
+**New-arrival emails for trade buyers** by gem type (chosen at application, editable on the trade catalog page) run in the same job as saved-search alerts when a stone goes live.
+
+**Old trade price columns kept.** Phase 1 had two fixed fields (`tradePrice`, `tradePlusPrice`). They are kept hidden and unused instead of being dropped, so no data is deleted; a later migration can remove them.
+
+**Tests:** `server-only` is aliased to an empty module in Vitest so server data code can be tested directly.

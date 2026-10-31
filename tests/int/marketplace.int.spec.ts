@@ -5,6 +5,7 @@ import { afterAll, beforeAll, describe, expect, it } from 'vitest'
 
 import { MASK } from '@/domain/masking'
 import { checkout } from '@/lib/commerce/checkout'
+import { cleanupTestAccounts } from './cleanup'
 import { act, actOnOrder, DealError } from '@/lib/commerce/deal-service'
 import { leaveReview, makeOffer, openThread, respondToOffer, sendMessage } from '@/lib/marketplace/conversations'
 import { moderateListing, saveListing, type ListingInput } from '@/lib/marketplace/listings'
@@ -44,7 +45,7 @@ async function makeUser(email: string, roles: User['roles']) {
     collection: 'users',
     overrideAccess: true,
     disableVerificationEmail: true,
-    data: { email, password: 'test-password-12345', name: `Test ${email.split('@')[0]}`, roles, accountStatus: 'active', _verified: true, isSample: true },
+    data: { email, password: 'test-password-12345', name: `Test ${email.split('@')[0]}`, roles, accountStatus: 'active', _verified: true, isSample: !roles?.includes('owner') },
   }) as Promise<User>
 }
 
@@ -68,6 +69,8 @@ const file = async (name: string) => {
 
 beforeAll(async () => {
   payload = await getPayload({ config })
+  // Clear anything an interrupted earlier run left behind
+  await cleanupTestAccounts(payload, 'test-mkt-')
   const s = await payload.findGlobal({ slug: 'marketplace-settings', depth: 0, overrideAccess: true })
   settingsBefore = { marketplaceCheckout: s.marketplaceCheckout, minPhotos: s.minPhotos }
   await payload.updateGlobal({ slug: 'marketplace-settings', data: { marketplaceCheckout: true, minPhotos: 3 }, overrideAccess: true, context: { disableRevalidate: true } })
@@ -81,31 +84,7 @@ beforeAll(async () => {
 })
 
 afterAll(async () => {
-  const users = [owner, staff, sellerA, sellerB, buyer, otherBuyer].filter(Boolean)
-  const ids = users.map((u) => u.id)
-  const del = (collection: Parameters<Payload['delete']>[0]['collection'], where: object) =>
-    payload.delete({ collection, where: where as never, overrideAccess: true }).catch(() => null)
-  await del('payouts', { sellerUser: { in: ids } })
-  await del('reviews', { author: { in: ids } })
-  const threads = await payload.find({ collection: 'threads', where: { buyer: { in: ids } }, depth: 0, limit: 100, overrideAccess: true })
-  for (const t of threads.docs) await del('messages', { thread: { equals: t.id } })
-  await del('threads', { buyer: { in: ids } })
-  await del('offers', { buyer: { in: ids } })
-  const orders = await payload.find({ collection: 'orders', where: { buyer: { in: ids } }, depth: 0, limit: 100, overrideAccess: true })
-  for (const o of orders.docs) {
-    await del('deals', { order: { equals: o.id } })
-    await del('payment-proofs', { order: { equals: o.id } })
-    await payload.delete({ collection: 'orders', id: o.id, overrideAccess: true })
-  }
-  await del('stones', { sellerUser: { in: ids } })
-  await del('seller-applications', { user: { in: ids } })
-  await del('seller-profiles', { user: { in: ids } })
-  await del('id-documents', { uploadedBy: { in: ids } })
-  await del('payout-methods', { user: { in: ids } })
-  await del('reports', { reporter: { in: ids } })
-  for (const id of mediaIds) await payload.delete({ collection: 'media', id, overrideAccess: true }).catch(() => null)
-  await del('notifications', { user: { in: ids } })
-  for (const id of ids) await payload.delete({ collection: 'users', id, overrideAccess: true }).catch(() => null)
+  await cleanupTestAccounts(payload, 'test-mkt-')
   await payload.updateGlobal({ slug: 'marketplace-settings', data: settingsBefore, overrideAccess: true, context: { disableRevalidate: true } })
 })
 

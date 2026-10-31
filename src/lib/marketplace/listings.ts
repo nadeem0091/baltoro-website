@@ -45,8 +45,12 @@ export const listingSchema = z.object({
   shortDescription: z.string().trim().max(280).optional(),
   shipsFromCity: z.string().trim().max(80).optional(),
   shipsFromCountry: z.string().trim().max(80).optional(),
+  // Optional trade (wholesale) terms, per tier the Owner manages (spec 10)
+  tradePrices: z.array(z.object({ tier: z.number().int(), price: z.string() })).max(10).default([]),
+  tradeOnly: z.boolean().default(false),
+  moq: z.number().int().min(1).max(100000).optional(),
 })
-export type ListingInput = z.infer<typeof listingSchema>
+export type ListingInput = z.input<typeof listingSchema>
 
 const KEY_FACTS = ['gemType', 'nature', 'treatment', 'carats', 'grams', 'images'] as const
 
@@ -107,6 +111,14 @@ export async function saveListing(
     if (v.priceOnRequest && seller.level !== 'trusted') throw new MarketplaceError('Please set a price. "Price on request" is for Trusted sellers.')
     if (!v.priceOnRequest && (price === null || price <= 0)) throw new MarketplaceError('Please set a price.')
   }
+  const tradePrices: { tier: number; price: number }[] = []
+  for (const tp of v.tradePrices) {
+    if (!tp.price.trim()) continue
+    const amount = parseMajorInput(tp.price)
+    if (amount === null || amount <= 0) throw new MarketplaceError('Check your trade prices: numbers only, for example 950.')
+    if (price !== null && !v.priceOnRequest && amount >= price) throw new MarketplaceError('A trade price must be lower than your listed price.')
+    tradePrices.push({ tier: tp.tier, price: amount })
+  }
   if (v.acceptOffers && minimumOffer !== null && price !== null && minimumOffer > price)
     throw new MarketplaceError('Your minimum offer cannot be higher than the price.')
   await assertOwnMedia(payload, user, [...v.images, ...v.videos])
@@ -157,6 +169,7 @@ export async function saveListing(
     minimumOffer,
     shortDescription: v.shortDescription,
     shipsFrom: { city: v.shipsFromCity ?? seller.location?.city, country: v.shipsFromCountry ?? seller.location?.country },
+    trade: { tradeOnly: v.tradeOnly, moq: v.moq ?? null, prices: tradePrices },
     seller: seller.id,
     newArrival: true,
   }

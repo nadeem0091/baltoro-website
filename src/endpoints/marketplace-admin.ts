@@ -110,11 +110,13 @@ export const marketplaceAdminEndpoints: Endpoint[] = [
       const user = staffUser(req)
       if (!user) return json({ error: 'Forbidden' }, 403)
       const p = req.payload
-      const defs: { key: string; label: string; slug: 'deals' | 'stones' | 'seller-applications' | 'reports' | 'orders'; where: Where; ownerOnly?: boolean }[] = [
+      const defs: { key: string; label: string; slug: 'deals' | 'stones' | 'seller-applications' | 'reports' | 'orders' | 'trade-applications' | 'quote-requests'; where: Where; ownerOnly?: boolean }[] = [
         { key: 'payments', label: 'Payments to confirm', slug: 'orders', where: { status: { equals: 'payment_review' } }, ownerOnly: true },
         { key: 'quotes', label: 'Shipping quotes to set', slug: 'orders', where: { status: { equals: 'awaiting_quote' } } },
         { key: 'applications', label: 'Seller applications', slug: 'seller-applications', where: { status: { equals: 'submitted' } } },
         { key: 'listings', label: 'Listings to review', slug: 'stones', where: { status: { equals: 'pending' } } },
+        { key: 'trade', label: 'Trade applications', slug: 'trade-applications', where: { status: { equals: 'submitted' } } },
+        { key: 'quotes', label: 'Quote requests for BALTORO', slug: 'quote-requests', where: { and: [{ isHouse: { equals: true } }, { status: { equals: 'open' } }] } },
         { key: 'arriving', label: 'Stones arriving (Route A)', slug: 'deals', where: { status: { equals: 'shipped_to_baltoro' } } },
         { key: 'inspect', label: 'Stones to inspect', slug: 'deals', where: { status: { equals: 'received_at_baltoro' } } },
         { key: 'ship', label: 'Ready to ship to buyer', slug: 'deals', where: { status: { in: ['preparing', 'inspected'] } } },

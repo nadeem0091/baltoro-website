@@ -29,7 +29,7 @@ export function DealerTable({
   const th = 'px-3 py-3 text-start label font-medium text-mist whitespace-nowrap'
 
   return (
-    <div className="-mx-[var(--gutter)] overflow-x-auto px-[var(--gutter)]" tabIndex={0} aria-label="Stones table, scrolls sideways">
+    <div className="relative -mx-[var(--gutter)] overflow-x-auto px-[var(--gutter)]" tabIndex={0} aria-label="Stones table, scrolls sideways">
       <table className="w-full min-w-[980px] border-collapse text-[0.875rem]">
         <caption className="sr-only">Stones in dealer view. Column headers with links change the sort order.</caption>
         <thead className="border-y border-hairline">

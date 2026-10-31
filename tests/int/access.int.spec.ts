@@ -48,10 +48,12 @@ beforeAll(async () => {
   stoneOfA = await stoneOf(sellerA)
   stoneOfB = await stoneOf(sellerB)
   // Give A's stone private values that must never leak
+  const tier = (await payload.find({ collection: 'trade-tiers', where: { slug: { equals: 'trade' } }, limit: 1, depth: 0 })).docs[0]
+  if (!tier) throw new Error('Run `npm run seed` first: trade tiers are missing.')
   await payload.update({
     collection: 'stones',
     id: stoneOfA.id,
-    data: { acceptOffers: true, minimumOffer: 77700, trade: { tradePrice: 55500 } },
+    data: { acceptOffers: true, minimumOffer: 77700, trade: { prices: [{ tier: tier.id, price: 55500 }] } },
     context: { disableRevalidate: true },
   })
 })
@@ -75,7 +77,7 @@ describe('stones', () => {
   it('a seller sees the private fields of their own stone', async () => {
     const own = await payload.findByID({ collection: 'stones', id: stoneOfA.id, ...asUser(sellerA) })
     expect(own.minimumOffer).toBe(77700)
-    expect(own.trade?.tradePrice).toBe(55500)
+    expect(own.trade?.prices?.[0]?.price).toBe(55500)
   })
 
   it("another seller cannot see a seller's private fields", async () => {

@@ -7,6 +7,7 @@ import { commissionFor } from '@/lib/marketplace/listings'
 import { acceptedOfferPrice } from '@/lib/marketplace/conversations'
 import { maxSuffix, nextCounter } from '@/lib/counters'
 import { getRates } from '@/lib/currency'
+import { allTiers, tierOf, tradeUnitPrice } from '@/lib/trade/pricing'
 import type { Order, SellerProfile, Stone, User } from '@/payload-types'
 
 import { DealError } from './deal-service'
@@ -104,12 +105,21 @@ export async function checkout(
     const o = await acceptedOfferPrice(payload, user.id, s.id, now)
     if (o) offerPrices.set(s.id, o)
   }
-  const priceOf = (s: Stone) => offerPrices.get(s.id)?.price ?? linePrice(s)
+  // Approved trade buyers pay their tier's trade price (computed here, never sent from the browser)
+  const tiers = await allTiers(payload)
+  const tier = tierOf(user, tiers)
+  const tradeUnit = (s: Stone) => tradeUnitPrice(s, tier, tiers)
+  const tradeLine = (s: Stone) => {
+    const unit = tradeUnit(s)
+    return unit === null ? null : linePrice({ ...s, price: unit })
+  }
+  const priceOf = (s: Stone) => offerPrices.get(s.id)?.price ?? tradeLine(s) ?? linePrice(s)
 
   for (const s of found.docs) {
     const seller = s.seller as SellerProfile
     if (s.status !== 'live') throw new DealError(`${s.title} is no longer available.`)
     if (s.nature === 'imitation') throw new DealError(`${s.title} cannot be sold.`)
+    if (s.trade?.tradeOnly && !tier) throw new DealError(`${s.title} is for trade buyers only.`)
     if ((s.priceOnRequest && !offerPrices.has(s.id)) || priceOf(s) === null)
       throw new DealError(`${s.title} is priced on request. Please message us.`)
     if (!seller?.isHouse && !settings.marketplaceCheckout)
@@ -155,10 +165,10 @@ export async function checkout(
         const items = group.map((s) => ({
           stone: s.id,
           sku: s.sku ?? '',
-          title: (s.title ?? '') + (offerPrices.has(s.id) ? ' (accepted offer)' : ''),
+          title: (s.title ?? '') + (offerPrices.has(s.id) ? ' (agreed price)' : tradeLine(s) !== null ? ' (trade price)' : ''),
           unit: offerPrices.has(s.id) ? 'stone' : s.pricingUnit,
           quantity: 1,
-          unitPrice: offerPrices.get(s.id)?.price ?? s.price ?? 0,
+          unitPrice: offerPrices.get(s.id)?.price ?? tradeUnit(s) ?? s.price ?? 0,
           lineTotal: priceOf(s)!,
         }))
         const subtotal = items.reduce((n, i) => n + i.lineTotal, 0)

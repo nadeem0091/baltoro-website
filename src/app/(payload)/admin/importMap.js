@@ -15,6 +15,8 @@ import { FixedToolbarFeatureClient as FixedToolbarFeatureClient_e70f5e05f09f93e0
 import { FolderTableCell as FolderTableCell_f9c02e79a4aed9a3924487c0cd4cafb1 } from '@payloadcms/next/rsc'
 import { FolderField as FolderField_f9c02e79a4aed9a3924487c0cd4cafb1 } from '@payloadcms/next/rsc'
 import { ApplicationActions as ApplicationActions_4900668f45f0a0bd4306d5fbad694317 } from '@/components/admin/ApplicationActions'
+import { TradeApplicationActions as TradeApplicationActions_c85263bbe77f06b58cd41999d3bb96e3 } from '@/components/admin/TradeApplicationActions'
+import { QuoteLink as QuoteLink_c637ef5dde917f1b381d032cfc4b437d } from '@/components/admin/QuoteLink'
 import { HeadingFeatureClient as HeadingFeatureClient_e70f5e05f09f93e00b997edb1ef0c864 } from '@payloadcms/richtext-lexical/client'
 import { OverviewComponent as OverviewComponent_a8a977ebc872c5d5ea7ee689724c0860 } from '@payloadcms/plugin-seo/client'
 import { MetaTitleComponent as MetaTitleComponent_a8a977ebc872c5d5ea7ee689724c0860 } from '@payloadcms/plugin-seo/client'
@@ -53,6 +55,8 @@ export const importMap = {
   "@payloadcms/next/rsc#FolderTableCell": FolderTableCell_f9c02e79a4aed9a3924487c0cd4cafb1,
   "@payloadcms/next/rsc#FolderField": FolderField_f9c02e79a4aed9a3924487c0cd4cafb1,
   "@/components/admin/ApplicationActions#ApplicationActions": ApplicationActions_4900668f45f0a0bd4306d5fbad694317,
+  "@/components/admin/TradeApplicationActions#TradeApplicationActions": TradeApplicationActions_c85263bbe77f06b58cd41999d3bb96e3,
+  "@/components/admin/QuoteLink#QuoteLink": QuoteLink_c637ef5dde917f1b381d032cfc4b437d,
   "@payloadcms/richtext-lexical/client#HeadingFeatureClient": HeadingFeatureClient_e70f5e05f09f93e00b997edb1ef0c864,
   "@payloadcms/plugin-seo/client#OverviewComponent": OverviewComponent_a8a977ebc872c5d5ea7ee689724c0860,
   "@payloadcms/plugin-seo/client#MetaTitleComponent": MetaTitleComponent_a8a977ebc872c5d5ea7ee689724c0860,

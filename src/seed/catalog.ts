@@ -128,6 +128,14 @@ export async function seedCatalog(payload: Payload) {
   for (const [i, l] of LABS.entries())
     ids.lab[l.name] = (await upsert(payload, 'labs', { ...l, order: (i + 1) * 10 })) as number
 
+  // Two starting trade tiers (spec 10 example). No discounts are set: the Owner decides those.
+  for (const [i, name] of ['Trade', 'Trade Plus'].entries()) {
+    const slug = name.toLowerCase().replace(/\s+/g, '-')
+    const found = await payload.find({ collection: 'trade-tiers', where: { slug: { equals: slug } }, limit: 1, depth: 0, overrideAccess: true })
+    if (!found.docs[0])
+      await payload.create({ collection: 'trade-tiers', overrideAccess: true, data: { name, slug, rank: i + 1 }, context: { disableRevalidate: true } })
+  }
+
   // BALTORO itself: the house seller. Location and story are for the owner to add.
   const house = await payload.find({ collection: 'seller-profiles', where: { isHouse: { equals: true } }, limit: 1 })
   const houseId =

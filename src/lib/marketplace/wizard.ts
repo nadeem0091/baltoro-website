@@ -12,12 +12,13 @@ import type { Media, SellerProfile, Stone } from '@/payload-types'
 export async function wizardOptions(payload: Payload, profile: SellerProfile): Promise<WizardOptions> {
   const list = (collection: 'gem-types' | 'treatments' | 'shapes' | 'origins') =>
     payload.find({ collection, depth: 0, limit: 200, sort: 'order', overrideAccess: false, pagination: false })
-  const [gems, treatments, shapes, origins, settings] = await Promise.all([
+  const [gems, treatments, shapes, origins, settings, tiers] = await Promise.all([
     list('gem-types'),
     list('treatments'),
     list('shapes'),
     list('origins'),
     payload.findGlobal({ slug: 'marketplace-settings', depth: 0, overrideAccess: true }),
+    payload.find({ collection: 'trade-tiers', depth: 0, limit: 20, sort: 'rank', overrideAccess: false, pagination: false }),
   ])
   return {
     gems: gems.docs.map((g) => ({ id: g.id, name: (g as { name: string }).name, color: (g as { color?: string }).color })),
@@ -27,6 +28,7 @@ export async function wizardOptions(payload: Payload, profile: SellerProfile): P
     forms: STONE_FORMS.map((f) => ({ value: f.value, label: f.label })),
     colors: COLOR_FAMILIES.map((c) => ({ value: c.value, label: c.label, hex: c.hex })),
     minPhotos: settings.minPhotos ?? 3,
+    tiers: tiers.docs.map((t) => ({ id: t.id, name: t.name })),
     trusted: profile.level === 'trusted',
     allowLabCreated: Boolean(settings.allowLabCreated) && !settings.naturalOnly,
   }
@@ -42,11 +44,13 @@ const media = (list: Stone['images']) =>
     .map((m) => ({ id: m.id, url: m.url! }))
 
 export function wizardInitial(s: Stone | null): WizardInitial {
-  if (!s) return { id: null, status: null, images: [], videos: [], values: {} }
+  if (!s) return { id: null, status: null, images: [], videos: [], values: {}, tradePrices: {} }
   return {
     id: s.id,
     status: s.status,
     images: media(s.images),
+    // The seller's own trade terms (theirs to see and edit)
+    tradePrices: Object.fromEntries((s.trade?.prices ?? []).map((p) => [String(rel(p.tier)), money(p.price)])),
     videos: media(s.videos as Stone['images']),
     values: {
       gemType: rel(s.gemType),
@@ -76,6 +80,8 @@ export function wizardInitial(s: Stone | null): WizardInitial {
       shortDescription: s.shortDescription ?? '',
       shipsFromCity: s.shipsFrom?.city ?? '',
       shipsFromCountry: s.shipsFrom?.country ?? '',
+      tradeOnly: Boolean(s.trade?.tradeOnly),
+      moq: str(s.trade?.moq),
     },
   }
 }

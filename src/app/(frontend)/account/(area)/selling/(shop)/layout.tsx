@@ -21,6 +21,7 @@ export default async function ShopLayout({ children }: { children: ReactNode }) 
     { href: '/account/selling/listings', label: t('listings') },
     { href: '/account/messages', label: t('messages') },
     { href: '/account/selling/offers', label: t('offers') },
+    { href: '/account/quotes', label: t('quotes') },
     { href: '/account/selling/deals', label: t('deals') },
     { href: '/account/selling/earnings', label: t('earnings') },
     { href: '/account/selling/reviews', label: t('reviews') },

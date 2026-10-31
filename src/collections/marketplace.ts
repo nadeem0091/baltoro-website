@@ -129,6 +129,7 @@ export const IdDocuments: CollectionConfig = {
         { label: 'Identity document', value: 'id' },
         { label: 'Selfie holding the document', value: 'selfie' },
         { label: 'Business document', value: 'business' },
+        { label: 'Trade application document', value: 'trade' },
       ],
     },
     { name: 'uploadedBy', type: 'relationship', relationTo: 'users', required: true, index: true },
@@ -250,6 +251,7 @@ export const Offers: CollectionConfig = {
     { name: 'expiresAt', type: 'date', index: true },
     { name: 'acceptedPrice', type: 'number', admin: { description: 'Price the buyer may check out at' } },
     { name: 'acceptedUntil', type: 'date' },
+    { name: 'quote', type: 'relationship', relationTo: 'quote-requests', admin: { description: 'Set when this price came from a trade quote' } },
     {
       name: 'history',
       type: 'array',

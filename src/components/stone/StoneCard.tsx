@@ -1,11 +1,10 @@
-import Image from 'next/image'
 import Link from 'next/link'
 import { getTranslations } from 'next-intl/server'
 
 import { BaltoroStoneMark, BaltoroVerifiedMark, VerifiedSellerMark } from '@/components/brand/Marks'
 import { Price } from '@/components/layout/SiteState'
+import { CloudinaryImage } from '@/components/ui/CloudinaryImage'
 import { Tag } from '@/components/ui/Tag'
-import { cloudinaryLoader } from '@/lib/cloudinary/loader'
 import { keySpecs } from '@/lib/format'
 import { stoneHref } from '@/lib/links'
 import type { StoneCardView } from '@/lib/views/stone'
@@ -41,8 +40,7 @@ export async function StoneCard({ stone, priority, className }: Props) {
           <div className="spotlight absolute inset-[1px] -z-0" />
           <div className="absolute inset-0 transition-transform duration-[900ms] ease-gem group-hover:scale-[1.035]">
             {stone.image ? (
-              <Image
-                loader={cloudinaryLoader}
+              <CloudinaryImage
                 src={stone.image.url}
                 alt={stone.image.alt}
                 fill

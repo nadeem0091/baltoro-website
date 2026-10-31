@@ -1,6 +1,6 @@
 import type { Access, CollectionConfig, FieldAccess, Where } from 'payload'
 
-import { isSellerUser, isStaffUser, staffField, staffOrDocUserField } from '@/access'
+import { isSellerUser, isStaffUser, isTradeUser, staffField, staffOrDocUserField } from '@/access'
 import { colorFamilyOptions } from '@/domain/colors'
 import { LISTING_CURRENCIES } from '@/domain/money'
 import { moneyField } from '@/fields/money'
@@ -27,7 +27,10 @@ export const STONE_STATUSES = [
 const readStones: Access = ({ req: { user } }) => {
   if (isStaffUser(user)) return true
   // Public: listed statuses, from sellers who are not suspended or banned (spec 9.3)
-  const isPublic: Where = { and: [{ status: { in: [...PUBLIC_STATUSES] } }, { 'seller.status': { equals: 'active' } }] }
+  const listed: Where[] = [{ status: { in: [...PUBLIC_STATUSES] } }, { 'seller.status': { equals: 'active' } }]
+  // Trade-only stones are visible to approved trade buyers only (spec 10)
+  if (!isTradeUser(user)) listed.push({ or: [{ 'trade.tradeOnly': { equals: false } }, { 'trade.tradeOnly': { exists: false } }] })
+  const isPublic: Where = { and: listed }
   if (user?.collection === 'users') {
     const where: Where = { or: [isPublic, { sellerUser: { equals: user.id } }] }
     return where
@@ -384,8 +387,24 @@ export const Stones: CollectionConfig = {
               fields: [
                 { name: 'tradeOnly', type: 'checkbox', defaultValue: false },
                 { name: 'moq', type: 'number', label: 'Minimum order quantity', min: 1 },
-                moneyField({ name: 'tradePrice', currencyPath: 'currency' }),
-                moneyField({ name: 'tradePlusPrice', currencyPath: 'currency' }),
+                // Phase 1 fields, replaced by `prices` (per tier). Kept hidden so no data is dropped; not used anywhere.
+                moneyField({ name: 'tradePrice', admin: { hidden: true } }),
+                moneyField({ name: 'tradePlusPrice', admin: { hidden: true } }),
+                {
+                  name: 'prices',
+                  type: 'array',
+                  labels: { singular: 'Trade price', plural: 'Trade prices' },
+                  admin: { description: 'Price per trade tier, in the same unit as the listed price (per stone, per carat…).' },
+                  fields: [
+                    {
+                      type: 'row',
+                      fields: [
+                        { name: 'tier', type: 'relationship', relationTo: 'trade-tiers', required: true },
+                        moneyField({ name: 'price', required: true, currencyPath: 'currency' }),
+                      ],
+                    },
+                  ],
+                },
               ],
             },
           ],

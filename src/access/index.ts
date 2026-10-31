@@ -26,6 +26,7 @@ export function isActive(user: MaybeUser): boolean {
 export const isOwnerUser = (user: MaybeUser) => isActive(user) && hasRole(user, 'owner')
 export const isStaffUser = (user: MaybeUser) => isActive(user) && hasRole(user, 'owner', 'staff')
 export const isSellerUser = (user: MaybeUser) => isActive(user) && hasRole(user, 'seller')
+export const isTradeUser = (user: MaybeUser) => isActive(user) && hasRole(user, 'trade')
 
 // ── Collection access ────────────────────────────────────────────────
 

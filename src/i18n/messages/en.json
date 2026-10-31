@@ -82,7 +82,9 @@
       "settings": "Settings & addresses",
       "sellerArea": "Seller area",
       "startSelling": "Start selling",
-      "signOut": "Sign out"
+      "signOut": "Sign out",
+      "quotes": "Quotes",
+      "tradeCatalog": "Trade catalog"
     }
   },
   "selling": {
@@ -101,7 +103,8 @@
       "verified": "Verified Seller",
       "levelNew": "New seller",
       "levelTrusted": "Trusted seller",
-      "suspended": "Your shop is suspended. Please contact BALTORO."
+      "suspended": "Your shop is suspended. Please contact BALTORO.",
+      "quotes": "Quotes"
     },
     "overview": {
       "title": "Overview",
@@ -276,6 +279,14 @@
         "empty": "Set a price to see what you will receive.",
         "receive": "You will receive",
         "detail": "{price} minus BALTORO’s {percent}% commission ({commission})"
+      },
+      "trade": {
+        "title": "Trade prices (optional)",
+        "intro": "Approved trade buyers (jewelers, dealers) see these instead of your listed price. Leave empty to sell at your listed price only.",
+        "price": "{tier} price",
+        "moq": "Minimum order quantity",
+        "moqHint": "For parcels and beads, if you have one.",
+        "only": "Trade only: show this stone to approved trade buyers only"
       }
     },
     "offers": {
@@ -456,7 +467,9 @@
       },
       "fees": {
         "title": "Fees",
-        "body": ["Your commission is {percent}% of the price. You see exactly what you will receive before you publish, and on every deal."]
+        "body": [
+          "Your commission is {percent}% of the price. You see exactly what you will receive before you publish, and on every deal."
+        ]
       },
       "payouts": {
         "title": "Getting paid",
@@ -564,6 +577,41 @@
       },
       "details": "Details",
       "submit": "Send report"
+    },
+    "quotes": {
+      "title": "Quotes",
+      "intro": "Trade quote requests: the ones you sent, and the ones sent to you as a seller.",
+      "sent": "Your request was sent. Each seller answers with a price you can pay at checkout.",
+      "empty": "No quote requests yet.",
+      "all": "All quotes",
+      "to": "To {name}",
+      "from": "From {name}",
+      "stones": "{count, plural, one {# stone} other {# stones}}",
+      "status": {
+        "open": "Waiting for prices",
+        "quoted": "Quoted",
+        "declined": "Declined",
+        "withdrawn": "Withdrawn"
+      },
+      "buyerNote": "Note from the buyer",
+      "sellerNote": "Message from the seller",
+      "declinedNote": "Why there is no offer",
+      "notQuoted": "No price",
+      "validUntil": "These prices are held for you until {date}.",
+      "addToBag": "Add quoted stones to bag",
+      "checkoutNote": "At checkout the quoted prices are applied automatically, and you pay through Secure Deal as usual.",
+      "expired": "These prices have expired. You can send a new request from the trade catalog.",
+      "withdraw": "Withdraw this request",
+      "answer": {
+        "price": "Your price for this listing",
+        "listed": "Listed at",
+        "reply": "Message to the buyer (optional)",
+        "valid": "Prices are valid for",
+        "days": "days",
+        "send": "Send quote",
+        "decline": "No offer",
+        "sending": "Sending…"
+      }
     }
   }
 }

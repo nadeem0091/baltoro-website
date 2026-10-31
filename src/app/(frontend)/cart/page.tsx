@@ -13,6 +13,7 @@ import { CARD_POPULATE } from '@/lib/catalog/queries'
 import { countryName } from '@/lib/countries'
 import { linePrice } from '@/lib/commerce/checkout'
 import { acceptedOfferPrice } from '@/lib/marketplace/conversations'
+import { tradeLinePrices } from '@/lib/trade/catalog'
 import { stoneHref } from '@/lib/links'
 import { currentUser } from '@/lib/security'
 import { getPublicMarketplaceFacts } from '@/lib/settings'
@@ -27,6 +28,8 @@ export default async function CartPage() {
     ? await payload.find({
         collection: 'stones',
         overrideAccess: false,
+        // As the visitor, so trade buyers keep trade-only stones in their bag
+        ...(user ? { user: { ...user, collection: 'users' as const } } : {}),
         where: { id: { in: ids } },
         depth: 1,
         limit: 30,
@@ -40,8 +43,15 @@ export default async function CartPage() {
     const o = await acceptedOfferPrice(payload, user.id, d.id)
     if (o) offers.set(d.id, o.price)
   }
+  const trade = await tradeLinePrices(payload, user, res.docs.map((d) => d.id))
   const items = res.docs
-    .map((d) => ({ view: toStoneCardView(d as never), total: offers.get(d.id) ?? linePrice(d as never), offer: offers.has(d.id), currency: d.currency }))
+    .map((d) => ({
+      view: toStoneCardView(d as never),
+      total: offers.get(d.id) ?? trade.get(d.id) ?? linePrice(d as never),
+      offer: offers.has(d.id),
+      tradePrice: !offers.has(d.id) && trade.has(d.id),
+      currency: d.currency,
+    }))
     .filter((x) => x.view !== null)
   const totals = new Map<string, number>()
   for (const i of items) if (i.view!.status === 'live' && i.total) totals.set(i.currency, (totals.get(i.currency) ?? 0) + i.total)
@@ -55,7 +65,7 @@ export default async function CartPage() {
         </h1>
         {items.length ? (
           <ul className="mt-10 border-t border-hairline">
-            {items.map(({ view: s, total, offer }) => (
+            {items.map(({ view: s, total, offer, tradePrice }) => (
               <li key={s!.id} className="grid grid-cols-[88px_1fr] gap-5 border-b border-hairline py-6 sm:grid-cols-[112px_1fr_auto]">
                 <Link href={stoneHref(s!)} className="block aspect-square overflow-hidden bg-basalt">
                   {s!.image ? (
@@ -83,7 +93,7 @@ export default async function CartPage() {
                 </div>
                 <p className="data col-start-2 text-ivory sm:col-start-auto">
                   {total && (s!.price || offer) ? formatMoney(total, s!.price?.currency ?? res.docs.find((d) => d.id === s!.id)!.currency) : 'On request'}
-                  {offer ? <span className="block text-[0.75rem] text-gold">Your accepted offer</span> : null}
+                  {offer ? <span className="block text-[0.75rem] text-gold">Your agreed price</span> : tradePrice ? <span className="block text-[0.75rem] text-gold">Trade price</span> : null}
                 </p>
               </li>
             ))}

@@ -21,6 +21,7 @@ export type WizardOptions = {
   forms: { value: string; label: string }[]
   colors: { value: string; label: string; hex: string }[]
   minPhotos: number
+  tiers: { id: number; name: string }[]
   trusted: boolean
   allowLabCreated: boolean
 }
@@ -31,6 +32,7 @@ export type WizardInitial = {
   images: { id: number; url: string }[]
   videos: { id: number; url: string }[]
   values: Partial<Record<keyof Draft, string | boolean>>
+  tradePrices: Record<string, string>
 }
 
 /** Everything the form holds, as typed (numbers stay text until saved). */
@@ -62,6 +64,8 @@ type Draft = {
   shortDescription: string
   shipsFromCity: string
   shipsFromCountry: string
+  tradeOnly: boolean
+  moq: string
 }
 
 const EMPTY: Draft = {
@@ -92,6 +96,8 @@ const EMPTY: Draft = {
   shortDescription: '',
   shipsFromCity: '',
   shipsFromCountry: '',
+  tradeOnly: false,
+  moq: '',
 }
 
 const STEPS = ['photos', 'what', 'size', 'nature', 'price', 'review'] as const
@@ -155,6 +161,7 @@ export function ListingWizard({ options, initial }: { options: WizardOptions; in
   const router = useRouter()
   const [step, setStep] = useState<Step>(initial.id ? 'review' : 'photos')
   const [d, setD] = useState<Draft>({ ...EMPTY, ...(initial.values as Partial<Draft>) })
+  const [tradePrices, setTradePrices] = useState<Record<string, string>>(initial.tradePrices)
   const [images, setImages] = useState(initial.images)
   const [videos, setVideos] = useState(initial.videos)
   const [id, setId] = useState(initial.id)
@@ -209,6 +216,9 @@ export function ListingWizard({ options, initial }: { options: WizardOptions; in
       shortDescription: d.shortDescription || undefined,
       shipsFromCity: d.shipsFromCity || undefined,
       shipsFromCountry: d.shipsFromCountry || undefined,
+      tradePrices: Object.entries(tradePrices).map(([tier, price]) => ({ tier: Number(tier), price })),
+      tradeOnly: d.tradeOnly,
+      moq: int(d.moq),
     }
   }
 
@@ -403,6 +413,29 @@ export function ListingWizard({ options, initial }: { options: WizardOptions; in
               {t('acceptOffers')}
             </label>
             {d.acceptOffers ? <Text label={t('fields.minimumOffer')} inputMode="decimal" value={d.minimumOffer} onChange={(v) => set('minimumOffer', v)} hint={t('hints.minimumOffer')} /> : null}
+            {options.tiers.length ? (
+              <fieldset className="grid gap-5 border-t border-hairline pt-6 sm:col-span-2 sm:grid-cols-2">
+                <legend className="sr-only">{t('trade.title')}</legend>
+                <div className="sm:col-span-2">
+                  <p className="text-ivory">{t('trade.title')}</p>
+                  <p className="mt-1 text-[0.875rem] text-mist">{t('trade.intro')}</p>
+                </div>
+                {options.tiers.map((tier) => (
+                  <Text
+                    key={tier.id}
+                    label={t('trade.price', { tier: tier.name })}
+                    inputMode="decimal"
+                    value={tradePrices[String(tier.id)] ?? ''}
+                    onChange={(v) => setTradePrices((p) => ({ ...p, [String(tier.id)]: v }))}
+                  />
+                ))}
+                <Text label={t('trade.moq')} inputMode="numeric" value={d.moq} onChange={(v) => set('moq', v)} hint={t('trade.moqHint')} />
+                <label className="flex items-start gap-3 self-end pb-3 text-[0.9375rem] text-mist">
+                  <input type="checkbox" className="mt-1 size-4 accent-[var(--gold)]" checked={d.tradeOnly} onChange={(e) => set('tradeOnly', e.target.checked)} />
+                  {t('trade.only')}
+                </label>
+              </fieldset>
+            ) : null}
           </div>
         ) : null}
 

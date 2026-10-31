@@ -95,6 +95,22 @@ export const Users: CollectionConfig = {
       admin: { position: 'sidebar' },
     },
     {
+      name: 'tradeTier',
+      type: 'relationship',
+      relationTo: 'trade-tiers',
+      // Set when a trade application is approved; only the Owner changes it
+      access: { create: ownerField, update: ownerField },
+      admin: { position: 'sidebar', description: 'Wholesale price level (with the Trade role).' },
+    },
+    {
+      name: 'tradeAlerts',
+      type: 'relationship',
+      relationTo: 'gem-types',
+      hasMany: true,
+      access: { create: staffField, update: staffField },
+      admin: { description: 'Gem types this trade buyer wants new-arrival emails for. They change it on the site.' },
+    },
+    {
       name: 'displayCurrency',
       type: 'select',
       defaultValue: 'USD',
