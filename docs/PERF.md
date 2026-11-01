@@ -86,4 +86,29 @@ Accessibility 100 on all three (collection was 98), Best Practices 100, SEO 100,
 - The collection and stone pages are built on every visit (cache MISS): about 0.8 s.
 - PageSpeed Insights tests from Google's servers, much closer to the US, so its numbers should be better than these. Its free API had used up its daily limit, so it couldn't be run here.
 
-**Next step for speed:** let the edge cache the collection and stone pages too. Today they are rebuilt for every visitor. This is the biggest remaining gain for visitors far from the US.
+**Next step for speed (done below):** let the edge cache the collection and stone pages too.
+
+## 1 Nov 2026, PageSpeed Insights (live site, after edge caching and image priority)
+
+These are Google's own numbers, the same tool as the owner's review, run at pagespeed.web.dev.
+
+| Page | Device | Perf | FCP | LCP | TBT | CLS | A11y | BP | SEO |
+|---|---|---|---|---|---|---|---|---|---|
+| Home | mobile | **98** | 1.1 s | 1.1 s | 30 ms | 0 | 100 | 100 | 100 |
+| Home | desktop | **100** | 0.3 s | 0.3 s | 40 ms | 0 | 100 | 100 | 100 |
+| Collection | mobile | **90** | 0.9 s | 3.4 s | 40 ms | 0 | 100 | 100 | 100 |
+| Collection | desktop | **100** | 0.3 s | 0.6 s | 0 ms | 0 | 100 | 100 | 100 |
+| Stone | mobile | **96** | 0.9 s | 2.7 s | 10 ms | 0 | 100 | 100 | 100 |
+
+The stone page was `/gems/aquamarine/7-86-ct-emerald-aquamarine-bal-aq-00023`. No "loaded too slowly" warning.
+
+**Before** (owner's review, 31 Oct): Performance 64, TBT 22,370 ms on mobile and 25,410 ms on desktop.
+
+**Still open: mobile LCP on listing and stone pages (3.4 s and 2.7 s, target 2.5 s).** On the collection, the largest paint is the first card's gem drawing:
+- 340 ms load delay;
+- 950 ms download, measured right after a deploy, when the drawing file was not yet in the edge cache;
+- 1,200 ms render delay, which is likely the phone drawing an SVG with hundreds of facets.
+
+Possible fixes:
+- serve the drawings above the fold as small WebP pictures instead of SVG;
+- real stone photos (Cloudinary, already optimized) will replace the drawings for most stones anyway.
