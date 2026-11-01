@@ -68,7 +68,7 @@ export function MediaStage({ media, title, sku, form, art, dimensions }: Props) 
   }, [enlarged])
 
   const placeholder = (
-    <GemArt form={form} shape={art.shape} color={art.color} seed={sku} label={`${title}, illustration`} className="h-full w-full" />
+    <GemArt form={form} shape={art.shape} color={art.color} seed={sku} label={`${title}, illustration`} className="h-full w-full" priority />
   )
 
   const main =

@@ -28,6 +28,8 @@ export function GemArt({ form, shape, color, seed, className, label, priority }:
       width={400}
       height={500}
       loading={priority ? 'eager' : 'lazy'}
+      // Above the fold it is often the largest paint: ask for it first
+      fetchPriority={priority ? 'high' : undefined}
       decoding="async"
       className={cn('object-contain', className)}
     />
