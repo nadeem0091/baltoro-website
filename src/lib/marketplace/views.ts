@@ -45,7 +45,7 @@ export async function stoneRefs(payload: Payload, ids: number[]): Promise<Map<nu
     limit: unique.length,
     overrideAccess: true,
     select: { title: true, sku: true, slug: true, gemType: true, images: true, price: true, currency: true, pricingUnit: true, status: true, priceOnRequest: true },
-    populate: { 'gem-types': { slug: true, color: true }, media: { url: true } },
+    populate: { 'gem-types': { slug: true, urlGem: true, color: true }, media: { url: true } },
   })
   for (const s of res.docs as Stone[]) {
     const gem = obj<GemType>(s.gemType)
@@ -55,7 +55,7 @@ export async function stoneRefs(payload: Payload, ids: number[]): Promise<Map<nu
       id: s.id,
       title: s.title ?? s.sku ?? 'Stone',
       sku: s.sku ?? '',
-      href: isPublic && gem?.slug && s.slug ? stoneHref({ slug: s.slug, gem: { slug: gem.slug } }) : null,
+      href: isPublic && gem?.slug && s.slug ? stoneHref({ slug: s.slug, gem: { slug: gem.slug, urlSlug: gem.urlGem } }) : null,
       image: cover?.url ?? null,
       color: gem?.color ?? '#C6A15B',
       price: typeof s.price === 'number' && !s.priceOnRequest ? { minor: s.price, currency: s.currency, unit: s.pricingUnit } : null,
@@ -266,7 +266,7 @@ export async function myListings(payload: Payload, user: User, status?: string[]
     limit: 300,
     sort: '-updatedAt',
     select: { title: true, sku: true, slug: true, status: true, gemType: true, images: true, price: true, currency: true, pricingUnit: true, priceOnRequest: true, stats: true, moderation: true, updatedAt: true },
-    populate: { 'gem-types': { slug: true, color: true }, media: { url: true } },
+    populate: { 'gem-types': { slug: true, urlGem: true, color: true }, media: { url: true } },
   })
   return (res.docs as Stone[]).map((s) => {
     const gem = obj<GemType>(s.gemType)
@@ -275,7 +275,7 @@ export async function myListings(payload: Payload, user: User, status?: string[]
       title: s.title ?? 'Untitled draft',
       sku: s.sku ?? '',
       status: s.status,
-      href: ['live', 'reserved', 'sold'].includes(s.status) && gem?.slug && s.slug ? stoneHref({ slug: s.slug, gem: { slug: gem.slug } }) : null,
+      href: ['live', 'reserved', 'sold'].includes(s.status) && gem?.slug && s.slug ? stoneHref({ slug: s.slug, gem: { slug: gem.slug, urlSlug: gem.urlGem } }) : null,
       image: obj<Media>(s.images?.[0])?.url ?? null,
       color: gem?.color ?? '#C6A15B',
       price: typeof s.price === 'number' && !s.priceOnRequest ? { minor: s.price, currency: s.currency, unit: s.pricingUnit } : null,

@@ -13,12 +13,23 @@ import { useCatalog } from './CatalogProvider'
 
 type ListKey = 'gem' | 'color' | 'form' | 'shape' | 'origin' | 'treatment' | 'nature' | 'shipsFrom'
 
-function Section({ title, children, open = true }: { title: string; children: ReactNode; open?: boolean }) {
+function Section({
+  title,
+  children,
+  open = true,
+}: {
+  title: string
+  children: ReactNode
+  open?: boolean
+}) {
   return (
     <details open={open} className="group border-b border-hairline py-5">
       <summary className="flex cursor-pointer list-none items-center justify-between [&::-webkit-details-marker]:hidden">
         <span className="label text-ivory/90">{title}</span>
-        <span aria-hidden className="text-mist transition-transform duration-500 ease-gem group-open:rotate-45">
+        <span
+          aria-hidden
+          className="text-mist transition-transform duration-500 ease-gem group-open:rotate-45"
+        >
           +
         </span>
       </summary>
@@ -49,6 +60,25 @@ function Check({
       </span>
       <span className="flex min-w-0 items-center gap-2">{children}</span>
     </label>
+  )
+}
+
+/** A gem or type checkbox: swatch, name and how many stones it has. */
+function GemCheck({
+  gem,
+  checked,
+  onChange,
+}: {
+  gem: FacetOptions['gems'][number]
+  checked: boolean
+  onChange: (v: boolean) => void
+}) {
+  return (
+    <Check checked={checked} onChange={onChange}>
+      <span aria-hidden className="size-2 shrink-0 rotate-45" style={{ background: gem.color }} />
+      <span className="min-w-0 flex-1 truncate">{gem.name}</span>
+      <span className="data text-[0.75rem] text-mist-dim">{gem.count}</span>
+    </Check>
   )
 }
 
@@ -140,20 +170,64 @@ export function FilterPanel({ options, className }: { options: FacetOptions; cla
 
   const toggle = (key: ListKey, value: string, on: boolean) => {
     const current = filters[key] as string[]
-    update({ [key]: on ? [...current, value] : current.filter((v) => v !== value) } as Partial<CatalogFilters>)
+    update({
+      [key]: on ? [...current, value] : current.filter((v) => v !== value),
+    } as Partial<CatalogFilters>)
   }
   const has = (key: ListKey, value: string) => (filters[key] as string[]).includes(value)
+  // Types (with live stones) directly beneath a gem, from the facet data
+  const typesOf = (slug: string | undefined) =>
+    slug ? options.gems.filter((g) => g.parent === slug) : []
 
   return (
     <div className={className}>
       {!fixed.gem ? (
         <Section title="Gem">
           <div className="grid gap-0.5">
-            {options.gems.map((g) => (
-              <Check key={g.slug} checked={has('gem', g.slug)} onChange={(on) => toggle('gem', g.slug, on)}>
-                <span aria-hidden className="size-2 shrink-0 rotate-45" style={{ background: g.color }} />
-                {g.name}
-              </Check>
+            {options.gems
+              .filter((g) => g.menuGem)
+              .map((g) => {
+                const types = typesOf(g.slug)
+                const open = has('gem', g.slug) || types.some((t) => has('gem', t.slug))
+                return (
+                  <div key={g.slug}>
+                    <GemCheck
+                      gem={g}
+                      checked={has('gem', g.slug)}
+                      onChange={(on) => toggle('gem', g.slug, on)}
+                    />
+                    {/* Its types appear once the gem is chosen (Update 02+03 B3) */}
+                    {open && types.length ? (
+                      <div
+                        className="ms-7 grid gap-0.5 border-s border-hairline ps-3"
+                        role="group"
+                        aria-label={`${g.name} types`}
+                      >
+                        {types.map((t) => (
+                          <GemCheck
+                            key={t.slug}
+                            gem={t}
+                            checked={has('gem', t.slug)}
+                            onChange={(on) => toggle('gem', t.slug, on)}
+                          />
+                        ))}
+                      </div>
+                    ) : null}
+                  </div>
+                )
+              })}
+          </div>
+        </Section>
+      ) : typesOf(fixed.gem[0]).length ? (
+        <Section title="Type">
+          <div className="grid gap-0.5">
+            {typesOf(fixed.gem[0]).map((t) => (
+              <GemCheck
+                key={t.slug}
+                gem={t}
+                checked={has('gem', t.slug)}
+                onChange={(on) => toggle('gem', t.slug, on)}
+              />
             ))}
           </div>
         </Section>
@@ -190,7 +264,11 @@ export function FilterPanel({ options, className }: { options: FacetOptions; cla
         <Section title="Form">
           <div className="grid gap-0.5">
             {STONE_FORMS.map((f) => (
-              <Check key={f.value} checked={has('form', f.value)} onChange={(on) => toggle('form', f.value, on)}>
+              <Check
+                key={f.value}
+                checked={has('form', f.value)}
+                onChange={(on) => toggle('form', f.value, on)}
+              >
                 {f.plural}
               </Check>
             ))}
@@ -289,7 +367,11 @@ export function FilterPanel({ options, className }: { options: FacetOptions; cla
         <Section title="Origin" open={filters.origin.length > 0}>
           <div className="grid gap-0.5">
             {options.origins.map((o) => (
-              <Check key={o.slug} checked={has('origin', o.slug)} onChange={(on) => toggle('origin', o.slug, on)}>
+              <Check
+                key={o.slug}
+                checked={has('origin', o.slug)}
+                onChange={(on) => toggle('origin', o.slug, on)}
+              >
                 {o.name}
               </Check>
             ))}
@@ -300,7 +382,11 @@ export function FilterPanel({ options, className }: { options: FacetOptions; cla
       <Section title="Shape" open={filters.shape.length > 0}>
         <div className="grid grid-cols-2 gap-x-3 gap-0.5">
           {options.shapes.map((s) => (
-            <Check key={s.slug} checked={has('shape', s.slug)} onChange={(on) => toggle('shape', s.slug, on)}>
+            <Check
+              key={s.slug}
+              checked={has('shape', s.slug)}
+              onChange={(on) => toggle('shape', s.slug, on)}
+            >
               {s.name}
             </Check>
           ))}
@@ -313,7 +399,11 @@ export function FilterPanel({ options, className }: { options: FacetOptions; cla
             {options.countries.map((c) => {
               const v = c.toLowerCase()
               return (
-                <Check key={c} checked={has('shipsFrom', v)} onChange={(on) => toggle('shipsFrom', v, on)}>
+                <Check
+                  key={c}
+                  checked={has('shipsFrom', v)}
+                  onChange={(on) => toggle('shipsFrom', v, on)}
+                >
                   {c}
                 </Check>
               )

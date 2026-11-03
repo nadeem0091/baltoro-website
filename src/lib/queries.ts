@@ -33,7 +33,7 @@ export const getStoneCards = unstable_cache(
       },
       select: STONE_CARD_SELECT,
       populate: {
-        'gem-types': { name: true, slug: true, color: true },
+        'gem-types': { name: true, slug: true, urlGem: true, color: true },
         shapes: { name: true, artShape: true },
         origins: { name: true },
         treatments: { name: true, isNone: true },

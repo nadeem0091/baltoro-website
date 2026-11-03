@@ -35,7 +35,7 @@ const DETAIL_SELECT = {
 
 const DETAIL_POPULATE = {
   ...CARD_POPULATE,
-  'gem-types': { name: true, slug: true, color: true, mohs: true, birthstone: true, summary: true },
+  'gem-types': { name: true, slug: true, urlGem: true, color: true, mohs: true, birthstone: true, summary: true },
   origins: { name: true, slug: true, region: true, country: true, story: true, mapPosition: true },
   treatments: { name: true, isNone: true, explanation: true },
   labs: { name: true, verifyUrlTemplate: true },

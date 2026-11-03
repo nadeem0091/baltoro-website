@@ -1,10 +1,14 @@
 import type { CollectionConfig, Field } from 'payload'
 import { slugField } from 'payload'
 
-import type { CollectionAfterChangeHook, CollectionAfterDeleteHook } from 'payload'
+import type {
+  CollectionAfterChangeHook,
+  CollectionAfterDeleteHook,
+  CollectionBeforeChangeHook,
+} from 'payload'
 import { revalidateTag } from 'next/cache'
 
-import { anyone, staffOnly } from '@/access'
+import { anyone, approvedOrStaff, staffOnly } from '@/access'
 import { colorFamilyOptions } from '@/domain/colors'
 import { GEM_ART_SHAPES } from '@/components/stone/gem-art-options'
 
@@ -68,10 +72,85 @@ const hex: Field = {
     typeof v === 'string' && /^#[0-9a-fA-F]{6}$/.test(v) ? true : 'Use a 6-digit hex color like #7FCFD6.',
 }
 
-export const GemTypes = choiceList(
+const gemTypesBase = choiceList(
   'gem-types',
-  { singular: 'Gem type', plural: 'Gem types' },
+  { singular: 'Gem or type', plural: 'Gems & types' },
   [
+    // ── Place in the tree (Update 02+03 B1): Family → Gem → Type (→ Sub-type) ──
+    // "parent" and "breadcrumbs" are added by the nested-docs plugin (src/plugins).
+    {
+      name: 'level',
+      type: 'select',
+      required: true,
+      defaultValue: 'gem',
+      options: [
+        { label: 'Family (mineral species or group)', value: 'family' },
+        { label: 'Gem (trade name)', value: 'gem' },
+        { label: 'Type (variety)', value: 'type' },
+        { label: 'Sub-type', value: 'subtype' },
+      ],
+      admin: { position: 'sidebar' },
+    },
+    {
+      name: 'menuGem',
+      type: 'checkbox',
+      defaultValue: false,
+      label: 'A gem of its own in the shop menu',
+      admin: {
+        position: 'sidebar',
+        description: 'Buyers shop by these names (e.g. Amethyst, though it sits under Quartz). Its types open in a flyout.',
+      },
+    },
+    {
+      name: 'status',
+      type: 'select',
+      defaultValue: 'approved',
+      options: [
+        { label: 'Approved', value: 'approved' },
+        { label: 'Suggested by a seller (waiting for you)', value: 'pending' },
+      ],
+      admin: { position: 'sidebar', description: 'Suggested types are hidden from the site until you approve them.' },
+    },
+    {
+      name: 'suggestedBy',
+      type: 'relationship',
+      relationTo: 'users',
+      admin: { position: 'sidebar', readOnly: true, condition: (d) => Boolean(d?.suggestedBy) },
+    },
+    {
+      // The gem a stone's address uses: this node if it is a menu gem, else the nearest menu
+      // gem above it, else itself. So a Rubellite stone stays at /gems/tourmaline/… (B5).
+      name: 'urlGem',
+      type: 'text',
+      index: true,
+      admin: { hidden: true, readOnly: true },
+    },
+    {
+      name: 'aliases',
+      type: 'text',
+      hasMany: true,
+      admin: { description: 'Other names buyers search for: trade names and spellings (e.g. rubellite, sphene, bixbite).' },
+    },
+    {
+      name: 'species',
+      type: 'text',
+      label: 'Mineral species or group',
+      admin: { description: 'The IMA-approved name, as on Mindat (e.g. Beryl, Elbaite, Grossular).' },
+    },
+    {
+      name: 'foundInPakistan',
+      type: 'checkbox',
+      defaultValue: false,
+      label: 'Found in Pakistan',
+      admin: { description: 'Tick only with a source (see Sources).' },
+    },
+    {
+      name: 'sources',
+      type: 'text',
+      hasMany: true,
+      admin: { description: 'Links that back up the facts above (Mindat, GIA, journals).' },
+    },
+    { name: 'suggestionNote', type: 'textarea', admin: { condition: (d) => d?.status === 'pending' } },
     { name: 'urduName', type: 'text', admin: { description: 'Optional, e.g. یاقوت' } },
     hex,
     { name: 'colorFamily', type: 'select', options: colorFamilyOptions, admin: { description: 'Usual color family' } },
@@ -112,7 +191,62 @@ export const GemTypes = choiceList(
       ],
     },
   ],
+  'The gem tree: families, gems, types. Stones link to the most specific one.',
 )
+
+/** Works out urlGem (see the field above) from the node and its parents. */
+const setUrlGem: CollectionBeforeChangeHook = async ({ data, originalDoc, req }) => {
+  const slug = data.slug ?? originalDoc?.slug
+  if (data.menuGem ?? originalDoc?.menuGem) return { ...data, urlGem: slug }
+  let parent: unknown = 'parent' in data ? data.parent : originalDoc?.parent
+  for (let depth = 0; parent && depth < 8; depth++) {
+    const id = typeof parent === 'object' ? (parent as { id: number }).id : (parent as number)
+    const p = await req.payload.findByID({ collection: 'gem-types', id, depth: 0, overrideAccess: true, req })
+    if (p.menuGem) return { ...data, urlGem: p.slug }
+    parent = p.parent
+  }
+  return { ...data, urlGem: slug }
+}
+
+/** When a node's address gem changes, its children work theirs out again. */
+const cascadeUrlGem: CollectionAfterChangeHook = async ({ doc, previousDoc, req, context }) => {
+  if (!previousDoc || previousDoc.urlGem === doc.urlGem) return doc
+  const children = await req.payload.find({
+    collection: 'gem-types',
+    where: { parent: { equals: doc.id } },
+    depth: 0,
+    limit: 500,
+    overrideAccess: true,
+    req,
+  })
+  for (const child of children.docs) {
+    await req.payload.update({
+      collection: 'gem-types',
+      id: child.id,
+      data: { name: child.name },
+      overrideAccess: true,
+      req,
+      context,
+    })
+  }
+  return doc
+}
+
+export const GemTypes: CollectionConfig = {
+  ...gemTypesBase,
+  admin: {
+    ...gemTypesBase.admin,
+    defaultColumns: ['name', 'level', 'parent', 'menuGem', 'status', 'order'],
+    listSearchableFields: ['name', 'aliases', 'species'],
+  },
+  // Seller suggestions stay hidden until approved (B4)
+  access: { ...gemTypesBase.access, read: approvedOrStaff },
+  hooks: {
+    ...gemTypesBase.hooks,
+    beforeChange: [setUrlGem],
+    afterChange: [...(gemTypesBase.hooks?.afterChange ?? []), cascadeUrlGem],
+  },
+}
 
 export const Origins = choiceList(
   'origins',

@@ -29,7 +29,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       limit: 5000,
       pagination: false,
       select: { slug: true, gemType: true, updatedAt: true },
-      populate: { 'gem-types': { slug: true } },
+      populate: { 'gem-types': { slug: true, urlGem: true } },
     }),
     payload.find({ collection: 'gem-types', overrideAccess: false, depth: 0, limit: 200, pagination: false, select: { slug: true } }),
     payload.find({ collection: 'origins', overrideAccess: false, depth: 0, limit: 200, pagination: false, select: { slug: true } }),
@@ -73,7 +73,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ...STONE_FORMS.map((f) => page(formHref(f.slug), 0.6)),
     ...stones.docs
       .filter((s) => s.slug && typeof s.gemType === 'object' && s.gemType?.slug)
-      .map((s) => page(stoneHref({ slug: s.slug!, gem: { slug: (s.gemType as { slug: string }).slug } }), 0.7, s.updatedAt)),
+      .map((s) => page(stoneHref({ slug: s.slug!, gem: { slug: (s.gemType as { slug: string }).slug, urlSlug: (s.gemType as { urlGem?: string | null }).urlGem } }), 0.7, s.updatedAt)),
     ...sellers.docs.map((s) => page(sellerHref(s.slug), 0.5, s.updatedAt)),
     ...guides.filter((g) => g.status === 'published').map((g) => page(`/gem-guide/${g.slug}`, 0.6)),
     ...journal.map((p) => page(`/journal/${p.slug}`, 0.5, p.publishedAt ?? undefined)),

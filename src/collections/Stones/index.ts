@@ -235,6 +235,40 @@ export const Stones: CollectionConfig = {
               ],
             },
             {
+              // Collector details for mineral specimens (Update 02+03 B1). Size is the
+              // dimensions above (stored in mm, shown in cm for specimens).
+              name: 'specimen',
+              type: 'group',
+              label: 'Specimen',
+              admin: { condition: (data) => data?.form === 'specimen' },
+              fields: [
+                {
+                  name: 'matrix',
+                  type: 'text',
+                  admin: { description: 'What it sits on or grows with, e.g. "Aquamarine on Muscovite".' },
+                },
+                {
+                  name: 'associated',
+                  type: 'text',
+                  hasMany: true,
+                  label: 'Associated minerals',
+                },
+                {
+                  name: 'sizeClass',
+                  type: 'select',
+                  label: 'Collector size class',
+                  options: [
+                    { label: 'Thumbnail', value: 'thumbnail' },
+                    { label: 'Miniature', value: 'miniature' },
+                    { label: 'Small cabinet', value: 'small-cabinet' },
+                    { label: 'Cabinet', value: 'cabinet' },
+                    { label: 'Museum', value: 'museum' },
+                  ],
+                  admin: { description: 'Worked out from the largest dimension when left empty.' },
+                },
+              ],
+            },
+            {
               type: 'row',
               fields: [
                 { name: 'pieces', type: 'number', min: 1, admin: { description: 'Parcels & beads' } },

@@ -35,6 +35,12 @@ export const nobody: Access = () => false
 export const ownerOnly: Access = ({ req: { user } }) => isOwnerUser(user)
 export const staffOnly: Access = ({ req: { user } }) => isStaffUser(user)
 
+/** Staff see everything; everyone else only documents not waiting for approval (gem types). */
+export const approvedOrStaff: Access = ({ req: { user } }) => {
+  if (isStaffUser(user)) return true
+  return { status: { not_equals: 'pending' } }
+}
+
 /** Staff see drafts; everyone else only published documents (pages, posts). */
 export const staffOrPublished: Access = ({ req: { user } }) => {
   if (isStaffUser(user)) return true

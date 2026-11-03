@@ -17,7 +17,7 @@ export type StoneCardView = {
   title: string
   status: 'live' | 'reserved' | 'sold'
   form: StoneForm
-  gem: { name: string; slug: string; color: string }
+  gem: { name: string; slug: string; urlSlug: string; color: string }
   art: { shape: GemArtShape | null; color: string }
   image: { url: string; alt: string; width?: number; height?: number } | null
   carats: number | null
@@ -63,7 +63,7 @@ export function toStoneCardView(doc: Stone): StoneCardView | null {
     title: doc.title ?? gem.name,
     status: doc.status,
     form: doc.form as StoneForm,
-    gem: { name: gem.name, slug: gem.slug ?? '', color: gem.color },
+    gem: { name: gem.name, slug: gem.slug ?? '', urlSlug: gem.urlGem || gem.slug || '', color: gem.color },
     art: { shape: (shape?.artShape as GemArtShape | undefined) ?? null, color },
     image: cover?.url
       ? {

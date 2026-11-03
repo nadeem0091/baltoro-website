@@ -448,6 +448,8 @@ export interface SellerProfile {
   createdAt: string;
 }
 /**
+ * The gem tree: families, gems, types. Stones link to the most specific one.
+ *
  * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "gem-types".
  */
@@ -459,6 +461,34 @@ export interface GemType {
    */
   generateSlug?: boolean | null;
   slug: string;
+  level: 'family' | 'gem' | 'type' | 'subtype';
+  /**
+   * Buyers shop by these names (e.g. Amethyst, though it sits under Quartz). Its types open in a flyout.
+   */
+  menuGem?: boolean | null;
+  /**
+   * Suggested types are hidden from the site until you approve them.
+   */
+  status?: ('approved' | 'pending') | null;
+  suggestedBy?: (number | null) | User;
+  urlGem?: string | null;
+  /**
+   * Other names buyers search for: trade names and spellings (e.g. rubellite, sphene, bixbite).
+   */
+  aliases?: string[] | null;
+  /**
+   * The IMA-approved name, as on Mindat (e.g. Beryl, Elbaite, Grossular).
+   */
+  species?: string | null;
+  /**
+   * Tick only with a source (see Sources).
+   */
+  foundInPakistan?: boolean | null;
+  /**
+   * Links that back up the facts above (Mindat, GIA, journals).
+   */
+  sources?: string[] | null;
+  suggestionNote?: string | null;
   /**
    * Optional, e.g. یاقوت
    */
@@ -524,6 +554,15 @@ export interface GemType {
    * Lower numbers show first.
    */
   order?: number | null;
+  parent?: (number | null) | GemType;
+  breadcrumbs?:
+    | {
+        doc?: (number | null) | GemType;
+        url?: string | null;
+        label?: string | null;
+        id?: string | null;
+      }[]
+    | null;
   updatedAt: string;
   createdAt: string;
 }
@@ -741,6 +780,17 @@ export interface Stone {
     length?: number | null;
     width?: number | null;
     depth?: number | null;
+  };
+  specimen?: {
+    /**
+     * What it sits on or grows with, e.g. "Aquamarine on Muscovite".
+     */
+    matrix?: string | null;
+    associated?: string[] | null;
+    /**
+     * Worked out from the largest dimension when left empty.
+     */
+    sizeClass?: ('thumbnail' | 'miniature' | 'small-cabinet' | 'cabinet' | 'museum') | null;
   };
   /**
    * Parcels & beads
@@ -2780,6 +2830,13 @@ export interface StonesSelect<T extends boolean = true> {
         width?: T;
         depth?: T;
       };
+  specimen?:
+    | T
+    | {
+        matrix?: T;
+        associated?: T;
+        sizeClass?: T;
+      };
   pieces?: T;
   quantity?: T;
   nature?: T;
@@ -2960,6 +3017,16 @@ export interface GemTypesSelect<T extends boolean = true> {
   name?: T;
   generateSlug?: T;
   slug?: T;
+  level?: T;
+  menuGem?: T;
+  status?: T;
+  suggestedBy?: T;
+  urlGem?: T;
+  aliases?: T;
+  species?: T;
+  foundInPakistan?: T;
+  sources?: T;
+  suggestionNote?: T;
   urduName?: T;
   color?: T;
   colorFamily?: T;
@@ -2981,6 +3048,15 @@ export interface GemTypesSelect<T extends boolean = true> {
         sources?: T;
       };
   order?: T;
+  parent?: T;
+  breadcrumbs?:
+    | T
+    | {
+        doc?: T;
+        url?: T;
+        label?: T;
+        id?: T;
+      };
   updatedAt?: T;
   createdAt?: T;
 }

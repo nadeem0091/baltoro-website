@@ -22,7 +22,15 @@ export type StoneDetailView = {
   status: 'live' | 'reserved' | 'sold'
   form: StoneForm
   shortDescription: string | null
-  gem: { name: string; slug: string; color: string; mohs: string | null; birthstone: string | null; summary: string | null }
+  gem: {
+    name: string
+    slug: string
+    urlSlug: string
+    color: string
+    mohs: string | null
+    birthstone: string | null
+    summary: string | null
+  }
   variety: string | null
   art: { shape: GemArtShape | null; color: string }
   media: MediaItem[]
@@ -144,6 +152,7 @@ export function toStoneDetailView(doc: Stone): StoneDetailView | null {
     gem: {
       name: gem.name,
       slug: gem.slug ?? '',
+      urlSlug: gem.urlGem || gem.slug || '',
       color: gem.color,
       mohs: gem.mohs ?? null,
       birthstone: gem.birthstone ?? null,

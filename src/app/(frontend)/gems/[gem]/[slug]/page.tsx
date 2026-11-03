@@ -100,7 +100,7 @@ export default async function StonePage({ params }: Props) {
   const { gem, slug } = await params
   const s = await getStoneBySlug(slug)
   if (!s) notFound()
-  if (s.gem.slug !== gem) permanentRedirect(stoneHref(s))
+  if (s.gem.urlSlug !== gem) permanentRedirect(stoneHref(s))
 
   const [settings, facts, neighbours] = await Promise.all([
     getSiteSettings(),

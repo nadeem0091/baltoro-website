@@ -4,12 +4,15 @@ import configPromise from '@payload-config'
 import { unstable_cache } from 'next/cache'
 import { getPayload } from 'payload'
 
+import { expandGemSlugs } from '@/domain/gem-tree'
 import { STONE_CARD_SELECT, toStoneCardView, type StoneCardView } from '@/lib/views/stone'
+
+import { getGemCounts, getGemTree } from './gem-tree'
 
 import { PAGE_SIZE, SORTS, toQueryString, toWhere, type CatalogFilters } from './filters'
 
 export const CARD_POPULATE = {
-  'gem-types': { name: true, slug: true, color: true },
+  'gem-types': { name: true, slug: true, urlGem: true, color: true },
   shapes: { name: true, artShape: true },
   origins: { name: true, slug: true },
   treatments: { name: true, isNone: true },
@@ -33,7 +36,8 @@ export const getCatalogPage = unstable_cache(
       limit: PAGE_SIZE * filters.page,
       page: 1,
       sort: [...SORTS[filters.sort].sort],
-      where: toWhere(filters),
+      // A gem includes its types: Quartz shows Amethyst and Rose quartz too (Update 02+03 B3)
+      where: toWhere({ ...filters, gem: expandGemSlugs(await getGemTree(), filters.gem) }),
       select: { ...STONE_CARD_SELECT, sku: true },
       populate: CARD_POPULATE,
     })
@@ -45,7 +49,8 @@ export const getCatalogPage = unstable_cache(
 )
 
 export type FacetOptions = {
-  gems: { slug: string; name: string; color: string }[]
+  /** Approved gems and types with live stones (count includes their types), tree order */
+  gems: { slug: string; name: string; color: string; parent: string | null; menuGem: boolean; count: number }[]
   shapes: { slug: string; name: string }[]
   origins: { slug: string; name: string }[]
   treatments: { slug: string; name: string; isNone: boolean }[]
@@ -58,8 +63,19 @@ export const getFacetOptions = unstable_cache(
     const payload = await getPayload({ config: configPromise })
     const list = async <T>(collection: 'gem-types' | 'shapes' | 'origins' | 'treatments', select: object) =>
       (await payload.find({ collection, overrideAccess: false, depth: 0, limit: 100, sort: 'order', select })).docs as T[]
-    const [gems, shapes, origins, treatments, sellers, stones] = await Promise.all([
-      list<{ slug: string; name: string; color: string }>('gem-types', { slug: true, name: true, color: true }),
+    const tree = await getGemTree()
+    const counts = await getGemCounts(tree)
+    const gems = tree.nodes
+      .filter((n) => (counts.get(n.id) ?? 0) > 0)
+      .map((n) => ({
+        slug: n.slug,
+        name: n.name,
+        color: n.color,
+        parent: n.parentId !== null ? (tree.byId.get(n.parentId)?.slug ?? null) : null,
+        menuGem: n.menuGem,
+        count: counts.get(n.id) ?? 0,
+      }))
+    const [shapes, origins, treatments, sellers, stones] = await Promise.all([
       list<{ slug: string; name: string }>('shapes', { slug: true, name: true }),
       list<{ slug: string; name: string }>('origins', { slug: true, name: true }),
       list<{ slug: string; name: string; isNone: boolean }>('treatments', { slug: true, name: true, isNone: true }),

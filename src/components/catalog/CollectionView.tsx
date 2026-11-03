@@ -12,6 +12,7 @@ import {
 import { getCatalogPage, getFacetOptions } from '@/lib/catalog/queries'
 
 import { ActiveChips } from './ActiveChips'
+import { Breadcrumbs, type Crumb } from './Breadcrumbs'
 import { CatalogProvider, PendingResults } from './CatalogProvider'
 import { DealerTable } from './DealerTable'
 import { FilterPanel } from './FilterPanel'
@@ -25,6 +26,12 @@ type Props = {
   title: string
   intro?: ReactNode
   aside?: ReactNode
+  /** Breadcrumb trail shown above the title (gem pages: Collection › Quartz › Amethyst) */
+  crumbs?: Crumb[]
+  /** Shown under the header, e.g. the gem's type chips */
+  below?: ReactNode
+  /** Replaces the plain "no stones" message when no filter is chosen (empty type pages) */
+  empty?: ReactNode
 }
 
 /** The collection: shared by /collection and every landing page (gem, color, origin, form). */
@@ -35,6 +42,9 @@ export async function CollectionView({
   title,
   intro,
   aside,
+  crumbs,
+  below,
+  empty,
 }: Props) {
   const [page, options] = await Promise.all([getCatalogPage(filters), getFacetOptions()])
   const active = hasActiveFilters(filters, fixed)
@@ -49,10 +59,12 @@ export async function CollectionView({
       <div className="container-x pt-10 pb-24 lg:pt-16">
         <header className="grid gap-8 border-b border-hairline pb-10 lg:grid-cols-12 lg:pb-14">
           <div className="lg:col-span-7">
+            {crumbs ? <Breadcrumbs crumbs={crumbs} className="mb-5" /> : null}
             <h1 className="text-d1 text-ivory">{title}</h1>
             {intro ? <div className="mt-6 max-w-[56ch] text-lede text-mist">{intro}</div> : null}
           </div>
           {aside ? <div className="lg:col-span-5 lg:self-end">{aside}</div> : null}
+          {below ? <div className="lg:col-span-12">{below}</div> : null}
         </header>
 
         <div className="grid gap-10 pt-8 lg:grid-cols-12 lg:gap-12">
@@ -94,7 +106,9 @@ export async function CollectionView({
             </div>
 
             <PendingResults>
-              {page.stones.length === 0 ? (
+              {page.stones.length === 0 && empty && !active ? (
+                empty
+              ) : page.stones.length === 0 ? (
                 <div className="grid justify-items-start gap-6 border border-hairline px-6 py-16 sm:px-12">
                   <h2 className="text-d3 text-ivory">No stones match these filters yet.</h2>
                   <p className="max-w-[52ch] text-mist">

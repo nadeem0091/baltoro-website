@@ -9,7 +9,18 @@ import { FormMessage, Submit } from '@/components/ui/Form'
 import { idle } from '@/lib/forms'
 
 /** "Tell me when a matching stone is listed" (spec 9.2). */
-export function SaveSearch({ query, suggestedName, path }: { query: string; suggestedName: string; path: string }) {
+export function SaveSearch({
+  query,
+  suggestedName,
+  path,
+  label = 'Save this search',
+}: {
+  query: string
+  suggestedName: string
+  path: string
+  /** Button text, e.g. "Notify me when one is listed" on an empty type page */
+  label?: string
+}) {
   const me = useSiteState()?.me
   const [open, setOpen] = useState(false)
   const [state, action] = useActionState(saveSearch, idle)
@@ -17,7 +28,7 @@ export function SaveSearch({ query, suggestedName, path }: { query: string; sugg
   if (!me?.signedIn) {
     return (
       <Link href={`/account/sign-in?next=${encodeURIComponent(path)}`} className="text-[0.875rem] text-glacier underline-offset-4 hover:underline">
-        Save this search
+        {label}
       </Link>
     )
   }
@@ -25,7 +36,7 @@ export function SaveSearch({ query, suggestedName, path }: { query: string; sugg
   if (!open) {
     return (
       <button type="button" onClick={() => setOpen(true)} className="text-[0.875rem] text-glacier underline-offset-4 hover:underline">
-        Save this search
+        {label}
       </button>
     )
   }

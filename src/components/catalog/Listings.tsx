@@ -1,9 +1,17 @@
 import type { Metadata } from 'next'
-import { notFound } from 'next/navigation'
+import Link from 'next/link'
+import { notFound, permanentRedirect } from 'next/navigation'
 
 import { CollectionView } from '@/components/catalog/CollectionView'
+import { SaveSearch } from '@/components/catalog/SaveSearch'
+import { StoneCard } from '@/components/stone/StoneCard'
 import { STONE_FORMS } from '@/components/stone/gem-art-options'
 import { colorFamily } from '@/domain/colors'
+import { ancestorsOf, childrenOf, type GemNode } from '@/domain/gem-tree'
+import { getGemCounts, getGemTree } from '@/lib/catalog/gem-tree'
+import { getCatalogPage } from '@/lib/catalog/queries'
+import { gemHref } from '@/lib/links'
+import { getCachedRedirects } from '@/utilities/getRedirects'
 import { parseFilters } from '@/lib/catalog/filters'
 import { getGemTypeBySlug, getOriginBySlug } from '@/lib/catalog/landing'
 import type { ListingKind } from '@/lib/catalog/listing-path'
@@ -14,7 +22,8 @@ import type { ListingKind } from '@/lib/catalog/listing-path'
  */
 
 const FORM_INTROS: Record<string, string> = {
-  faceted: 'Cut and polished stones, ready to set. Dimensions in millimeters, weights to two decimals.',
+  faceted:
+    'Cut and polished stones, ready to set. Dimensions in millimeters, weights to two decimals.',
   cabochon: 'Smooth, domed stones that show their color in a single sweep of light.',
   rough: 'Uncut material for cutters and collectors, sold by the piece, the gram or the lot.',
   specimen: 'Crystals and mineral specimens, often still on the rock they grew in.',
@@ -37,7 +46,9 @@ export async function listingMetadata(kind: ListingKind, key: string): Promise<M
       if (!gem) return {}
       return {
         title: gem.name,
-        description: gem.summary ?? `${gem.name} from BALTORO and verified sellers, with every treatment disclosed.`,
+        description:
+          gem.summary ??
+          `${gem.name} from BALTORO and verified sellers, with every treatment disclosed.`,
         alternates: { canonical: `/gems/${gem.slug}` },
       }
     }
@@ -53,7 +64,11 @@ export async function listingMetadata(kind: ListingKind, key: string): Promise<M
     case 'form': {
       const f = STONE_FORMS.find((x) => x.slug === key)
       if (!f) return {}
-      return { title: f.plural, description: FORM_INTROS[f.value], alternates: { canonical: `/form/${f.slug}` } }
+      return {
+        title: f.plural,
+        description: FORM_INTROS[f.value],
+        alternates: { canonical: `/form/${f.slug}` },
+      }
     }
     case 'origin': {
       const o = await getOriginBySlug(key)
@@ -67,7 +82,112 @@ export async function listingMetadata(kind: ListingKind, key: string): Promise<M
   }
 }
 
-export async function Listing({ kind, listKey, query }: { kind: ListingKind; listKey: string; query: URLSearchParams }) {
+/** The gem's types as a row of chips with counts (Update 02+03 B3). */
+function TypeChips({
+  gem,
+  types,
+  counts,
+  total,
+}: {
+  gem: GemNode
+  types: GemNode[]
+  counts: Map<number, number>
+  total: number
+}) {
+  return (
+    <nav aria-label={`${gem.name} types`}>
+      <ul className="flex flex-wrap gap-2">
+        <li>
+          <span
+            aria-current="page"
+            className="facet-frame tag tag-gold h-8 px-3 normal-case tracking-normal text-[0.8125rem]"
+          >
+            All {gem.name} <span className="data ms-1.5">{total}</span>
+          </span>
+        </li>
+        {types.map((t) => (
+          <li key={t.slug}>
+            <Link
+              href={gemHref(t.slug)}
+              className="facet-frame tag tag-quiet h-8 px-3 normal-case tracking-normal text-[0.8125rem] text-ivory/90 hover:text-gold"
+            >
+              <span
+                aria-hidden
+                className="me-2 size-1.5 rotate-45"
+                style={{ background: t.color }}
+              />
+              {t.name} <span className="data ms-1.5 text-mist">{counts.get(t.id) ?? 0}</span>
+            </Link>
+          </li>
+        ))}
+      </ul>
+    </nav>
+  )
+}
+
+/** An empty gem or type page is never a dead end: what it is, an alert, and similar stones (B3). */
+async function EmptyGem({ node, parent }: { node: GemNode; parent: GemNode | null }) {
+  const similar = parent
+    ? (await getCatalogPage({ ...parseFilters({}), gem: [parent.slug] })).stones.slice(0, 3)
+    : []
+  const query = `gem=${node.slug}`
+  return (
+    <div className="grid gap-12">
+      <div className="grid justify-items-start gap-5 border border-hairline px-6 py-12 sm:px-12">
+        <h2 className="text-d3 text-ivory">No {node.name} on the site right now.</h2>
+        {node.summary ? <p className="max-w-[56ch] text-mist">{node.summary}</p> : null}
+        <p className="max-w-[56ch] text-mist">
+          New stones arrive regularly. We can email you when one is listed.
+        </p>
+        <SaveSearch
+          query={query}
+          suggestedName={node.name}
+          path={gemHref(node.slug)}
+          label="Notify me when one is listed"
+        />
+      </div>
+      {similar.length && parent ? (
+        <section aria-labelledby="similar">
+          <div className="mb-6 flex items-baseline justify-between gap-4">
+            <h2 id="similar" className="font-display text-[1.75rem] text-ivory">
+              Other {parent.name}
+            </h2>
+            <Link
+              href={gemHref(parent.slug)}
+              className="text-[0.875rem] text-glacier underline-offset-4 hover:underline"
+            >
+              All {parent.name}
+            </Link>
+          </div>
+          <ul className="grid grid-cols-2 gap-x-4 gap-y-12 md:grid-cols-3 lg:gap-x-8">
+            {similar.map((st) => (
+              <li key={st.id} className="min-w-0">
+                <StoneCard stone={st} />
+              </li>
+            ))}
+          </ul>
+        </section>
+      ) : null}
+    </div>
+  )
+}
+
+/** Where an old /gems/<slug> address now points, if it was renamed or merged. */
+async function gemRedirect(slug: string): Promise<string | null> {
+  const redirects = await getCachedRedirects()()
+  const hit = redirects.find((r) => r.from === `/gems/${slug}`)
+  return hit?.to?.type === 'custom' && hit.to.url ? hit.to.url : null
+}
+
+export async function Listing({
+  kind,
+  listKey,
+  query,
+}: {
+  kind: ListingKind
+  listKey: string
+  query: URLSearchParams
+}) {
   const chosen = parseFilters(query)
 
   switch (kind) {
@@ -82,8 +202,18 @@ export async function Listing({ kind, listKey, query }: { kind: ListingKind; lis
       )
 
     case 'gem': {
-      const gem = await getGemTypeBySlug(listKey)
-      if (!gem) notFound()
+      const [gem, tree] = await Promise.all([getGemTypeBySlug(listKey), getGemTree()])
+      const node = gem ? tree.bySlug.get(gem.slug) : undefined
+      if (!gem || !node) {
+        // A renamed or merged gem: its old address lives on as a redirect (B5)
+        const to = await gemRedirect(listKey)
+        if (to) permanentRedirect(to)
+        notFound()
+      }
+      const counts = await getGemCounts(tree)
+      const trail = ancestorsOf(tree, node)
+      const types = childrenOf(tree, node).filter((t) => (counts.get(t.id) ?? 0) > 0)
+      const parent = trail.length > 1 ? trail[trail.length - 2] : null
       const fixed = { gem: [gem.slug] }
       const facts = [
         gem.mohs ? { label: 'Hardness', value: `${gem.mohs} Mohs` } : null,
@@ -96,9 +226,27 @@ export async function Listing({ kind, listKey, query }: { kind: ListingKind; lis
           basePath={`/gems/${gem.slug}`}
           title={gem.name}
           intro={gem.summary ?? undefined}
+          crumbs={[
+            { name: 'Collection', href: '/collection' },
+            ...trail.map((n) => ({ name: n.name, href: gemHref(n.slug) })),
+          ]}
+          below={
+            types.length ? (
+              <TypeChips
+                gem={node}
+                types={types}
+                counts={counts}
+                total={counts.get(node.id) ?? 0}
+              />
+            ) : null
+          }
+          empty={<EmptyGem node={node} parent={parent} />}
           aside={
             facts.length ? (
-              <dl className="grid grid-cols-2 gap-6 border-s ps-6" style={{ borderColor: gem.color }}>
+              <dl
+                className="grid grid-cols-2 gap-6 border-s ps-6"
+                style={{ borderColor: gem.color }}
+              >
                 {facts.map((f) => (
                   <div key={f.label}>
                     <dt className="label text-mist">{f.label}</dt>
@@ -123,7 +271,11 @@ export async function Listing({ kind, listKey, query }: { kind: ListingKind; lis
           basePath={`/color/${c.value}`}
           title={`${c.label} gemstones`}
           aside={
-            <div aria-hidden className="h-20 w-full" style={{ background: `linear-gradient(90deg, transparent, ${c.hex})` }} />
+            <div
+              aria-hidden
+              className="h-20 w-full"
+              style={{ background: `linear-gradient(90deg, transparent, ${c.hex})` }}
+            />
           }
         />
       )
