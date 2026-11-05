@@ -4,14 +4,13 @@ import { useEffect, useId, useRef, useState, type ReactNode } from 'react'
 
 import { SPRITE, SpriteIcon } from '@/components/brand/Sprite'
 import { STONE_FORMS } from '@/components/stone/gem-art-options'
-import { COLOR_FAMILIES } from '@/domain/colors'
+import { SATURATIONS, TONES } from '@/domain/colors'
 import type { CatalogFilters } from '@/lib/catalog/filters'
 import type { FacetOptions } from '@/lib/catalog/queries'
-import { cn } from '@/utilities/ui'
 
 import { useCatalog } from './CatalogProvider'
 
-type ListKey = 'gem' | 'color' | 'form' | 'shape' | 'origin' | 'treatment' | 'nature' | 'shipsFrom'
+type ListKey = 'gem' | 'color' | 'shade' | 'tone' | 'saturation' | 'form' | 'shape' | 'origin' | 'treatment' | 'nature' | 'shipsFrom'
 
 function Section({
   title,
@@ -60,6 +59,29 @@ function Check({
       </span>
       <span className="flex min-w-0 flex-1 items-center gap-2">{children}</span>
     </label>
+  )
+}
+
+/** A color or shade checkbox: the name is always there, never color alone (Update 02+03 C). */
+function ColorCheck({
+  color,
+  checked,
+  onChange,
+}: {
+  color: { name: string; hex: string; hex2: string | null; count: number }
+  checked: boolean
+  onChange: (v: boolean) => void
+}) {
+  return (
+    <Check checked={checked} onChange={onChange}>
+      <span
+        aria-hidden
+        className="size-3.5 shrink-0 border border-white/15"
+        style={{ background: color.hex2 ? `linear-gradient(135deg, ${color.hex}, ${color.hex2})` : color.hex }}
+      />
+      <span className="min-w-0 flex-1 truncate">{color.name}</span>
+      <span className="data text-[0.75rem] text-mist-dim">{color.count}</span>
+    </Check>
   )
 }
 
@@ -235,30 +257,57 @@ export function FilterPanel({ options, className }: { options: FacetOptions; cla
 
       {!fixed.color ? (
         <Section title="Color">
-          <ul className="grid grid-cols-7 gap-2">
-            {COLOR_FAMILIES.map((c) => {
-              const on = has('color', c.value)
-              return (
-                <li key={c.value}>
-                  <button
-                    type="button"
-                    aria-pressed={on}
-                    title={c.label}
-                    onClick={() => toggle('color', c.value, !on)}
-                    className={cn(
-                      'block aspect-square w-full outline-offset-2 transition-transform duration-300 hover:scale-110',
-                      on && 'ring-2 ring-gold ring-offset-2 ring-offset-obsidian',
-                    )}
-                    style={{ background: c.hex }}
-                  >
-                    <span className="sr-only">{c.label}</span>
-                  </button>
-                </li>
-              )
-            })}
-          </ul>
+          <div className="grid gap-0.5">
+            {options.colors
+              .filter((c) => c.count > 0 || has('color', c.slug))
+              .map((c) => {
+                const shades = options.shades.filter((s) => s.family === c.slug)
+                return (
+                  <div key={c.slug}>
+                    <ColorCheck color={c} checked={has('color', c.slug)} onChange={(on) => toggle('color', c.slug, on)} />
+                    {has('color', c.slug) && shades.length ? (
+                      <div className="ms-7 grid gap-0.5 border-s border-hairline ps-3" role="group" aria-label={`${c.name} shades`}>
+                        {shades.map((s) => (
+                          <ColorCheck key={s.slug} color={s} checked={has('shade', s.slug)} onChange={(on) => toggle('shade', s.slug, on)} />
+                        ))}
+                      </div>
+                    ) : null}
+                  </div>
+                )
+              })}
+          </div>
+        </Section>
+      ) : options.shades.some((s) => s.family === fixed.color?.[0]) ? (
+        <Section title="Shade">
+          <div className="grid gap-0.5">
+            {options.shades
+              .filter((s) => s.family === fixed.color?.[0])
+              .map((s) => (
+                <ColorCheck key={s.slug} color={s} checked={has('shade', s.slug)} onChange={(on) => toggle('shade', s.slug, on)} />
+              ))}
+          </div>
         </Section>
       ) : null}
+
+      <Section title="Tone">
+        <div className="grid gap-0.5">
+          {TONES.map((t) => (
+            <Check key={t.value} checked={has('tone', t.value)} onChange={(on) => toggle('tone', t.value, on)}>
+              {t.label}
+            </Check>
+          ))}
+        </div>
+      </Section>
+
+      <Section title="Saturation">
+        <div className="grid gap-0.5">
+          {SATURATIONS.map((s) => (
+            <Check key={s.value} checked={has('saturation', s.value)} onChange={(on) => toggle('saturation', s.value, on)}>
+              {s.label}
+            </Check>
+          ))}
+        </div>
+      </Section>
 
       {!fixed.form ? (
         <Section title="Form">

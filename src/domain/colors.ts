@@ -1,27 +1,58 @@
-/** Color families for /color/[family] pages, filters and the spectrum explorer. */
-export const COLOR_FAMILIES = [
-  { value: 'red', label: 'Red', hex: '#9B1B30' },
-  { value: 'pink', label: 'Pink', hex: '#D9548A' },
-  { value: 'orange', label: 'Orange', hex: '#D98A3D' },
-  { value: 'yellow', label: 'Yellow', hex: '#E3A428' },
-  { value: 'green', label: 'Green', hex: '#0F7A4F' },
-  { value: 'yellow-green', label: 'Yellow-green', hex: '#9DBA3A' },
-  { value: 'blue-green', label: 'Blue-green', hex: '#7FCFD6' },
-  { value: 'blue', label: 'Blue', hex: '#1F4FA3' },
-  { value: 'purple', label: 'Purple', hex: '#6E3FA3' },
-  { value: 'brown', label: 'Brown', hex: '#8A5A3B' },
-  { value: 'colorless', label: 'Colorless', hex: '#E9E6E0' },
-  { value: 'black', label: 'Black', hex: '#2A2A30' },
-  { value: 'multicolor', label: 'Multicolor', hex: '#C9637E' },
+/**
+ * How a stone's color is described (Update 02+03 Part C). Families and shades live in the
+ * admin (color-families, color-shades); these fixed scales follow how labs describe color
+ * (docs/research/colors.md): hue, tone from light to dark, saturation from soft to vivid.
+ */
+
+export const TONES = [
+  { value: 'light', label: 'Light' },
+  { value: 'medium', label: 'Medium' },
+  { value: 'dark', label: 'Dark' },
 ] as const
 
-export type ColorFamily = (typeof COLOR_FAMILIES)[number]['value']
+export const SATURATIONS = [
+  { value: 'soft', label: 'Soft' },
+  { value: 'moderate', label: 'Moderate' },
+  { value: 'vivid', label: 'Vivid' },
+] as const
 
-/** The nine hues of the spectrum strip, in spectrum order. */
-export const SPECTRUM = COLOR_FAMILIES.slice(0, 9)
+export const DISTRIBUTIONS = [
+  { value: 'even', label: 'Even' },
+  { value: 'zoned', label: 'Zoned' },
+  { value: 'bi-color', label: 'Bi-color' },
+  { value: 'parti', label: 'Parti-colored' },
+] as const
 
-export const colorFamilyOptions = COLOR_FAMILIES.map((c) => ({ label: c.label, value: c.value }))
+export const SECONDARY_HUES = ['reddish', 'pinkish', 'orangy', 'yellowish', 'greenish', 'bluish', 'violetish', 'purplish', 'brownish', 'grayish'].map((v) => ({
+  value: v,
+  label: v[0].toUpperCase() + v.slice(1),
+}))
 
-export function colorFamily(value: string | null | undefined) {
-  return COLOR_FAMILIES.find((c) => c.value === value) ?? null
+export const PHENOMENA = [
+  { value: 'star', label: 'Star (asterism)' },
+  { value: 'cats-eye', label: "Cat's eye (chatoyancy)" },
+  { value: 'play-of-color', label: 'Play-of-color' },
+  { value: 'adularescence', label: 'Adularescence' },
+  { value: 'aventurescence', label: 'Aventurescence' },
+  { value: 'labradorescence', label: 'Labradorescence' },
+  { value: 'schiller', label: 'Schiller' },
+  { value: 'iridescence', label: 'Iridescence' },
+  { value: 'opalescence', label: 'Opalescence' },
+] as const
+
+/** Addresses and saved searches from before Part C, and other words people use for a family. */
+const FAMILY_SYNONYMS: Record<string, string> = {
+  'yellow-green': 'green',
+  teal: 'blue-green',
+  violet: 'purple',
+  white: 'colorless',
+  gray: 'grey',
 }
+export const canonicalFamilySlug = (slug: string) => FAMILY_SYNONYMS[slug] ?? slug
+
+/**
+ * The old fixed list, kept only so the old stone column stays readable until its values are
+ * confirmed moved (Update 02+03 plan, section 7). New code uses the color-families collection.
+ */
+const LEGACY_FAMILIES = ['red', 'pink', 'orange', 'yellow', 'green', 'yellow-green', 'blue-green', 'blue', 'purple', 'brown', 'colorless', 'black', 'multicolor']
+export const legacyColorOptions = LEGACY_FAMILIES.map((v) => ({ label: v, value: v }))

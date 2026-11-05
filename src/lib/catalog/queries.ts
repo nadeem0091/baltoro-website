@@ -7,6 +7,7 @@ import { getPayload } from 'payload'
 import { expandGemSlugs } from '@/domain/gem-tree'
 import { STONE_CARD_SELECT, toStoneCardView, type StoneCardView } from '@/lib/views/stone'
 
+import { getColorCounts, getColorTree } from './color-tree'
 import { getGemCounts, getGemTree } from './gem-tree'
 
 import { PAGE_SIZE, SORTS, toQueryString, toWhere, type CatalogFilters } from './filters'
@@ -14,6 +15,7 @@ import { PAGE_SIZE, SORTS, toQueryString, toWhere, type CatalogFilters } from '.
 export const CARD_POPULATE = {
   'gem-types': { name: true, slug: true, urlGem: true, color: true },
   shapes: { name: true, artShape: true },
+  'color-families': { slug: true },
   origins: { name: true, slug: true },
   treatments: { name: true, isNone: true },
   'seller-profiles': { shopName: true, slug: true, isHouse: true, verified: true },
@@ -51,6 +53,9 @@ export const getCatalogPage = unstable_cache(
 export type FacetOptions = {
   /** Approved gems and types with live stones (count includes their types), tree order */
   gems: { slug: string; name: string; color: string; parent: string | null; menuGem: boolean; count: number }[]
+  colors: { slug: string; name: string; hex: string; hex2: string | null; count: number }[]
+  /** Shades with live stones */
+  shades: { slug: string; name: string; hex: string; hex2: string | null; family: string; count: number }[]
   shapes: { slug: string; name: string }[]
   origins: { slug: string; name: string }[]
   treatments: { slug: string; name: string; isNone: boolean }[]
@@ -65,6 +70,7 @@ export const getFacetOptions = unstable_cache(
       (await payload.find({ collection, overrideAccess: false, depth: 0, limit: 100, sort: 'order', select })).docs as T[]
     const tree = await getGemTree()
     const counts = await getGemCounts(tree)
+    const [colorTree, colorCounts] = await Promise.all([getColorTree(), getColorCounts()])
     const gems = tree.nodes
       .filter((n) => (counts.get(n.id) ?? 0) > 0)
       .map((n) => ({
@@ -101,6 +107,10 @@ export const getFacetOptions = unstable_cache(
     ].sort()
     return {
       gems,
+      colors: colorTree.families.map((c) => ({ slug: c.slug, name: c.name, hex: c.hex, hex2: c.hex2, count: colorCounts.families[c.slug] ?? 0 })),
+      shades: colorTree.shades
+        .filter((s) => (colorCounts.shades[s.slug] ?? 0) > 0)
+        .map((s) => ({ slug: s.slug, name: s.name, hex: s.hex, hex2: s.hex2, family: s.family, count: colorCounts.shades[s.slug] ?? 0 })),
       shapes,
       origins,
       treatments: treatments.map((t) => ({ ...t, isNone: Boolean(t.isNone) })),
@@ -109,7 +119,7 @@ export const getFacetOptions = unstable_cache(
     }
   },
   ['facet-options'],
-  { tags: ['stones', 'gem-types', 'shapes', 'origins', 'treatments'], revalidate: 3600 },
+  { tags: ['stones', 'gem-types', 'shapes', 'origins', 'treatments', 'color-families', 'color-shades'], revalidate: 3600 },
 )
 
 export { toQueryString }

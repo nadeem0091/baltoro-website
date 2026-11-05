@@ -1,4 +1,4 @@
-import type { GemType, Media, Origin, SellerProfile, Shape, Stone, Treatment } from '@/payload-types'
+import type { ColorFamily, GemType, Media, Origin, SellerProfile, Shape, Stone, Treatment } from '@/payload-types'
 
 import type { GemArtShape } from '@/components/stone/gem-art'
 import type { StoneForm } from '@/components/stone/gem-art-options'
@@ -80,7 +80,7 @@ export function toStoneCardView(doc: Stone): StoneCardView | null {
       d?.length && d?.width ? { length: d.length, width: d.width, depth: d.depth ?? null } : null,
     shapeName: shape?.name ?? null,
     colorName: doc.colorName ?? null,
-    colorFamily: doc.colorFamily ?? null,
+    colorFamily: obj<ColorFamily>(doc.family)?.slug ?? null,
     origin: origin ? origin.name : doc.originCountry || null,
     originSlug: origin?.slug ?? null,
     treatment: { name: treatment.name, isNone: Boolean(treatment.isNone) },
@@ -120,7 +120,7 @@ export const STONE_CARD_SELECT = {
   shape: true,
   colorHex: true,
   colorName: true,
-  colorFamily: true,
+  family: true,
   images: true,
   carats: true,
   grams: true,

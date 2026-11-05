@@ -4,6 +4,7 @@ import configPromise from '@payload-config'
 import { unstable_cache } from 'next/cache'
 import { getPayload } from 'payload'
 
+import { getColorTree } from './color-tree'
 import { buildTree, rollUpCounts, type GemLevel, type GemNode, type GemTree } from '@/domain/gem-tree'
 
 /**
@@ -28,12 +29,14 @@ export const getGemNodes = unstable_cache(
         urlGem: true,
         aliases: true,
         color: true,
-        colorFamily: true,
+        colors: true,
         foundInPakistan: true,
         order: true,
         summary: true,
       },
     })
+    const { families } = await getColorTree()
+    const familySlugs = new Map(families.map((f) => [f.id, f.slug]))
     return res.docs.map((d) => ({
       id: d.id,
       name: d.name,
@@ -44,14 +47,14 @@ export const getGemNodes = unstable_cache(
       urlGem: d.urlGem || d.slug || String(d.id),
       aliases: d.aliases ?? [],
       color: d.color,
-      colorFamily: d.colorFamily ?? null,
+      colorFamilies: (d.colors ?? []).map((c) => familySlugs.get(typeof c === 'object' ? c.id : c) ?? '').filter(Boolean),
       foundInPakistan: Boolean(d.foundInPakistan),
       order: d.order ?? 100,
       summary: d.summary ?? null,
     }))
   },
   ['gem-tree-nodes'],
-  { tags: ['gem-types'], revalidate: 3600 },
+  { tags: ['gem-types', 'color-families'], revalidate: 3600 },
 )
 
 export async function getGemTree(): Promise<GemTree> {

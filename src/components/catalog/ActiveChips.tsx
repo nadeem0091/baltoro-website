@@ -2,7 +2,7 @@ import Link from 'next/link'
 
 import { STONE_FORMS } from '@/components/stone/gem-art-options'
 import { Icon } from '@/components/ui/Icon'
-import { colorFamily } from '@/domain/colors'
+import { SATURATIONS, TONES } from '@/domain/colors'
 import { hasActiveFilters, toQueryString, type CatalogFilters, type FixedFilter } from '@/lib/catalog/filters'
 import type { FacetOptions } from '@/lib/catalog/queries'
 
@@ -27,7 +27,11 @@ export function ActiveChips({
   const chips: Chip[] = []
   for (const g of f.gem) if (!fixed.gem?.includes(g)) chips.push({ label: name(options.gems, g), change: without('gem', g) })
   for (const c of f.color)
-    if (!fixed.color?.includes(c)) chips.push({ label: colorFamily(c)?.label ?? c, change: without('color', c) })
+    if (!fixed.color?.includes(c)) chips.push({ label: name(options.colors, c), change: without('color', c) })
+  for (const s of f.shade) chips.push({ label: name(options.shades, s), change: without('shade', s) })
+  for (const t of f.tone) chips.push({ label: `${TONES.find((x) => x.value === t)?.label ?? t} tone`, change: without('tone', t) })
+  for (const s of f.saturation)
+    chips.push({ label: `${SATURATIONS.find((x) => x.value === s)?.label ?? s} saturation`, change: without('saturation', s) })
   for (const x of f.form)
     if (!fixed.form?.includes(x))
       chips.push({ label: STONE_FORMS.find((s) => s.value === x)?.plural ?? x, change: without('form', x) })

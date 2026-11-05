@@ -193,7 +193,19 @@ export function GemPassport({ s }: { s: StoneDetailView }) {
     ['Size class', s.specimen?.sizeClass ?? null],
     ['On or with', s.specimen?.matrix ?? null],
     ['Associated minerals', s.specimen?.associated.length ? s.specimen.associated.join(', ') : null],
-    ['Color', s.colorName],
+    ['Color', s.colorName ?? ([s.color.secondaryHue, s.color.family].filter(Boolean).join(' ') || null)],
+    ['Shade', s.color.shade ? (s.color.shadeIsLabTerm ? `${s.color.shade}, per lab report` : s.color.shade) : null],
+    ['Tone and saturation', [s.color.tone, s.color.saturation].filter(Boolean).join(', ') || null],
+    ['Color distribution', s.color.distribution],
+    [
+      'Color change',
+      s.color.colorChange
+        ? [s.color.colorChange.daylight && `${s.color.colorChange.daylight} in daylight`, s.color.colorChange.incandescent && `${s.color.colorChange.incandescent} in incandescent light`]
+            .filter(Boolean)
+            .join(', ')
+        : null,
+    ],
+    ['Optical effects', s.color.phenomena.length ? s.color.phenomena.join(', ') : null],
     ['Clarity', s.clarity],
     ['Transparency', s.transparency],
     ['Origin', s.origin ? [s.origin.name, s.origin.region, s.origin.country].filter(Boolean).join(', ') : 'Unknown'],

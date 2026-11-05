@@ -12,16 +12,18 @@ import { formatMoney } from '@/domain/money'
 import type { ListingInput } from '@/lib/marketplace/listings'
 import { cn } from '@/utilities/ui'
 
+import { ColorFields, type WizardColor, type WizardShade } from './ColorFields'
 import { GemPicker, type PickerGem } from './GemPicker'
 
 export type Option = { id: number; name: string; color?: string; isNone?: boolean }
 export type WizardOptions = {
-  gems: (Option & PickerGem)[]
+  gems: (Option & PickerGem & { colorIds: number[] })[]
   treatments: Option[]
   shapes: Option[]
   origins: Option[]
   forms: { value: string; label: string }[]
-  colors: { value: string; label: string; hex: string }[]
+  colors: WizardColor[]
+  shades: WizardShade[]
   minPhotos: number
   tiers: { id: number; name: string }[]
   trusted: boolean
@@ -33,7 +35,7 @@ export type WizardInitial = {
   status: string | null
   images: { id: number; url: string }[]
   videos: { id: number; url: string }[]
-  values: Partial<Record<keyof Draft, string | boolean>>
+  values: Partial<Record<keyof Draft, string | boolean | string[]>>
   tradePrices: Record<string, string>
 }
 
@@ -44,7 +46,16 @@ type Draft = {
   form: string
   shape: string
   colorName: string
-  colorFamily: string
+  family: string
+  shade: string
+  secondaryHue: string
+  tone: string
+  saturation: string
+  distribution: string
+  ccDaylight: string
+  ccIncandescent: string
+  phenomena: string[]
+  colorConfirmed: boolean
   clarity: string
   carats: string
   grams: string
@@ -78,7 +89,16 @@ const EMPTY: Draft = {
   form: 'faceted',
   shape: '',
   colorName: '',
-  colorFamily: '',
+  family: '',
+  shade: '',
+  secondaryHue: '',
+  tone: '',
+  saturation: '',
+  distribution: '',
+  ccDaylight: '',
+  ccIncandescent: '',
+  phenomena: [],
+  colorConfirmed: false,
   clarity: '',
   carats: '',
   grams: '',
@@ -178,6 +198,14 @@ export function ListingWizard({ options, initial }: { options: WizardOptions; in
   const set = <K extends keyof Draft>(k: K, v: Draft[K]) => setD((x) => ({ ...x, [k]: v }))
 
   const gem = options.gems.find((g) => String(g.id) === d.gemType)
+  // Colors the gem occurs in: its own, or the nearest parent's when it has none of its own
+  let gemColorIds: number[] = []
+  for (let g = gem, i = 0; g && i < 8 && !gemColorIds.length; i++) {
+    gemColorIds = g.colorIds
+    const parentId: number | null = g.parentId
+    g = parentId !== null ? options.gems.find((x) => x.id === parentId) : undefined
+  }
+  const unusualColor = Boolean(d.family && gemColorIds.length && !gemColorIds.includes(Number(d.family)))
   const treatment = options.treatments.find((x) => String(x.id) === d.treatment)
   const cut = d.form === 'faceted' || d.form === 'cabochon'
 
@@ -192,6 +220,8 @@ export function ListingWizard({ options, initial }: { options: WizardOptions; in
 
   const input = (): ListingInput | string => {
     if (!d.gemType) return t('errors.gem')
+    if (!d.family) return t('errors.color')
+    if (unusualColor && !d.colorConfirmed) return t('errors.colorUnusual')
     if (!d.treatment) return t('errors.treatment')
     return {
       images: images.map((i) => i.id),
@@ -214,7 +244,14 @@ export function ListingWizard({ options, initial }: { options: WizardOptions; in
               .filter(Boolean)
           : undefined,
       colorName: d.colorName || undefined,
-      colorFamily: d.colorFamily || undefined,
+      family: d.family ? Number(d.family) : undefined,
+      shade: d.shade ? Number(d.shade) : undefined,
+      secondaryHue: d.secondaryHue || undefined,
+      tone: d.tone || undefined,
+      saturation: d.saturation || undefined,
+      distribution: d.distribution || undefined,
+      colorChange: d.ccDaylight || d.ccIncandescent ? { daylight: d.ccDaylight || undefined, incandescent: d.ccIncandescent || undefined } : undefined,
+      phenomena: d.phenomena.length ? d.phenomena : undefined,
       clarity: (d.clarity || undefined) as ListingInput['clarity'],
       nature: d.nature as ListingInput['nature'],
       treatment: Number(d.treatment),
@@ -363,7 +400,16 @@ export function ListingWizard({ options, initial }: { options: WizardOptions; in
             <Choice label={t('fields.form')} required value={d.form} onChange={(v) => set('form', v)} options={options.forms} />
             {cut ? <Choice label={t('fields.shape')} value={d.shape} onChange={(v) => set('shape', v)} placeholder={t('choose')} options={options.shapes.map((s) => ({ value: String(s.id), label: s.name }))} /> : null}
             <Text label={t('fields.colorName')} hint={t('hints.colorName')} value={d.colorName} onChange={(v) => set('colorName', v)} maxLength={80} />
-            <Choice label={t('fields.colorFamily')} value={d.colorFamily} onChange={(v) => set('colorFamily', v)} placeholder={t('choose')} options={options.colors} />
+            <ColorFields
+              colors={options.colors}
+              shades={options.shades}
+              gemId={gem?.id ?? null}
+              gemName={gem?.name ?? null}
+              gemColorIds={gemColorIds}
+              draft={d}
+              set={set as never}
+              control={control}
+            />
             <Choice
               label={t('fields.clarity')}
               value={d.clarity}

@@ -1,7 +1,7 @@
 import type { Where } from 'payload'
 
 import { STONE_FORMS } from '@/components/stone/gem-art-options'
-import { COLOR_FAMILIES } from '@/domain/colors'
+import { canonicalFamilySlug, SATURATIONS, TONES } from '@/domain/colors'
 
 /**
  * Collection filters live in the URL (spec 7.3: shareable, URL-synced).
@@ -24,6 +24,9 @@ export const PAGE_SIZE = 24
 export type CatalogFilters = {
   gem: string[]
   color: string[]
+  shade: string[]
+  tone: string[]
+  saturation: string[]
   form: string[] // form values: faceted, cabochon…
   shape: string[]
   origin: string[]
@@ -48,7 +51,8 @@ export type CatalogFilters = {
 type Params = Record<string, string | string[] | undefined> | URLSearchParams
 
 const SLUG = /^[a-z0-9-]{1,60}$/
-const COLOR_VALUES = new Set<string>(COLOR_FAMILIES.map((c) => c.value))
+const TONE_VALUES = new Set<string>(TONES.map((t) => t.value))
+const SATURATION_VALUES = new Set<string>(SATURATIONS.map((s) => s.value))
 const FORM_VALUES = new Set<string>(STONE_FORMS.map((f) => f.value))
 const FORM_BY_SLUG = new Map<string, string>(STONE_FORMS.map((f) => [f.slug, f.value]))
 
@@ -74,7 +78,10 @@ export function parseFilters(params: Params): CatalogFilters {
   const availability = getOne(params, 'availability')
   return {
     gem: uniq(getAll(params, 'gem').filter((s) => SLUG.test(s))),
-    color: uniq(getAll(params, 'color').filter((s) => COLOR_VALUES.has(s))),
+    color: uniq(getAll(params, 'color').filter((s) => SLUG.test(s)).map(canonicalFamilySlug)),
+    shade: uniq(getAll(params, 'shade').filter((s) => SLUG.test(s))),
+    tone: uniq(getAll(params, 'tone').filter((s) => TONE_VALUES.has(s))),
+    saturation: uniq(getAll(params, 'saturation').filter((s) => SATURATION_VALUES.has(s))),
     form: uniq(
       getAll(params, 'form')
         .map((s) => FORM_BY_SLUG.get(s) ?? s)
@@ -113,7 +120,10 @@ export function toWhere(f: CatalogFilters): Where {
     f.availability === 'sold' ? ['sold'] : f.availability === 'all' ? ['live', 'reserved', 'sold'] : ['live', 'reserved']
   and.push({ status: { in: statuses } })
   if (f.gem.length) and.push({ 'gemType.slug': { in: f.gem } })
-  if (f.color.length) and.push({ colorFamily: { in: f.color } })
+  if (f.color.length) and.push({ 'family.slug': { in: f.color } })
+  if (f.shade.length) and.push({ 'shade.slug': { in: f.shade } })
+  if (f.tone.length) and.push({ tone: { in: f.tone } })
+  if (f.saturation.length) and.push({ saturation: { in: f.saturation } })
   if (f.form.length) and.push({ form: { in: f.form } })
   if (f.shape.length) and.push({ 'shape.slug': { in: f.shape } })
   if (f.origin.length) and.push({ 'origin.slug': { in: f.origin } })
@@ -161,6 +171,9 @@ export function toQueryString(f: CatalogFilters, overrides: Partial<CatalogFilte
   }
   list('gem', v.gem, fixed.gem)
   list('color', v.color, fixed.color)
+  list('shade', v.shade)
+  list('tone', v.tone)
+  list('saturation', v.saturation)
   list(
     'form',
     v.form.map((x) => STONE_FORMS.find((s) => s.value === x)?.slug ?? x),

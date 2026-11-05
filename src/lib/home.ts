@@ -4,7 +4,6 @@ import configPromise from '@payload-config'
 import { unstable_cache } from 'next/cache'
 import { getPayload } from 'payload'
 
-import { SPECTRUM } from '@/domain/colors'
 import { menuGems } from '@/domain/gem-tree'
 import { getGemCounts, getGemTree } from '@/lib/catalog/gem-tree'
 import { CARD_POPULATE } from '@/lib/catalog/queries'
@@ -31,7 +30,7 @@ export const getSpectrumStones = unstable_cache(
       depth: 1,
       limit: 300,
       sort: ['-rankScore', '-createdAt'],
-      where: { and: [PUBLIC_AVAILABLE, { colorFamily: { in: SPECTRUM.map((c) => c.value) } }] },
+      where: { and: [PUBLIC_AVAILABLE, { family: { exists: true } }] },
       select: STONE_CARD_SELECT,
       populate: CARD_POPULATE,
     })

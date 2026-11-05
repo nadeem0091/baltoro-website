@@ -166,6 +166,6 @@ This marks the live database as already having the starting migration (`baseline
 3. Check: `npm run migrate:status:production` shows every file with **Ran: Yes**, and `npm run db:check:production` says the database matches the code.
 4. If something looks wrong, tell Claude. Each file can be undone, and the backup branch has the data from before.
 
-**Some updates also need a data step.** The update note will say so, for example `npm run seed:taxonomy:production` for the gem tree. It takes about 15 minutes from Pakistan and is safe to run again if it stops.
+**Some updates also need a data step.** The update note will say so, for example `npm run seed:taxonomy:production` for the gem tree and `npm run seed:colors:production` for the colors. It takes about 15 minutes from Pakistan and is safe to run again if it stops.
 
 Delete old backup branches after a few weeks (Neon's free plan has a branch limit).

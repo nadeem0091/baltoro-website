@@ -11,7 +11,7 @@ import { Pages } from './collections/Pages'
 import { Posts } from './collections/Posts'
 import { Users } from './collections/Users'
 import { AuditLog } from './collections/AuditLog'
-import { GemTypes, Labs, Origins, Shapes, Treatments } from './collections/catalog'
+import { ColorFamilies, ColorShades, GemTypes, Labs, Origins, Shapes, Treatments } from './collections/catalog'
 import { SellerProfiles } from './collections/SellerProfiles'
 import { Stones } from './collections/Stones'
 import { Deals } from './collections/commerce/Deals'
@@ -114,6 +114,8 @@ export default buildConfig({
     SellerProfiles,
     Users,
     GemTypes,
+    ColorFamilies,
+    ColorShades,
     Origins,
     Treatments,
     Shapes,

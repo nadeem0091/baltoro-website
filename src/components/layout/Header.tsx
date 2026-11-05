@@ -1,28 +1,18 @@
 import { getTranslations } from 'next-intl/server'
 
 import { STONE_FORMS } from '@/components/stone/gem-art-options'
+import { getColorCounts, getColorTree } from '@/lib/catalog/color-tree'
 import { getMenuGemTypes } from '@/lib/queries'
 import { getSiteSettings } from '@/lib/settings'
 
 import { HeaderClient, type NavLabels } from './HeaderClient'
 
-/** Gem colors for the "By color" strip, in spectrum order (spec 4.2). */
-export const SPECTRUM = [
-  { name: 'Red', slug: 'red', hex: '#9B1B30' },
-  { name: 'Pink', slug: 'pink', hex: '#D9548A' },
-  { name: 'Orange', slug: 'orange', hex: '#D98A3D' },
-  { name: 'Yellow', slug: 'yellow', hex: '#E3A428' },
-  { name: 'Green', slug: 'green', hex: '#0F7A4F' },
-  { name: 'Yellow-green', slug: 'yellow-green', hex: '#9DBA3A' },
-  { name: 'Blue-green', slug: 'blue-green', hex: '#7FCFD6' },
-  { name: 'Blue', slug: 'blue', hex: '#1F4FA3' },
-  { name: 'Purple', slug: 'purple', hex: '#6E3FA3' },
-] as const
-
 export async function Header() {
-  const [settings, gemTypes, t, tc] = await Promise.all([
+  const [settings, gemTypes, colorTree, colorCounts, t, tc] = await Promise.all([
     getSiteSettings(),
     getMenuGemTypes(),
+    getColorTree(),
+    getColorCounts(),
     getTranslations('nav'),
     getTranslations('common'),
   ])
@@ -35,6 +25,8 @@ export async function Header() {
     story: t('story'),
     guide: t('guide'),
     byGem: t('byGem'),
+    allColors: t('allColors'),
+    backToColors: t('backToColors'),
     allGems: t('allGems'),
     findType: t('findType'),
     backToGems: t('backToGems'),
@@ -61,7 +53,7 @@ export async function Header() {
       brand={settings.brandName}
       currency={settings.defaultCurrency ?? 'USD'}
       gemTypes={gemTypes}
-      spectrum={SPECTRUM.map((c) => ({ ...c }))}
+      colors={colorTree.families.map((c) => ({ name: c.name, slug: c.slug, hex: c.hex, hex2: c.hex2, count: colorCounts.families[c.slug] ?? 0 }))}
       forms={STONE_FORMS.map((f) => ({ label: f.plural, slug: f.slug }))}
       whatsapp={settings.whatsapp ?? null}
       labels={labels}

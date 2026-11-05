@@ -6,7 +6,8 @@ import { CollectionView } from '@/components/catalog/CollectionView'
 import { SaveSearch } from '@/components/catalog/SaveSearch'
 import { StoneCard } from '@/components/stone/StoneCard'
 import { STONE_FORMS } from '@/components/stone/gem-art-options'
-import { colorFamily } from '@/domain/colors'
+import { canonicalFamilySlug } from '@/domain/colors'
+import { getColorCounts, getColorTree, swatchCss } from '@/lib/catalog/color-tree'
 import { ancestorsOf, childrenOf, type GemNode } from '@/domain/gem-tree'
 import { getGemCounts, getGemTree } from '@/lib/catalog/gem-tree'
 import { getCatalogPage } from '@/lib/catalog/queries'
@@ -53,12 +54,15 @@ export async function listingMetadata(kind: ListingKind, key: string): Promise<M
       }
     }
     case 'color': {
-      const c = colorFamily(key)
+      const { families } = await getColorTree()
+      const c = families.find((f) => f.slug === canonicalFamilySlug(key))
       if (!c) return {}
       return {
-        title: `${c.label} gemstones`,
-        description: `${c.label} gemstones from BALTORO and verified sellers, with every treatment disclosed.`,
-        alternates: { canonical: `/color/${c.value}` },
+        title: `${c.name} gemstones`,
+        description:
+          c.description ??
+          `${c.name} gemstones from BALTORO and verified sellers, with every treatment disclosed.`,
+        alternates: { canonical: `/color/${c.slug}` },
       }
     }
     case 'form': {
@@ -261,15 +265,64 @@ export async function Listing({
     }
 
     case 'color': {
-      const c = colorFamily(listKey)
+      // Old and everyday names keep working: /color/yellow-green, /color/violet
+      const slug = canonicalFamilySlug(listKey)
+      if (slug !== listKey) permanentRedirect(`/color/${slug}`)
+      const [{ families, shades }, counts] = await Promise.all([getColorTree(), getColorCounts()])
+      const c = families.find((f) => f.slug === slug)
       if (!c) notFound()
-      const fixed = { color: [c.value as string] }
+      const fixed = { color: [c.slug] }
+      const own = shades.filter((s) => s.family === c.slug && (counts.shades[s.slug] ?? 0) > 0)
+      const chosenShade =
+        chosen.shade.length === 1 ? shades.find((s) => s.slug === chosen.shade[0]) : undefined
       return (
         <CollectionView
           filters={{ ...chosen, ...fixed }}
           fixed={fixed}
-          basePath={`/color/${c.value}`}
-          title={`${c.label} gemstones`}
+          basePath={`/color/${c.slug}`}
+          title={chosenShade ? `${chosenShade.name} gemstones` : `${c.name} gemstones`}
+          intro={
+            chosenShade ? (
+              <>
+                {chosenShade.description}
+                {chosenShade.labOnly ? (
+                  <span className="mt-2 block text-[0.9375rem]">Shown per lab report.</span>
+                ) : null}
+              </>
+            ) : (
+              (c.description ?? undefined)
+            )
+          }
+          crumbs={[
+            { name: 'Collection', href: '/collection' },
+            { name: 'All colors', href: '/colors' },
+            { name: c.name, href: `/color/${c.slug}` },
+          ]}
+          below={
+            own.length ? (
+              <nav aria-label={`${c.name} shades`}>
+                <ul className="flex flex-wrap gap-2">
+                  {own.map((s) => (
+                    <li key={s.slug}>
+                      <Link
+                        href={`/color/${c.slug}?shade=${s.slug}`}
+                        aria-current={chosenShade?.slug === s.slug ? 'page' : undefined}
+                        className={`facet-frame tag h-8 px-3 text-[0.8125rem] tracking-normal normal-case hover:text-gold ${chosenShade?.slug === s.slug ? 'tag-gold' : 'tag-quiet text-ivory/90'}`}
+                      >
+                        <span
+                          aria-hidden
+                          className="me-2 size-2.5 border border-white/15"
+                          style={{ background: swatchCss(s.hex, s.hex2) }}
+                        />
+                        {s.name}{' '}
+                        <span className="data ms-1.5 text-mist">{counts.shades[s.slug]}</span>
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </nav>
+            ) : null
+          }
           aside={
             <div
               aria-hidden

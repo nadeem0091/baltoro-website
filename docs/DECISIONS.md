@@ -283,3 +283,23 @@ Collection page: 615 KB → 169 KB raw (83 KB of it HTML markup, the rest React'
 **Seed:** `npm run seed:taxonomy` can run twice safely, keeps existing gems' colors, order and guides, moves a stone to a type only when its variety names a type within its own gem, and exits with an error if any stone's address changed. `scripts/build-taxonomy-seed.mjs` turns the research into `src/seed/taxonomy-data.json`.
 
 **Swatch colors and color families on new nodes** are for display until Part C replaces them with the researched color system.
+
+## 2026-11-05: Update 02+03, Part C (the color system)
+
+**Two collections, editable in the admin.** `color-families` (14) and `color-shades` (111 researched names). Families keep today's slugs, so `/color/red` and saved searches still work. Old or everyday names redirect: `/color/yellow-green` → green, `violet` → purple, `teal` → blue-green, `white` → colorless, `gray` → grey.
+
+**Old column kept.** The old single color on stones stays hidden and untouched until the owner confirms the counts, so the change can be undone. Yellow-green stones become green with the secondary hue "yellowish".
+
+**Lab-only terms (11)** can never be chosen by a seller: the wizard does not offer them, the server refuses them, and the collection refuses any stone without the staff-only tick "The lab report states this color term". The stone page then shows the name with "per lab report". They are kept out of the menu until a stone carries one. Kashmir-type and Burma-type are not shades: no lab definition was found, and they describe origin rather than color.
+
+**Held back from the seed: Fanta, Chocolate, Grape.** Sources flag them as possible trademarks. Seafoam stays because the owner's brief names it, though one dealer shows it with a registered mark. The owner decides (`docs/research/STATUS.md`).
+
+**Shade names are not origin claims.** Some recall places (Persian, Siberian, Santa Maria, Muzo). The `/colors` page says so.
+
+**Scales are not presented as GIA's.** Tone and saturation follow the lab approach, but the research read an open textbook and trade pages, not a GIA chart, so no public page attributes them to GIA.
+
+**Speed.** Families (14) are on every page; the 100+ shades load from a cached `/menu-shades.json` the first time the menu opens.
+
+**Unusual colors.** Each gem stores the families it occurs in (110 from research, with their nearest parent used when empty). The wizard lists those first; another color is allowed after the seller ticks a confirmation.
+
+**Seed:** `npm run seed:colors` can run twice safely, never overwrites edits, and exits with an error if a stone ends up without a family.

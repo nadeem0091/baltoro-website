@@ -3,7 +3,7 @@ import type { MetadataRoute } from 'next'
 import { getPayload } from 'payload'
 
 import { STONE_FORMS } from '@/components/stone/gem-art-options'
-import { COLOR_FAMILIES } from '@/domain/colors'
+import { getColorTree } from '@/lib/catalog/color-tree'
 import { getGuideIndex } from '@/lib/guide'
 import { getGemCounts, getGemTree } from '@/lib/catalog/gem-tree'
 import { getJournal } from '@/lib/journal'
@@ -49,6 +49,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   ])
 
   const gemCounts = await getGemCounts(gems)
+  const colorTree = await getColorTree()
   const page = (path: string, priority = 0.5, lastModified?: string): MetadataRoute.Sitemap[number] => ({
     url: base + path,
     priority,
@@ -74,7 +75,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ...gems.nodes
       .filter((g) => g.menuGem || (gemCounts.get(g.id) ?? 0) > 0)
       .map((g) => page(gemHref(g.slug), 0.8)),
-    ...COLOR_FAMILIES.map((c) => page(colorHref(c.value), 0.6)),
+    page('/colors', 0.6),
+    ...colorTree.families.map((c) => page(colorHref(c.slug), 0.6)),
     ...origins.docs.map((o) => page(originHref(o.slug as string), 0.6)),
     ...STONE_FORMS.map((f) => page(formHref(f.slug), 0.6)),
     ...stones.docs

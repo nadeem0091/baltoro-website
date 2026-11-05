@@ -9,7 +9,7 @@ export type GemIndexEntry = {
   name: string
   slug: string
   color: string
-  colorFamily: string | null
+  colors: string[]
   parent: string | null
   aliases: string[]
   foundInPakistan: boolean
@@ -32,7 +32,7 @@ export function GemIndex({ entries, colors }: { entries: GemIndexEntry[]; colors
   const [pakistan, setPakistan] = useState(false)
 
   const matching = useMemo(
-    () => entries.filter((e) => (!color || e.colorFamily === color) && (!pakistan || e.foundInPakistan)),
+    () => entries.filter((e) => (!color || e.colors.includes(color)) && (!pakistan || e.foundInPakistan)),
     [entries, color, pakistan],
   )
   const present = useMemo(() => new Set(matching.map((e) => firstLetter(e.name))), [matching])
@@ -46,7 +46,7 @@ export function GemIndex({ entries, colors }: { entries: GemIndexEntry[]; colors
     return [...map]
   }, [matching, letter])
 
-  const usedColors = colors.filter((c) => entries.some((e) => e.colorFamily === c.value))
+  const usedColors = colors.filter((c) => entries.some((e) => e.colors.includes(c.value)))
   const total = groups.reduce((sum, [, list]) => sum + list.length, 0)
 
   return (

@@ -1,5 +1,6 @@
+import { DISTRIBUTIONS, PHENOMENA, SATURATIONS, TONES } from '@/domain/colors'
 import { sizeClassLabel } from '@/domain/specimen'
-import type { GemType, Lab, Media, Origin, SellerProfile, Shape, Stone, Treatment } from '@/payload-types'
+import type { GemType, Lab, Media, Origin, SellerProfile, Shape, Stone, Treatment, ColorFamily, ColorShade } from '@/payload-types'
 
 import type { GemArtShape } from '@/components/stone/gem-art'
 import type { StoneForm } from '@/components/stone/gem-art-options'
@@ -43,6 +44,19 @@ export type StoneDetailView = {
   dimensions: { length: number; width: number; depth: number | null } | null
   specimen: { matrix: string | null; associated: string[]; sizeClass: string | null } | null
   colorName: string | null
+  color: {
+    family: string | null
+    familySlug: string | null
+    shade: string | null
+    /** A lab-defined term: shown only with "per lab report" */
+    shadeIsLabTerm: boolean
+    secondaryHue: string | null
+    tone: string | null
+    saturation: string | null
+    distribution: string | null
+    colorChange: { daylight: string | null; incandescent: string | null } | null
+    phenomena: string[]
+  }
   clarity: string | null
   transparency: string | null
   nature: 'natural' | 'lab-created'
@@ -124,7 +138,9 @@ export function toStoneDetailView(doc: Stone): StoneDetailView | null {
   const lab = obj<Lab>(doc.lab)
   const cert = obj<Media>(doc.certificatePdf)
   const logo = obj<Media>(seller.logo)
-  const color = doc.colorHex && /^#[0-9a-fA-F]{6}$/.test(doc.colorHex) ? doc.colorHex : gem.color
+  const family = obj<ColorFamily>(doc.family)
+  const shade = obj<ColorShade>(doc.shade)
+  const color = doc.colorHex && /^#[0-9a-fA-F]{6}$/.test(doc.colorHex) ? doc.colorHex : (shade?.hex ?? gem.color)
   const d = doc.dimensions
 
   const media: MediaItem[] = [
@@ -178,6 +194,19 @@ export function toStoneDetailView(doc: Stone): StoneDetailView | null {
           }
         : null,
     colorName: doc.colorName ?? null,
+    color: {
+      family: family?.name ?? null,
+      familySlug: family?.slug ?? null,
+      // A lab term only ever shows when the report states it
+      shade: shade && (!shade.labOnly || doc.labColorStated) ? shade.name : null,
+      shadeIsLabTerm: Boolean(shade?.labOnly),
+      secondaryHue: doc.secondaryHue ?? null,
+      tone: TONES.find((x) => x.value === doc.tone)?.label ?? null,
+      saturation: SATURATIONS.find((x) => x.value === doc.saturation)?.label ?? null,
+      distribution: DISTRIBUTIONS.find((x) => x.value === doc.distribution)?.label ?? null,
+      colorChange: doc.colorChange?.daylight || doc.colorChange?.incandescent ? { daylight: doc.colorChange.daylight ?? null, incandescent: doc.colorChange.incandescent ?? null } : null,
+      phenomena: (doc.phenomena ?? []).map((p: string) => PHENOMENA.find((x) => x.value === p)?.label ?? p),
+    },
     clarity: doc.clarity ? (CLARITY[doc.clarity] ?? doc.clarity) : null,
     transparency: doc.transparency ?? null,
     nature: doc.nature === 'lab-created' ? 'lab-created' : 'natural',

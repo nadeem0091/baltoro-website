@@ -30,7 +30,9 @@
     "findType": "Find a type",
     "backToGems": "All gems",
     "allOf": "All {gem}",
-    "noTypeMatch": "No type with that name."
+    "noTypeMatch": "No type with that name.",
+    "allColors": "Explore all colors",
+    "backToColors": "All colors"
   },
   "footer": {
     "shop": "Shop",
@@ -270,7 +272,9 @@
       "draftSaved": "Draft saved.",
       "errors": {
         "gem": "Choose the gem type first.",
-        "treatment": "Choose the treatment (or None)."
+        "treatment": "Choose the treatment (or None).",
+        "color": "Choose the color family.",
+        "colorUnusual": "This color is unusual for this gem. Tick the box to confirm it."
       },
       "ticket": {
         "label": "How your listing looks so far",
@@ -313,6 +317,27 @@
         "sent": "Sent. BALTORO will check it, and the name stays on your listing as its variety.",
         "exists": "That name is already on the list. Search for it above.",
         "tooMany": "Too many suggestions today. Please try again tomorrow."
+      },
+      "color": {
+        "family": "Color family",
+        "shade": "Shade",
+        "choose": "Choose",
+        "noShade": "No shade name",
+        "notSure": "Not sure",
+        "usualFor": "Usual for {gem}",
+        "otherColors": "Other colors",
+        "allColors": "Colors",
+        "commonFor": "Common for {gem}",
+        "otherShades": "Other shades",
+        "shades": "Shades",
+        "confirmUnusual": "{color} is unusual for {gem}. I confirm this is the color of my stone.",
+        "secondaryHue": "Secondary hue",
+        "tone": "Tone",
+        "saturation": "Saturation",
+        "distribution": "Color distribution",
+        "daylight": "Color in daylight",
+        "incandescent": "Color in incandescent light",
+        "phenomena": "Optical effects"
       }
     },
     "offers": {

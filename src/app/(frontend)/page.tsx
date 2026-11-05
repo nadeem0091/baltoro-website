@@ -12,7 +12,7 @@ import { getServerSideURL } from '@/utilities/getURL'
 import { ButtonLink } from '@/components/ui/Button'
 import { Icon } from '@/components/ui/Icon'
 import { Tag } from '@/components/ui/Tag'
-import { SPECTRUM } from '@/domain/colors'
+import { getColorTree } from '@/lib/catalog/color-tree'
 import { getStoneCards } from '@/lib/queries'
 import {
   getFeaturedSellers,
@@ -66,7 +66,7 @@ function SectionHead({ id, title, link }: { id: string; title: string; link?: { 
 }
 
 export default async function HomePage() {
-  const [settings, settingsWithMedia, stones, facts, gems, spectrum, sellers, posts, testimonials, markers] =
+  const [settings, settingsWithMedia, stones, facts, gems, spectrum, sellers, posts, testimonials, markers, colors] =
     await Promise.all([
       getSiteSettings(),
       getCachedGlobal('site-settings', 1)(),
@@ -78,6 +78,7 @@ export default async function HomePage() {
       getJournalHighlights(),
       getTestimonials(),
       getOriginMarkers(),
+      getColorTree(),
     ])
   const headline = (settings.tagline ?? '').replace(/\.$/, '').split(/\s+(?=the\b)|\s+(?=meet\b)/)
   const heroVideo =
@@ -243,7 +244,7 @@ export default async function HomePage() {
       {/* ── Color spectrum explorer ───────────────────────────────── */}
       <section className="container-x pb-24 lg:pb-32" aria-labelledby="by-color">
         <SectionHead id="by-color" title="Choose by color" />
-        <SpectrumExplorer hues={SPECTRUM.map((c) => ({ value: c.value, label: c.label, hex: c.hex }))} stones={spectrum} />
+        <SpectrumExplorer hues={colors.families.filter((c) => c.spectrum).map((c) => ({ value: c.slug, label: c.name, hex: c.hex }))} stones={spectrum} />
       </section>
 
       {/* ── New arrivals ───────────────────────────────────────── */}

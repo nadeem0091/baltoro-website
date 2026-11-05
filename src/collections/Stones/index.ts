@@ -1,7 +1,7 @@
 import type { Access, CollectionConfig, FieldAccess, Where } from 'payload'
 
 import { isSellerUser, isStaffUser, isTradeUser, staffField, staffOrDocUserField } from '@/access'
-import { colorFamilyOptions } from '@/domain/colors'
+import { DISTRIBUTIONS, legacyColorOptions, PHENOMENA, SATURATIONS, SECONDARY_HUES, TONES } from '@/domain/colors'
 import { LISTING_CURRENCIES } from '@/domain/money'
 import { moneyField } from '@/fields/money'
 import { STONE_FORMS } from '@/components/stone/gem-art-options'
@@ -177,12 +177,62 @@ export const Stones: CollectionConfig = {
               type: 'row',
               fields: [
                 {
-                  name: 'colorFamily',
-                  type: 'select',
+                  name: 'family',
+                  type: 'relationship',
+                  relationTo: 'color-families',
                   index: true,
-                  options: colorFamilyOptions,
-                  admin: { description: 'For color pages and filters. Empty = the gem type’s usual color.' },
+                  label: 'Color family',
+                  admin: { description: 'For color pages and filters. Empty = the first color of the gem.' },
                 },
+                {
+                  name: 'shade',
+                  type: 'relationship',
+                  relationTo: 'color-shades',
+                  index: true,
+                  label: 'Shade',
+                  admin: { description: 'Optional: a trade name for the color, within the family.' },
+                },
+              ],
+            },
+            {
+              // Staff only: a lab-only term may be used only when the lab report states it (Part C)
+              name: 'labColorStated',
+              type: 'checkbox',
+              defaultValue: false,
+              label: 'The lab report states this color term',
+              access: { update: staffField, create: staffField },
+              admin: { description: 'Required before a lab-only shade such as pigeon\'s blood can be used.' },
+            },
+            {
+              type: 'row',
+              fields: [
+                { name: 'secondaryHue', type: 'select', options: [...SECONDARY_HUES], label: 'Secondary hue' },
+                { name: 'tone', type: 'select', index: true, options: [...TONES] },
+                { name: 'saturation', type: 'select', index: true, options: [...SATURATIONS] },
+                { name: 'distribution', type: 'select', options: [...DISTRIBUTIONS], label: 'Color distribution' },
+              ],
+            },
+            {
+              name: 'colorChange',
+              type: 'group',
+              label: 'Color change',
+              admin: { description: 'Only for stones that change color.' },
+              fields: [
+                {
+                  type: 'row',
+                  fields: [
+                    { name: 'daylight', type: 'text', label: 'In daylight' },
+                    { name: 'incandescent', type: 'text', label: 'In incandescent light' },
+                  ],
+                },
+              ],
+            },
+            { name: 'phenomena', type: 'select', hasMany: true, options: [...PHENOMENA] },
+            // Old single color: hidden, kept until its values are confirmed moved
+            { name: 'colorFamily', type: 'select', index: true, options: legacyColorOptions, admin: { hidden: true } },
+            {
+              type: 'row',
+              fields: [
                 {
                   name: 'colorHex',
                   type: 'text',

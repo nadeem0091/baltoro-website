@@ -146,6 +146,14 @@ An empty field is simply not shown on the site. While any of WhatsApp, email, ph
 - **Show every type in the menu:** **Settings → Marketplace Settings → Listings → Show all gem types in the shop menu**. Off by default, so buyers only see types with stones on sale.
 - **Found in Pakistan:** tick it only when you have checked a source. `docs/research/pakistan-review.md` lists the claims waiting for you, with their links.
 
+## Colors
+
+**Catalog setup → Color families** and **Color shades** hold every color on the site.
+
+- **Add a shade:** **Color shades** → **Create new** → name → family → swatch color → **Save**. Use only names really used in the gem trade.
+- **Lab-only terms** (pigeon's blood, royal blue, padparadscha, Paraíba and others): sellers cannot choose these. If a stone's lab report states one: open the stone → tick **The lab report states this color term** → choose the shade → **Save**. The stone page shows "per lab report".
+- **Colors a gem occurs in:** open the gem in **Gems & types** → **Colors it occurs in**. The listing form suggests these first.
+
 ## Marketplace rules
 
 **Settings → Marketplace Settings**: reservation hours, ship deadline, inspection days, commission, shipping fee table, natural-only, minimum photos, message masking, and how long ID documents are kept. **Allow checkout of stones from other sellers** turns the marketplace on.

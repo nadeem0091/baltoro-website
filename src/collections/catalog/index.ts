@@ -9,7 +9,7 @@ import type {
 import { revalidateTag } from 'next/cache'
 
 import { anyone, approvedOrStaff, staffOnly } from '@/access'
-import { colorFamilyOptions } from '@/domain/colors'
+import { legacyColorOptions } from '@/domain/colors'
 import { GEM_ART_SHAPES } from '@/components/stone/gem-art-options'
 
 /**
@@ -165,7 +165,16 @@ const gemTypesBase = choiceList(
     { name: 'suggestionNote', type: 'textarea', admin: { condition: (d) => d?.status === 'pending' } },
     { name: 'urduName', type: 'text', admin: { description: 'Optional, e.g. یاقوت' } },
     hex,
-    { name: 'colorFamily', type: 'select', options: colorFamilyOptions, admin: { description: 'Usual color family' } },
+    {
+      name: 'colors',
+      type: 'relationship',
+      relationTo: 'color-families',
+      hasMany: true,
+      label: 'Colors it occurs in',
+      admin: { description: 'The listing form suggests these, and the Gem Guide shows them as its color range.' },
+    },
+    // Old single color: hidden, kept until its values are confirmed moved (Part C)
+    { name: 'colorFamily', type: 'select', options: legacyColorOptions, admin: { hidden: true } },
     { name: 'image', type: 'upload', relationTo: 'media' },
     { name: 'mohs', type: 'text', admin: { description: 'Mohs hardness, e.g. 7.5–8' } },
     { name: 'birthstone', type: 'text', admin: { description: 'e.g. March' } },
@@ -306,6 +315,63 @@ export const Shapes = choiceList('shapes', { singular: 'Shape', plural: 'Shapes'
     admin: { description: 'Which outline the placeholder drawing uses.' },
   },
 ])
+
+/** Swatch colors: a hex value, optionally a second one for a subtle gradient. */
+const swatch: Field[] = [
+  {
+    type: 'row',
+    fields: [
+      { ...hex, name: 'hex', label: 'Swatch color', defaultValue: '#A9A9B4' },
+      {
+        name: 'hex2',
+        type: 'text',
+        label: 'Second color (optional)',
+        admin: { description: 'Makes the swatch a subtle gradient.' },
+      },
+    ],
+  },
+]
+
+export const ColorFamilies = choiceList(
+  'color-families',
+  { singular: 'Color family', plural: 'Color families' },
+  [
+    ...swatch,
+    { name: 'description', type: 'textarea' },
+    {
+      name: 'spectrum',
+      type: 'checkbox',
+      defaultValue: false,
+      label: 'Part of the spectrum',
+      admin: { description: 'Hues in spectrum order on the color explorer. Neutrals and multicolor stay beside it.' },
+    },
+  ],
+  'Colors at the top level. Every stone belongs to one.',
+)
+
+export const ColorShades = choiceList(
+  'color-shades',
+  { singular: 'Color shade', plural: 'Color shades' },
+  [
+    { name: 'family', type: 'relationship', relationTo: 'color-families', required: true, index: true },
+    ...swatch,
+    { name: 'synonyms', type: 'text', hasMany: true, admin: { description: 'Other names buyers search for.' } },
+    { name: 'description', type: 'textarea' },
+    { name: 'gems', type: 'relationship', relationTo: 'gem-types', hasMany: true, label: 'Gems that commonly show it' },
+    {
+      name: 'labOnly',
+      type: 'checkbox',
+      defaultValue: false,
+      label: 'Lab-only term',
+      admin: {
+        description: 'Defined by labs, such as pigeon\'s blood. Sellers cannot choose it: staff set it when the lab report states it.',
+      },
+    },
+    { name: 'labDefinition', type: 'textarea', admin: { condition: (d) => Boolean(d?.labOnly) } },
+    { name: 'sources', type: 'text', hasMany: true, admin: { description: 'Links that back up this name.' } },
+  ],
+  'Trade names for colors, grouped by family. Only names really used in the gem trade.',
+)
 
 export const Labs = choiceList('labs', { singular: 'Lab', plural: 'Labs' }, [
   { name: 'website', type: 'text' },

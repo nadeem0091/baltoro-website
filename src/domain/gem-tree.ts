@@ -17,7 +17,8 @@ export type GemNode = {
   urlGem: string
   aliases: string[]
   color: string
-  colorFamily: string | null
+  /** Color family slugs it occurs in */
+  colorFamilies: string[]
   foundInPakistan: boolean
   order: number
   summary: string | null

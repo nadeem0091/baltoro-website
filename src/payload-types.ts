@@ -74,6 +74,8 @@ export interface Config {
     'seller-profiles': SellerProfile;
     users: User;
     'gem-types': GemType;
+    'color-families': ColorFamily;
+    'color-shades': ColorShade;
     origins: Origin;
     treatments: Treatment;
     shapes: Shape;
@@ -129,6 +131,8 @@ export interface Config {
     'seller-profiles': SellerProfilesSelect<false> | SellerProfilesSelect<true>;
     users: UsersSelect<false> | UsersSelect<true>;
     'gem-types': GemTypesSelect<false> | GemTypesSelect<true>;
+    'color-families': ColorFamiliesSelect<false> | ColorFamiliesSelect<true>;
+    'color-shades': ColorShadesSelect<false> | ColorShadesSelect<true>;
     origins: OriginsSelect<false> | OriginsSelect<true>;
     treatments: TreatmentsSelect<false> | TreatmentsSelect<true>;
     shapes: ShapesSelect<false> | ShapesSelect<true>;
@@ -498,8 +502,9 @@ export interface GemType {
    */
   color: string;
   /**
-   * Usual color family
+   * The listing form suggests these, and the Gem Guide shows them as its color range.
    */
+  colors?: (number | ColorFamily)[] | null;
   colorFamily?:
     | (
         | 'red'
@@ -563,6 +568,40 @@ export interface GemType {
         id?: string | null;
       }[]
     | null;
+  updatedAt: string;
+  createdAt: string;
+}
+/**
+ * Colors at the top level. Every stone belongs to one.
+ *
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "color-families".
+ */
+export interface ColorFamily {
+  id: number;
+  name: string;
+  /**
+   * When enabled, the slug will auto-generate from the title field on save and autosave.
+   */
+  generateSlug?: boolean | null;
+  slug: string;
+  /**
+   * Hex color used for swatches and placeholder art, e.g. #7FCFD6.
+   */
+  hex: string;
+  /**
+   * Makes the swatch a subtle gradient.
+   */
+  hex2?: string | null;
+  description?: string | null;
+  /**
+   * Hues in spectrum order on the color explorer. Neutrals and multicolor stay beside it.
+   */
+  spectrum?: boolean | null;
+  /**
+   * Lower numbers show first.
+   */
+  order?: number | null;
   updatedAt: string;
   createdAt: string;
 }
@@ -740,8 +779,54 @@ export interface Stone {
    */
   colorName?: string | null;
   /**
-   * For color pages and filters. Empty = the gem type’s usual color.
+   * For color pages and filters. Empty = the first color of the gem.
    */
+  family?: (number | null) | ColorFamily;
+  /**
+   * Optional: a trade name for the color, within the family.
+   */
+  shade?: (number | null) | ColorShade;
+  /**
+   * Required before a lab-only shade such as pigeon's blood can be used.
+   */
+  labColorStated?: boolean | null;
+  secondaryHue?:
+    | (
+        | 'reddish'
+        | 'pinkish'
+        | 'orangy'
+        | 'yellowish'
+        | 'greenish'
+        | 'bluish'
+        | 'violetish'
+        | 'purplish'
+        | 'brownish'
+        | 'grayish'
+      )
+    | null;
+  tone?: ('light' | 'medium' | 'dark') | null;
+  saturation?: ('soft' | 'moderate' | 'vivid') | null;
+  distribution?: ('even' | 'zoned' | 'bi-color' | 'parti') | null;
+  /**
+   * Only for stones that change color.
+   */
+  colorChange?: {
+    daylight?: string | null;
+    incandescent?: string | null;
+  };
+  phenomena?:
+    | (
+        | 'star'
+        | 'cats-eye'
+        | 'play-of-color'
+        | 'adularescence'
+        | 'aventurescence'
+        | 'labradorescence'
+        | 'schiller'
+        | 'iridescence'
+        | 'opalescence'
+      )[]
+    | null;
   colorFamily?:
     | (
         | 'red'
@@ -936,6 +1021,51 @@ export interface Shape {
     | 'radiant'
     | 'fancy'
     | 'freeform';
+  /**
+   * Lower numbers show first.
+   */
+  order?: number | null;
+  updatedAt: string;
+  createdAt: string;
+}
+/**
+ * Trade names for colors, grouped by family. Only names really used in the gem trade.
+ *
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "color-shades".
+ */
+export interface ColorShade {
+  id: number;
+  name: string;
+  /**
+   * When enabled, the slug will auto-generate from the title field on save and autosave.
+   */
+  generateSlug?: boolean | null;
+  slug: string;
+  family: number | ColorFamily;
+  /**
+   * Hex color used for swatches and placeholder art, e.g. #7FCFD6.
+   */
+  hex: string;
+  /**
+   * Makes the swatch a subtle gradient.
+   */
+  hex2?: string | null;
+  /**
+   * Other names buyers search for.
+   */
+  synonyms?: string[] | null;
+  description?: string | null;
+  gems?: (number | GemType)[] | null;
+  /**
+   * Defined by labs, such as pigeon's blood. Sellers cannot choose it: staff set it when the lab report states it.
+   */
+  labOnly?: boolean | null;
+  labDefinition?: string | null;
+  /**
+   * Links that back up this name.
+   */
+  sources?: string[] | null;
   /**
    * Lower numbers show first.
    */
@@ -2435,6 +2565,14 @@ export interface PayloadLockedDocument {
         value: number | GemType;
       } | null)
     | ({
+        relationTo: 'color-families';
+        value: number | ColorFamily;
+      } | null)
+    | ({
+        relationTo: 'color-shades';
+        value: number | ColorShade;
+      } | null)
+    | ({
         relationTo: 'origins';
         value: number | Origin;
       } | null)
@@ -2817,6 +2955,20 @@ export interface StonesSelect<T extends boolean = true> {
   form?: T;
   shape?: T;
   colorName?: T;
+  family?: T;
+  shade?: T;
+  labColorStated?: T;
+  secondaryHue?: T;
+  tone?: T;
+  saturation?: T;
+  distribution?: T;
+  colorChange?:
+    | T
+    | {
+        daylight?: T;
+        incandescent?: T;
+      };
+  phenomena?: T;
   colorFamily?: T;
   colorHex?: T;
   clarity?: T;
@@ -3029,6 +3181,7 @@ export interface GemTypesSelect<T extends boolean = true> {
   suggestionNote?: T;
   urduName?: T;
   color?: T;
+  colors?: T;
   colorFamily?: T;
   image?: T;
   mohs?: T;
@@ -3057,6 +3210,43 @@ export interface GemTypesSelect<T extends boolean = true> {
         label?: T;
         id?: T;
       };
+  updatedAt?: T;
+  createdAt?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "color-families_select".
+ */
+export interface ColorFamiliesSelect<T extends boolean = true> {
+  name?: T;
+  generateSlug?: T;
+  slug?: T;
+  hex?: T;
+  hex2?: T;
+  description?: T;
+  spectrum?: T;
+  order?: T;
+  updatedAt?: T;
+  createdAt?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "color-shades_select".
+ */
+export interface ColorShadesSelect<T extends boolean = true> {
+  name?: T;
+  generateSlug?: T;
+  slug?: T;
+  family?: T;
+  hex?: T;
+  hex2?: T;
+  synonyms?: T;
+  description?: T;
+  gems?: T;
+  labOnly?: T;
+  labDefinition?: T;
+  sources?: T;
+  order?: T;
   updatedAt?: T;
   createdAt?: T;
 }

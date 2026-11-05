@@ -5,7 +5,7 @@ import type {
   PayloadRequest,
 } from 'payload'
 import { revalidateTag } from 'next/cache'
-import { APIError } from 'payload'
+import { APIError, ValidationError } from 'payload'
 
 import { specimenSizeClass } from '@/domain/specimen'
 import { isStaffUser } from '@/access'
@@ -119,7 +119,19 @@ export const prepareStone: CollectionBeforeValidateHook = async ({ data, origina
   const gem = gemDoc?.name ?? null
 
   // Derived fields for filters and sorting (spec 7.3, 4.10)
-  if (!merged.colorFamily && gemDoc?.colorFamily) data.colorFamily = gemDoc.colorFamily
+  if (!merged.family && gemDoc?.colors?.length) data.family = relId(gemDoc.colors[0] as never)
+  const shadeKey = relId(merged.shade)
+  if (shadeKey) {
+    const shade = await req.payload.findByID({ collection: 'color-shades', id: shadeKey, depth: 0, overrideAccess: true, req })
+    if (shade.labOnly && !merged.labColorStated) {
+      throw new ValidationError({
+        collection: 'stones',
+        errors: [{ path: 'shade', message: `"${shade.name}" is a lab-only term: tick "The lab report states this color term" first.` }],
+      })
+    }
+    // A shade belongs to one family, so the two can never disagree
+    data.family = relId(shade.family)
+  }
   const rates = await getRates(req.payload)
   data.priceUsd = totalUsdMinor(
     {

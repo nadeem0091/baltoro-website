@@ -13,6 +13,14 @@ import { CARD_POPULATE } from './queries'
 const DETAIL_SELECT = {
   ...STONE_CARD_SELECT,
   shortDescription: true,
+  shade: true,
+  labColorStated: true,
+  secondaryHue: true,
+  tone: true,
+  saturation: true,
+  distribution: true,
+  colorChange: true,
+  phenomena: true,
   variety: true,
   videos: true,
   has360: true,
@@ -36,6 +44,8 @@ const DETAIL_SELECT = {
 
 const DETAIL_POPULATE = {
   ...CARD_POPULATE,
+  'color-families': { name: true, slug: true },
+  'color-shades': { name: true, labOnly: true, hex: true },
   'gem-types': { name: true, slug: true, urlGem: true, color: true, mohs: true, birthstone: true, summary: true },
   origins: { name: true, slug: true, region: true, country: true, story: true, mapPosition: true },
   treatments: { name: true, isNone: true, explanation: true },

@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 
 import { Breadcrumbs } from '@/components/catalog/Breadcrumbs'
 import { GemIndex, type GemIndexEntry } from '@/components/catalog/GemIndex'
-import { COLOR_FAMILIES } from '@/domain/colors'
+import { getColorTree } from '@/lib/catalog/color-tree'
 import { getGemCounts, getGemTree } from '@/lib/catalog/gem-tree'
 
 export const metadata: Metadata = {
@@ -14,13 +14,13 @@ export const metadata: Metadata = {
 export const revalidate = 600
 
 export default async function GemsIndexPage() {
-  const tree = await getGemTree()
+  const [tree, { families }] = await Promise.all([getGemTree(), getColorTree()])
   const counts = await getGemCounts(tree)
   const entries: GemIndexEntry[] = tree.nodes.map((n) => ({
     name: n.name,
     slug: n.slug,
     color: n.color,
-    colorFamily: n.colorFamily,
+    colors: n.colorFamilies,
     parent: n.parentId !== null ? (tree.byId.get(n.parentId)?.name ?? null) : null,
     aliases: n.aliases,
     foundInPakistan: n.foundInPakistan,
@@ -39,7 +39,7 @@ export default async function GemsIndexPage() {
         />
         <h1 className="text-d1 text-ivory">All gems A–Z</h1>
       </header>
-      <GemIndex entries={entries} colors={COLOR_FAMILIES.map((c) => ({ value: c.value, label: c.label }))} />
+      <GemIndex entries={entries} colors={families.map((c) => ({ value: c.slug, label: c.name }))} />
     </div>
   )
 }

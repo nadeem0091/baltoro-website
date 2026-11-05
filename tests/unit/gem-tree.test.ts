@@ -22,7 +22,7 @@ const node = (id: number, slug: string, parentId: number | null, extra: Partial<
   urlGem: slug,
   aliases: [],
   color: '#ffffff',
-  colorFamily: null,
+  colorFamilies: [],
   foundInPakistan: false,
   order: 100,
   summary: null,

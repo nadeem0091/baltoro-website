@@ -35,7 +35,7 @@ BALTORO checks every application by hand. We email you when it is done. Your doc
 Go to **Account → Seller area → Listings → Add a stone**. There are 6 short steps:
 
 1. **Photos & video.** At least 3 clear photos. A short video helps a lot. The first photo is the cover.
-2. **What is it.** Choose the gem, then its type if you know it. You can also search by name. If the name is not listed, press **Not listed? Suggest a type**. BALTORO checks it, and you can list your stone now. Then form (faceted, rough, specimen…), shape, color.
+2. **What is it.** Choose the gem, then its type if you know it. You can also search by name. If the name is not listed, press **Not listed? Suggest a type**. BALTORO checks it, and you can list your stone now. Then form (faceted, rough, specimen…) and shape. Then the color: choose the family first, then a shade if you know it. Say if the color is light, medium or dark. Names like "pigeon's blood" or "padparadscha" are set by the labs: BALTORO adds them when the lab report states them.
 3. **Size.** Weight in carats (cut stones) or grams (rough). For cut stones: length and width in millimeters. For specimens: also what it sits on and the minerals with it.
 4. **Nature & treatment.** Natural? Heated? Oiled? Say everything you know. If you do not know, say so.
 5. **Price.** Price in rupees or dollars. You can let buyers make offers, and set a lowest offer (buyers never see it).

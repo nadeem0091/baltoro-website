@@ -1,0 +1,3166 @@
+{
+ "researched": "2026-11-05",
+ "families": [
+  {
+   "name": "Red",
+   "slug": "red",
+   "hex": "#9B1B30",
+   "hex2": null,
+   "spectrum": true,
+   "order": 10
+  },
+  {
+   "name": "Pink",
+   "slug": "pink",
+   "hex": "#D9548A",
+   "hex2": null,
+   "spectrum": true,
+   "order": 20
+  },
+  {
+   "name": "Orange",
+   "slug": "orange",
+   "hex": "#D98A3D",
+   "hex2": null,
+   "spectrum": true,
+   "order": 30
+  },
+  {
+   "name": "Yellow",
+   "slug": "yellow",
+   "hex": "#E3A428",
+   "hex2": null,
+   "spectrum": true,
+   "order": 40
+  },
+  {
+   "name": "Green",
+   "slug": "green",
+   "hex": "#0F7A4F",
+   "hex2": null,
+   "spectrum": true,
+   "order": 50
+  },
+  {
+   "name": "Blue-green (teal)",
+   "slug": "blue-green",
+   "hex": "#3FB2B0",
+   "hex2": null,
+   "spectrum": true,
+   "order": 60
+  },
+  {
+   "name": "Blue",
+   "slug": "blue",
+   "hex": "#1F4FA3",
+   "hex2": null,
+   "spectrum": true,
+   "order": 70
+  },
+  {
+   "name": "Violet / purple",
+   "slug": "purple",
+   "hex": "#6E3FA3",
+   "hex2": null,
+   "spectrum": true,
+   "order": 80
+  },
+  {
+   "name": "Brown",
+   "slug": "brown",
+   "hex": "#8A5A3B",
+   "hex2": null,
+   "spectrum": false,
+   "order": 90
+  },
+  {
+   "name": "Black",
+   "slug": "black",
+   "hex": "#2A2A30",
+   "hex2": null,
+   "spectrum": false,
+   "order": 100
+  },
+  {
+   "name": "White / colorless",
+   "slug": "colorless",
+   "hex": "#E9E6E0",
+   "hex2": null,
+   "spectrum": false,
+   "order": 110
+  },
+  {
+   "name": "Grey",
+   "slug": "grey",
+   "hex": "#8E8E96",
+   "hex2": null,
+   "spectrum": false,
+   "order": 120
+  },
+  {
+   "name": "Multicolor",
+   "slug": "multicolor",
+   "hex": "#D9548A",
+   "hex2": "#0F7A4F",
+   "spectrum": false,
+   "order": 130
+  },
+  {
+   "name": "Color-change",
+   "slug": "color-change",
+   "hex": "#0F7A4F",
+   "hex2": "#9B1B30",
+   "spectrum": false,
+   "order": 140
+  }
+ ],
+ "shades": [
+  {
+   "name": "Pigeon's blood",
+   "slug": "pigeons-blood",
+   "family": "red",
+   "hex": "#A50F2B",
+   "hex2": "#C4122F",
+   "synonyms": [
+    "pigeon blood red"
+   ],
+   "description": "A saturated, glowing ruby red, shown only when a lab report names it.",
+   "gems": [
+    "ruby"
+   ],
+   "labOnly": true,
+   "labDefinition": "SSEF and Gübelin (harmonized 2015); GRS and GIT differ: Not an LMHC term, and SSEF says no international standard exists. SSEF and Gübelin: a saturated, even red with no modifier beyond a minute purplish tint, strong UV fluorescence from high chromium and low iron, no treatment of any kind, clean and lively. Origin and size do not matter. GRS and GIT accept some heated stones.",
+   "sources": [
+    "https://www.ssef.ch/colour-terms/",
+    "https://www.gubelingemlab.com/en/gemstonecolourterms",
+    "https://www.gemresearch.ch/news/2015/04/30/the-making-of-an-international-color-standard-by-grs-pigeons-blood-and-royal-blue",
+    "https://infocenter.git.or.th/en/article/article-20230815",
+    "https://www.lotusgemology.com/reports/color-types",
+    "https://www.gia.edu/ruby-quality-factor",
+    "https://www.ssef.ch/wp-content/uploads/2018/01/SSEF_Pigeonblood_Royalblue_Criteria_2017_HK.pdf",
+    "https://www.gubelingemlab.com/en/news/detail/switzerlands-ssef-and-guebelin-gem-lab-agree-to-harmonise-pigeon-blood-red-and-royal-blue-standards"
+   ],
+   "order": 10
+  },
+  {
+   "name": "Crimson red",
+   "slug": "crimson-red",
+   "family": "red",
+   "hex": "#9E1030",
+   "hex2": null,
+   "synonyms": [],
+   "description": "A Gübelin term for fine ruby with low fluorescence.",
+   "gems": [
+    "ruby"
+   ],
+   "labOnly": true,
+   "labDefinition": "Gübelin: A ruby matching the ideal pigeon blood color and quality, untreated and even in color, but with little or no short-wave UV fluorescence.",
+   "sources": [
+    "https://www.gubelingemlab.com/en/gemstonecolourterms"
+   ],
+   "order": 20
+  },
+  {
+   "name": "Royal red",
+   "slug": "royal-red",
+   "family": "red",
+   "hex": "#8A0F28",
+   "hex2": null,
+   "synonyms": [
+    "rabbit's blood"
+   ],
+   "description": "A Lotus color type darker than pigeon's blood, which Lotus says the Burmese trade called rabbit's blood.",
+   "gems": [
+    "ruby"
+   ],
+   "labOnly": true,
+   "labDefinition": "Lotus Gemology: A color type one shade darker than pigeon's blood, with more iron and weaker fluorescence. Added to a report only at the client's request.",
+   "sources": [
+    "https://www.lotusgemology.com/reports/color-types"
+   ],
+   "order": 30
+  },
+  {
+   "name": "Rabbit's eye red",
+   "slug": "rabbits-eye-red",
+   "family": "red",
+   "hex": "#C2294A",
+   "hex2": null,
+   "synonyms": [],
+   "description": "A GIT name for pinkish red ruby.",
+   "gems": [
+    "ruby"
+   ],
+   "labOnly": true,
+   "labDefinition": "GIT: A GIT trade name for pinkish red rubies that fall outside its pigeon's blood range.",
+   "sources": [
+    "https://infocenter.git.or.th/en/article/article-20230815"
+   ],
+   "order": 40
+  },
+  {
+   "name": "Jedi",
+   "slug": "jedi",
+   "family": "red",
+   "hex": "#F0224F",
+   "hex2": "#FF3D6E",
+   "synonyms": [],
+   "description": "A bright, strongly fluorescent pinkish red spinel from Myanmar, with a contested definition.",
+   "gems": [
+    "spinel",
+    "red-spinel",
+    "pink-spinel"
+   ],
+   "labOnly": true,
+   "labDefinition": "AIGS (no shared definition): Per a trade press report on the AIGS program: natural, untreated spinel from Myanmar in an even red, pinkish red, reddish pink or orangey red, medium to high saturation, no dark tone, medium to strong fluorescence. JCK notes no universal definition exists.",
+   "sources": [
+    "https://nationaljeweler.com/articles/10231-these-are-the-grading-reports-you-re-looking-for",
+    "https://www.jckonline.com/editorial-article/tanzanian-mahenge-pink-spinel/",
+    "https://www.gemsociety.org/article/spinel-jewelry-and-gemstone-information/"
+   ],
+   "order": 50
+  },
+  {
+   "name": "Stoplight red",
+   "slug": "stoplight-red",
+   "family": "red",
+   "hex": "#C8102E",
+   "hex2": null,
+   "synonyms": [
+    "traffic-light red"
+   ],
+   "description": "A bright, pure red that GIA names for spinel and that SSEF and Lotus compare to fine ruby.",
+   "gems": [
+    "red-spinel",
+    "spinel",
+    "ruby"
+   ],
+   "labOnly": false,
+   "labDefinition": null,
+   "sources": [
+    "https://www.gia.edu/spinel-description",
+    "https://www.ssef.ch/colour-terms/",
+    "https://www.lotusgemology.com/reports/color-types"
+   ],
+   "order": 60
+  },
+  {
+   "name": "Spinel red",
+   "slug": "spinel-red",
+   "family": "red",
+   "hex": "#A3122E",
+   "hex2": null,
+   "synonyms": [],
+   "description": "A market name for deep red Oregon sunstone.",
+   "gems": [
+    "sunstone"
+   ],
+   "labOnly": false,
+   "labDefinition": null,
+   "sources": [
+    "https://www.gia.edu/sunstone-quality-factors"
+   ],
+   "order": 70
+  },
+  {
+   "name": "Flame",
+   "slug": "flame-red",
+   "family": "red",
+   "hex": "#D93A1E",
+   "hex2": null,
+   "synonyms": [],
+   "description": "An older dealer term of varying meaning for a bright orangey red spinel.",
+   "gems": [
+    "red-spinel",
+    "spinel"
+   ],
+   "labOnly": false,
+   "labDefinition": null,
+   "sources": [
+    "https://pricescope.com/community/threads/spinel-color-descriptions.235768",
+    "https://skyjems.ca/pages/encyclopedia-flame-spinel"
+   ],
+   "order": 80
+  },
+  {
+   "name": "Blood red",
+   "slug": "blood-red",
+   "family": "red",
+   "hex": "#7E1020",
+   "hex2": null,
+   "synonyms": [],
+   "description": "A dealer description for dark red pyrope and almandine garnet.",
+   "gems": [
+    "pyrope",
+    "almandine"
+   ],
+   "labOnly": false,
+   "labDefinition": null,
+   "sources": [
+    "https://skyjems.ca/blogs/the-curators-journal/the-colours-of-garnet-part-2-major-gem-species-pyralspite-garnets"
+   ],
+   "order": 90
+  },
+  {
+   "name": "Burgundy",
+   "slug": "burgundy",
+   "family": "red",
+   "hex": "#6E1A2C",
+   "hex2": null,
+   "synonyms": [],
+   "description": "A dealer description for deep purplish red garnet.",
+   "gems": [
+    "almandine",
+    "garnet"
+   ],
+   "labOnly": false,
+   "labDefinition": null,
+   "sources": [
+    "https://www.gemrockauctions.com/learn/did-you-know/gemstone-colors-list-of-gemstones-by-color",
+    "https://skyjems.ca/blogs/the-curators-journal/the-colours-of-garnet-part-2-major-gem-species-pyralspite-garnets"
+   ],
+   "order": 100
+  },
+  {
+   "name": "Cranberry",
+   "slug": "cranberry",
+   "family": "red",
+   "hex": "#A81E4B",
+   "hex2": null,
+   "synonyms": [],
+   "description": "A retail name for saturated, slightly purplish pink to red tourmaline.",
+   "gems": [
+    "rubellite",
+    "tourmaline"
+   ],
+   "labOnly": false,
+   "labDefinition": null,
+   "sources": [
+    "https://skyjems.ca/pages/encyclopedia-cranberry-tourmaline"
+   ],
+   "order": 110
+  },
+  {
+   "name": "Baby pink",
+   "slug": "baby-pink",
+   "family": "pink",
+   "hex": "#F4C9D3",
+   "hex2": null,
+   "synonyms": [],
+   "description": "A dealer name for very pale, low-saturation pink.",
+   "gems": [
+    "pink-sapphire",
+    "morganite",
+    "pink-spinel",
+    "tourmaline"
+   ],
+   "labOnly": false,
+   "labDefinition": null,
+   "sources": [
+    "https://skyjems.ca/pages/encyclopedia-baby-pink"
+   ],
+   "order": 120
+  },
+  {
+   "name": "Pastel pink",
+   "slug": "pastel-pink",
+   "family": "pink",
+   "hex": "#EDB8C8",
+   "hex2": null,
+   "synonyms": [],
+   "description": "A light, soft pink, described by GIA for kunzite, rose quartz and morganite.",
+   "gems": [
+    "kunzite",
+    "rose-quartz",
+    "morganite"
+   ],
+   "labOnly": false,
+   "labDefinition": null,
+   "sources": [
+    "https://www.gia.edu/kunzite",
+    "https://www.gia.edu/rose-quartz-quality-factors",
+    "https://www.gia.edu/morganite-quality-factors"
+   ],
+   "order": 130
+  },
+  {
+   "name": "Peach",
+   "slug": "peach",
+   "family": "pink",
+   "hex": "#F2B79A",
+   "hex2": null,
+   "synonyms": [],
+   "description": "A pink with an orange cast, used by GIA for morganite and for an orange-yellow moonstone.",
+   "gems": [
+    "morganite",
+    "moonstone"
+   ],
+   "labOnly": false,
+   "labDefinition": null,
+   "sources": [
+    "https://www.gia.edu/morganite-quality-factors",
+    "https://www.gia.edu/moonstone-quality-factor"
+   ],
+   "order": 140
+  },
+  {
+   "name": "Salmon",
+   "slug": "salmon",
+   "family": "pink",
+   "hex": "#EE9B86",
+   "hex2": null,
+   "synonyms": [],
+   "description": "A pink with a strong orange part, used by GIA for untreated morganite and for sapphire.",
+   "gems": [
+    "morganite",
+    "sapphire"
+   ],
+   "labOnly": false,
+   "labDefinition": null,
+   "sources": [
+    "https://www.gia.edu/morganite",
+    "https://www.gia.edu/morganite-quality-factors",
+    "https://www.gia.edu/sapphire-quality-factor"
+   ],
+   "order": 150
+  },
+  {
+   "name": "Rose",
+   "slug": "rose",
+   "family": "pink",
+   "hex": "#D9648A",
+   "hex2": null,
+   "synonyms": [
+    "rose topaz"
+   ],
+   "description": "A medium pink used by GIA for morganite and in the name rose topaz.",
+   "gems": [
+    "morganite",
+    "pink-topaz"
+   ],
+   "labOnly": false,
+   "labDefinition": null,
+   "sources": [
+    "https://www.gia.edu/morganite-quality-factors",
+    "https://www.gia.edu/topaz-quality-factor",
+    "https://www.gemsociety.org/article/spinel-jewelry-and-gemstone-information/"
+   ],
+   "order": 160
+  },
+  {
+   "name": "Hot pink",
+   "slug": "hot-pink",
+   "family": "pink",
+   "hex": "#E8287C",
+   "hex2": null,
+   "synonyms": [],
+   "description": "A vivid, intense pink that GIA ranks highly in spinel.",
+   "gems": [
+    "pink-spinel",
+    "spinel",
+    "pink-sapphire"
+   ],
+   "labOnly": false,
+   "labDefinition": "Lotus Gemology: A color type for pink corundum that transmits more blue to violet light, low in iron and strongly fluorescent. Whether it counts as ruby or pink sapphire is a matter of opinion.",
+   "sources": [
+    "https://www.gia.edu/spinel-quality-factor",
+    "https://www.lotusgemology.com/reports/color-types",
+    "https://www.jckonline.com/editorial-article/tanzanian-mahenge-pink-spinel/"
+   ],
+   "order": 170
+  },
+  {
+   "name": "Neon pink",
+   "slug": "neon-pink",
+   "family": "pink",
+   "hex": "#FF3D8B",
+   "hex2": null,
+   "synonyms": [],
+   "description": "A dealer term for bright, fluorescent pink spinel, often from Tanzania.",
+   "gems": [
+    "pink-spinel",
+    "spinel"
+   ],
+   "labOnly": false,
+   "labDefinition": null,
+   "sources": [
+    "https://www.gemsociety.org/article/spinel-jewelry-and-gemstone-information/",
+    "https://www.jckonline.com/editorial-article/tanzanian-mahenge-pink-spinel/"
+   ],
+   "order": 180
+  },
+  {
+   "name": "Fuchsia",
+   "slug": "fuchsia",
+   "family": "pink",
+   "hex": "#C2257A",
+   "hex2": null,
+   "synonyms": [],
+   "description": "An intense purplish red to pink, named for the flower.",
+   "gems": [
+    "ruby",
+    "pink-sapphire"
+   ],
+   "labOnly": false,
+   "labDefinition": "Lotus Gemology: A color type for an intense purplish red, redder than hot pink.",
+   "sources": [
+    "https://www.lotusgemology.com/reports/color-types"
+   ],
+   "order": 190
+  },
+  {
+   "name": "Magenta",
+   "slug": "magenta",
+   "family": "pink",
+   "hex": "#B81E6E",
+   "hex2": null,
+   "synonyms": [],
+   "description": "A dealer description for spinel that was not found as a sapphire trade term.",
+   "gems": [
+    "spinel",
+    "pink-spinel"
+   ],
+   "labOnly": false,
+   "labDefinition": null,
+   "sources": [
+    "https://www.gemrockauctions.com/learn/did-you-know/gemstone-colors-list-of-gemstones-by-color"
+   ],
+   "order": 200
+  },
+  {
+   "name": "Padparadscha",
+   "slug": "padparadscha",
+   "family": "orange",
+   "hex": "#F0A18C",
+   "hex2": "#EE8F86",
+   "synonyms": [
+    "padparadscha sapphire"
+   ],
+   "description": "A pastel blend of pinkish orange and orangey pink in corundum, shown only when a lab report names it.",
+   "gems": [
+    "padparadscha-sapphire"
+   ],
+   "labOnly": true,
+   "labDefinition": "LMHC: Corundum of any origin whose overall look is a soft blend of pinkish orange to orangey pink, pastel in tone and low to medium in saturation, judged in standard daylight. A color stability test is required. Heated stones qualify. Other color modifiers, major uneven color, colored fissure material, diffusion, glass filling, irradiation, dye or coating rule the name out.",
+   "sources": [
+    "https://www.lmhc-gemmology.org/wp-content/uploads/2025/09/LMHC-Information-Sheet_4_V11_2025.pdf",
+    "https://www.gubelingemlab.com/en/gemstonecolourterms",
+    "https://infocenter.git.or.th/en/article/article-20230815",
+    "https://www.gia.edu/sapphire-description",
+    "https://www.lotusgemology.com/reports/color-types"
+   ],
+   "order": 210
+  },
+  {
+   "name": "Imperial",
+   "slug": "imperial-orange",
+   "family": "orange",
+   "hex": "#D9662A",
+   "hex2": null,
+   "synonyms": [
+    "imperial topaz color"
+   ],
+   "description": "A rare reddish orange to orange-red topaz, for which some dealers also require a reddish pleochroic color.",
+   "gems": [
+    "imperial-topaz"
+   ],
+   "labOnly": false,
+   "labDefinition": null,
+   "sources": [
+    "https://www.gia.edu/topaz-description",
+    "https://www.gia.edu/topaz-quality-factor"
+   ],
+   "order": 220
+  },
+  {
+   "name": "Mandarin",
+   "slug": "mandarin",
+   "family": "orange",
+   "hex": "#EE7B1D",
+   "hex2": null,
+   "synonyms": [
+    "tangerine"
+   ],
+   "description": "An intense, clean orange used for spessartine and for orange sapphire.",
+   "gems": [
+    "spessartine",
+    "orange-sapphire"
+   ],
+   "labOnly": false,
+   "labDefinition": null,
+   "sources": [
+    "https://www.gia.edu/sapphire-quality-factor",
+    "https://palagems.com/spessartite-buying-guide",
+    "https://naturalhistory.si.edu/explore/collections/geogallery/10027000"
+   ],
+   "order": 230
+  },
+  {
+   "name": "Palmeira",
+   "slug": "palmeira",
+   "family": "orange",
+   "hex": "#D98A2B",
+   "hex2": null,
+   "synonyms": [],
+   "description": "A dealer name for deep golden-orange to amber citrine that began as a place name in Brazil.",
+   "gems": [
+    "citrine"
+   ],
+   "labOnly": false,
+   "labDefinition": null,
+   "sources": [
+    "https://skyjems.ca/pages/encyclopedia-palmeira-citrine"
+   ],
+   "order": 240
+  },
+  {
+   "name": "Madeira",
+   "slug": "madeira",
+   "family": "orange",
+   "hex": "#A84A1E",
+   "hex2": null,
+   "synonyms": [],
+   "description": "A dealer name for deep reddish brown to brick-red citrine.",
+   "gems": [
+    "citrine"
+   ],
+   "labOnly": false,
+   "labDefinition": null,
+   "sources": [
+    "https://skyjems.ca/pages/encyclopedia-palmeira-citrine"
+   ],
+   "order": 250
+  },
+  {
+   "name": "Golden",
+   "slug": "golden",
+   "family": "yellow",
+   "hex": "#E0A526",
+   "hex2": null,
+   "synonyms": [],
+   "description": "A warm yellow without red, used by GIA for topaz and sapphire and in the name golden beryl.",
+   "gems": [
+    "sherry-topaz",
+    "yellow-sapphire",
+    "heliodor"
+   ],
+   "labOnly": false,
+   "labDefinition": null,
+   "sources": [
+    "https://www.gia.edu/topaz-quality-factor",
+    "https://www.gia.edu/sapphire-quality-factor",
+    "https://www.gia.edu/gems-gemology/winter-2023-inclusions-beryl"
+   ],
+   "order": 260
+  },
+  {
+   "name": "Sherry",
+   "slug": "sherry",
+   "family": "yellow",
+   "hex": "#C07F2A",
+   "hex2": null,
+   "synonyms": [],
+   "description": "Yellowish brown to brownish yellow or orange, used by GIA for topaz and zircon.",
+   "gems": [
+    "sherry-topaz",
+    "zircon"
+   ],
+   "labOnly": false,
+   "labDefinition": null,
+   "sources": [
+    "https://www.gia.edu/topaz-description",
+    "https://www.gia.edu/topaz-quality-factor",
+    "https://www.gia.edu/zircon-quality-factor"
+   ],
+   "order": 270
+  },
+  {
+   "name": "Canary",
+   "slug": "canary",
+   "family": "yellow",
+   "hex": "#F2D02B",
+   "hex2": null,
+   "synonyms": [],
+   "description": "Bright yellow tourmaline, listed by Gem-A with savannah.",
+   "gems": [
+    "tourmaline"
+   ],
+   "labOnly": false,
+   "labDefinition": null,
+   "sources": [
+    "https://gem-a.com/gem-hub/buying-guide-what-are-the-different-types-of-tourmaline/",
+    "https://naturalcreations925.com/blogs/gemstone-education/tourmaline-gemstone-guide-the-rainbow-stone-for-wholesale-jewelry-collections"
+   ],
+   "order": 280
+  },
+  {
+   "name": "Honey",
+   "slug": "honey",
+   "family": "yellow",
+   "hex": "#C98A2B",
+   "hex2": null,
+   "synonyms": [],
+   "description": "A warm yellowish to golden brown, best known in cat's-eye chrysoberyl.",
+   "gems": [
+    "cats-eye-chrysoberyl",
+    "topaz",
+    "sapphire"
+   ],
+   "labOnly": false,
+   "labDefinition": null,
+   "sources": [
+    "https://www.gemsociety.org/article/chrysoberyl-jewelry-gemstone-information/",
+    "https://skyjems.ca/pages/encyclopedia-honey"
+   ],
+   "order": 290
+  },
+  {
+   "name": "Lemon",
+   "slug": "lemon",
+   "family": "yellow",
+   "hex": "#E9E13A",
+   "hex2": null,
+   "synonyms": [
+    "lemon quartz"
+   ],
+   "description": "A light greenish yellow quartz that sources say is usually irradiated, so treatment must be disclosed.",
+   "gems": [
+    "citrine"
+   ],
+   "labOnly": false,
+   "labDefinition": null,
+   "sources": [
+    "https://minerals.net/variety/lemon-quartz",
+    "https://skyjems.ca/pages/encyclopedia-lemon-quartz",
+    "https://www.firemountaingems.com/Resources/encyclobeadia/charts/gemstonecolors"
+   ],
+   "order": 300
+  },
+  {
+   "name": "Mekong whisky",
+   "slug": "mekong-whisky",
+   "family": "yellow",
+   "hex": "#C9852A",
+   "hex2": null,
+   "synonyms": [],
+   "description": "A yellow sapphire color in demand in Thailand, mainly from Chanthaburi.",
+   "gems": [
+    "yellow-sapphire"
+   ],
+   "labOnly": false,
+   "labDefinition": "Lotus Gemology: A color type for a yellow sapphire color popular in the Thai market. Heated Sri Lankan stones can look similar.",
+   "sources": [
+    "https://www.lotusgemology.com/reports/color-types"
+   ],
+   "order": 310
+  },
+  {
+   "name": "Muzo green",
+   "slug": "muzo-green",
+   "family": "green",
+   "hex": "#0B7A45",
+   "hex2": null,
+   "synonyms": [
+    "old mine green"
+   ],
+   "description": "A GRS term for vivid Colombian emerald, shown only when a GRS report names it.",
+   "gems": [
+    "emerald"
+   ],
+   "labOnly": true,
+   "labDefinition": "GRS: A GRS appendix for Colombian emerald in a strongly saturated, vivid green range. Any Colombian mine can qualify, so it names a color and not the Muzo mine. Refused for color-modifying treatment, surface cavity filling, moderate or low-quality enhancement, or dominant quality problems.",
+   "sources": [
+    "https://www.gemresearch.ch/news/2015/10/23/update-of-grs-type-muzo-green-emerald-report-policy"
+   ],
+   "order": 320
+  },
+  {
+   "name": "Imperial green",
+   "slug": "imperial-green",
+   "family": "green",
+   "hex": "#0C8A4A",
+   "hex2": null,
+   "synonyms": [
+    "imperial jade"
+   ],
+   "description": "The most valued jadeite color, a vivid emerald green, though one dealer treats imperial as a quality term.",
+   "gems": [
+    "jadeite"
+   ],
+   "labOnly": false,
+   "labDefinition": null,
+   "sources": [
+    "https://www.gia.edu/jade-quality-factor",
+    "https://www.mkjadejewelry.com/pages/jade-colors"
+   ],
+   "order": 330
+  },
+  {
+   "name": "Kingfisher",
+   "slug": "kingfisher",
+   "family": "green",
+   "hex": "#1B8F5C",
+   "hex2": null,
+   "synonyms": [],
+   "description": "A jadeite green slightly less vivid than imperial.",
+   "gems": [
+    "jadeite"
+   ],
+   "labOnly": false,
+   "labDefinition": null,
+   "sources": [
+    "https://www.gia.edu/jade-quality-factor"
+   ],
+   "order": 340
+  },
+  {
+   "name": "Apple green",
+   "slug": "apple-green",
+   "family": "green",
+   "hex": "#7DB83A",
+   "hex2": null,
+   "synonyms": [],
+   "description": "An intense yellowish green jadeite.",
+   "gems": [
+    "jadeite"
+   ],
+   "labOnly": false,
+   "labDefinition": null,
+   "sources": [
+    "https://www.gia.edu/jade-quality-factor"
+   ],
+   "order": 350
+  },
+  {
+   "name": "Moss-in-snow",
+   "slug": "moss-in-snow",
+   "family": "green",
+   "hex": "#E6EBE0",
+   "hex2": "#2F9E5B",
+   "synonyms": [],
+   "description": "Translucent white jadeite with bright green veins, patches or spots.",
+   "gems": [
+    "jadeite"
+   ],
+   "labOnly": false,
+   "labDefinition": null,
+   "sources": [
+    "https://www.gia.edu/jade-quality-factor"
+   ],
+   "order": 360
+  },
+  {
+   "name": "Emerald green",
+   "slug": "emerald-green",
+   "family": "green",
+   "hex": "#0F7A4F",
+   "hex2": null,
+   "synonyms": [],
+   "description": "A pure to slightly bluish green, a phrase GIA uses for fine jadeite.",
+   "gems": [
+    "emerald",
+    "jadeite"
+   ],
+   "labOnly": false,
+   "labDefinition": null,
+   "sources": [
+    "https://www.gia.edu/emerald-quality-factor",
+    "https://www.gia.edu/jade-quality-factor"
+   ],
+   "order": 370
+  },
+  {
+   "name": "Chrome green",
+   "slug": "chrome-green",
+   "family": "green",
+   "hex": "#0E7D3F",
+   "hex2": null,
+   "synonyms": [],
+   "description": "A saturated green from chromium or vanadium, as in chrome tourmaline.",
+   "gems": [
+    "chrome-tourmaline"
+   ],
+   "labOnly": false,
+   "labDefinition": null,
+   "sources": [
+    "https://www.gia.edu/tourmaline-description",
+    "https://www.gia.edu/tourmaline-quality-factor",
+    "https://gem-a.com/gem-hub/buying-guide-what-are-the-different-types-of-tourmaline/"
+   ],
+   "order": 380
+  },
+  {
+   "name": "Mint",
+   "slug": "mint",
+   "family": "green",
+   "hex": "#A8E0C0",
+   "hex2": null,
+   "synonyms": [
+    "Merelani mint"
+   ],
+   "description": "A bright, light green used for pale grossular from Tanzania and for Paraíba colors.",
+   "gems": [
+    "grossular",
+    "paraiba-tourmaline"
+   ],
+   "labOnly": false,
+   "labDefinition": null,
+   "sources": [
+    "https://www.gia.edu/gems-gemology/spring-2015-gemnews-tsavorite-garnet-mahenge-red-spinel",
+    "https://www.gia.edu/tourmaline-quality-factor"
+   ],
+   "order": 390
+  },
+  {
+   "name": "Parrot green",
+   "slug": "parrot-green",
+   "family": "green",
+   "hex": "#7FBF3F",
+   "hex2": null,
+   "synonyms": [],
+   "description": "A bright green moonstone found in southern India.",
+   "gems": [
+    "moonstone"
+   ],
+   "labOnly": false,
+   "labDefinition": null,
+   "sources": [
+    "https://www.gia.edu/moonstone-quality-factor"
+   ],
+   "order": 400
+  },
+  {
+   "name": "Olive",
+   "slug": "olive",
+   "family": "green",
+   "hex": "#6B6F2A",
+   "hex2": null,
+   "synonyms": [
+    "oily"
+   ],
+   "description": "A dark, yellowish green, with GIA reporting dealers using olive and oily for dark green tourmaline.",
+   "gems": [
+    "tourmaline"
+   ],
+   "labOnly": false,
+   "labDefinition": null,
+   "sources": [
+    "https://www.gia.edu/tourmaline-quality-factor"
+   ],
+   "order": 410
+  },
+  {
+   "name": "Avocado",
+   "slug": "avocado",
+   "family": "green",
+   "hex": "#6E8B3D",
+   "hex2": null,
+   "synonyms": [],
+   "description": "A green turquoise color named by GIA.",
+   "gems": [
+    "turquoise"
+   ],
+   "labOnly": false,
+   "labDefinition": null,
+   "sources": [
+    "https://www.gia.edu/turquoise-quality-factor"
+   ],
+   "order": 420
+  },
+  {
+   "name": "Lime",
+   "slug": "lime",
+   "family": "green",
+   "hex": "#A4C639",
+   "hex2": null,
+   "synonyms": [],
+   "description": "A bright yellowish green that GIA names for turquoise and hobby forums use for tsavorite.",
+   "gems": [
+    "turquoise",
+    "tsavorite"
+   ],
+   "labOnly": false,
+   "labDefinition": null,
+   "sources": [
+    "https://www.gia.edu/turquoise-quality-factor",
+    "https://forums.gemsociety.org/t/tsavorite-colors/17846"
+   ],
+   "order": 430
+  },
+  {
+   "name": "Pastel green",
+   "slug": "pastel-green",
+   "family": "green",
+   "hex": "#B5D8B0",
+   "hex2": null,
+   "synonyms": [],
+   "description": "A light, soft green, named by GIA for tourmaline.",
+   "gems": [
+    "tourmaline"
+   ],
+   "labOnly": false,
+   "labDefinition": null,
+   "sources": [
+    "https://www.gia.edu/tourmaline-quality-factor"
+   ],
+   "order": 440
+  },
+  {
+   "name": "Forest",
+   "slug": "forest-green",
+   "family": "green",
+   "hex": "#1F5B36",
+   "hex2": null,
+   "synonyms": [],
+   "description": "A dealer name, used loosely, for deep green.",
+   "gems": [
+    "tsavorite",
+    "tourmaline"
+   ],
+   "labOnly": false,
+   "labDefinition": null,
+   "sources": [
+    "https://skyjems.ca/pages/encyclopedia-forest-green",
+    "https://forums.gemsociety.org/t/tsavorite-colors/17846"
+   ],
+   "order": 450
+  },
+  {
+   "name": "Seafoam",
+   "slug": "seafoam",
+   "family": "green",
+   "hex": "#9FD9C4",
+   "hex2": null,
+   "synonyms": [],
+   "description": "A soft green to blue-green tourmaline, with the name shown by one dealer with a registered-mark symbol.",
+   "gems": [
+    "tourmaline"
+   ],
+   "labOnly": false,
+   "labDefinition": null,
+   "sources": [
+    "https://columbiagemhouse.com/pages/seafoam-tourmaline",
+    "https://pricescope.com/community/threads/tourmaline.234024"
+   ],
+   "order": 460
+  },
+  {
+   "name": "Spinach",
+   "slug": "spinach",
+   "family": "green",
+   "hex": "#2F5D3A",
+   "hex2": null,
+   "synonyms": [],
+   "description": "A dark, muted green nephrite, named by jade dealers.",
+   "gems": [
+    "nephrite"
+   ],
+   "labOnly": false,
+   "labDefinition": null,
+   "sources": [
+    "https://kafulin.pages.dev/guide/jade-colours/",
+    "https://frontend.gemsociety.org/lesson/jade-color-trade-names"
+   ],
+   "order": 470
+  },
+  {
+   "name": "Asparagus",
+   "slug": "asparagus",
+   "family": "green",
+   "hex": "#A9BE5C",
+   "hex2": null,
+   "synonyms": [
+    "asparagus stone"
+   ],
+   "description": "A light green apatite, per IGS.",
+   "gems": [
+    "apatite"
+   ],
+   "labOnly": false,
+   "labDefinition": null,
+   "sources": [
+    "https://www.gemsociety.org/article/apatite-jewelry-and-gemstone-information/"
+   ],
+   "order": 480
+  },
+  {
+   "name": "Paraíba",
+   "slug": "paraiba",
+   "family": "blue-green",
+   "hex": "#19C3C9",
+   "hex2": "#1FA8E0",
+   "synonyms": [
+    "Paraíba tourmaline",
+    "paraiba"
+   ],
+   "description": "A copper and manganese colored tourmaline, shown only when a lab report names it.",
+   "gems": [
+    "paraiba-tourmaline"
+   ],
+   "labOnly": true,
+   "labDefinition": "LMHC: Tourmaline of any origin colored mainly by copper and manganese, in blue, bluish green to greenish blue, green or yellowish green, at medium-light to high saturation and tone. Trace copper with weak color, or an iron-dominated spectrum, does not qualify.",
+   "sources": [
+    "https://www.lmhc-gemmology.org/wp-content/uploads/2023/06/LMHC-Information-Sheet_6_V8_2023.pdf",
+    "https://www.gia.edu/tourmaline-description",
+    "https://www.gia.edu/tourmaline-quality-factor",
+    "https://gem-a.com/gem-hub/buying-guide-what-are-the-different-types-of-tourmaline/",
+    "https://hkdgp.hktdc.com/pdf/2025/Programme/Describing_Colours_in_Gems.pdf"
+   ],
+   "order": 490
+  },
+  {
+   "name": "Teal",
+   "slug": "teal",
+   "family": "blue-green",
+   "hex": "#1E7F85",
+   "hex2": null,
+   "synonyms": [],
+   "description": "A blue-green sapphire named for the duck, generally from basalt deposits.",
+   "gems": [
+    "sapphire"
+   ],
+   "labOnly": false,
+   "labDefinition": "Lotus Gemology: A color type for blue-green sapphire.",
+   "sources": [
+    "https://www.lotusgemology.com/reports/color-types"
+   ],
+   "order": 500
+  },
+  {
+   "name": "Zircon blue",
+   "slug": "zircon-blue",
+   "family": "blue-green",
+   "hex": "#3FB2C4",
+   "hex2": null,
+   "synonyms": [],
+   "description": "A greenish blue named by GIA, in a color that is almost always the result of heating.",
+   "gems": [
+    "zircon"
+   ],
+   "labOnly": false,
+   "labDefinition": null,
+   "sources": [
+    "https://www.gia.edu/zircon-quality-factor"
+   ],
+   "order": 510
+  },
+  {
+   "name": "Turquoise blue",
+   "slug": "turquoise-blue",
+   "family": "blue-green",
+   "hex": "#2FB7C2",
+   "hex2": null,
+   "synonyms": [],
+   "description": "A greenish blue trade color for Paraíba tourmaline.",
+   "gems": [
+    "paraiba-tourmaline"
+   ],
+   "labOnly": false,
+   "labDefinition": null,
+   "sources": [
+    "https://www.gia.edu/tourmaline-quality-factor"
+   ],
+   "order": 520
+  },
+  {
+   "name": "Neon blue-green",
+   "slug": "neon-blue-green",
+   "family": "blue-green",
+   "hex": "#21C7B8",
+   "hex2": null,
+   "synonyms": [],
+   "description": "A bright blue-green apatite compared to Paraíba tourmaline.",
+   "gems": [
+    "apatite"
+   ],
+   "labOnly": false,
+   "labDefinition": null,
+   "sources": [
+    "https://www.gemsociety.org/article/apatite-jewelry-and-gemstone-information/"
+   ],
+   "order": 530
+  },
+  {
+   "name": "Lagoon",
+   "slug": "lagoon",
+   "family": "blue-green",
+   "hex": "#3FA7A0",
+   "hex2": null,
+   "synonyms": [],
+   "description": "A vendor descriptor for blue-green tourmaline whose meaning varies by seller.",
+   "gems": [
+    "tourmaline"
+   ],
+   "labOnly": false,
+   "labDefinition": null,
+   "sources": [
+    "https://pricescope.com/community/threads/tourmaline.234024"
+   ],
+   "order": 540
+  },
+  {
+   "name": "Royal blue",
+   "slug": "royal-blue",
+   "family": "blue",
+   "hex": "#12318F",
+   "hex2": null,
+   "synonyms": [],
+   "description": "A strong, deep, even sapphire blue, shown only when a lab report names it.",
+   "gems": [
+    "blue-sapphire",
+    "sapphire"
+   ],
+   "labOnly": true,
+   "labDefinition": "SSEF and Gübelin (harmonized 2015); GIT differs: Not an LMHC term. A strong, even blue, pure or with a very slight purplish tint and no green or gray. SSEF and Gübelin require no treatment, clean appearance and lively reflections; SSEF also requires an iron-titanium dominated absorption spectrum. Origin is no longer limited to Burma. GIT allows no noticeable purple or green modifier.",
+   "sources": [
+    "https://www.ssef.ch/colour-terms/",
+    "https://www.gubelingemlab.com/en/gemstonecolourterms",
+    "https://infocenter.git.or.th/en/article/article-20230815",
+    "https://www.gemresearch.ch/news/2015/04/30/the-making-of-an-international-color-standard-by-grs-pigeons-blood-and-royal-blue",
+    "https://www.lotusgemology.com/reports/color-types",
+    "https://www.ssef.ch/wp-content/uploads/2018/01/SSEF_Pigeonblood_Royalblue_Criteria_2017_HK.pdf",
+    "https://www.gubelingemlab.com/en/news/detail/switzerlands-ssef-and-guebelin-gem-lab-agree-to-harmonise-pigeon-blood-red-and-royal-blue-standards"
+   ],
+   "order": 550
+  },
+  {
+   "name": "Cornflower",
+   "slug": "cornflower-blue",
+   "family": "blue",
+   "hex": "#6495ED",
+   "hex2": null,
+   "synonyms": [
+    "cornflower blue"
+   ],
+   "description": "A fine, medium blue sapphire, often velvety, that dealers also name loosely.",
+   "gems": [
+    "blue-sapphire",
+    "sapphire"
+   ],
+   "labOnly": false,
+   "labDefinition": "GIT (Lotus also lists it): GIT: vivid blue, a slight violet tint allowed, with a velvety look from light scattering on cloudy inclusions, plus the same basic requirements as its royal blue. Lotus treats it as a color type between pastel blues and the deeper peacock and royal blues. Gübelin says the shared definition is still being worked on.",
+   "sources": [
+    "https://infocenter.git.or.th/en/article/article-20230815",
+    "https://www.lotusgemology.com/reports/color-types",
+    "https://www.gubelingemlab.com/en/gemstonecolourterms",
+    "https://www.gemresearch.ch/news/2015/04/30/the-making-of-an-international-color-standard-by-grs-pigeons-blood-and-royal-blue",
+    "https://skyjems.ca/pages/encyclopedia-cornflower-blue"
+   ],
+   "order": 560
+  },
+  {
+   "name": "Peacock",
+   "slug": "peacock-blue",
+   "family": "blue",
+   "hex": "#1668B8",
+   "hex2": null,
+   "synonyms": [],
+   "description": "An electric blue named for peacock feathers, tied to fine Sri Lankan sapphire.",
+   "gems": [
+    "blue-sapphire",
+    "sapphire"
+   ],
+   "labOnly": false,
+   "labDefinition": "Lotus Gemology: A color type for an electric blue sapphire.",
+   "sources": [
+    "https://www.lotusgemology.com/reports/color-types"
+   ],
+   "order": 570
+  },
+  {
+   "name": "Velvet",
+   "slug": "velvet-blue",
+   "family": "blue",
+   "hex": "#1F3F9E",
+   "hex2": null,
+   "synonyms": [
+    "velvety blue"
+   ],
+   "description": "A deep blue with a soft look, close to what GIA calls velvety blue in sapphire.",
+   "gems": [
+    "blue-sapphire",
+    "sapphire"
+   ],
+   "labOnly": false,
+   "labDefinition": "Lotus Gemology: A color type for a deep, almost cobalt-like blue, mainly from Kashmir, Sri Lanka and Madagascar.",
+   "sources": [
+    "https://www.lotusgemology.com/reports/color-types",
+    "https://www.gia.edu/sapphire-quality-factor"
+   ],
+   "order": 580
+  },
+  {
+   "name": "Indigo",
+   "slug": "indigo",
+   "family": "blue",
+   "hex": "#22306E",
+   "hex2": null,
+   "synonyms": [],
+   "description": "A deep blue slightly lower in saturation, used for basalt sapphire and for lapis.",
+   "gems": [
+    "blue-sapphire",
+    "sapphire",
+    "lapis-lazuli"
+   ],
+   "labOnly": false,
+   "labDefinition": "Lotus Gemology: A color type for a deep blue with slightly lower saturation than the pure blues.",
+   "sources": [
+    "https://www.lotusgemology.com/reports/color-types",
+    "https://www.gia.edu/lapis-lazuli-quality-factors"
+   ],
+   "order": 590
+  },
+  {
+   "name": "Twilight",
+   "slug": "twilight",
+   "family": "blue",
+   "hex": "#1D2B5C",
+   "hex2": null,
+   "synonyms": [],
+   "description": "A deep blue like the sky just after sunset, mainly from basaltic sources.",
+   "gems": [
+    "blue-sapphire",
+    "sapphire"
+   ],
+   "labOnly": false,
+   "labDefinition": "Lotus Gemology: A color type for a deep blue, mainly from basaltic sources.",
+   "sources": [
+    "https://www.lotusgemology.com/reports/color-types"
+   ],
+   "order": 600
+  },
+  {
+   "name": "Midnight",
+   "slug": "midnight",
+   "family": "blue",
+   "hex": "#141E4A",
+   "hex2": null,
+   "synonyms": [
+    "navy"
+   ],
+   "description": "A very dark blue that GIA lists for lapis and retail sources use for sapphire, along with navy.",
+   "gems": [
+    "lapis-lazuli",
+    "sapphire"
+   ],
+   "labOnly": false,
+   "labDefinition": null,
+   "sources": [
+    "https://www.gia.edu/lapis-lazuli-quality-factors"
+   ],
+   "order": 610
+  },
+  {
+   "name": "Marine blue",
+   "slug": "marine-blue",
+   "family": "blue",
+   "hex": "#1E4C8F",
+   "hex2": null,
+   "synonyms": [],
+   "description": "A shade name GIA lists for lapis lazuli.",
+   "gems": [
+    "lapis-lazuli"
+   ],
+   "labOnly": false,
+   "labDefinition": null,
+   "sources": [
+    "https://www.gia.edu/lapis-lazuli-quality-factors"
+   ],
+   "order": 620
+  },
+  {
+   "name": "Ultramarine",
+   "slug": "ultramarine",
+   "family": "blue",
+   "hex": "#2340A8",
+   "hex2": null,
+   "synonyms": [],
+   "description": "The deep violetish blue of the pigment made from lapis.",
+   "gems": [
+    "lapis-lazuli"
+   ],
+   "labOnly": false,
+   "labDefinition": null,
+   "sources": [
+    "https://www.gia.edu/lapis-lazuli"
+   ],
+   "order": 630
+  },
+  {
+   "name": "Denim",
+   "slug": "denim",
+   "family": "blue",
+   "hex": "#4A6A94",
+   "hex2": null,
+   "synonyms": [],
+   "description": "A paler lapis with some pyrite or calcite that one bead seller says is usually dyed.",
+   "gems": [
+    "lapis-lazuli"
+   ],
+   "labOnly": false,
+   "labDefinition": null,
+   "sources": [
+    "https://www.firemountaingems.com/Resources/encyclobeadia/charts/gemstonecolors"
+   ],
+   "order": 640
+  },
+  {
+   "name": "Persian blue",
+   "slug": "persian-blue",
+   "family": "blue",
+   "hex": "#2E9BC7",
+   "hex2": null,
+   "synonyms": [],
+   "description": "An intense even turquoise color, traditionally from Nishapur, Iran, though not always mined there.",
+   "gems": [
+    "turquoise",
+    "lapis-lazuli"
+   ],
+   "labOnly": false,
+   "labDefinition": null,
+   "sources": [
+    "https://www.gia.edu/turquoise-quality-factor",
+    "https://www.gia.edu/lapis-lazuli-quality-factors"
+   ],
+   "order": 650
+  },
+  {
+   "name": "Robin's egg",
+   "slug": "robins-egg",
+   "family": "blue",
+   "hex": "#66C8D2",
+   "hex2": null,
+   "synonyms": [
+    "robin's egg blue"
+   ],
+   "description": "A clean light greenish blue turquoise color.",
+   "gems": [
+    "turquoise"
+   ],
+   "labOnly": false,
+   "labDefinition": null,
+   "sources": [
+    "https://www.gia.edu/turquoise-quality-factor"
+   ],
+   "order": 660
+  },
+  {
+   "name": "Sky blue",
+   "slug": "sky-blue",
+   "family": "blue",
+   "hex": "#8CC8E8",
+   "hex2": null,
+   "synonyms": [],
+   "description": "A light blue used for turquoise and, as a treated color, for topaz.",
+   "gems": [
+    "turquoise",
+    "blue-topaz"
+   ],
+   "labOnly": false,
+   "labDefinition": null,
+   "sources": [
+    "https://www.gia.edu/turquoise-quality-factor",
+    "https://www.jewellerybusiness.com/?p=36016"
+   ],
+   "order": 670
+  },
+  {
+   "name": "Swiss blue",
+   "slug": "swiss-blue",
+   "family": "blue",
+   "hex": "#3FA9DC",
+   "hex2": null,
+   "synonyms": [],
+   "description": "A bright medium blue topaz made by irradiation, which must always be disclosed.",
+   "gems": [
+    "blue-topaz"
+   ],
+   "labOnly": false,
+   "labDefinition": null,
+   "sources": [
+    "https://www.jewellerybusiness.com/?p=36016"
+   ],
+   "order": 680
+  },
+  {
+   "name": "London blue",
+   "slug": "london-blue",
+   "family": "blue",
+   "hex": "#1F4F7A",
+   "hex2": null,
+   "synonyms": [],
+   "description": "A medium-dark to dark blue topaz made by neutron irradiation, which must always be disclosed.",
+   "gems": [
+    "blue-topaz"
+   ],
+   "labOnly": false,
+   "labDefinition": null,
+   "sources": [
+    "https://www.jewellerybusiness.com/?p=36016"
+   ],
+   "order": 690
+  },
+  {
+   "name": "Santa Maria",
+   "slug": "santa-maria",
+   "family": "blue",
+   "hex": "#2F86C5",
+   "hex2": null,
+   "synonyms": [],
+   "description": "A medium-saturation blue aquamarine, named for a Brazilian mine and now used regardless of origin.",
+   "gems": [
+    "aquamarine"
+   ],
+   "labOnly": true,
+   "labDefinition": "AIGS: Per trade press on the AIGS report: a color code, not an origin. Blue hue with medium saturation and no brown or yellow tint. Low saturation, dark tone or low clarity disqualify. Named after a Brazilian mine.",
+   "sources": [
+    "https://www.nationaljeweler.com/articles/11018-aigs-launches-grading-report-for-santa-maria-aquamarine",
+    "https://hkdgp.hktdc.com/pdf/2025/Programme/Describing_Colours_in_Gems.pdf",
+    "https://news.jewellerynet.com/en/jnanews/news/24749/062822-AIGS-launches-grading-report-for-Santa-Maria-aquamarines"
+   ],
+   "order": 700
+  },
+  {
+   "name": "Pastel blue",
+   "slug": "pastel-blue",
+   "family": "blue",
+   "hex": "#BFE0EA",
+   "hex2": null,
+   "synonyms": [],
+   "description": "A light, soft blue, as in the light pastel greenish blue GIA gives as usual for aquamarine.",
+   "gems": [
+    "aquamarine"
+   ],
+   "labOnly": false,
+   "labDefinition": null,
+   "sources": [
+    "https://www.gia.edu/aquamarine-description"
+   ],
+   "order": 710
+  },
+  {
+   "name": "Neon blue",
+   "slug": "neon-blue",
+   "family": "blue",
+   "hex": "#1FB5E8",
+   "hex2": null,
+   "synonyms": [],
+   "description": "A glowing blue that LMHC names within the Paraíba range and GIA lists as a Paraíba trade color.",
+   "gems": [
+    "paraiba-tourmaline"
+   ],
+   "labOnly": false,
+   "labDefinition": null,
+   "sources": [
+    "https://www.lmhc-gemmology.org/wp-content/uploads/2023/06/LMHC-Information-Sheet_6_V8_2023.pdf",
+    "https://www.gia.edu/tourmaline-quality-factor"
+   ],
+   "order": 720
+  },
+  {
+   "name": "Electric blue",
+   "slug": "electric-blue",
+   "family": "blue",
+   "hex": "#1E7FE0",
+   "hex2": null,
+   "synonyms": [],
+   "description": "A vivid, intense blue that LMHC names within the Paraíba range.",
+   "gems": [
+    "paraiba-tourmaline"
+   ],
+   "labOnly": false,
+   "labDefinition": null,
+   "sources": [
+    "https://www.lmhc-gemmology.org/wp-content/uploads/2023/06/LMHC-Information-Sheet_6_V8_2023.pdf",
+    "https://www.gia.edu/tourmaline-quality-factor"
+   ],
+   "order": 730
+  },
+  {
+   "name": "Sapphire blue",
+   "slug": "sapphire-blue",
+   "family": "blue",
+   "hex": "#1F4FA3",
+   "hex2": null,
+   "synonyms": [],
+   "description": "A Paraíba trade color named by GIA, after the gem.",
+   "gems": [
+    "paraiba-tourmaline"
+   ],
+   "labOnly": false,
+   "labDefinition": null,
+   "sources": [
+    "https://www.gia.edu/tourmaline-quality-factor"
+   ],
+   "order": 740
+  },
+  {
+   "name": "Tanzanite blue",
+   "slug": "tanzanite-blue",
+   "family": "blue",
+   "hex": "#3C47A8",
+   "hex2": null,
+   "synonyms": [],
+   "description": "A violetish blue Paraíba trade color named by GIA, after the gem.",
+   "gems": [
+    "paraiba-tourmaline"
+   ],
+   "labOnly": false,
+   "labDefinition": null,
+   "sources": [
+    "https://www.gia.edu/tourmaline-quality-factor"
+   ],
+   "order": 750
+  },
+  {
+   "name": "Cobalt blue",
+   "slug": "cobalt-blue",
+   "family": "blue",
+   "hex": "#1A3FC4",
+   "hex2": null,
+   "synonyms": [],
+   "description": "A strong, pure blue, as GIA describes fine spinel, which vendors use loosely and which does not prove cobalt.",
+   "gems": [
+    "spinel",
+    "blue-spinel"
+   ],
+   "labOnly": false,
+   "labDefinition": null,
+   "sources": [
+    "https://www.gia.edu/spinel-quality-factor",
+    "https://www.gemsociety.org/article/spinel-jewelry-and-gemstone-information/",
+    "https://hkdgp.hktdc.com/pdf/2025/Programme/Describing_Colours_in_Gems.pdf",
+    "https://pricescope.com/community/threads/spinel-color-descriptions.235768"
+   ],
+   "order": 760
+  },
+  {
+   "name": "Cobalt spinel",
+   "slug": "cobalt-spinel",
+   "family": "blue",
+   "hex": "#1439C8",
+   "hex2": null,
+   "synonyms": [
+    "cobalt-blue spinel"
+   ],
+   "description": "Spinel whose blue is proven to come from cobalt, shown only when a lab report names it.",
+   "gems": [
+    "cobalt-blue-spinel"
+   ],
+   "labOnly": true,
+   "labDefinition": "LMHC: Magnesium-aluminum spinel whose blue comes mainly from cobalt absorption bands, shown by spectroscopy. If iron bands dominate, the name does not apply even when cobalt is present. Cobalt added by treatment does not qualify.",
+   "sources": [
+    "https://www.lmhc-gemmology.org/wp-content/uploads/2025/09/LMHC-Information-Sheet_14_V1_2025.pdf"
+   ],
+   "order": 770
+  },
+  {
+   "name": "Lavender",
+   "slug": "lavender",
+   "family": "purple",
+   "hex": "#B79AD6",
+   "hex2": null,
+   "synonyms": [],
+   "description": "A light purple to light grayish violet, named by GIA for jadeite and spinel.",
+   "gems": [
+    "jadeite",
+    "purple-spinel",
+    "spinel"
+   ],
+   "labOnly": false,
+   "labDefinition": null,
+   "sources": [
+    "https://www.gia.edu/jade-description",
+    "https://www.gia.edu/jade-quality-factor",
+    "https://www.gia.edu/spinel-quality-factor"
+   ],
+   "order": 780
+  },
+  {
+   "name": "Lilac",
+   "slug": "lilac",
+   "family": "purple",
+   "hex": "#C5A3D9",
+   "hex2": null,
+   "synonyms": [],
+   "description": "A pastel lavender to rich violet, named for the flower.",
+   "gems": [
+    "purple-spinel",
+    "spinel",
+    "purple-sapphire"
+   ],
+   "labOnly": false,
+   "labDefinition": "Lotus Gemology: A color type for fancy sapphire, from pastel lavender to rich violet.",
+   "sources": [
+    "https://www.gia.edu/spinel-quality-factor",
+    "https://www.lotusgemology.com/reports/color-types",
+    "https://www.gemsociety.org/article/spinel-jewelry-and-gemstone-information/"
+   ],
+   "order": 790
+  },
+  {
+   "name": "Mauve",
+   "slug": "mauve",
+   "family": "purple",
+   "hex": "#A67BA8",
+   "hex2": null,
+   "synonyms": [],
+   "description": "A muted pinkish purple, named by GIA for spinel.",
+   "gems": [
+    "purple-spinel",
+    "spinel"
+   ],
+   "labOnly": false,
+   "labDefinition": null,
+   "sources": [
+    "https://www.gia.edu/spinel-quality-factor",
+    "https://www.gia.edu/gems-gemology/spring-2015-gemnews-tsavorite-garnet-mahenge-red-spinel"
+   ],
+   "order": 800
+  },
+  {
+   "name": "Raspberry",
+   "slug": "raspberry",
+   "family": "purple",
+   "hex": "#8E1E5F",
+   "hex2": null,
+   "synonyms": [],
+   "description": "A highly saturated reddish purple in African amethyst, per GIA, that dealers also use for rubellite.",
+   "gems": [
+    "amethyst"
+   ],
+   "labOnly": false,
+   "labDefinition": null,
+   "sources": [
+    "https://www.gia.edu/amethyst-quality-factor",
+    "https://naturalcreations925.com/blogs/gemstone-education/tourmaline-gemstone-guide-the-rainbow-stone-for-wholesale-jewelry-collections"
+   ],
+   "order": 810
+  },
+  {
+   "name": "Rose de France",
+   "slug": "rose-de-france",
+   "family": "purple",
+   "hex": "#CDB3DA",
+   "hex2": null,
+   "synonyms": [],
+   "description": "A dealer name for pale pinkish lavender amethyst.",
+   "gems": [
+    "amethyst"
+   ],
+   "labOnly": false,
+   "labDefinition": null,
+   "sources": [
+    "https://skyjems.ca/pages/encyclopedia-rose-de-france-amethyst",
+    "https://orchid.ganoksin.com/t/rose-de-france/9069"
+   ],
+   "order": 820
+  },
+  {
+   "name": "Siberian",
+   "slug": "siberian",
+   "family": "purple",
+   "hex": "#4A1F7A",
+   "hex2": null,
+   "synonyms": [
+    "Deep Russian"
+   ],
+   "description": "A dealer name for deep purple amethyst with red or blue flashes, which implies an origin and needs care.",
+   "gems": [
+    "amethyst"
+   ],
+   "labOnly": false,
+   "labDefinition": null,
+   "sources": [
+    "https://skyjems.ca/pages/encyclopedia-russian-amethyst",
+    "https://rockchasing.com/rarest-and-most-valuable-types-of-amethyst/"
+   ],
+   "order": 830
+  },
+  {
+   "name": "Plum",
+   "slug": "plum",
+   "family": "purple",
+   "hex": "#6B2858",
+   "hex2": null,
+   "synonyms": [],
+   "description": "A working dealer term for purplish garnet, with no regulated meaning.",
+   "gems": [
+    "rhodolite",
+    "garnet"
+   ],
+   "labOnly": false,
+   "labDefinition": null,
+   "sources": [
+    "https://skyjems.ca/pages/encyclopedia-plum-garnet"
+   ],
+   "order": 840
+  },
+  {
+   "name": "Cinnamon",
+   "slug": "cinnamon",
+   "family": "brown",
+   "hex": "#A85C28",
+   "hex2": null,
+   "synonyms": [],
+   "description": "A warm earth tone that GIA names for zircon.",
+   "gems": [
+    "zircon"
+   ],
+   "labOnly": false,
+   "labDefinition": null,
+   "sources": [
+    "https://www.gia.edu/zircon-quality-factor"
+   ],
+   "order": 850
+  },
+  {
+   "name": "Smoky",
+   "slug": "smoky",
+   "family": "brown",
+   "hex": "#7A5F4A",
+   "hex2": null,
+   "synonyms": [],
+   "description": "The brown to grayish color of smoky quartz.",
+   "gems": [
+    "smoky-quartz"
+   ],
+   "labOnly": false,
+   "labDefinition": null,
+   "sources": [
+    "https://www.gia.edu/topaz-description",
+    "https://www.gemsociety.org/article/smokey-quartz-facet-faceting-information/"
+   ],
+   "order": 860
+  },
+  {
+   "name": "Cognac",
+   "slug": "cognac",
+   "family": "brown",
+   "hex": "#8E4A1E",
+   "hex2": null,
+   "synonyms": [],
+   "description": "A dealer name, applied loosely, for medium to deep reddish brown.",
+   "gems": [
+    "topaz",
+    "zircon"
+   ],
+   "labOnly": false,
+   "labDefinition": null,
+   "sources": [
+    "https://skyjems.ca/pages/encyclopedia-cognac-topaz"
+   ],
+   "order": 870
+  },
+  {
+   "name": "Champagne",
+   "slug": "champagne",
+   "family": "brown",
+   "hex": "#D3B68A",
+   "hex2": null,
+   "synonyms": [],
+   "description": "A dealer name for a light, warm golden brown that overlaps with honey.",
+   "gems": [
+    "topaz",
+    "zircon"
+   ],
+   "labOnly": false,
+   "labDefinition": null,
+   "sources": [
+    "https://skyjems.ca/pages/encyclopedia-champagne-topaz",
+    "https://www.1stdibs.com/buy/champagne-zircon",
+    "https://www.firemountaingems.com/Resources/encyclobeadia/charts/gemstonecolors"
+   ],
+   "order": 880
+  },
+  {
+   "name": "Black",
+   "slug": "black",
+   "family": "black",
+   "hex": "#17171A",
+   "hex2": null,
+   "synonyms": [],
+   "description": "Plain black, the word labs and GIA use, as no finer trade name was verified.",
+   "gems": [
+    "black-sapphire",
+    "schorl",
+    "black-spinel",
+    "onyx",
+    "jadeite",
+    "nephrite"
+   ],
+   "labOnly": false,
+   "labDefinition": null,
+   "sources": [
+    "https://www.gia.edu/sapphire-description",
+    "https://www.gia.edu/tourmaline-description",
+    "https://www.gia.edu/jade-description",
+    "https://gem-a.com/gem-hub/different-types-of-chalcedony/",
+    "https://www.gemsociety.org/article/spinel-jewelry-and-gemstone-information/"
+   ],
+   "order": 890
+  },
+  {
+   "name": "Colorless",
+   "slug": "colorless",
+   "family": "colorless",
+   "hex": "#EEF0F0",
+   "hex2": null,
+   "synonyms": [],
+   "description": "No body color, as in rock crystal, goshenite and colorless topaz.",
+   "gems": [
+    "rock-crystal",
+    "goshenite",
+    "colorless-topaz",
+    "white-sapphire",
+    "zircon"
+   ],
+   "labOnly": false,
+   "labDefinition": null,
+   "sources": [
+    "https://www.gia.edu/rose-quartz-description",
+    "https://www.gia.edu/gems-gemology/spring-2020-color-characteristics-blue-to-yellow-beryl",
+    "https://www.gia.edu/topaz-description",
+    "https://www.gia.edu/sapphire-description",
+    "https://www.gia.edu/zircon-description"
+   ],
+   "order": 900
+  },
+  {
+   "name": "White",
+   "slug": "white",
+   "family": "colorless",
+   "hex": "#F3EEE5",
+   "hex2": null,
+   "synonyms": [],
+   "description": "An opaque or translucent white body, as in jade and white opal.",
+   "gems": [
+    "jadeite",
+    "nephrite",
+    "white-opal"
+   ],
+   "labOnly": false,
+   "labDefinition": null,
+   "sources": [
+    "https://www.gia.edu/jade-description",
+    "https://www.gia.edu/opal-description"
+   ],
+   "order": 910
+  },
+  {
+   "name": "Crystal / water",
+   "slug": "crystal-water",
+   "family": "colorless",
+   "hex": "#E4ECEE",
+   "hex2": null,
+   "synonyms": [
+    "water opal"
+   ],
+   "description": "A clear opal background that shows play-of-color.",
+   "gems": [
+    "crystal-opal"
+   ],
+   "labOnly": false,
+   "labDefinition": null,
+   "sources": [
+    "https://www.gia.edu/opal-description",
+    "https://www.gia.edu/opal-quality-factor"
+   ],
+   "order": 920
+  },
+  {
+   "name": "Ice",
+   "slug": "ice-jade",
+   "family": "colorless",
+   "hex": "#DDE7E8",
+   "hex2": null,
+   "synonyms": [
+    "ice jade",
+    "icy"
+   ],
+   "description": "A jade dealer term for colorless, very translucent jadeite that refers partly to translucency.",
+   "gems": [
+    "jadeite"
+   ],
+   "labOnly": false,
+   "labDefinition": null,
+   "sources": [
+    "https://www.mkjadejewelry.com/pages/jade-colors",
+    "https://kafulin.pages.dev/guide/jade-colours/"
+   ],
+   "order": 930
+  },
+  {
+   "name": "Mutton fat",
+   "slug": "mutton-fat",
+   "family": "colorless",
+   "hex": "#EFE6CF",
+   "hex2": null,
+   "synonyms": [],
+   "description": "A creamy white nephrite that one jade seller calls a texture more than a color.",
+   "gems": [
+    "nephrite"
+   ],
+   "labOnly": false,
+   "labDefinition": null,
+   "sources": [
+    "https://www.mkjadejewelry.com/pages/jade-colors",
+    "https://skyjems.ca/pages/encyclopedia-mutton-fat-jade"
+   ],
+   "order": 940
+  },
+  {
+   "name": "Milky",
+   "slug": "milky",
+   "family": "colorless",
+   "hex": "#EDEDE8",
+   "hex2": null,
+   "synonyms": [
+    "milky quartz"
+   ],
+   "description": "A cloudy white quartz, colored by tiny fluid inclusions, that is usually not a gem material.",
+   "gems": [
+    "quartz"
+   ],
+   "labOnly": false,
+   "labDefinition": null,
+   "sources": [
+    "https://galleries.com/minerals/silicate/milky_qu/milky_qu.htm"
+   ],
+   "order": 950
+  },
+  {
+   "name": "Achromatic gray",
+   "slug": "achromatic-gray",
+   "family": "grey",
+   "hex": "#8A8A8E",
+   "hex2": null,
+   "synonyms": [
+    "gray spinel"
+   ],
+   "description": "A true gray with no stray blue, green or purple, reported in spinel.",
+   "gems": [
+    "spinel"
+   ],
+   "labOnly": false,
+   "labDefinition": null,
+   "sources": [
+    "https://gia.edu/gems-gemology/spring-2019-gemnews-a-variety-of-colored-stones-from-mayer-watt",
+    "https://www.gemsociety.org/article/spinel-jewelry-and-gemstone-information/"
+   ],
+   "order": 960
+  },
+  {
+   "name": "Silver",
+   "slug": "silver",
+   "family": "grey",
+   "hex": "#C4C7CC",
+   "hex2": null,
+   "synonyms": [
+    "silver sheen"
+   ],
+   "description": "A silvery adularescence in moonstone that describes the sheen and not the body.",
+   "gems": [
+    "moonstone"
+   ],
+   "labOnly": false,
+   "labDefinition": null,
+   "sources": [
+    "https://www.gia.edu/moonstone-quality-factor"
+   ],
+   "order": 970
+  },
+  {
+   "name": "Watermelon",
+   "slug": "watermelon",
+   "family": "multicolor",
+   "hex": "#E8558F",
+   "hex2": "#3E9B5A",
+   "synonyms": [],
+   "description": "A pink core and green skin in tourmaline, a name IGS also applies to green and red sunstone.",
+   "gems": [
+    "watermelon-tourmaline",
+    "sunstone"
+   ],
+   "labOnly": false,
+   "labDefinition": null,
+   "sources": [
+    "https://www.gia.edu/tourmaline-description",
+    "https://www.gia.edu/tourmaline-quality-factor",
+    "https://gem-a.com/gem-hub/buying-guide-what-are-the-different-types-of-tourmaline/",
+    "https://www.gemsociety.org/article/labradorite-value-marketing-issues/"
+   ],
+   "order": 980
+  },
+  {
+   "name": "Bi-color",
+   "slug": "bi-color",
+   "family": "multicolor",
+   "hex": "#E8558F",
+   "hex2": "#4FA36A",
+   "synonyms": [
+    "bicolor"
+   ],
+   "description": "Two distinct colors in one stone.",
+   "gems": [
+    "bi-color-tourmaline",
+    "topaz",
+    "sunstone",
+    "ametrine"
+   ],
+   "labOnly": false,
+   "labDefinition": null,
+   "sources": [
+    "https://www.gia.edu/tourmaline-description",
+    "https://www.gia.edu/tourmaline-quality-factor",
+    "https://www.gia.edu/topaz-quality-factor",
+    "https://www.gia.edu/sunstone-quality-factors"
+   ],
+   "order": 990
+  },
+  {
+   "name": "Tri-color",
+   "slug": "tri-color",
+   "family": "multicolor",
+   "hex": "#C9402E",
+   "hex2": "#4FA36A",
+   "synonyms": [
+    "tricolor"
+   ],
+   "description": "Three colors in one stone, documented by GIA for Oregon sunstone.",
+   "gems": [
+    "sunstone"
+   ],
+   "labOnly": false,
+   "labDefinition": null,
+   "sources": [
+    "https://www.gia.edu/sunstone-quality-factors"
+   ],
+   "order": 1000
+  },
+  {
+   "name": "Parti-color",
+   "slug": "parti-color",
+   "family": "multicolor",
+   "hex": "#3FA9B8",
+   "hex2": "#E0B23A",
+   "synonyms": [
+    "parti-colored",
+    "parti"
+   ],
+   "description": "Two or more colors in zones, a term GIA uses for sapphire and tourmaline.",
+   "gems": [
+    "parti-colored-sapphire",
+    "bi-color-tourmaline"
+   ],
+   "labOnly": false,
+   "labDefinition": null,
+   "sources": [
+    "https://www.gia.edu/sapphire-description",
+    "https://www.gia.edu/tourmaline-quality-factor",
+    "https://gem-a.com/gem-hub/buying-guide-what-are-the-different-types-of-tourmaline/"
+   ],
+   "order": 1010
+  },
+  {
+   "name": "Ametrine",
+   "slug": "ametrine-bicolor",
+   "family": "multicolor",
+   "hex": "#6E3FA3",
+   "hex2": "#E3A428",
+   "synonyms": [],
+   "description": "Purple and orangy yellow in one quartz, ideally with a sharp dividing line, per GIA.",
+   "gems": [
+    "ametrine"
+   ],
+   "labOnly": false,
+   "labDefinition": null,
+   "sources": [
+    "https://www.gia.edu/ametrine",
+    "https://www.gia.edu/ametrine-quality-factors"
+   ],
+   "order": 1020
+  },
+  {
+   "name": "Rainbow",
+   "slug": "rainbow",
+   "family": "multicolor",
+   "hex": "#7FCFD6",
+   "hex2": "#D9548A",
+   "synonyms": [],
+   "description": "Many colors, used for labradorite with multicolored sheen and for zoned fluorite.",
+   "gems": [
+    "rainbow-moonstone",
+    "fluorite"
+   ],
+   "labOnly": false,
+   "labDefinition": null,
+   "sources": [
+    "https://www.gia.edu/moonstone-description",
+    "https://www.gia.edu/gems-gemology-summary-guide-to-phenomenal-gems",
+    "https://www.gemsociety.org/article/fluorite-jewelry-gemstone-information/"
+   ],
+   "order": 1030
+  },
+  {
+   "name": "Harlequin",
+   "slug": "harlequin",
+   "family": "multicolor",
+   "hex": "#2FAE7A",
+   "hex2": "#D9548A",
+   "synonyms": [],
+   "description": "An opal play-of-color pattern in a mosaic of color patches.",
+   "gems": [
+    "opal",
+    "black-opal",
+    "white-opal"
+   ],
+   "labOnly": false,
+   "labDefinition": null,
+   "sources": [
+    "https://www.gia.edu/opal-quality-factor"
+   ],
+   "order": 1040
+  },
+  {
+   "name": "Pinfire",
+   "slug": "pinfire",
+   "family": "multicolor",
+   "hex": "#3F7FC4",
+   "hex2": "#E0763A",
+   "synonyms": [],
+   "description": "An opal play-of-color pattern of small pinpoints.",
+   "gems": [
+    "opal",
+    "black-opal",
+    "white-opal"
+   ],
+   "labOnly": false,
+   "labDefinition": null,
+   "sources": [
+    "https://www.gia.edu/opal-quality-factor"
+   ],
+   "order": 1050
+  },
+  {
+   "name": "Flame pattern",
+   "slug": "flame-pattern",
+   "family": "multicolor",
+   "hex": "#D9542E",
+   "hex2": "#E3A428",
+   "synonyms": [],
+   "description": "An opal play-of-color pattern, listed by GIA.",
+   "gems": [
+    "opal"
+   ],
+   "labOnly": false,
+   "labDefinition": null,
+   "sources": [
+    "https://www.gia.edu/opal-quality-factor"
+   ],
+   "order": 1060
+  },
+  {
+   "name": "Peacock pattern",
+   "slug": "peacock-pattern",
+   "family": "multicolor",
+   "hex": "#1668B8",
+   "hex2": "#2FAE7A",
+   "synonyms": [],
+   "description": "An opal play-of-color pattern, listed by GIA.",
+   "gems": [
+    "opal"
+   ],
+   "labOnly": false,
+   "labDefinition": null,
+   "sources": [
+    "https://www.gia.edu/opal-quality-factor"
+   ],
+   "order": 1070
+  },
+  {
+   "name": "Color-change",
+   "slug": "color-change",
+   "family": "color-change",
+   "hex": "#3FA08A",
+   "hex2": "#A23B72",
+   "synonyms": [],
+   "description": "A different main hue in daylight and in incandescent light, with both colors stated on reports.",
+   "gems": [
+    "color-change-sapphire",
+    "color-change-garnet",
+    "sunstone"
+   ],
+   "labOnly": false,
+   "labDefinition": "LMHC: The dominant hue seen in daylight (5500 to 6500 K) is not the one seen in incandescent light (2700 to 3600 K), checked at a set viewing distance. Reports give one color for each light.",
+   "sources": [
+    "https://www.lmhc-gemmology.org/wp-content/uploads/2023/06/LMHC-Information-Sheet_9_V4_2023.pdf",
+    "https://www.gia.edu/sapphire-description",
+    "https://www.gia.edu/garnet-description",
+    "https://www.gia.edu/sunstone-quality-factors"
+   ],
+   "order": 1080
+  },
+  {
+   "name": "Green to red",
+   "slug": "green-to-red",
+   "family": "color-change",
+   "hex": "#2F8F6B",
+   "hex2": "#A02A4A",
+   "synonyms": [],
+   "description": "The alexandrite change, from green or bluish green in daylight to red or purplish red in incandescent light.",
+   "gems": [
+    "alexandrite",
+    "cats-eye-alexandrite"
+   ],
+   "labOnly": false,
+   "labDefinition": "LMHC: Chrysoberyl containing chromium, whose color moves from a cool hue (greenish, for example) in daylight to a warm one (reddish-purplish, for example) in incandescent light.",
+   "sources": [
+    "https://www.lmhc-gemmology.org/wp-content/uploads/2023/06/LMHC-Information-Sheet_9_V4_2023.pdf",
+    "https://www.gia.edu/alexandrite-description",
+    "https://www.gia.edu/alexandrite-quality-factor"
+   ],
+   "order": 1090
+  },
+  {
+   "name": "Blue to purple",
+   "slug": "blue-to-purple",
+   "family": "color-change",
+   "hex": "#2A55B8",
+   "hex2": "#7A3FA3",
+   "synonyms": [],
+   "description": "Blue in daylight and purple in incandescent light, seen in sapphire and rarely in cobalt-bearing spinel.",
+   "gems": [
+    "color-change-sapphire",
+    "cobalt-blue-spinel"
+   ],
+   "labOnly": false,
+   "labDefinition": null,
+   "sources": [
+    "https://www.gia.edu/sapphire-description",
+    "https://www.gia.edu/sapphire-quality-factor",
+    "https://www.lmhc-gemmology.org/wp-content/uploads/2025/09/LMHC-Information-Sheet_14_V1_2025.pdf"
+   ],
+   "order": 1100
+  },
+  {
+   "name": "Green to reddish brown",
+   "slug": "green-to-reddish-brown",
+   "family": "color-change",
+   "hex": "#5C8A4A",
+   "hex2": "#8A4A2E",
+   "synonyms": [],
+   "description": "A rare sapphire change, per GIA.",
+   "gems": [
+    "color-change-sapphire"
+   ],
+   "labOnly": false,
+   "labDefinition": null,
+   "sources": [
+    "https://www.gia.edu/sapphire-quality-factor"
+   ],
+   "order": 1110
+  }
+ ],
+ "gemColors": {
+  "quartz": {
+   "families": [
+    "purple",
+    "yellow",
+    "orange",
+    "colorless",
+    "brown",
+    "grey",
+    "pink",
+    "green",
+    "multicolor"
+   ]
+  },
+  "amethyst": {
+   "families": [
+    "purple"
+   ]
+  },
+  "citrine": {
+   "families": [
+    "yellow",
+    "orange"
+   ]
+  },
+  "rock-crystal": {
+   "families": [
+    "colorless"
+   ]
+  },
+  "smoky-quartz": {
+   "families": [
+    "brown",
+    "grey"
+   ]
+  },
+  "rose-quartz": {
+   "families": [
+    "pink"
+   ]
+  },
+  "ametrine": {
+   "families": [
+    "multicolor"
+   ]
+  },
+  "prasiolite": {
+   "families": [
+    "green"
+   ]
+  },
+  "chalcedony": {
+   "families": [
+    "grey",
+    "blue",
+    "brown",
+    "pink",
+    "red",
+    "orange",
+    "green",
+    "black",
+    "colorless",
+    "multicolor"
+   ]
+  },
+  "agate": {
+   "families": [
+    "grey",
+    "blue",
+    "brown",
+    "pink",
+    "red",
+    "multicolor"
+   ]
+  },
+  "carnelian": {
+   "families": [
+    "orange",
+    "red",
+    "brown"
+   ]
+  },
+  "onyx": {
+   "families": [
+    "black",
+    "multicolor"
+   ]
+  },
+  "chrysoprase": {
+   "families": [
+    "green"
+   ]
+  },
+  "bloodstone": {
+   "families": [
+    "green"
+   ]
+  },
+  "beryl": {
+   "families": [
+    "blue",
+    "blue-green",
+    "green",
+    "pink",
+    "orange",
+    "yellow",
+    "colorless",
+    "red"
+   ]
+  },
+  "aquamarine": {
+   "families": [
+    "blue",
+    "blue-green"
+   ]
+  },
+  "emerald": {
+   "families": [
+    "green",
+    "blue-green"
+   ]
+  },
+  "morganite": {
+   "families": [
+    "pink",
+    "orange"
+   ]
+  },
+  "heliodor": {
+   "families": [
+    "yellow"
+   ]
+  },
+  "goshenite": {
+   "families": [
+    "colorless"
+   ]
+  },
+  "red-beryl": {
+   "families": [
+    "red"
+   ]
+  },
+  "corundum": {
+   "families": [
+    "red",
+    "pink",
+    "orange",
+    "yellow",
+    "green",
+    "blue-green",
+    "blue",
+    "purple",
+    "brown",
+    "black",
+    "colorless",
+    "grey",
+    "multicolor",
+    "color-change"
+   ]
+  },
+  "ruby": {
+   "families": [
+    "red"
+   ]
+  },
+  "star-ruby": {
+   "families": [
+    "red"
+   ]
+  },
+  "sapphire": {
+   "families": [
+    "pink",
+    "orange",
+    "yellow",
+    "green",
+    "blue-green",
+    "blue",
+    "purple",
+    "brown",
+    "black",
+    "colorless",
+    "grey",
+    "multicolor",
+    "color-change"
+   ]
+  },
+  "blue-sapphire": {
+   "families": [
+    "blue"
+   ]
+  },
+  "pink-sapphire": {
+   "families": [
+    "pink"
+   ]
+  },
+  "yellow-sapphire": {
+   "families": [
+    "yellow"
+   ]
+  },
+  "orange-sapphire": {
+   "families": [
+    "orange"
+   ]
+  },
+  "purple-sapphire": {
+   "families": [
+    "purple"
+   ]
+  },
+  "green-sapphire": {
+   "families": [
+    "green"
+   ]
+  },
+  "white-sapphire": {
+   "families": [
+    "colorless"
+   ]
+  },
+  "padparadscha-sapphire": {
+   "families": [
+    "orange",
+    "pink"
+   ]
+  },
+  "color-change-sapphire": {
+   "families": [
+    "color-change"
+   ]
+  },
+  "parti-colored-sapphire": {
+   "families": [
+    "multicolor"
+   ]
+  },
+  "black-sapphire": {
+   "families": [
+    "black"
+   ]
+  },
+  "tourmaline": {
+   "families": [
+    "red",
+    "pink",
+    "yellow",
+    "green",
+    "blue-green",
+    "blue",
+    "purple",
+    "brown",
+    "black",
+    "colorless",
+    "multicolor"
+   ]
+  },
+  "rubellite": {
+   "families": [
+    "pink",
+    "red"
+   ]
+  },
+  "indicolite": {
+   "families": [
+    "blue",
+    "blue-green"
+   ]
+  },
+  "paraiba-tourmaline": {
+   "families": [
+    "blue",
+    "blue-green",
+    "green"
+   ]
+  },
+  "verdelite": {
+   "families": [
+    "green"
+   ]
+  },
+  "chrome-tourmaline": {
+   "families": [
+    "green"
+   ]
+  },
+  "watermelon-tourmaline": {
+   "families": [
+    "multicolor"
+   ]
+  },
+  "bi-color-tourmaline": {
+   "families": [
+    "multicolor"
+   ]
+  },
+  "cats-eye-tourmaline": {
+   "families": [
+    "green",
+    "blue",
+    "pink",
+    "blue-green"
+   ]
+  },
+  "savannah-tourmaline": {
+   "families": [
+    "yellow"
+   ]
+  },
+  "elbaite": {
+   "families": [
+    "green",
+    "blue",
+    "yellow",
+    "pink",
+    "red",
+    "colorless",
+    "multicolor"
+   ]
+  },
+  "liddicoatite": {
+   "families": [
+    "multicolor"
+   ]
+  },
+  "schorl": {
+   "families": [
+    "black"
+   ]
+  },
+  "dravite": {
+   "families": [
+    "brown",
+    "black",
+    "green"
+   ]
+  },
+  "garnet": {
+   "families": [
+    "red",
+    "orange",
+    "yellow",
+    "green",
+    "purple",
+    "blue",
+    "colorless",
+    "brown",
+    "color-change"
+   ]
+  },
+  "almandine": {
+   "families": [
+    "red",
+    "purple"
+   ]
+  },
+  "pyrope": {
+   "families": [
+    "red",
+    "purple"
+   ]
+  },
+  "rhodolite": {
+   "families": [
+    "red",
+    "purple"
+   ]
+  },
+  "spessartine": {
+   "families": [
+    "orange"
+   ]
+  },
+  "grossular": {
+   "families": [
+    "colorless",
+    "yellow",
+    "orange",
+    "red",
+    "green"
+   ]
+  },
+  "tsavorite": {
+   "families": [
+    "green"
+   ]
+  },
+  "hessonite": {
+   "families": [
+    "orange",
+    "red",
+    "brown"
+   ]
+  },
+  "andradite": {
+   "families": [
+    "yellow",
+    "green"
+   ]
+  },
+  "demantoid": {
+   "families": [
+    "green"
+   ]
+  },
+  "uvarovite": {
+   "families": [
+    "green"
+   ]
+  },
+  "color-change-garnet": {
+   "families": [
+    "color-change"
+   ]
+  },
+  "topaz": {
+   "families": [
+    "colorless",
+    "brown",
+    "yellow",
+    "orange",
+    "red",
+    "pink",
+    "purple",
+    "green",
+    "blue",
+    "multicolor"
+   ]
+  },
+  "imperial-topaz": {
+   "families": [
+    "orange",
+    "red"
+   ]
+  },
+  "sherry-topaz": {
+   "families": [
+    "yellow",
+    "brown",
+    "orange"
+   ]
+  },
+  "pink-topaz": {
+   "families": [
+    "pink"
+   ]
+  },
+  "blue-topaz": {
+   "families": [
+    "blue"
+   ]
+  },
+  "colorless-topaz": {
+   "families": [
+    "colorless"
+   ]
+  },
+  "feldspar": {
+   "families": [
+    "colorless",
+    "grey",
+    "brown",
+    "yellow",
+    "orange",
+    "green",
+    "blue-green",
+    "red",
+    "pink",
+    "multicolor",
+    "color-change"
+   ]
+  },
+  "moonstone": {
+   "families": [
+    "colorless",
+    "grey",
+    "brown",
+    "yellow",
+    "orange",
+    "green"
+   ]
+  },
+  "sunstone": {
+   "families": [
+    "yellow",
+    "orange",
+    "brown",
+    "red",
+    "green",
+    "blue-green",
+    "pink",
+    "colorless",
+    "multicolor",
+    "color-change"
+   ]
+  },
+  "labradorite": {
+   "families": [
+    "yellow"
+   ]
+  },
+  "rainbow-moonstone": {
+   "families": [
+    "colorless"
+   ]
+  },
+  "amazonite": {
+   "families": [
+    "green",
+    "blue-green"
+   ]
+  },
+  "spodumene": {
+   "families": [
+    "pink",
+    "purple",
+    "green",
+    "yellow"
+   ]
+  },
+  "kunzite": {
+   "families": [
+    "pink",
+    "purple"
+   ]
+  },
+  "hiddenite": {
+   "families": [
+    "green"
+   ]
+  },
+  "triphane": {
+   "families": [
+    "yellow"
+   ]
+  },
+  "chrysoberyl": {
+   "families": [
+    "yellow",
+    "green",
+    "grey",
+    "brown",
+    "blue-green",
+    "red",
+    "purple",
+    "colorless",
+    "color-change"
+   ]
+  },
+  "alexandrite": {
+   "families": [
+    "color-change"
+   ]
+  },
+  "cats-eye-alexandrite": {
+   "families": [
+    "color-change"
+   ]
+  },
+  "cats-eye-chrysoberyl": {
+   "families": [
+    "yellow",
+    "brown",
+    "green"
+   ]
+  },
+  "zoisite": {
+   "families": [
+    "blue",
+    "purple",
+    "colorless",
+    "yellow",
+    "green",
+    "pink"
+   ]
+  },
+  "tanzanite": {
+   "families": [
+    "blue",
+    "purple"
+   ]
+  },
+  "spinel": {
+   "families": [
+    "orange",
+    "red",
+    "pink",
+    "purple",
+    "blue",
+    "blue-green",
+    "black",
+    "grey",
+    "brown",
+    "green",
+    "colorless",
+    "color-change"
+   ]
+  },
+  "red-spinel": {
+   "families": [
+    "red"
+   ]
+  },
+  "pink-spinel": {
+   "families": [
+    "pink"
+   ]
+  },
+  "orange-spinel": {
+   "families": [
+    "orange"
+   ]
+  },
+  "cobalt-blue-spinel": {
+   "families": [
+    "blue"
+   ]
+  },
+  "blue-spinel": {
+   "families": [
+    "blue"
+   ]
+  },
+  "purple-spinel": {
+   "families": [
+    "purple"
+   ]
+  },
+  "black-spinel": {
+   "families": [
+    "black"
+   ]
+  },
+  "olivine": {
+   "families": [
+    "green",
+    "yellow"
+   ]
+  },
+  "peridot": {
+   "families": [
+    "green",
+    "yellow"
+   ]
+  },
+  "apatite": {
+   "families": [
+    "colorless",
+    "green",
+    "blue-green",
+    "blue",
+    "brown",
+    "yellow",
+    "purple",
+    "grey",
+    "pink"
+   ]
+  },
+  "zircon": {
+   "families": [
+    "yellow",
+    "green",
+    "red",
+    "brown",
+    "blue",
+    "blue-green",
+    "colorless",
+    "orange",
+    "purple",
+    "pink",
+    "grey"
+   ]
+  },
+  "fluorite": {
+   "families": [
+    "colorless",
+    "purple",
+    "green",
+    "blue-green",
+    "blue",
+    "yellow",
+    "orange",
+    "brown",
+    "pink",
+    "red",
+    "black",
+    "multicolor"
+   ]
+  },
+  "pink-fluorite": {
+   "families": [
+    "pink"
+   ]
+  },
+  "titanite": {
+   "families": [
+    "yellow",
+    "orange",
+    "brown",
+    "green",
+    "colorless",
+    "red",
+    "blue",
+    "black"
+   ]
+  },
+  "opal": {
+   "families": [
+    "colorless",
+    "black",
+    "grey",
+    "brown",
+    "yellow",
+    "orange",
+    "red",
+    "multicolor"
+   ]
+  },
+  "white-opal": {
+   "families": [
+    "colorless",
+    "grey",
+    "multicolor"
+   ]
+  },
+  "black-opal": {
+   "families": [
+    "black",
+    "multicolor"
+   ]
+  },
+  "fire-opal": {
+   "families": [
+    "brown",
+    "yellow",
+    "orange",
+    "red"
+   ]
+  },
+  "boulder-opal": {
+   "families": [
+    "multicolor"
+   ]
+  },
+  "crystal-opal": {
+   "families": [
+    "colorless",
+    "multicolor"
+   ]
+  },
+  "jade": {
+   "families": [
+    "green",
+    "yellow",
+    "orange",
+    "red",
+    "colorless",
+    "grey",
+    "black",
+    "brown",
+    "purple"
+   ]
+  },
+  "jadeite": {
+   "families": [
+    "green",
+    "yellow",
+    "orange",
+    "red",
+    "colorless",
+    "grey",
+    "black",
+    "brown",
+    "purple"
+   ]
+  },
+  "nephrite": {
+   "families": [
+    "green",
+    "yellow",
+    "brown",
+    "black",
+    "grey",
+    "colorless"
+   ]
+  },
+  "lapis-lazuli": {
+   "families": [
+    "blue"
+   ]
+  },
+  "turquoise": {
+   "families": [
+    "blue",
+    "blue-green",
+    "green"
+   ]
+  }
+ }
+}

@@ -7,6 +7,7 @@ import { useCallback, useEffect, useId, useRef, useState } from 'react'
 import { Wordmark } from '@/components/brand/Wordmark'
 import { useLenis } from '@/components/motion/SmoothScroll'
 import { CurrencyMenu } from '@/components/layout/CurrencyMenu'
+import { ColorDrillDown, ColorMegaColumns, type MenuColor } from '@/components/layout/ColorMenu'
 import { GemDrillDown, GemMegaColumns, type GemMenuLabels } from '@/components/layout/GemMenu'
 import { useSiteState } from '@/components/layout/SiteState'
 import { Icon } from '@/components/ui/Icon'
@@ -21,6 +22,8 @@ export type NavLabels = Record<
   | 'story'
   | 'guide'
   | 'byGem'
+  | 'allColors'
+  | 'backToColors'
   | 'allGems'
   | 'findType'
   | 'backToGems'
@@ -47,7 +50,7 @@ type Props = {
   brand: string
   currency: string
   gemTypes: MenuGemType[]
-  spectrum: { name: string; slug: string; hex: string }[]
+  colors: MenuColor[]
   forms: { label: string; slug: string }[]
   whatsapp: string | null
   labels: NavLabels
@@ -71,7 +74,7 @@ export function HeaderClient({
   brand,
   currency,
   gemTypes,
-  spectrum,
+  colors,
   forms,
   whatsapp,
   labels,
@@ -308,48 +311,31 @@ export function HeaderClient({
                   labels={gemLabels}
                   open={megaOpen}
                   rest={
-                    <>
-                      <div className="col-span-3">
-                        <p className="label mb-5 text-gold">{labels.byForm}</p>
-                        <ul className="grid gap-1">
-                          {forms.map((f) => (
-                            <li key={f.slug}>
-                              <Link
-                                href={`/form/${f.slug}`}
-                                className="block py-1.5 text-[0.9375rem] text-mist transition-colors hover:text-ivory"
-                              >
-                                {f.label}
-                              </Link>
-                            </li>
-                          ))}
-                        </ul>
-                      </div>
-                      <div className="col-span-4">
-                        <p className="label mb-5 text-gold">{labels.byColor}</p>
-                        <ul className="flex h-24 gap-1" aria-label={labels.byColor}>
-                          {spectrum.map((c) => (
-                            <li key={c.slug} className="flex-1">
-                              <Link
-                                href={`/color/${c.slug}`}
-                                className="group/hue relative block h-full origin-bottom transition-transform duration-500 ease-gem hover:scale-y-[1.08] focus-visible:scale-y-[1.08]"
-                                style={{
-                                  background: `linear-gradient(to top, ${c.hex}, color-mix(in oklab, ${c.hex} 55%, #f3eee5))`,
-                                }}
-                              >
-                                <span className="sr-only">{c.name}</span>
-                                <span
-                                  aria-hidden
-                                  className="pointer-events-none absolute -bottom-6 left-1/2 -translate-x-1/2 text-[0.6875rem] whitespace-nowrap text-mist opacity-0 transition-opacity group-hover/hue:opacity-100 group-focus-visible/hue:opacity-100"
+                    <ColorMegaColumns
+                      colors={colors}
+                      labels={labels}
+                      open={megaOpen}
+                      beside={
+                        <>
+                          <p className="label mb-5 text-gold">{labels.byForm}</p>
+                          <ul className="grid gap-1">
+                            {forms.map((f) => (
+                              <li key={f.slug}>
+                                <Link
+                                  href={`/form/${f.slug}`}
+                                  className="block py-1.5 text-[0.9375rem] text-mist transition-colors hover:text-ivory"
                                 >
-                                  {c.name}
-                                </span>
-                              </Link>
-                            </li>
-                          ))}
-                        </ul>
+                                  {f.label}
+                                </Link>
+                              </li>
+                            ))}
+                          </ul>
+                        </>
+                      }
+                      below={
                         <Link
                           href="/collection"
-                          className="mt-12 flex items-center justify-between gap-6 border-t border-hairline pt-5 text-ivory transition-colors hover:text-gold"
+                          className="mt-5 flex items-center justify-between gap-6 border-t border-hairline pt-5 text-ivory transition-colors hover:text-gold"
                         >
                           <span>
                             <span className="block font-display text-[1.6rem] leading-tight">
@@ -361,8 +347,8 @@ export function HeaderClient({
                           </span>
                           <Icon name="arrow" />
                         </Link>
-                      </div>
-                    </>
+                      }
+                    />
                   }
                 />
               </div>
@@ -412,6 +398,7 @@ export function HeaderClient({
                     {labels.allStones}
                   </Link>
                   <GemDrillDown gems={gemTypes} labels={gemLabels} />
+                  <ColorDrillDown colors={colors} labels={labels} />
                   <ul className="flex flex-wrap gap-x-5 gap-y-2 text-[0.9375rem] text-mist">
                     {forms.map((f) => (
                       <li key={f.slug}>

@@ -2,7 +2,7 @@ import type { Payload } from 'payload'
 import { z } from 'zod'
 
 import { STONE_FORMS } from '@/components/stone/gem-art-options'
-import { colorFamilyOptions } from '@/domain/colors'
+import { DISTRIBUTIONS, PHENOMENA, SATURATIONS, SECONDARY_HUES, TONES } from '@/domain/colors'
 import { payout } from '@/domain/deal'
 import { parseMajorInput } from '@/domain/money'
 import { audit } from '@/lib/audit'
@@ -31,7 +31,14 @@ export const listingSchema = z.object({
   specimenMatrix: z.string().trim().max(120).optional(),
   specimenAssociated: z.array(z.string().trim().min(1).max(60)).max(12).optional(),
   colorName: z.string().trim().max(80).optional(),
-  colorFamily: z.enum(colorFamilyOptions.map((c) => c.value) as [string, ...string[]]).optional(),
+  family: z.number().int().optional(),
+  shade: z.number().int().optional(),
+  secondaryHue: z.enum(SECONDARY_HUES.map((x) => x.value) as [string, ...string[]]).optional(),
+  tone: z.enum(TONES.map((x) => x.value) as [string, ...string[]]).optional(),
+  saturation: z.enum(SATURATIONS.map((x) => x.value) as [string, ...string[]]).optional(),
+  distribution: z.enum(DISTRIBUTIONS.map((x) => x.value) as [string, ...string[]]).optional(),
+  colorChange: z.object({ daylight: z.string().trim().max(60).optional(), incandescent: z.string().trim().max(60).optional() }).optional(),
+  phenomena: z.array(z.enum(PHENOMENA.map((x) => x.value) as [string, ...string[]])).max(PHENOMENA.length).optional(),
   clarity: z.enum(['loupe-clean', 'eye-clean', 'slightly-included', 'included', 'opaque']).optional(),
   nature: z.enum(['natural', 'lab-created']),
   treatment: z.number().int(),
@@ -146,6 +153,12 @@ export async function saveListing(
   // Only approved gems: a type a seller suggested stays hidden until the Owner approves it
   const gem = await payload.findByID({ collection: 'gem-types', id: v.gemType, depth: 0, overrideAccess: true }).catch(() => null)
   if (!gem || gem.status === 'pending') throw new MarketplaceError('Choose a gem from the list.')
+  // Lab-only color terms are set by staff from the lab report, never by the seller (Part C)
+  if (v.shade) {
+    const shade = await payload.findByID({ collection: 'color-shades', id: v.shade, depth: 0, overrideAccess: true }).catch(() => null)
+    if (!shade) throw new MarketplaceError('Choose a shade from the list.')
+    if (shade.labOnly) throw new MarketplaceError(`"${shade.name}" is a term set by the labs. BALTORO adds it when the lab report states it.`)
+  }
 
   const data = {
     images: v.images,
@@ -161,7 +174,14 @@ export async function saveListing(
     pieces: v.pieces,
     specimen: v.form === 'specimen' ? { matrix: v.specimenMatrix, associated: v.specimenAssociated } : undefined,
     colorName: v.colorName,
-    colorFamily: v.colorFamily as Stone['colorFamily'],
+    family: v.family,
+    shade: v.shade,
+    secondaryHue: v.secondaryHue as Stone['secondaryHue'],
+    tone: v.tone as Stone['tone'],
+    saturation: v.saturation as Stone['saturation'],
+    distribution: v.distribution as Stone['distribution'],
+    colorChange: v.colorChange,
+    phenomena: v.phenomena as Stone['phenomena'],
     clarity: v.clarity,
     nature: v.nature,
     treatment: v.treatment,
@@ -287,7 +307,8 @@ export async function duplicateListing(payload: Payload, { user, stoneId }: { us
       form: s.form,
       shape: s.shape,
       colorName: s.colorName,
-      colorFamily: s.colorFamily,
+      family: s.family,
+      shade: s.shade,
       clarity: s.clarity,
       nature: s.nature,
       treatment: s.treatment,
