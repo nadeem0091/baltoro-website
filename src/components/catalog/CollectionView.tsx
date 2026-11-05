@@ -90,7 +90,9 @@ export async function CollectionView({
             </div>
             <div className="mb-8 grid gap-4">
               <ActiveChips filters={filters} fixed={fixed} options={options} basePath={basePath} />
-              {active || Object.values(fixed).some((v) => v?.length) ? (
+              {/* An empty type page has its own "Notify me" button */}
+              {!(empty && !active && page.stones.length === 0) &&
+              (active || Object.values(fixed).some((v) => v?.length)) ? (
                 <SaveSearch
                   // Saved with the page's fixed filter included, so /gems/ruby alerts are about rubies
                   query={toQueryString({

@@ -138,12 +138,9 @@ describe('merging a duplicate', () => {
     await payload.update({ collection: 'stones', id: stone.id, data: { gemType: dupe.id }, overrideAccess: true, context })
 
     const req = { payload, user: undefined } as unknown as PayloadRequest
-    const result = await mergeGemType(payload, req, dupe.id, into.id).catch((e: Error) => {
-      // revalidateTag needs a Next.js request; everything before it has already happened
-      if (!/static generation store|revalidateTag/i.test(e.message)) throw e
-      return null
-    })
-    if (result) expect(result.stones).toBe(1)
+    const result = await mergeGemType(payload, req, dupe.id, into.id)
+    expect(result.stones).toBe(1)
+    expect(result.children).toBe(1)
 
     const after = (await payload.findByID({ collection: 'stones', id: stone.id, depth: 0, overrideAccess: true })) as Stone
     expect(after.gemType).toBe(into.id)

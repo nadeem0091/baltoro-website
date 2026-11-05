@@ -132,6 +132,20 @@ The seller sees the payment and the reference in their **Earnings**.
 
 An empty field is simply not shown on the site. While any of WhatsApp, email, phone or address is empty, a gold bar at the top of every admin page lists what is missing.
 
+## Gems and types
+
+**Catalog setup → Gems & types** holds the whole tree: families, gems and types. The **Stones on sale** column counts each one with everything beneath it.
+
+- **Add a type:** **Create new** → name → **Parent** (the gem it belongs to) → Level **Type** → **Save**.
+- **Show a gem in the shop menu:** open it → tick **A gem of its own in the shop menu**.
+- **Order:** lower numbers show first.
+- **Seller suggestions:** the dashboard shows **Gem types suggested by sellers**. Open one, then choose:
+  - **Approve:** set Status to **Approved** and **Save**.
+  - **It is a duplicate:** use **Merge a duplicate** at the top of the page. Its stones and types move across, its name stays searchable and its old address redirects.
+  - **Reject:** delete it.
+- **Show every type in the menu:** **Settings → Marketplace Settings → Listings → Show all gem types in the shop menu**. Off by default, so buyers only see types with stones on sale.
+- **Found in Pakistan:** tick it only when you have checked a source. `docs/research/pakistan-review.md` lists the claims waiting for you, with their links.
+
 ## Marketplace rules
 
 **Settings → Marketplace Settings**: reservation hours, ship deadline, inspection days, commission, shipping fee table, natural-only, minimum photos, message masking, and how long ID documents are kept. **Allow checkout of stones from other sellers** turns the marketplace on.

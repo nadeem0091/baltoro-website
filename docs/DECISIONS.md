@@ -259,3 +259,27 @@ Collection page: 615 KB → 169 KB raw (83 KB of it HTML markup, the rest React'
 - The browser keeps the public address. `/l/` is in robots.txt and the canonical links point to the public addresses.
 - The five listing pages now live in `src/components/catalog/Listings.tsx`.
 - After an edit, the first visitor may still see the old version for one page view while it rebuilds (stale-while-revalidate).
+
+## 2026-11-05: Update 02+03, Part B (gem families and types)
+
+**One tree, same collection.** `gem-types` stays the collection (stones already link to it) and becomes a tree through the nested-docs plugin: Family → Gem → Type (→ Sub-type). 165 nodes: the 14 existing gems plus research.
+
+**No doubled names.** Where a family and a gem share a name (Quartz, Tourmaline, Garnet, Topaz, Spinel, Apatite, Zircon, Fluorite, Titanite, Opal, Lapis lazuli, Turquoise), they are one node, so breadcrumbs never read "Quartz › Quartz". Existing slugs are kept.
+
+**Addresses.** Every node has a unique slug and lives at `/gems/[slug]`. A stone's address uses its gem's stored `urlGem`: the nearest menu gem at or above it. A Rubellite stone stays at `/gems/tourmaline/…`, so linking a stone to a more specific type never changes its address. If a menu flag changes later, the old address redirects (the stone page already sends a 301). A renamed or merged gem's address redirects through the `redirects` collection.
+
+**The menu.** The menu lists nodes ticked "A gem of its own in the shop menu" (the same 14 for now). Hovering, focusing or tapping one replaces the Form and Color columns with its types, so nothing floats over the panel. Only types with stones show unless Marketplace Settings says show all. Phones get a drill-down with a back button.
+
+**"Found in Pakistan" is a public claim, so it has a stricter rule than the research file.** It is ticked only with the owner's origin facts (BUILD_SPEC section 2) or a source that was opened and read. Mindat blocks automated reading (and shows a bot check in a browser, which we do not try to get past), so 70 claims resting on its search excerpts are listed in `docs/research/pakistan-review.md` for the owner to confirm by hand. A family is marked if something beneath it is.
+
+**Specimens.** Collector species not already in the tree sit under a "Mineral specimens" family. Specimens reuse the stone's dimensions (stored in mm, shown in cm), plus matrix, associated minerals and a size class.
+
+**Size classes (owner may change):** thumbnail up to 2.5 cm, miniature up to 5 cm, small cabinet up to 10 cm, cabinet up to 30 cm, museum above. Sources disagree and none gives a number for museum; see `src/domain/specimen.ts` and `docs/research/taxonomy.md`. They only fill the field when it is left empty.
+
+**Seller suggestions** are created hidden (`status: pending`), appear in the dashboard queue and can be approved, merged or deleted. A listing cannot link to an unapproved type. The name stays on the listing as its variety meanwhile.
+
+**Merging** moves stones, children and every saved reference, keeps the old name as an alias and redirects the old address.
+
+**Seed:** `npm run seed:taxonomy` can run twice safely, keeps existing gems' colors, order and guides, moves a stone to a type only when its variety names a type within its own gem, and exits with an error if any stone's address changed. `scripts/build-taxonomy-seed.mjs` turns the research into `src/seed/taxonomy-data.json`.
+
+**Swatch colors and color families on new nodes** are for display until Part C replaces them with the researched color system.

@@ -58,7 +58,7 @@ function Check({
       <span aria-hidden className="check-box">
         <SpriteIcon id={SPRITE.check} viewBox="0 0 12 12" />
       </span>
-      <span className="flex min-w-0 items-center gap-2">{children}</span>
+      <span className="flex min-w-0 flex-1 items-center gap-2">{children}</span>
     </label>
   )
 }

@@ -67,7 +67,13 @@ export async function mergeGemType(payload: Payload, req: PayloadRequest, fromId
   for (const r of pointing.docs) {
     await payload.update({ collection: 'redirects', id: r.id, data: { to: { type: 'custom', url: newPath } }, overrideAccess: true, context })
   }
-  await payload.create({ collection: 'redirects', data: { from: oldPath, to: { type: 'custom', url: newPath } }, overrideAccess: true, context })
+  // Already there if an earlier attempt stopped part-way: the merge can simply be run again
+  const existing = await payload.find({ collection: 'redirects', where: { from: { equals: oldPath } }, limit: 1, depth: 0, overrideAccess: true })
+  if (existing.docs[0]) {
+    await payload.update({ collection: 'redirects', id: existing.docs[0].id, data: { to: { type: 'custom', url: newPath } }, overrideAccess: true, context })
+  } else {
+    await payload.create({ collection: 'redirects', data: { from: oldPath, to: { type: 'custom', url: newPath } }, overrideAccess: true, context })
+  }
 
   await payload.delete({ collection: 'gem-types', id: fromId, overrideAccess: true, context })
   await audit(payload, req, {
@@ -77,6 +83,10 @@ export async function mergeGemType(payload: Payload, req: PayloadRequest, fromId
     before: { merged: from.name, slug: from.slug },
     after: { into: into.name, stones: stones.totalDocs },
   })
-  for (const tag of ['gem-types', 'stones', 'redirects']) revalidateTag(tag, 'max')
+  try {
+    for (const tag of ['gem-types', 'stones', 'redirects']) revalidateTag(tag, 'max')
+  } catch {
+    // Outside a Next.js request (scripts, tests): nothing cached to refresh
+  }
   return { into: into.slug, stones: stones.totalDocs, children: children.totalDocs }
 }
