@@ -20,7 +20,7 @@ describe('collection filters', () => {
   })
 
   it('ignores junk and unknown values', () => {
-    const f = p('gem=<script>&color=neon&sort=evil&page=-4&ct_min=abc&form=diamonds')
+    const f = p('gem=<script>&color=<b>&sort=evil&page=-4&ct_min=abc&form=diamonds')
     expect(f.gem).toEqual([])
     expect(f.color).toEqual([])
     expect(f.form).toEqual([])

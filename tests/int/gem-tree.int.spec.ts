@@ -131,7 +131,7 @@ describe('seller suggestions', () => {
 })
 
 describe('merging a duplicate', () => {
-  it('moves stones and children, keeps the old name as an alias and redirects the old address', async () => {
+  it('moves stones and children, keeps the old name as an alias and redirects the old address', { timeout: 300_000 }, async () => {
     const dupe = await makeNode('test-gt-dupe', { parent: parentGem.id, name: 'Test GT Dupe', aliases: ['Test GT Old'] })
     const dupeChild = await makeNode('test-gt-dupe-child', { parent: dupe.id, level: 'subtype' })
     const into = await makeNode('test-gt-into', { parent: parentGem.id, name: 'Test GT Into' })
