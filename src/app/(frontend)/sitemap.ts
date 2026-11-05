@@ -7,6 +7,7 @@ import { getColorTree } from '@/lib/catalog/color-tree'
 import { getGuideIndex } from '@/lib/guide'
 import { getGemCounts, getGemTree } from '@/lib/catalog/gem-tree'
 import { getJournal } from '@/lib/journal'
+import { getVideos } from '@/lib/videos'
 import { colorHref, formHref, gemHref, originHref, sellerHref, stoneHref } from '@/lib/links'
 import { getPolicies } from '@/lib/policies'
 import { getServerSideURL } from '@/utilities/getURL'
@@ -21,7 +22,7 @@ export const revalidate = 3600
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const base = getServerSideURL()
   const payload = await getPayload({ config: configPromise })
-  const [stones, gems, origins, sellers, guides, journal, policies] = await Promise.all([
+  const [videos, [stones, gems, origins, sellers, guides, journal, policies]] = await Promise.all([getVideos(500), Promise.all([
     payload.find({
       collection: 'stones',
       overrideAccess: false,
@@ -46,7 +47,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     getGuideIndex(),
     getJournal(500),
     getPolicies(),
-  ])
+  ])])
 
   const gemCounts = await getGemCounts(gems)
   const colorTree = await getColorTree()
@@ -64,7 +65,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     page('/sell', 0.6),
     page('/our-story', 0.6),
     page('/gem-guide', 0.6),
-    ...(journal.length ? [page('/journal', 0.5)] : []),
+    ...(journal.length || videos.length ? [page('/journal', 0.5)] : []),
+    ...(videos.length ? [page('/videos', 0.5)] : []),
     page('/secure-deal', 0.6),
     page('/how-to-pay', 0.4),
     page('/private-viewing', 0.4),
@@ -85,6 +87,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ...sellers.docs.map((s) => page(sellerHref(s.slug), 0.5, s.updatedAt)),
     ...guides.filter((g) => g.status === 'published').map((g) => page(`/gem-guide/${g.slug}`, 0.6)),
     ...journal.map((p) => page(`/journal/${p.slug}`, 0.5, p.publishedAt ?? undefined)),
+    ...videos.map((v) => page(`/videos/${v.slug}`, 0.5, v.updatedAt)),
     ...policies.filter((p) => !p.draft).map((p) => page(`/policies/${p.slug}`, 0.2, p.updatedAt)),
   ]
 }

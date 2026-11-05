@@ -4,17 +4,19 @@ import { STONE_FORMS } from '@/components/stone/gem-art-options'
 import { getColorCounts, getColorTree } from '@/lib/catalog/color-tree'
 import { getMenuGemTypes } from '@/lib/queries'
 import { getSiteSettings } from '@/lib/settings'
+import { getJournalPresence } from '@/lib/videos'
 
 import { HeaderClient, type NavLabels } from './HeaderClient'
 
 export async function Header() {
-  const [settings, gemTypes, colorTree, colorCounts, t, tc] = await Promise.all([
+  const [settings, gemTypes, colorTree, colorCounts, t, tc, presence] = await Promise.all([
     getSiteSettings(),
     getMenuGemTypes(),
     getColorTree(),
     getColorCounts(),
     getTranslations('nav'),
     getTranslations('common'),
+    getJournalPresence(),
   ])
 
   const labels: NavLabels = {
@@ -24,6 +26,7 @@ export async function Header() {
     sell: t('sell'),
     story: t('story'),
     guide: t('guide'),
+    journal: t('journal'),
     byGem: t('byGem'),
     allColors: t('allColors'),
     backToColors: t('backToColors'),
@@ -57,6 +60,7 @@ export async function Header() {
       forms={STONE_FORMS.map((f) => ({ label: f.plural, slug: f.slug }))}
       whatsapp={settings.whatsapp ?? null}
       labels={labels}
+      showJournal={presence.stories + presence.videos > 0}
     />
   )
 }

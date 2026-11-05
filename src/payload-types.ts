@@ -105,6 +105,7 @@ export interface Config {
     'sell-offers': SellOffer;
     pages: Page;
     posts: Post;
+    videos: Video;
     categories: Category;
     'audit-log': AuditLog;
     redirects: Redirect;
@@ -162,6 +163,7 @@ export interface Config {
     'sell-offers': SellOffersSelect<false> | SellOffersSelect<true>;
     pages: PagesSelect<false> | PagesSelect<true>;
     posts: PostsSelect<false> | PostsSelect<true>;
+    videos: VideosSelect<false> | VideosSelect<true>;
     categories: CategoriesSelect<false> | CategoriesSelect<true>;
     'audit-log': AuditLogSelect<false> | AuditLogSelect<true>;
     redirects: RedirectsSelect<false> | RedirectsSelect<true>;
@@ -2300,6 +2302,41 @@ export interface Form {
   createdAt: string;
 }
 /**
+ * Mining and stone videos. Paste a YouTube link, or upload your own video.
+ *
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "videos".
+ */
+export interface Video {
+  id: number;
+  title: string;
+  /**
+   * When enabled, the slug will auto-generate from the title field on save and autosave.
+   */
+  generateSlug?: boolean | null;
+  slug: string;
+  /**
+   * For example https://www.youtube.com/watch?v=… or a YouTube Shorts link. Leave empty to upload a video below.
+   */
+  youtubeUrl?: string | null;
+  /**
+   * MP4 or MOV. Used when there is no YouTube link.
+   */
+  file?: (number | null) | Media;
+  poster?: (number | null) | Media;
+  /**
+   * A few sentences: what the video shows, where and when.
+   */
+  summary?: string | null;
+  gems?: (number | GemType)[] | null;
+  origin?: (number | null) | Origin;
+  kind?: ('mining' | 'stone' | 'cutting' | 'other') | null;
+  publishedAt?: string | null;
+  updatedAt: string;
+  createdAt: string;
+  _status?: ('draft' | 'published') | null;
+}
+/**
  * Who changed what, and when. Entries can never be edited or deleted.
  *
  * This interface was referenced by `Config`'s JSON-Schema
@@ -2687,6 +2724,10 @@ export interface PayloadLockedDocument {
     | ({
         relationTo: 'posts';
         value: number | Post;
+      } | null)
+    | ({
+        relationTo: 'videos';
+        value: number | Video;
       } | null)
     | ({
         relationTo: 'categories';
@@ -3931,6 +3972,26 @@ export interface PostsSelect<T extends boolean = true> {
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "videos_select".
+ */
+export interface VideosSelect<T extends boolean = true> {
+  title?: T;
+  generateSlug?: T;
+  slug?: T;
+  youtubeUrl?: T;
+  file?: T;
+  poster?: T;
+  summary?: T;
+  gems?: T;
+  origin?: T;
+  kind?: T;
+  publishedAt?: T;
+  updatedAt?: T;
+  createdAt?: T;
+  _status?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "categories_select".
  */
 export interface CategoriesSelect<T extends boolean = true> {
@@ -4693,6 +4754,18 @@ export interface CodeBlock {
   id?: string | null;
   blockName?: string | null;
   blockType: 'code';
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "VideoBlock".
+ */
+export interface VideoBlock {
+  video?: (number | null) | Video;
+  youtubeUrl?: string | null;
+  caption?: string | null;
+  id?: string | null;
+  blockName?: string | null;
+  blockType: 'videoBlock';
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema

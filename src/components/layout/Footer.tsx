@@ -4,6 +4,7 @@ import { getTranslations } from 'next-intl/server'
 import { Monogram } from '@/components/brand/Monogram'
 import { UrduSignature, Wordmark } from '@/components/brand/Wordmark'
 import { getSiteSettings } from '@/lib/settings'
+import { getJournalPresence } from '@/lib/videos'
 
 const COLUMNS = [
   {
@@ -28,6 +29,8 @@ const COLUMNS = [
     links: [
       { key: 'nav.story', href: '/our-story' },
       { key: 'nav.guide', href: '/gem-guide' },
+      { key: 'nav.journal', href: '/journal', needs: 'stories' },
+      { key: 'nav.videos', href: '/videos', needs: 'videos' },
       { key: 'nav.contact', href: '/contact' },
     ],
   },
@@ -45,8 +48,13 @@ const COLUMNS = [
 ] as const
 
 export async function Footer() {
-  const [settings, t] = await Promise.all([getSiteSettings(), getTranslations()])
-  const whatsapp = settings.whatsapp?.replace(/D/g, '')
+  const [settings, t, presence] = await Promise.all([getSiteSettings(), getTranslations(), getJournalPresence()])
+  // Journal and Videos appear once something is published: no link to an empty page
+  const shown = (l: object) => {
+    const needs = 'needs' in l ? l.needs : null
+    return needs === 'stories' ? presence.stories + presence.videos > 0 : needs === 'videos' ? presence.videos > 0 : true
+  }
+  const whatsapp = settings.whatsapp?.replace(/\D/g, '')
   const contacts = [
     whatsapp && {
       key: 'whatsapp',
@@ -93,7 +101,7 @@ export async function Footer() {
             <div key={col.key}>
               <p className="label mb-5 text-gold">{t(`footer.${col.key}`)}</p>
               <ul className="grid gap-3 text-[0.9375rem]">
-                {col.links.map((l) => (
+                {col.links.filter(shown).map((l) => (
                   <li key={l.href}>
                     <Link href={l.href} className="text-mist transition-colors hover:text-ivory">
                       {t(l.key)}

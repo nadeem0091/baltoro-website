@@ -122,7 +122,32 @@ The seller sees the payment and the reference in their **Earnings**.
 
 - **Gem Guide:** **Catalog setup → Gem types** → open a gem → **Gem Guide**. Read the draft, tap **Preview this guide on the site**, correct anything, then set **Status: Published**.
 - **Policies:** **Content → Policies**. They are drafts for your lawyer. Fill in every "To be added: …" (shown as `[OWNER: …]` in the admin). Numbers in `{braces}` come from Marketplace Settings automatically: don't type numbers there. When checked, set **Review: Reviewed**.
-- **Journal:** **Content → Posts** → **Create new**. Use **Preview**, then **Publish**.
+- **Journal:** see **Write an article** below.
+
+---
+
+## Write an article (Journal)
+
+1. **Content → Posts** → **Create new**.
+2. Type the **Title**, then write in **Content**. Use the toolbar for headings, bold and links.
+3. **Add a picture:** type `/` on an empty line → **Media** → choose or upload a photo.
+4. **Add a video inside the article:** type `/` → **Video** → choose one of your videos, or paste a YouTube link → add a caption if you like.
+5. Pick a **Hero image** (the big picture at the top) and fill the **SEO** tab (title and a one-line description).
+6. Tap **Preview** to see it on the site. When it looks right, tap **Publish**.
+
+The article appears at `/journal`. The menu and footer show **Journal** only once something is published.
+
+## Post a video (mining, stones, cutting)
+
+1. **Content → Videos** → **Create new**.
+2. **Title**, for example "Sorting aquamarine at the mine".
+3. **YouTube link:** open the video on YouTube → **Share** → **Copy** → paste it here. Shorts links work too.
+   **Or upload a video:** leave the YouTube link empty and choose **Or upload a video** (MP4 or MOV). Large files are slow: YouTube is better for long videos.
+4. Optional: a **Cover picture** (else YouTube's own picture is used), a short **Summary**, the **Gems shown** and the **Mine area**.
+5. On the right: **Kind** (At the mine, A stone up close, Cutting and polishing) and **Published at** (the date).
+6. **Publish.**
+
+Videos appear at `/videos`, the newest three on the Journal page, and each has its own page. Visitors see only YouTube's picture until they press play, so the page stays fast, and YouTube sets no cookies before that (privacy mode). A video saved as a draft stays private.
 
 ---
 

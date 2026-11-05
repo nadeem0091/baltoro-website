@@ -373,6 +373,25 @@
    "order": 220
   },
   {
+   "name": "Actinolite quartz",
+   "slug": "actinolite-quartz",
+   "level": "type",
+   "parent": "quartz",
+   "menuGem": false,
+   "aliases": [
+    "actinolite in quartz"
+   ],
+   "species": "Quartz",
+   "foundInPakistan": false,
+   "sources": [
+    "https://fineartminerals.com/all-categories/",
+    "https://fineartminerals.com/shop/"
+   ],
+   "color": "#0F7A4F",
+   "colorFamily": null,
+   "order": 9530
+  },
+  {
    "name": "Beryl",
    "slug": "beryl",
    "level": "family",
@@ -504,6 +523,45 @@
    "color": "#9B1B30",
    "colorFamily": "red",
    "order": 290
+  },
+  {
+   "name": "Aqua-morganite",
+   "slug": "aqua-morganite",
+   "level": "type",
+   "parent": "beryl",
+   "menuGem": false,
+   "aliases": [
+    "bi-color beryl",
+    "aquamarine-morganite"
+   ],
+   "species": "Beryl",
+   "foundInPakistan": false,
+   "sources": [
+    "https://fineartminerals.com/all-categories/",
+    "https://fineartminerals.com/shop/"
+   ],
+   "color": "#E2A49A",
+   "colorFamily": null,
+   "order": 9540
+  },
+  {
+   "name": "Alkali-rich beryl",
+   "slug": "alkali-rich-beryl",
+   "level": "type",
+   "parent": "beryl",
+   "menuGem": false,
+   "aliases": [
+    "cesium-rich beryl"
+   ],
+   "species": "Beryl",
+   "foundInPakistan": false,
+   "sources": [
+    "https://fineartminerals.com/all-categories/",
+    "https://fineartminerals.com/shop/"
+   ],
+   "color": "#E2A49A",
+   "colorFamily": null,
+   "order": 9550
   },
   {
    "name": "Corundum",
@@ -1017,6 +1075,46 @@
    "color": "#8A5A3B",
    "colorFamily": "brown",
    "order": 600
+  },
+  {
+   "name": "Achroite",
+   "slug": "achroite",
+   "level": "type",
+   "parent": "tourmaline",
+   "menuGem": false,
+   "aliases": [
+    "Achroite tourmaline",
+    "colorless tourmaline"
+   ],
+   "species": "Tourmaline group (usually elbaite)",
+   "foundInPakistan": false,
+   "sources": [
+    "https://fineartminerals.com/all-categories/",
+    "https://fineartminerals.com/shop/"
+   ],
+   "color": "#E9E6E0",
+   "colorFamily": null,
+   "order": 9510
+  },
+  {
+   "name": "Chromium-dravite",
+   "slug": "chromium-dravite",
+   "level": "type",
+   "parent": "tourmaline",
+   "menuGem": false,
+   "aliases": [
+    "Chromium dravite",
+    "chrome dravite"
+   ],
+   "species": "Chromium-dravite (tourmaline group)",
+   "foundInPakistan": false,
+   "sources": [
+    "https://fineartminerals.com/all-categories/",
+    "https://fineartminerals.com/shop/"
+   ],
+   "color": "#0F7A4F",
+   "colorFamily": null,
+   "order": 9520
   },
   {
    "name": "Garnet",
@@ -2278,6 +2376,25 @@
    "order": 9220
   },
   {
+   "name": "Bowtie epidote",
+   "slug": "bowtie-epidote",
+   "level": "type",
+   "parent": "epidote",
+   "menuGem": false,
+   "aliases": [
+    "bow-tie epidote"
+   ],
+   "species": "Epidote",
+   "foundInPakistan": false,
+   "sources": [
+    "https://fineartminerals.com/all-categories/",
+    "https://fineartminerals.com/shop/"
+   ],
+   "color": "#5B6E2E",
+   "colorFamily": null,
+   "order": 9560
+  },
+  {
    "name": "Fluorapatite",
    "slug": "fluorapatite",
    "level": "gem",
@@ -2804,6 +2921,201 @@
    "color": "#A9A9B4",
    "colorFamily": null,
    "order": 9690
+  },
+  {
+   "name": "Afghanite",
+   "slug": "afghanite",
+   "level": "gem",
+   "parent": "mineral-specimens",
+   "menuGem": false,
+   "aliases": [],
+   "species": "Afghanite",
+   "foundInPakistan": false,
+   "sources": [
+    "https://fineartminerals.com/all-categories/",
+    "https://fineartminerals.com/shop/"
+   ],
+   "color": "#A9A9B4",
+   "colorFamily": null,
+   "order": 9570
+  },
+  {
+   "name": "Anatase",
+   "slug": "anatase",
+   "level": "gem",
+   "parent": "mineral-specimens",
+   "menuGem": false,
+   "aliases": [],
+   "species": "Anatase",
+   "foundInPakistan": false,
+   "sources": [
+    "https://fineartminerals.com/all-categories/",
+    "https://fineartminerals.com/shop/"
+   ],
+   "color": "#A9A9B4",
+   "colorFamily": null,
+   "order": 9580
+  },
+  {
+   "name": "Anglesite",
+   "slug": "anglesite",
+   "level": "gem",
+   "parent": "mineral-specimens",
+   "menuGem": false,
+   "aliases": [],
+   "species": "Anglesite",
+   "foundInPakistan": false,
+   "sources": [
+    "https://fineartminerals.com/all-categories/",
+    "https://fineartminerals.com/shop/"
+   ],
+   "color": "#A9A9B4",
+   "colorFamily": null,
+   "order": 9590
+  },
+  {
+   "name": "Apophyllite",
+   "slug": "apophyllite",
+   "level": "gem",
+   "parent": "mineral-specimens",
+   "menuGem": false,
+   "aliases": [
+    "fluorapophyllite"
+   ],
+   "species": "Apophyllite group (e.g. fluorapophyllite-(K))",
+   "foundInPakistan": false,
+   "sources": [
+    "https://fineartminerals.com/all-categories/",
+    "https://fineartminerals.com/shop/"
+   ],
+   "color": "#A9A9B4",
+   "colorFamily": null,
+   "order": 9600
+  },
+  {
+   "name": "Chondrodite",
+   "slug": "chondrodite",
+   "level": "gem",
+   "parent": "mineral-specimens",
+   "menuGem": false,
+   "aliases": [],
+   "species": "Chondrodite",
+   "foundInPakistan": false,
+   "sources": [
+    "https://fineartminerals.com/all-categories/",
+    "https://fineartminerals.com/shop/"
+   ],
+   "color": "#A9A9B4",
+   "colorFamily": null,
+   "order": 9610
+  },
+  {
+   "name": "Danburite",
+   "slug": "danburite",
+   "level": "gem",
+   "parent": "mineral-specimens",
+   "menuGem": false,
+   "aliases": [],
+   "species": "Danburite",
+   "foundInPakistan": false,
+   "sources": [
+    "https://fineartminerals.com/all-categories/",
+    "https://fineartminerals.com/shop/"
+   ],
+   "color": "#A9A9B4",
+   "colorFamily": null,
+   "order": 9620
+  },
+  {
+   "name": "Diaspore",
+   "slug": "diaspore",
+   "level": "gem",
+   "parent": "mineral-specimens",
+   "menuGem": false,
+   "aliases": [],
+   "species": "Diaspore",
+   "foundInPakistan": false,
+   "sources": [
+    "https://fineartminerals.com/all-categories/",
+    "https://fineartminerals.com/shop/"
+   ],
+   "color": "#A9A9B4",
+   "colorFamily": null,
+   "order": 9630
+  },
+  {
+   "name": "Gold",
+   "slug": "gold",
+   "level": "gem",
+   "parent": "mineral-specimens",
+   "menuGem": false,
+   "aliases": [
+    "native gold"
+   ],
+   "species": "Gold",
+   "foundInPakistan": false,
+   "sources": [
+    "https://fineartminerals.com/all-categories/",
+    "https://fineartminerals.com/shop/"
+   ],
+   "color": "#A9A9B4",
+   "colorFamily": null,
+   "order": 9640
+  },
+  {
+   "name": "Herderite",
+   "slug": "herderite",
+   "level": "gem",
+   "parent": "mineral-specimens",
+   "menuGem": false,
+   "aliases": [
+    "hydroxylherderite"
+   ],
+   "species": "Hydroxylherderite (herderite group)",
+   "foundInPakistan": false,
+   "sources": [
+    "https://fineartminerals.com/all-categories/",
+    "https://fineartminerals.com/shop/"
+   ],
+   "color": "#A9A9B4",
+   "colorFamily": null,
+   "order": 9650
+  },
+  {
+   "name": "Lazulite",
+   "slug": "lazulite",
+   "level": "gem",
+   "parent": "mineral-specimens",
+   "menuGem": false,
+   "aliases": [],
+   "species": "Lazulite",
+   "foundInPakistan": false,
+   "sources": [
+    "https://fineartminerals.com/all-categories/",
+    "https://fineartminerals.com/shop/"
+   ],
+   "color": "#A9A9B4",
+   "colorFamily": null,
+   "order": 9660
+  },
+  {
+   "name": "Väyrynenite",
+   "slug": "vayrynenite",
+   "level": "gem",
+   "parent": "mineral-specimens",
+   "menuGem": false,
+   "aliases": [
+    "vayrynenite"
+   ],
+   "species": "Väyrynenite",
+   "foundInPakistan": false,
+   "sources": [
+    "https://fineartminerals.com/all-categories/",
+    "https://fineartminerals.com/shop/"
+   ],
+   "color": "#A9A9B4",
+   "colorFamily": null,
+   "order": 9670
   }
  ]
 }

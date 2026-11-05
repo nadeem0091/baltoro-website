@@ -9,6 +9,7 @@ import { Categories } from './collections/Categories'
 import { Media } from './collections/Media'
 import { Pages } from './collections/Pages'
 import { Posts } from './collections/Posts'
+import { Videos } from './collections/Videos'
 import { Users } from './collections/Users'
 import { AuditLog } from './collections/AuditLog'
 import { ColorFamilies, ColorShades, GemTypes, Labs, Origins, Shapes, Treatments } from './collections/catalog'
@@ -132,6 +133,7 @@ export default buildConfig({
     ...CONTENT_COLLECTIONS,
     Pages,
     Posts,
+    Videos,
     Categories,
     AuditLog,
   ],

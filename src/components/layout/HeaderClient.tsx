@@ -21,6 +21,7 @@ export type NavLabels = Record<
   | 'sell'
   | 'story'
   | 'guide'
+  | 'journal'
   | 'byGem'
   | 'allColors'
   | 'backToColors'
@@ -54,6 +55,8 @@ type Props = {
   forms: { label: string; slug: string }[]
   whatsapp: string | null
   labels: NavLabels
+  /** Only when a story or video is published: no menu link to an empty page */
+  showJournal?: boolean
 }
 
 const NAV = [
@@ -63,6 +66,8 @@ const NAV = [
   { key: 'story', href: '/our-story' },
   { key: 'guide', href: '/gem-guide' },
 ] as const
+
+const JOURNAL = { key: 'journal', href: '/journal' } as const
 
 const linkLabel =
   'relative py-2 text-[0.75rem] font-medium tracking-[0.2em] uppercase text-ivory/85 transition-colors duration-300 hover:text-ivory after:absolute after:inset-x-0 after:-bottom-px after:h-px after:origin-left after:scale-x-0 after:bg-gold after:transition-transform after:duration-500 after:ease-gem hover:after:scale-x-100 aria-[current=page]:text-ivory aria-[current=page]:after:scale-x-100'
@@ -78,8 +83,10 @@ export function HeaderClient({
   forms,
   whatsapp,
   labels,
+  showJournal = false,
 }: Props) {
   const gemLabels: GemMenuLabels = labels
+  const nav = showJournal ? [...NAV, JOURNAL] : NAV
   const pathname = usePathname()
   const overlay = pathname === '/'
   const lenis = useLenis()
@@ -279,7 +286,7 @@ export function HeaderClient({
                 />
               </button>
             </li>
-            {NAV.map((item) => (
+            {nav.map((item) => (
               <li key={item.key} onMouseEnter={hoverClose}>
                 <Link
                   href={item.href}
@@ -409,7 +416,7 @@ export function HeaderClient({
                 </div>
               </details>
               <ul>
-                {NAV.map((item) => (
+                {nav.map((item) => (
                   <li key={item.key} className="border-b border-hairline">
                     <Link
                       href={item.href}

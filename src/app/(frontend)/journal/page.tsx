@@ -3,7 +3,10 @@ import Image from 'next/image'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
 
+import { Monogram } from '@/components/brand/Monogram'
+import { VideoCard } from '@/components/video/VideoCard'
 import { getJournal } from '@/lib/journal'
+import { getVideos } from '@/lib/videos'
 
 export const metadata: Metadata = {
   title: 'Journal',
@@ -19,9 +22,9 @@ const date = (s: string | null) =>
     : ''
 
 export default async function JournalPage() {
-  const stories = await getJournal(48)
-  // No empty Journal in public (A6): the page exists once the first story is published
-  if (!stories.length) notFound()
+  const [stories, videos] = await Promise.all([getJournal(48), getVideos(4)])
+  // No empty Journal in public (A6): the page exists once the first story or video is published
+  if (!stories.length && !videos.length) notFound()
   return (
     <div className="surface-ivory">
       <div className="container-x pt-14 pb-24 lg:pt-20">
@@ -33,6 +36,21 @@ export default async function JournalPage() {
             Stories from the mountains, the mines and the cutting table.
           </p>
         </header>
+        {videos.length ? (
+          <section aria-labelledby="journal-videos" className="border-b border-[var(--ink)]/15 py-12">
+            <div className="flex items-baseline justify-between gap-6">
+              <h2 id="journal-videos" className="label text-[var(--gold-deep)]">Videos</h2>
+              <Link href="/videos" className="text-[0.9375rem] text-[var(--gold-deep)] underline-offset-4 hover:underline">All videos</Link>
+            </div>
+            <ul className="mt-8 grid gap-x-10 gap-y-14 sm:grid-cols-2 lg:grid-cols-3">
+              {videos.slice(0, 3).map((v) => (
+                <li key={v.slug}>
+                  <VideoCard video={v} tone="ivory" eager />
+                </li>
+              ))}
+            </ul>
+          </section>
+        ) : null}
         <ul className="grid gap-x-10 gap-y-14 pt-12 sm:grid-cols-2 lg:grid-cols-3">
           {stories.map((s) => (
             <li key={s.slug}>
@@ -46,7 +64,9 @@ export default async function JournalPage() {
                       sizes="(min-width: 1024px) 30vw, (min-width: 640px) 45vw, 100vw"
                       className="object-cover"
                     />
-                  ) : null}
+                  ) : (
+                    <Monogram className="absolute start-1/2 top-1/2 h-16 w-auto -translate-x-1/2 -translate-y-1/2 opacity-50" />
+                  )}
                 </div>
                 <p className="text-[0.8125rem] text-[var(--ink-soft)]">{date(s.publishedAt)}</p>
                 <h2 className="font-display text-[1.75rem] leading-tight text-[var(--ink)] group-hover:text-[var(--gold-deep)]">

@@ -303,3 +303,19 @@ Collection page: 615 KB → 169 KB raw (83 KB of it HTML markup, the rest React'
 **Unusual colors.** Each gem stores the families it occurs in (110 from research, with their nearest parent used when empty). The wizard lists those first; another color is allowed after the seller ticks a confirmation.
 
 **Seed:** `npm run seed:colors` can run twice safely, never overwrites edits, and exits with an error if a stone ends up without a family.
+
+## 2026-11-06: Videos, Journal articles, and more types (owner request)
+
+**Videos are their own collection** (`videos`, admin group Content), not a field on posts, so one video can sit on /videos, inside any article and later on gem pages. A video is a YouTube link or an uploaded file (Cloudinary, existing media collection). Drafts stay private (`staffOrPublished`).
+
+**YouTube in privacy mode, loaded on press.** Pages show only the thumbnail (i.ytimg.com) and a play button. The player (youtube-nocookie.com) loads after the click, so there is no third-party script or cookie before the visitor asks, and no cost to first paint. CSP opened only for those two hosts. Links are checked by `src/domain/youtube.ts` (watch, youtu.be, shorts, embed, live); anything else is refused in the admin.
+
+**Articles use the existing Journal (posts).** A new **Video** block in the editor puts a video inside a story. The Journal shows the newest videos above the stories.
+
+**No link to an empty page (A6).** The header shows Journal, and the footer Journal and Videos, only once something is published; /journal and /videos return 404 while empty. Counts are cached and refreshed on save.
+
+**VideoObject JSON-LD** only when there is a thumbnail (Google requires one). Video pages are in the sitemap.
+
+**More gem types from fineartminerals.com categories (17).** The site sits behind a bot check that was not bypassed, so only the category names visible in search results were read (`docs/research/taxonomy-extra.json`). Six types (Achroite, Chromium dravite, Actinolite quartz, Aqua-morganite, Alkali-rich beryl, Bowtie epidote) and 11 mineral specimens (Afghanite, Anatase, Anglesite, Apophyllite, Chondrodite, Danburite, Diaspore, Gold, Herderite, Lazulite, Väyrynenite). None is marked Found in Pakistan: that needs a checked source. The complete category list still needs reading in a real browser.
+
+**Footer WhatsApp link fixed.** The number cleanup removed the letter D instead of non-digits; a number saved with spaces or + gave a broken wa.me link.

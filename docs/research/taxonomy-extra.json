@@ -1,0 +1,24 @@
+{
+  "researched": "2026-11-06",
+  "method": "Owner's request: cover the browse categories of fineartminerals.com (a Pakistan-based specimen dealer). Its site blocks automated reading (Cloudflare check, not bypassed), so the names below come from search-engine copies of its category pages. They are used only to learn which species and varieties collectors look for; names follow current mineral names, with the dealer's trade names as aliases. Found in Pakistan stays false (not confirmed by an opened source).",
+  "dealerSources": ["https://fineartminerals.com/all-categories/", "https://fineartminerals.com/shop/"],
+  "nodes": [
+    { "name": "Achroite", "slug": "achroite", "level": "type", "parent": "tourmaline", "aliases": ["Achroite tourmaline", "colorless tourmaline"], "species": "Tourmaline group (usually elbaite)", "note": "Trade name for colorless tourmaline." },
+    { "name": "Chromium-dravite", "slug": "chromium-dravite", "level": "type", "parent": "tourmaline", "aliases": ["Chromium dravite", "chrome dravite"], "species": "Chromium-dravite (tourmaline group)", "note": "A tourmaline-group species." },
+    { "name": "Actinolite quartz", "slug": "actinolite-quartz", "level": "type", "parent": "quartz", "aliases": ["actinolite in quartz"], "species": "Quartz", "note": "Quartz with actinolite inclusions." },
+    { "name": "Aqua-morganite", "slug": "aqua-morganite", "level": "type", "parent": "beryl", "aliases": ["bi-color beryl", "aquamarine-morganite"], "species": "Beryl", "note": "Dealer name for beryl crystals that are blue in one part and pink in another." },
+    { "name": "Alkali-rich beryl", "slug": "alkali-rich-beryl", "level": "type", "parent": "beryl", "aliases": ["cesium-rich beryl"], "species": "Beryl", "note": "Dealer name for beryl rich in alkali elements such as cesium or sodium." },
+    { "name": "Bowtie epidote", "slug": "bowtie-epidote", "level": "type", "parent": "epidote", "aliases": ["bow-tie epidote"], "species": "Epidote", "note": "Dealer name for epidote crystals grown in a bow-tie shape." },
+    { "name": "Afghanite", "slug": "afghanite", "level": "gem", "parent": "mineral-specimens", "aliases": [], "species": "Afghanite", "note": "" },
+    { "name": "Anatase", "slug": "anatase", "level": "gem", "parent": "mineral-specimens", "aliases": [], "species": "Anatase", "note": "" },
+    { "name": "Anglesite", "slug": "anglesite", "level": "gem", "parent": "mineral-specimens", "aliases": [], "species": "Anglesite", "note": "" },
+    { "name": "Apophyllite", "slug": "apophyllite", "level": "gem", "parent": "mineral-specimens", "aliases": ["fluorapophyllite"], "species": "Apophyllite group (e.g. fluorapophyllite-(K))", "note": "A group name; specimens are usually fluorapophyllite-(K)." },
+    { "name": "Chondrodite", "slug": "chondrodite", "level": "gem", "parent": "mineral-specimens", "aliases": [], "species": "Chondrodite", "note": "" },
+    { "name": "Danburite", "slug": "danburite", "level": "gem", "parent": "mineral-specimens", "aliases": [], "species": "Danburite", "note": "" },
+    { "name": "Diaspore", "slug": "diaspore", "level": "gem", "parent": "mineral-specimens", "aliases": [], "species": "Diaspore", "note": "" },
+    { "name": "Gold", "slug": "gold", "level": "gem", "parent": "mineral-specimens", "aliases": ["native gold"], "species": "Gold", "note": "" },
+    { "name": "Herderite", "slug": "herderite", "level": "gem", "parent": "mineral-specimens", "aliases": ["hydroxylherderite"], "species": "Hydroxylherderite (herderite group)", "note": "Specimens sold as herderite are usually hydroxylherderite." },
+    { "name": "Lazulite", "slug": "lazulite", "level": "gem", "parent": "mineral-specimens", "aliases": [], "species": "Lazulite", "note": "" },
+    { "name": "Väyrynenite", "slug": "vayrynenite", "level": "gem", "parent": "mineral-specimens", "aliases": ["vayrynenite"], "species": "Väyrynenite", "note": "" }
+  ]
+}

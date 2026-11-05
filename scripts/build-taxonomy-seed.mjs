@@ -26,7 +26,8 @@ const C = {
   brown: '#8A5A3B', black: '#2A2A30', white: '#E9E6E0', teal: '#3FB2B0', mist: '#A9A9B4', peach: '#E2A49A', lapis: '#27408B',
 }
 const COLORS = {
-  'beryl': [C.aqua, 'blue-green'], 'heliodor': [C.citrine, 'yellow'], 'goshenite': [C.white, 'colorless'], 'red-beryl': [C.ruby, 'red'],
+  'beryl': [C.aqua, 'blue-green'], 'achroite': [C.white, 'colorless'], 'chromium-dravite': [C.emerald, 'green'], 'actinolite-quartz': [C.emerald, 'green'],
+  'aqua-morganite': [C.peach, 'multicolor'], 'alkali-rich-beryl': [C.peach, 'pink'], 'bowtie-epidote': ['#5B6E2E', 'green'], 'heliodor': [C.citrine, 'yellow'], 'goshenite': [C.white, 'colorless'], 'red-beryl': [C.ruby, 'red'],
   'corundum': [C.sapphire, 'blue'], 'star-ruby': [C.ruby, 'red'], 'blue-sapphire': [C.sapphire, 'blue'], 'pink-sapphire': [C.pink, 'pink'],
   'yellow-sapphire': [C.citrine, 'yellow'], 'orange-sapphire': [C.orange, 'orange'], 'purple-sapphire': [C.amethyst, 'purple'],
   'green-sapphire': [C.emerald, 'green'], 'white-sapphire': [C.white, 'colorless'], 'padparadscha-sapphire': [C.peach, 'orange'],
@@ -134,6 +135,27 @@ research.specimens.forEach((s, i) => {
     color: C.mist,
     colorFamily: null,
     order: 9000 + (i + 1) * 10,
+  })
+})
+
+// Categories collectors look for that the main research did not cover (docs/research/taxonomy-extra.json)
+const extra = JSON.parse(fs.readFileSync('docs/research/taxonomy-extra.json', 'utf8'))
+const taken = new Set(nodes.map((n) => n.slug))
+extra.nodes.forEach((n, i) => {
+  if (taken.has(n.slug)) return
+  nodes.push({
+    name: n.name,
+    slug: n.slug,
+    level: n.level,
+    parent: n.parent,
+    menuGem: false,
+    aliases: n.aliases ?? [],
+    species: n.species ?? null,
+    foundInPakistan: false,
+    sources: extra.dealerSources,
+    color: COLORS[n.slug]?.[0] ?? (n.parent === 'mineral-specimens' ? C.mist : null),
+    colorFamily: null,
+    order: 9500 + (i + 1) * 10,
   })
 })
 

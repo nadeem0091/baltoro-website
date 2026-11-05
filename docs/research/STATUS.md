@@ -28,3 +28,4 @@ Any new session: read this first, then `docs/UPDATE_02_03_PLAN.md`.
 - Current IMA names for liddicoatite, opal, lepidolite and the feldspar varieties (Mindat blocked).
 - The LMHC padparadscha sheet was not opened. Read it before writing any public definition (Part C).
 - Geological Survey of Pakistan "Gems and Gemmology in Pakistan 2010" was too large to read. Reading it by hand could confirm several claims.
+- fineartminerals.com categories (6 Nov 2026): the site shows a bot check, so only names visible in search results were read; 17 were added (`docs/research/taxonomy-extra.json`). To finish, open https://fineartminerals.com/all-categories/ in Chrome with the Claude extension connected, and ask Claude to read the full list.
