@@ -21,7 +21,7 @@ export const getPublicMarketplaceFacts = unstable_cache(
   async () => {
     const payload = await getPayload({ config: configPromise })
     const s = await payload.findGlobal({ slug: 'marketplace-settings', overrideAccess: true, depth: 0 })
-    return { inspectionDays: s.inspectionDays ?? 7 }
+    return { inspectionDays: s.inspectionDays ?? 7, menuShowAllTypes: Boolean(s.menuShowAllTypes) }
   },
   ['marketplace-public-facts'],
   { tags: ['global_marketplace-settings'] },

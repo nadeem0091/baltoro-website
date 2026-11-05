@@ -30,6 +30,7 @@ const DETAIL_SELECT = {
   compareAtPrice: true,
   acceptOffers: true,
   shipsFrom: true,
+  specimen: true,
   updatedAt: true,
 } as const
 

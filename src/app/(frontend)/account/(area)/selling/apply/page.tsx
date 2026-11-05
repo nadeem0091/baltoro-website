@@ -27,7 +27,7 @@ export default async function ApplyPage() {
       depth: 0,
       select: { status: true, decisionNote: true, shopName: true },
     }),
-    payload.find({ collection: 'gem-types', depth: 0, limit: 200, sort: 'order', overrideAccess: false, pagination: false }),
+    payload.find({ collection: 'gem-types', where: { menuGem: { equals: true } }, depth: 0, limit: 200, sort: 'order', overrideAccess: false, pagination: false }),
     commissionFor(payload, { level: 'new', commissionOverride: null, isHouse: false }, 'faceted'),
   ])
   const app = apps.docs[0]

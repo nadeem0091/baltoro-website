@@ -76,6 +76,18 @@ const gemTypesBase = choiceList(
   'gem-types',
   { singular: 'Gem or type', plural: 'Gems & types' },
   [
+    // Admin tools (B4): stones per node in the list, and merging a duplicate
+    {
+      name: 'stoneCount',
+      type: 'ui',
+      label: 'Stones on sale',
+      admin: {
+        components: {
+          Field: '@/components/admin/GemTreeTools#GemMergeField',
+          Cell: '@/components/admin/GemTreeTools#GemStoneCountCell',
+        },
+      },
+    },
     // ── Place in the tree (Update 02+03 B1): Family → Gem → Type (→ Sub-type) ──
     // "parent" and "breadcrumbs" are added by the nested-docs plugin (src/plugins).
     {
@@ -236,7 +248,7 @@ export const GemTypes: CollectionConfig = {
   ...gemTypesBase,
   admin: {
     ...gemTypesBase.admin,
-    defaultColumns: ['name', 'level', 'parent', 'menuGem', 'status', 'order'],
+    defaultColumns: ['name', 'level', 'parent', 'stoneCount', 'menuGem', 'status', 'order'],
     listSearchableFields: ['name', 'aliases', 'species'],
   },
   // Seller suggestions stay hidden until approved (B4)

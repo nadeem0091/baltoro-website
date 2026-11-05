@@ -5,45 +5,21 @@ import { unstable_cache } from 'next/cache'
 import { getPayload } from 'payload'
 
 import { SPECTRUM } from '@/domain/colors'
+import { menuGems } from '@/domain/gem-tree'
+import { getGemCounts, getGemTree } from '@/lib/catalog/gem-tree'
 import { CARD_POPULATE } from '@/lib/catalog/queries'
 import { STONE_CARD_SELECT, toStoneCardView, type StoneCardView } from '@/lib/views/stone'
 
 const PUBLIC_AVAILABLE = { status: { in: ['live', 'reserved'] } }
 
-/** Gem types with how many stones are available (for "Shop by gem"). */
-export const getGemTypeCounts = unstable_cache(
-  async () => {
-    const payload = await getPayload({ config: configPromise })
-    const [types, stones] = await Promise.all([
-      payload.find({
-        collection: 'gem-types',
-        overrideAccess: false,
-        depth: 0,
-        limit: 60,
-        sort: 'order',
-        select: { name: true, slug: true, color: true },
-      }),
-      payload.find({
-        collection: 'stones',
-        overrideAccess: false,
-        depth: 0,
-        limit: 5000,
-        where: PUBLIC_AVAILABLE,
-        select: { gemType: true },
-      }),
-    ])
-    const counts = new Map<number, number>()
-    for (const s of stones.docs) {
-      const id = typeof s.gemType === 'object' ? s.gemType?.id : s.gemType
-      if (id) counts.set(id, (counts.get(id) ?? 0) + 1)
-    }
-    return types.docs
-      .map((t) => ({ name: t.name, slug: t.slug, color: t.color, count: counts.get(t.id) ?? 0 }))
-      .filter((t) => t.count > 0)
-  },
-  ['home-gem-counts'],
-  { tags: ['stones', 'gem-types'], revalidate: 600 },
-)
+/** Menu gems with how many stones are available, types included (for "Shop by gem"). */
+export async function getGemTypeCounts() {
+  const tree = await getGemTree()
+  const counts = await getGemCounts(tree)
+  return menuGems(tree)
+    .map((t) => ({ name: t.name, slug: t.slug, color: t.color, count: counts.get(t.id) ?? 0 }))
+    .filter((t) => t.count > 0)
+}
 
 /** Up to four stones per hue, for the color spectrum explorer. */
 export const getSpectrumStones = unstable_cache(

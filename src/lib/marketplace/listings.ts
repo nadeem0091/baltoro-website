@@ -28,6 +28,8 @@ export const listingSchema = z.object({
   grams: z.number().min(0).max(1_000_000).optional(),
   dimensions: z.object({ length: z.number().min(0).max(1000).optional(), width: z.number().min(0).max(1000).optional(), depth: z.number().min(0).max(1000).optional() }).optional(),
   pieces: z.number().int().min(1).max(100000).optional(),
+  specimenMatrix: z.string().trim().max(120).optional(),
+  specimenAssociated: z.array(z.string().trim().min(1).max(60)).max(12).optional(),
   colorName: z.string().trim().max(80).optional(),
   colorFamily: z.enum(colorFamilyOptions.map((c) => c.value) as [string, ...string[]]).optional(),
   clarity: z.enum(['loupe-clean', 'eye-clean', 'slightly-included', 'included', 'opaque']).optional(),
@@ -141,6 +143,10 @@ export async function saveListing(
       throw new MarketplaceError(`New sellers can have up to ${settings.newSellerListingLimit ?? 20} listings at a time.`)
   }
 
+  // Only approved gems: a type a seller suggested stays hidden until the Owner approves it
+  const gem = await payload.findByID({ collection: 'gem-types', id: v.gemType, depth: 0, overrideAccess: true }).catch(() => null)
+  if (!gem || gem.status === 'pending') throw new MarketplaceError('Choose a gem from the list.')
+
   const data = {
     images: v.images,
     videos: v.videos,
@@ -153,6 +159,7 @@ export async function saveListing(
     grams: v.grams,
     dimensions: v.dimensions,
     pieces: v.pieces,
+    specimen: v.form === 'specimen' ? { matrix: v.specimenMatrix, associated: v.specimenAssociated } : undefined,
     colorName: v.colorName,
     colorFamily: v.colorFamily as Stone['colorFamily'],
     clarity: v.clarity,

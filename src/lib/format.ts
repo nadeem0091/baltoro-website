@@ -6,10 +6,11 @@ export function formatCarats(ct: number | null | undefined) {
   return typeof ct === 'number' ? `${ct.toFixed(2)} ct` : null
 }
 
-export function formatDimensions(d: { length: number; width: number; depth?: number | null } | null) {
+/** Stored in millimeters. Mineral specimens are measured in centimeters (Update 02+03 B1). */
+export function formatDimensions(d: { length: number; width: number; depth?: number | null } | null, unit: 'mm' | 'cm' = 'mm') {
   if (!d) return null
   const parts = [d.length, d.width, d.depth].filter((n): n is number => typeof n === 'number' && n > 0)
-  return `${parts.map((n) => trim(n, 1)).join(' × ')} mm`
+  return `${parts.map((n) => trim(unit === 'cm' ? n / 10 : n, 1)).join(' × ')} ${unit}`
 }
 
 export function formatGrams(g: number | null | undefined) {

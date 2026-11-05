@@ -1,0 +1,2809 @@
+{
+ "researched": "2026-11-03",
+ "nodes": [
+  {
+   "name": "Quartz",
+   "slug": "quartz",
+   "level": "family",
+   "parent": null,
+   "menuGem": true,
+   "aliases": [],
+   "species": "Quartz",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.mindat.org/min-3337.html",
+    "https://www.mindat.org/loc-4515.html"
+   ],
+   "color": null,
+   "colorFamily": null,
+   "order": 20
+  },
+  {
+   "name": "Amethyst",
+   "slug": "amethyst",
+   "level": "gem",
+   "parent": "quartz",
+   "menuGem": true,
+   "aliases": [],
+   "species": "Quartz",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.gia.edu/amethyst/gem-overview",
+    "https://www.mindat.org/show.php?id=198",
+    "https://www.mindat.org/loc-220468.html"
+   ],
+   "color": null,
+   "colorFamily": null,
+   "order": 30
+  },
+  {
+   "name": "Citrine",
+   "slug": "citrine",
+   "level": "gem",
+   "parent": "quartz",
+   "menuGem": true,
+   "aliases": [],
+   "species": "Quartz",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.mindat.org/min-1054.html",
+    "https://www.gia.edu/gem-encyclopedia"
+   ],
+   "color": null,
+   "colorFamily": null,
+   "order": 40
+  },
+  {
+   "name": "Rock crystal",
+   "slug": "rock-crystal",
+   "level": "type",
+   "parent": "quartz",
+   "menuGem": false,
+   "aliases": [
+    "colorless quartz"
+   ],
+   "species": "Quartz",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.mindat.org/min-3337.html",
+    "https://rruff.geo.arizona.edu/doclib/MinMag/Volume_43/43-325-175.htm"
+   ],
+   "color": "#E9E6E0",
+   "colorFamily": "colorless",
+   "order": 50
+  },
+  {
+   "name": "Smoky quartz",
+   "slug": "smoky-quartz",
+   "level": "type",
+   "parent": "quartz",
+   "menuGem": false,
+   "aliases": [
+    "morion (dark form)"
+   ],
+   "species": "Quartz",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.mindat.org/min-3337.html",
+    "https://www.mindat.org/locentry-1428123.html"
+   ],
+   "color": "#8A5A3B",
+   "colorFamily": "brown",
+   "order": 60
+  },
+  {
+   "name": "Rose quartz",
+   "slug": "rose-quartz",
+   "level": "type",
+   "parent": "quartz",
+   "menuGem": false,
+   "aliases": [],
+   "species": "Quartz",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.gia.edu/rose-quartz-description",
+    "https://www.mindat.org/locentry-863001.html"
+   ],
+   "color": "#D9548A",
+   "colorFamily": "pink",
+   "order": 70
+  },
+  {
+   "name": "Ametrine",
+   "slug": "ametrine",
+   "level": "type",
+   "parent": "quartz",
+   "menuGem": false,
+   "aliases": [],
+   "species": "Quartz",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.gia.edu/ametrine"
+   ],
+   "color": "#6E3FA3",
+   "colorFamily": "multicolor",
+   "order": 80
+  },
+  {
+   "name": "Prasiolite",
+   "slug": "prasiolite",
+   "level": "type",
+   "parent": "quartz",
+   "menuGem": false,
+   "aliases": [
+    "green quartz"
+   ],
+   "species": "Quartz",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.mindat.org/min-3337.html",
+    "https://www.gia.edu/rose-quartz-description"
+   ],
+   "color": "#9DBA3A",
+   "colorFamily": "green",
+   "order": 90
+  },
+  {
+   "name": "Rutilated quartz",
+   "slug": "rutilated-quartz",
+   "level": "type",
+   "parent": "quartz",
+   "menuGem": false,
+   "aliases": [
+    "rutile quartz"
+   ],
+   "species": "Quartz with rutile inclusions",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.mindat.org/min-3485.html",
+    "https://www.mindat.org/gm/3485",
+    "http://www.palagems.com/pakistanoverview"
+   ],
+   "color": "#E3A428",
+   "colorFamily": "colorless",
+   "order": 100
+  },
+  {
+   "name": "Tourmalinated quartz",
+   "slug": "tourmalinated-quartz",
+   "level": "type",
+   "parent": "quartz",
+   "menuGem": false,
+   "aliases": [],
+   "species": "Quartz with tourmaline inclusions",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.mindat.org/min-26498.html"
+   ],
+   "color": "#2A2A30",
+   "colorFamily": "colorless",
+   "order": 110
+  },
+  {
+   "name": "Phantom quartz",
+   "slug": "phantom-quartz",
+   "level": "type",
+   "parent": "quartz",
+   "menuGem": false,
+   "aliases": [],
+   "species": "Quartz",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.mindat.org/min-55910.html",
+    "http://www.palagems.com/pakistanoverview"
+   ],
+   "color": "#CFC8BD",
+   "colorFamily": "colorless",
+   "order": 120
+  },
+  {
+   "name": "Chlorite-included quartz",
+   "slug": "chlorite-quartz",
+   "level": "type",
+   "parent": "quartz",
+   "menuGem": false,
+   "aliases": [],
+   "species": "Quartz with chlorite inclusions",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.mindat.org/loc-156911.html",
+    "http://www.palagems.com/pakistanoverview"
+   ],
+   "color": "#0F7A4F",
+   "colorFamily": "green",
+   "order": 130
+  },
+  {
+   "name": "Faden quartz",
+   "slug": "faden-quartz",
+   "level": "type",
+   "parent": "quartz",
+   "menuGem": false,
+   "aliases": [
+    "faden"
+   ],
+   "species": "Quartz",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.mindat.org/min-46656.html",
+    "https://www.mindat.org/loc-7538.html"
+   ],
+   "color": "#E9E6E0",
+   "colorFamily": "colorless",
+   "order": 140
+  },
+  {
+   "name": "Gwindel quartz",
+   "slug": "gwindel-quartz",
+   "level": "type",
+   "parent": "quartz",
+   "menuGem": false,
+   "aliases": [
+    "gwindel"
+   ],
+   "species": "Quartz",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.mindat.org/gm/39374"
+   ],
+   "color": "#8A5A3B",
+   "colorFamily": "colorless",
+   "order": 150
+  },
+  {
+   "name": "Scepter quartz",
+   "slug": "scepter-quartz",
+   "level": "type",
+   "parent": "quartz",
+   "menuGem": false,
+   "aliases": [
+    "sceptre quartz"
+   ],
+   "species": "Quartz",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.mindat.org/min-7620.html"
+   ],
+   "color": "#CFC8BD",
+   "colorFamily": "colorless",
+   "order": 160
+  },
+  {
+   "name": "Chalcedony",
+   "slug": "chalcedony",
+   "level": "gem",
+   "parent": "quartz",
+   "menuGem": false,
+   "aliases": [],
+   "species": "Quartz (microcrystalline)",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.mindat.org/min-960.html",
+    "https://www.gia.edu/gia-news-research/gem-cutters-reveal-beauty-chalcedony"
+   ],
+   "color": "#A9A9B4",
+   "colorFamily": "blue",
+   "order": 170
+  },
+  {
+   "name": "Agate",
+   "slug": "agate",
+   "level": "type",
+   "parent": "chalcedony",
+   "menuGem": false,
+   "aliases": [],
+   "species": "Quartz (chalcedony)",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.mindat.org/min-960.html",
+    "https://www.gia.edu/gia-news-research/gem-cutters-reveal-beauty-chalcedony"
+   ],
+   "color": "#8A5A3B",
+   "colorFamily": "multicolor",
+   "order": 180
+  },
+  {
+   "name": "Carnelian",
+   "slug": "carnelian",
+   "level": "type",
+   "parent": "chalcedony",
+   "menuGem": false,
+   "aliases": [],
+   "species": "Quartz (chalcedony)",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.gia.edu/gia-news-research/gem-cutters-reveal-beauty-chalcedony",
+    "https://www.mindat.org/locentry-145646.html"
+   ],
+   "color": "#D98A3D",
+   "colorFamily": "orange",
+   "order": 190
+  },
+  {
+   "name": "Onyx",
+   "slug": "onyx",
+   "level": "type",
+   "parent": "chalcedony",
+   "menuGem": false,
+   "aliases": [],
+   "species": "Quartz (chalcedony)",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.mindat.org/min-960.html",
+    "https://www.gia.edu/gia-news-research/gem-cutters-reveal-beauty-chalcedony"
+   ],
+   "color": "#2A2A30",
+   "colorFamily": "black",
+   "order": 200
+  },
+  {
+   "name": "Chrysoprase",
+   "slug": "chrysoprase",
+   "level": "type",
+   "parent": "chalcedony",
+   "menuGem": false,
+   "aliases": [],
+   "species": "Quartz (chalcedony)",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.mindat.org/min-960.html",
+    "https://cms.gia.edu/dam/jcr:37e27e2a-d159-45aa-9b3d-4a29eae86359/Chrysoprase-and-Prase-Opal-from-Haneti-Central-Tanzania.pdf"
+   ],
+   "color": "#0F7A4F",
+   "colorFamily": "green",
+   "order": 210
+  },
+  {
+   "name": "Bloodstone",
+   "slug": "bloodstone",
+   "level": "type",
+   "parent": "chalcedony",
+   "menuGem": false,
+   "aliases": [
+    "heliotrope"
+   ],
+   "species": "Quartz (chalcedony)",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.mindat.org/min-7616.html",
+    "https://www.gia.edu/gia-news-research/glory-green-gems"
+   ],
+   "color": "#0F7A4F",
+   "colorFamily": "green",
+   "order": 220
+  },
+  {
+   "name": "Beryl",
+   "slug": "beryl",
+   "level": "family",
+   "parent": null,
+   "menuGem": false,
+   "aliases": [],
+   "species": "Beryl",
+   "foundInPakistan": true,
+   "sources": [
+    "https://www.mindat.org/min-819.html",
+    "https://www.gia.edu/gems-gemology/spring-2020-color-characteristics-blue-to-yellow-beryl"
+   ],
+   "color": "#7FCFD6",
+   "colorFamily": "blue-green",
+   "order": 230
+  },
+  {
+   "name": "Aquamarine",
+   "slug": "aquamarine",
+   "level": "gem",
+   "parent": "beryl",
+   "menuGem": true,
+   "aliases": [],
+   "species": "Beryl",
+   "foundInPakistan": true,
+   "sources": [
+    "https://www.gia.edu/aquamarine",
+    "https://www.mindat.org/min-289.html",
+    "https://www.mindat.org/locentry-482029.html",
+    "https://www.mindat.org/loc-123425.html",
+    "https://pgjdc.org/gnjdata.php?cId=61"
+   ],
+   "color": null,
+   "colorFamily": null,
+   "order": 240
+  },
+  {
+   "name": "Emerald",
+   "slug": "emerald",
+   "level": "gem",
+   "parent": "beryl",
+   "menuGem": true,
+   "aliases": [],
+   "species": "Beryl",
+   "foundInPakistan": true,
+   "sources": [
+    "https://www.gia.edu/emerald",
+    "https://gia.edu/gems-gemology/fall-1982-gemstones-pakistan-gubelin",
+    "https://www.mindat.org/locentry-84515.html",
+    "https://www.mindat.org/loc-109648.html"
+   ],
+   "color": null,
+   "colorFamily": null,
+   "order": 250
+  },
+  {
+   "name": "Morganite",
+   "slug": "morganite",
+   "level": "gem",
+   "parent": "beryl",
+   "menuGem": true,
+   "aliases": [],
+   "species": "Beryl",
+   "foundInPakistan": true,
+   "sources": [
+    "https://www.gia.edu/morganite",
+    "https://pgjdc.org/gnjdata.php?cId=61",
+    "https://www.mindat.org/loc-156278.html"
+   ],
+   "color": null,
+   "colorFamily": null,
+   "order": 260
+  },
+  {
+   "name": "Heliodor",
+   "slug": "heliodor",
+   "level": "gem",
+   "parent": "beryl",
+   "menuGem": false,
+   "aliases": [
+    "golden beryl"
+   ],
+   "species": "Beryl",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.gia.edu/gems-gemology/spring-2020-color-characteristics-blue-to-yellow-beryl",
+    "https://www.mindat.org/min-819.html",
+    "https://www.mindat.org/loc-156278.html"
+   ],
+   "color": "#E3A428",
+   "colorFamily": "yellow",
+   "order": 270
+  },
+  {
+   "name": "Goshenite",
+   "slug": "goshenite",
+   "level": "gem",
+   "parent": "beryl",
+   "menuGem": false,
+   "aliases": [
+    "colorless beryl"
+   ],
+   "species": "Beryl",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.gia.edu/gems-gemology/winter-2023-inclusions-beryl",
+    "https://www.mindat.org/min-819.html",
+    "https://www.mindat.org/loc-4515.html"
+   ],
+   "color": "#E9E6E0",
+   "colorFamily": "colorless",
+   "order": 280
+  },
+  {
+   "name": "Red beryl",
+   "slug": "red-beryl",
+   "level": "gem",
+   "parent": "beryl",
+   "menuGem": false,
+   "aliases": [
+    "bixbite"
+   ],
+   "species": "Beryl",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.gia.edu/dam/migrated-assets/docs/doc1/Winter-2003-Gems-Gemology-Red-Beryl-Utah-Review-Update.pdf",
+    "https://www.mindat.org/min-819.html"
+   ],
+   "color": "#9B1B30",
+   "colorFamily": "red",
+   "order": 290
+  },
+  {
+   "name": "Corundum",
+   "slug": "corundum",
+   "level": "family",
+   "parent": null,
+   "menuGem": false,
+   "aliases": [],
+   "species": "Corundum",
+   "foundInPakistan": true,
+   "sources": [
+    "https://www.mindat.org/min-1136.html",
+    "https://gia.edu/gems-gemology/fall-1982-gemstones-pakistan-gubelin",
+    "https://pgjdc.org/gnjdata.php?cId=61"
+   ],
+   "color": "#1F4FA3",
+   "colorFamily": "blue",
+   "order": 300
+  },
+  {
+   "name": "Ruby",
+   "slug": "ruby",
+   "level": "gem",
+   "parent": "corundum",
+   "menuGem": true,
+   "aliases": [],
+   "species": "Corundum",
+   "foundInPakistan": true,
+   "sources": [
+    "https://www.gia.edu/ruby",
+    "https://gia.edu/gems-gemology/fall-1982-gemstones-pakistan-gubelin",
+    "https://www.mindat.org/loc-7058.html"
+   ],
+   "color": null,
+   "colorFamily": null,
+   "order": 310
+  },
+  {
+   "name": "Star ruby",
+   "slug": "star-ruby",
+   "level": "type",
+   "parent": "ruby",
+   "menuGem": false,
+   "aliases": [],
+   "species": "Corundum",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.gia.edu/gems-gemology-summary-guide-to-phenomenal-gems"
+   ],
+   "color": "#9B1B30",
+   "colorFamily": "red",
+   "order": 320
+  },
+  {
+   "name": "Sapphire",
+   "slug": "sapphire",
+   "level": "gem",
+   "parent": "corundum",
+   "menuGem": true,
+   "aliases": [],
+   "species": "Corundum",
+   "foundInPakistan": true,
+   "sources": [
+    "https://www.gia.edu/sapphire",
+    "https://www.gia.edu/sapphire-description",
+    "https://gia.edu/gems-gemology/fall-1982-gemstones-pakistan-gubelin",
+    "https://www.mindat.org/loc-7058.html"
+   ],
+   "color": null,
+   "colorFamily": null,
+   "order": 330
+  },
+  {
+   "name": "Blue sapphire",
+   "slug": "blue-sapphire",
+   "level": "type",
+   "parent": "sapphire",
+   "menuGem": false,
+   "aliases": [],
+   "species": "Corundum",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.gia.edu/sapphire-description"
+   ],
+   "color": "#1F4FA3",
+   "colorFamily": "blue",
+   "order": 340
+  },
+  {
+   "name": "Pink sapphire",
+   "slug": "pink-sapphire",
+   "level": "type",
+   "parent": "sapphire",
+   "menuGem": false,
+   "aliases": [],
+   "species": "Corundum",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.gia.edu/sapphire-description"
+   ],
+   "color": "#D9548A",
+   "colorFamily": "pink",
+   "order": 350
+  },
+  {
+   "name": "Yellow sapphire",
+   "slug": "yellow-sapphire",
+   "level": "type",
+   "parent": "sapphire",
+   "menuGem": false,
+   "aliases": [],
+   "species": "Corundum",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.gia.edu/sapphire-description"
+   ],
+   "color": "#E3A428",
+   "colorFamily": "yellow",
+   "order": 360
+  },
+  {
+   "name": "Orange sapphire",
+   "slug": "orange-sapphire",
+   "level": "type",
+   "parent": "sapphire",
+   "menuGem": false,
+   "aliases": [],
+   "species": "Corundum",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.gia.edu/sapphire-description"
+   ],
+   "color": "#D98A3D",
+   "colorFamily": "orange",
+   "order": 370
+  },
+  {
+   "name": "Purple sapphire",
+   "slug": "purple-sapphire",
+   "level": "type",
+   "parent": "sapphire",
+   "menuGem": false,
+   "aliases": [],
+   "species": "Corundum",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.gia.edu/sapphire-description",
+    "https://my.gia.edu/ongoing-research/sapphires-reportedly-from-the-batakundi-basil-area",
+    "https://archive.gia.edu/doc/batakundi_sapphire.pdf"
+   ],
+   "color": "#6E3FA3",
+   "colorFamily": "purple",
+   "order": 380
+  },
+  {
+   "name": "Green sapphire",
+   "slug": "green-sapphire",
+   "level": "type",
+   "parent": "sapphire",
+   "menuGem": false,
+   "aliases": [],
+   "species": "Corundum",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.gia.edu/sapphire-description"
+   ],
+   "color": "#0F7A4F",
+   "colorFamily": "green",
+   "order": 390
+  },
+  {
+   "name": "White sapphire",
+   "slug": "white-sapphire",
+   "level": "type",
+   "parent": "sapphire",
+   "menuGem": false,
+   "aliases": [
+    "colorless sapphire"
+   ],
+   "species": "Corundum",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.gia.edu/sapphire-description"
+   ],
+   "color": "#E9E6E0",
+   "colorFamily": "colorless",
+   "order": 400
+  },
+  {
+   "name": "Padparadscha sapphire",
+   "slug": "padparadscha-sapphire",
+   "level": "type",
+   "parent": "sapphire",
+   "menuGem": false,
+   "aliases": [
+    "padparadscha"
+   ],
+   "species": "Corundum",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.gia.edu/sapphire-description",
+    "https://www.gia.edu/gia-faq-sapphire-real-padparadscha",
+    "https://www.gemsociety.org/gems/padparadscha-sapphire/"
+   ],
+   "color": "#E2A49A",
+   "colorFamily": "orange",
+   "order": 410
+  },
+  {
+   "name": "Star sapphire",
+   "slug": "star-sapphire",
+   "level": "type",
+   "parent": "sapphire",
+   "menuGem": false,
+   "aliases": [],
+   "species": "Corundum",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.gia.edu/sapphire-description"
+   ],
+   "color": "#1F4FA3",
+   "colorFamily": "blue",
+   "order": 420
+  },
+  {
+   "name": "Color-change sapphire",
+   "slug": "color-change-sapphire",
+   "level": "type",
+   "parent": "sapphire",
+   "menuGem": false,
+   "aliases": [],
+   "species": "Corundum",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.gia.edu/sapphire-description"
+   ],
+   "color": "#6E3FA3",
+   "colorFamily": "multicolor",
+   "order": 430
+  },
+  {
+   "name": "Parti-colored sapphire",
+   "slug": "parti-colored-sapphire",
+   "level": "type",
+   "parent": "sapphire",
+   "menuGem": false,
+   "aliases": [
+    "bi-color sapphire"
+   ],
+   "species": "Corundum",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.gia.edu/sapphire-description"
+   ],
+   "color": "#3FB2B0",
+   "colorFamily": "multicolor",
+   "order": 440
+  },
+  {
+   "name": "Black sapphire",
+   "slug": "black-sapphire",
+   "level": "type",
+   "parent": "sapphire",
+   "menuGem": false,
+   "aliases": [],
+   "species": "Corundum",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.gia.edu/sapphire-description"
+   ],
+   "color": "#2A2A30",
+   "colorFamily": "black",
+   "order": 450
+  },
+  {
+   "name": "Tourmaline",
+   "slug": "tourmaline",
+   "level": "family",
+   "parent": null,
+   "menuGem": true,
+   "aliases": [],
+   "species": "Tourmaline group",
+   "foundInPakistan": true,
+   "sources": [
+    "https://www.gia.edu/tourmaline-description",
+    "https://www.mindat.org/loc-2533.html",
+    "https://pgjdc.org/gnjdata.php?cId=61"
+   ],
+   "color": null,
+   "colorFamily": null,
+   "order": 470
+  },
+  {
+   "name": "Rubellite",
+   "slug": "rubellite",
+   "level": "type",
+   "parent": "tourmaline",
+   "menuGem": false,
+   "aliases": [],
+   "species": "Tourmaline group (usually elbaite)",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.gia.edu/tourmaline-description",
+    "https://www.gia.edu/gia-gem-project-tourmaline"
+   ],
+   "color": "#C2335A",
+   "colorFamily": "red",
+   "order": 480
+  },
+  {
+   "name": "Indicolite",
+   "slug": "indicolite",
+   "level": "type",
+   "parent": "tourmaline",
+   "menuGem": false,
+   "aliases": [
+    "indigolite"
+   ],
+   "species": "Tourmaline group (usually elbaite)",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.gia.edu/tourmaline-description",
+    "https://www.gia.edu/gia-gem-project-tourmaline"
+   ],
+   "color": "#1F4FA3",
+   "colorFamily": "blue",
+   "order": 490
+  },
+  {
+   "name": "Paraíba tourmaline",
+   "slug": "paraiba-tourmaline",
+   "level": "type",
+   "parent": "tourmaline",
+   "menuGem": false,
+   "aliases": [
+    "copper-bearing tourmaline"
+   ],
+   "species": "Tourmaline group",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.gia.edu/tourmaline",
+    "https://www.gia.edu/tourmaline-description"
+   ],
+   "color": "#3FB2B0",
+   "colorFamily": "blue-green",
+   "order": 500
+  },
+  {
+   "name": "Verdelite",
+   "slug": "verdelite",
+   "level": "type",
+   "parent": "tourmaline",
+   "menuGem": false,
+   "aliases": [],
+   "species": "Elbaite",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.gia.edu/gia-gem-project-tourmaline",
+    "https://www.gia.edu/gia-news-research/glory-green-gems"
+   ],
+   "color": "#0F7A4F",
+   "colorFamily": "green",
+   "order": 510
+  },
+  {
+   "name": "Chrome tourmaline",
+   "slug": "chrome-tourmaline",
+   "level": "type",
+   "parent": "tourmaline",
+   "menuGem": false,
+   "aliases": [],
+   "species": "Dravite or uvite",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.gia.edu/tourmaline-description"
+   ],
+   "color": "#0F7A4F",
+   "colorFamily": "green",
+   "order": 520
+  },
+  {
+   "name": "Watermelon tourmaline",
+   "slug": "watermelon-tourmaline",
+   "level": "type",
+   "parent": "tourmaline",
+   "menuGem": false,
+   "aliases": [],
+   "species": "Tourmaline group",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.gia.edu/tourmaline",
+    "https://www.gia.edu/tourmaline-description"
+   ],
+   "color": "#D9548A",
+   "colorFamily": "multicolor",
+   "order": 530
+  },
+  {
+   "name": "Bi-color tourmaline",
+   "slug": "bi-color-tourmaline",
+   "level": "type",
+   "parent": "tourmaline",
+   "menuGem": false,
+   "aliases": [
+    "parti-colored tourmaline"
+   ],
+   "species": "Tourmaline group",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.gia.edu/tourmaline-description"
+   ],
+   "color": "#D9548A",
+   "colorFamily": "multicolor",
+   "order": 540
+  },
+  {
+   "name": "Cat's-eye tourmaline",
+   "slug": "cats-eye-tourmaline",
+   "level": "type",
+   "parent": "tourmaline",
+   "menuGem": false,
+   "aliases": [],
+   "species": "Tourmaline group",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.gia.edu/tourmaline-description"
+   ],
+   "color": "#0F7A4F",
+   "colorFamily": "green",
+   "order": 550
+  },
+  {
+   "name": "Savannah tourmaline",
+   "slug": "savannah-tourmaline",
+   "level": "type",
+   "parent": "tourmaline",
+   "menuGem": false,
+   "aliases": [],
+   "species": "Dravite-uvite mixture",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.gia.edu/tourmaline-description"
+   ],
+   "color": "#D98A3D",
+   "colorFamily": "orange",
+   "order": 560
+  },
+  {
+   "name": "Elbaite",
+   "slug": "elbaite",
+   "level": "type",
+   "parent": "tourmaline",
+   "menuGem": false,
+   "aliases": [],
+   "species": "Elbaite",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.mindat.org/min-1364.html",
+    "https://www.gia.edu/tourmaline-description"
+   ],
+   "color": "#D9548A",
+   "colorFamily": "pink",
+   "order": 570
+  },
+  {
+   "name": "Liddicoatite",
+   "slug": "liddicoatite",
+   "level": "type",
+   "parent": "tourmaline",
+   "menuGem": false,
+   "aliases": [],
+   "species": "Liddicoatite (name as used by GIA; IMA form not checked)",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.gia.edu/tourmaline-description"
+   ],
+   "color": "#D9548A",
+   "colorFamily": "multicolor",
+   "order": 580
+  },
+  {
+   "name": "Schorl",
+   "slug": "schorl",
+   "level": "type",
+   "parent": "tourmaline",
+   "menuGem": false,
+   "aliases": [],
+   "species": "Schorl",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.mindat.org/min-3578.html",
+    "https://www.gia.edu/tourmaline-description"
+   ],
+   "color": "#2A2A30",
+   "colorFamily": "black",
+   "order": 590
+  },
+  {
+   "name": "Dravite",
+   "slug": "dravite",
+   "level": "type",
+   "parent": "tourmaline",
+   "menuGem": false,
+   "aliases": [],
+   "species": "Dravite",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.mindat.org/min-1318.html",
+    "https://www.gia.edu/tourmaline-description"
+   ],
+   "color": "#8A5A3B",
+   "colorFamily": "brown",
+   "order": 600
+  },
+  {
+   "name": "Garnet",
+   "slug": "garnet",
+   "level": "family",
+   "parent": null,
+   "menuGem": true,
+   "aliases": [],
+   "species": "Garnet group",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.gia.edu/garnet-description",
+    "https://www.mindat.org/locentry-863002.html",
+    "http://www.palagems.com/pakistanoverview"
+   ],
+   "color": null,
+   "colorFamily": null,
+   "order": 620
+  },
+  {
+   "name": "Almandine",
+   "slug": "almandine",
+   "level": "type",
+   "parent": "garnet",
+   "menuGem": false,
+   "aliases": [
+    "almandite"
+   ],
+   "species": "Almandine",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.mindat.org/min-452.html",
+    "https://www.gia.edu/garnet-description"
+   ],
+   "color": "#7A1E2B",
+   "colorFamily": "red",
+   "order": 630
+  },
+  {
+   "name": "Pyrope",
+   "slug": "pyrope",
+   "level": "type",
+   "parent": "garnet",
+   "menuGem": false,
+   "aliases": [],
+   "species": "Pyrope",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.mindat.org/min-3321.html",
+    "https://www.gia.edu/garnet-description"
+   ],
+   "color": "#7A1E2B",
+   "colorFamily": "red",
+   "order": 640
+  },
+  {
+   "name": "Rhodolite",
+   "slug": "rhodolite",
+   "level": "type",
+   "parent": "garnet",
+   "menuGem": false,
+   "aliases": [],
+   "species": "Pyrope-almandine",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.gia.edu/garnet-description"
+   ],
+   "color": "#C2335A",
+   "colorFamily": "red",
+   "order": 650
+  },
+  {
+   "name": "Spessartine",
+   "slug": "spessartine",
+   "level": "type",
+   "parent": "garnet",
+   "menuGem": false,
+   "aliases": [
+    "spessartite"
+   ],
+   "species": "Spessartine",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.mindat.org/min-3725.html",
+    "https://www.gia.edu/garnet-description"
+   ],
+   "color": "#D98A3D",
+   "colorFamily": "orange",
+   "order": 660
+  },
+  {
+   "name": "Grossular",
+   "slug": "grossular",
+   "level": "type",
+   "parent": "garnet",
+   "menuGem": false,
+   "aliases": [
+    "grossularite"
+   ],
+   "species": "Grossular",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.mindat.org/min-1755.html",
+    "https://www.gia.edu/garnet-description"
+   ],
+   "color": "#9DBA3A",
+   "colorFamily": "green",
+   "order": 670
+  },
+  {
+   "name": "Tsavorite",
+   "slug": "tsavorite",
+   "level": "subtype",
+   "parent": "grossular",
+   "menuGem": false,
+   "aliases": [],
+   "species": "Grossular",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.gia.edu/garnet-description",
+    "https://www.gia.edu/gia-gem-project-garnet"
+   ],
+   "color": "#0F7A4F",
+   "colorFamily": "green",
+   "order": 680
+  },
+  {
+   "name": "Hessonite",
+   "slug": "hessonite",
+   "level": "subtype",
+   "parent": "grossular",
+   "menuGem": false,
+   "aliases": [],
+   "species": "Grossular",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.gia.edu/garnet/buyers-guide",
+    "https://www.gia.edu/gia-gem-project-garnet",
+    "https://gia.edu/doc/garnet-grossular-hessonite-33293.pdf"
+   ],
+   "color": "#D98A3D",
+   "colorFamily": "orange",
+   "order": 690
+  },
+  {
+   "name": "Andradite",
+   "slug": "andradite",
+   "level": "type",
+   "parent": "garnet",
+   "menuGem": false,
+   "aliases": [],
+   "species": "Andradite",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.mindat.org/min-223.html",
+    "https://www.gia.edu/garnet-description"
+   ],
+   "color": "#9DBA3A",
+   "colorFamily": "green",
+   "order": 700
+  },
+  {
+   "name": "Demantoid",
+   "slug": "demantoid",
+   "level": "subtype",
+   "parent": "andradite",
+   "menuGem": false,
+   "aliases": [],
+   "species": "Andradite",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.gia.edu/garnet-description",
+    "https://iris.cnr.it/handle/20.500.14243/295489"
+   ],
+   "color": "#0F7A4F",
+   "colorFamily": "green",
+   "order": 710
+  },
+  {
+   "name": "Uvarovite",
+   "slug": "uvarovite",
+   "level": "type",
+   "parent": "garnet",
+   "menuGem": false,
+   "aliases": [],
+   "species": "Uvarovite",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.gia.edu/garnet-description"
+   ],
+   "color": "#0F7A4F",
+   "colorFamily": "green",
+   "order": 720
+  },
+  {
+   "name": "Color-change garnet",
+   "slug": "color-change-garnet",
+   "level": "type",
+   "parent": "garnet",
+   "menuGem": false,
+   "aliases": [],
+   "species": "Garnet group",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.gia.edu/garnet-description"
+   ],
+   "color": "#6E3FA3",
+   "colorFamily": "multicolor",
+   "order": 730
+  },
+  {
+   "name": "Topaz",
+   "slug": "topaz",
+   "level": "family",
+   "parent": null,
+   "menuGem": true,
+   "aliases": [],
+   "species": "Topaz",
+   "foundInPakistan": true,
+   "sources": [
+    "https://www.gia.edu/topaz-description",
+    "https://gia.edu/gems-gemology/fall-1986-pink-topaz-gubelin",
+    "https://pgjdc.org/gnjdata.php?cId=61"
+   ],
+   "color": null,
+   "colorFamily": null,
+   "order": 750
+  },
+  {
+   "name": "Imperial topaz",
+   "slug": "imperial-topaz",
+   "level": "type",
+   "parent": "topaz",
+   "menuGem": false,
+   "aliases": [],
+   "species": "Topaz",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.gia.edu/topaz-description"
+   ],
+   "color": "#D98A3D",
+   "colorFamily": "orange",
+   "order": 760
+  },
+  {
+   "name": "Golden / sherry topaz",
+   "slug": "sherry-topaz",
+   "level": "type",
+   "parent": "topaz",
+   "menuGem": false,
+   "aliases": [
+    "golden topaz",
+    "precious topaz"
+   ],
+   "species": "Topaz",
+   "foundInPakistan": true,
+   "sources": [
+    "https://www.gia.edu/topaz-description",
+    "https://pgjdc.org/gnjdata.php?cId=61"
+   ],
+   "color": "#E3A428",
+   "colorFamily": "yellow",
+   "order": 770
+  },
+  {
+   "name": "Pink topaz",
+   "slug": "pink-topaz",
+   "level": "type",
+   "parent": "topaz",
+   "menuGem": false,
+   "aliases": [],
+   "species": "Topaz",
+   "foundInPakistan": true,
+   "sources": [
+    "https://www.gia.edu/topaz-description",
+    "https://gia.edu/gems-gemology/fall-1986-pink-topaz-gubelin",
+    "https://rruff.geo.arizona.edu/doclib/MinMag/Volume_43/43-325-175.htm"
+   ],
+   "color": "#D9548A",
+   "colorFamily": "pink",
+   "order": 780
+  },
+  {
+   "name": "Blue topaz",
+   "slug": "blue-topaz",
+   "level": "type",
+   "parent": "topaz",
+   "menuGem": false,
+   "aliases": [],
+   "species": "Topaz",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.gia.edu/topaz-description",
+    "https://www.gia.edu/topaz"
+   ],
+   "color": "#7FCFD6",
+   "colorFamily": "blue",
+   "order": 790
+  },
+  {
+   "name": "Colorless topaz",
+   "slug": "colorless-topaz",
+   "level": "type",
+   "parent": "topaz",
+   "menuGem": false,
+   "aliases": [
+    "white topaz"
+   ],
+   "species": "Topaz",
+   "foundInPakistan": true,
+   "sources": [
+    "https://www.gia.edu/topaz-description",
+    "https://gia.edu/gems-gemology/fall-1986-pink-topaz-gubelin",
+    "https://pgjdc.org/gnjdata.php?cId=61"
+   ],
+   "color": "#E9E6E0",
+   "colorFamily": "colorless",
+   "order": 800
+  },
+  {
+   "name": "Feldspar",
+   "slug": "feldspar",
+   "level": "family",
+   "parent": null,
+   "menuGem": false,
+   "aliases": [],
+   "species": "Feldspar group",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.gia.edu/moonstone-description",
+    "https://www.gia.edu/sunstone-description",
+    "https://www.mindat.org/article.php/1852/The+Feldspars"
+   ],
+   "color": "#E9E6E0",
+   "colorFamily": "colorless",
+   "order": 810
+  },
+  {
+   "name": "Moonstone",
+   "slug": "moonstone",
+   "level": "gem",
+   "parent": "feldspar",
+   "menuGem": false,
+   "aliases": [],
+   "species": "Orthoclase intergrown with albite",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.gia.edu/moonstone-description",
+    "https://www.gia.edu/moonstone"
+   ],
+   "color": "#E9E6E0",
+   "colorFamily": "colorless",
+   "order": 820
+  },
+  {
+   "name": "Sunstone",
+   "slug": "sunstone",
+   "level": "gem",
+   "parent": "feldspar",
+   "menuGem": false,
+   "aliases": [],
+   "species": "Plagioclase or orthoclase",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.gia.edu/sunstone",
+    "https://www.gia.edu/sunstone-description"
+   ],
+   "color": "#D98A3D",
+   "colorFamily": "orange",
+   "order": 830
+  },
+  {
+   "name": "Labradorite",
+   "slug": "labradorite",
+   "level": "gem",
+   "parent": "feldspar",
+   "menuGem": false,
+   "aliases": [],
+   "species": "Plagioclase feldspar",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.gia.edu/moonstone-description",
+    "https://www.mindat.org/gm/2308"
+   ],
+   "color": "#A9A9B4",
+   "colorFamily": "multicolor",
+   "order": 840
+  },
+  {
+   "name": "Rainbow moonstone",
+   "slug": "rainbow-moonstone",
+   "level": "type",
+   "parent": "labradorite",
+   "menuGem": false,
+   "aliases": [],
+   "species": "Plagioclase feldspar",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.gia.edu/moonstone-description"
+   ],
+   "color": "#E9E6E0",
+   "colorFamily": "colorless",
+   "order": 850
+  },
+  {
+   "name": "Amazonite",
+   "slug": "amazonite",
+   "level": "gem",
+   "parent": "feldspar",
+   "menuGem": false,
+   "aliases": [],
+   "species": "Microcline",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.mindat.org/article.php/1852/The+Feldspars",
+    "https://www.mindat.org/min-2704.html"
+   ],
+   "color": "#3FB2B0",
+   "colorFamily": "blue-green",
+   "order": 860
+  },
+  {
+   "name": "Spodumene",
+   "slug": "spodumene",
+   "level": "family",
+   "parent": null,
+   "menuGem": false,
+   "aliases": [],
+   "species": "Spodumene",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.mindat.org/min-3733.html",
+    "https://www.gia.edu/kunzite"
+   ],
+   "color": "#D9548A",
+   "colorFamily": "pink",
+   "order": 870
+  },
+  {
+   "name": "Kunzite",
+   "slug": "kunzite",
+   "level": "gem",
+   "parent": "spodumene",
+   "menuGem": false,
+   "aliases": [],
+   "species": "Spodumene",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.gia.edu/kunzite",
+    "https://www.mindat.org/min-2289.html",
+    "https://www.mindat.org/locentry-374296.html"
+   ],
+   "color": "#D9548A",
+   "colorFamily": "pink",
+   "order": 880
+  },
+  {
+   "name": "Hiddenite",
+   "slug": "hiddenite",
+   "level": "gem",
+   "parent": "spodumene",
+   "menuGem": false,
+   "aliases": [],
+   "species": "Spodumene",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.gia.edu/kunzite",
+    "https://www.mindat.org/min-3733.html"
+   ],
+   "color": "#9DBA3A",
+   "colorFamily": "green",
+   "order": 890
+  },
+  {
+   "name": "Triphane",
+   "slug": "triphane",
+   "level": "gem",
+   "parent": "spodumene",
+   "menuGem": false,
+   "aliases": [],
+   "species": "Spodumene",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.gia.edu/kunzite"
+   ],
+   "color": "#E3A428",
+   "colorFamily": "yellow",
+   "order": 900
+  },
+  {
+   "name": "Chrysoberyl",
+   "slug": "chrysoberyl",
+   "level": "family",
+   "parent": null,
+   "menuGem": false,
+   "aliases": [],
+   "species": "Chrysoberyl",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.mindat.org/min-1039.html",
+    "https://www.gia.edu/alexandrite"
+   ],
+   "color": "#E3A428",
+   "colorFamily": "yellow",
+   "order": 910
+  },
+  {
+   "name": "Alexandrite",
+   "slug": "alexandrite",
+   "level": "gem",
+   "parent": "chrysoberyl",
+   "menuGem": false,
+   "aliases": [],
+   "species": "Chrysoberyl",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.gia.edu/alexandrite",
+    "https://www.mindat.org/min-1039.html"
+   ],
+   "color": "#3FB2B0",
+   "colorFamily": "multicolor",
+   "order": 920
+  },
+  {
+   "name": "Cat's-eye alexandrite",
+   "slug": "cats-eye-alexandrite",
+   "level": "type",
+   "parent": "alexandrite",
+   "menuGem": false,
+   "aliases": [],
+   "species": "Chrysoberyl",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.gia.edu/gems-gemology/winter-2017-labnotes-cats-eye-alexandrite-unique-inclusion-pattern",
+    "https://www.gia.edu/gems-gemology-summary-guide-to-phenomenal-gems"
+   ],
+   "color": "#3FB2B0",
+   "colorFamily": "multicolor",
+   "order": 930
+  },
+  {
+   "name": "Cat's-eye chrysoberyl",
+   "slug": "cats-eye-chrysoberyl",
+   "level": "gem",
+   "parent": "chrysoberyl",
+   "menuGem": false,
+   "aliases": [
+    "cymophane",
+    "cat's-eye"
+   ],
+   "species": "Chrysoberyl",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.gia.edu/gems-gemology-summary-guide-to-phenomenal-gems",
+    "https://www.mindat.org/min-1039.html"
+   ],
+   "color": "#E3A428",
+   "colorFamily": "yellow",
+   "order": 940
+  },
+  {
+   "name": "Zoisite",
+   "slug": "zoisite",
+   "level": "family",
+   "parent": null,
+   "menuGem": false,
+   "aliases": [],
+   "species": "Zoisite",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.mindat.org/min-4430.html",
+    "https://www.gia.edu/gia-gem-project-various-gems-t-z"
+   ],
+   "color": "#6E3FA3",
+   "colorFamily": "purple",
+   "order": 950
+  },
+  {
+   "name": "Tanzanite",
+   "slug": "tanzanite",
+   "level": "gem",
+   "parent": "zoisite",
+   "menuGem": false,
+   "aliases": [],
+   "species": "Zoisite",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.gia.edu/tanzanite",
+    "https://gemkids.gia.edu/gem/tanzanite"
+   ],
+   "color": "#6E3FA3",
+   "colorFamily": "purple",
+   "order": 960
+  },
+  {
+   "name": "Spinel",
+   "slug": "spinel",
+   "level": "family",
+   "parent": null,
+   "menuGem": true,
+   "aliases": [],
+   "species": "Spinel",
+   "foundInPakistan": true,
+   "sources": [
+    "https://www.gia.edu/spinel",
+    "https://gia.edu/gems-gemology/fall-1982-gemstones-pakistan-gubelin",
+    "https://www.mindat.org/loc-7058.html"
+   ],
+   "color": null,
+   "colorFamily": null,
+   "order": 980
+  },
+  {
+   "name": "Red spinel",
+   "slug": "red-spinel",
+   "level": "type",
+   "parent": "spinel",
+   "menuGem": false,
+   "aliases": [],
+   "species": "Spinel",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.gia.edu/spinel"
+   ],
+   "color": "#9B1B30",
+   "colorFamily": "red",
+   "order": 990
+  },
+  {
+   "name": "Pink spinel",
+   "slug": "pink-spinel",
+   "level": "type",
+   "parent": "spinel",
+   "menuGem": false,
+   "aliases": [],
+   "species": "Spinel",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.gia.edu/spinel"
+   ],
+   "color": "#D9548A",
+   "colorFamily": "pink",
+   "order": 1000
+  },
+  {
+   "name": "Orange spinel",
+   "slug": "orange-spinel",
+   "level": "type",
+   "parent": "spinel",
+   "menuGem": false,
+   "aliases": [],
+   "species": "Spinel",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.gia.edu/spinel"
+   ],
+   "color": "#D98A3D",
+   "colorFamily": "orange",
+   "order": 1010
+  },
+  {
+   "name": "Cobalt blue spinel",
+   "slug": "cobalt-blue-spinel",
+   "level": "type",
+   "parent": "spinel",
+   "menuGem": false,
+   "aliases": [],
+   "species": "Spinel",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.gia.edu/spinel"
+   ],
+   "color": "#1F4FA3",
+   "colorFamily": "blue",
+   "order": 1020
+  },
+  {
+   "name": "Blue spinel",
+   "slug": "blue-spinel",
+   "level": "type",
+   "parent": "spinel",
+   "menuGem": false,
+   "aliases": [],
+   "species": "Spinel",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.gia.edu/spinel"
+   ],
+   "color": "#1F4FA3",
+   "colorFamily": "blue",
+   "order": 1030
+  },
+  {
+   "name": "Purple spinel",
+   "slug": "purple-spinel",
+   "level": "type",
+   "parent": "spinel",
+   "menuGem": false,
+   "aliases": [],
+   "species": "Spinel",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.gia.edu/spinel"
+   ],
+   "color": "#6E3FA3",
+   "colorFamily": "purple",
+   "order": 1040
+  },
+  {
+   "name": "Black spinel",
+   "slug": "black-spinel",
+   "level": "type",
+   "parent": "spinel",
+   "menuGem": false,
+   "aliases": [],
+   "species": "Spinel",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.gia.edu/spinel"
+   ],
+   "color": "#2A2A30",
+   "colorFamily": "black",
+   "order": 1050
+  },
+  {
+   "name": "Olivine",
+   "slug": "olivine",
+   "level": "family",
+   "parent": null,
+   "menuGem": false,
+   "aliases": [],
+   "species": "Forsterite (olivine group)",
+   "foundInPakistan": true,
+   "sources": [
+    "https://www.mindat.org/min-1584.html",
+    "https://www.gia.edu/peridot-description"
+   ],
+   "color": "#9DBA3A",
+   "colorFamily": "yellow-green",
+   "order": 1060
+  },
+  {
+   "name": "Peridot",
+   "slug": "peridot",
+   "level": "gem",
+   "parent": "olivine",
+   "menuGem": true,
+   "aliases": [],
+   "species": "Forsterite",
+   "foundInPakistan": true,
+   "sources": [
+    "https://www.gia.edu/peridot-description",
+    "https://www.mindat.org/locentry-26316.html",
+    "https://pgjdc.org/gnjdata.php?cId=61"
+   ],
+   "color": null,
+   "colorFamily": null,
+   "order": 1070
+  },
+  {
+   "name": "Apatite",
+   "slug": "apatite",
+   "level": "family",
+   "parent": null,
+   "menuGem": true,
+   "aliases": [],
+   "species": "Fluorapatite (most common member)",
+   "foundInPakistan": true,
+   "sources": [
+    "https://www.mindat.org/min-1572.html",
+    "https://www.mindat.org/loc-123425.html",
+    "http://www.palagems.com/pakistanoverview",
+    "https://www.mindat.org/locentry-836876.html"
+   ],
+   "color": null,
+   "colorFamily": null,
+   "order": 1090
+  },
+  {
+   "name": "Zircon",
+   "slug": "zircon",
+   "level": "family",
+   "parent": null,
+   "menuGem": false,
+   "aliases": [],
+   "species": "Zircon",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.gia.edu/zircon",
+    "https://www.mindat.org/min-4421.html",
+    "http://www.palagems.com/pakistanoverview"
+   ],
+   "color": "#7FCFD6",
+   "colorFamily": "blue",
+   "order": 1110
+  },
+  {
+   "name": "Fluorite",
+   "slug": "fluorite",
+   "level": "family",
+   "parent": null,
+   "menuGem": false,
+   "aliases": [],
+   "species": "Fluorite",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.mindat.org/min-1576.html",
+    "https://www.mindat.org/loc-123425.html"
+   ],
+   "color": "#6E3FA3",
+   "colorFamily": "purple",
+   "order": 1130
+  },
+  {
+   "name": "Pink fluorite",
+   "slug": "pink-fluorite",
+   "level": "type",
+   "parent": "fluorite",
+   "menuGem": false,
+   "aliases": [],
+   "species": "Fluorite",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.mindat.org/loc-123425.html"
+   ],
+   "color": "#D9548A",
+   "colorFamily": "pink",
+   "order": 1140
+  },
+  {
+   "name": "Titanite",
+   "slug": "titanite",
+   "level": "family",
+   "parent": null,
+   "menuGem": false,
+   "aliases": [
+    "sphene"
+   ],
+   "species": "Titanite",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.mindat.org/min-3977.html",
+    "https://www.mindat.org/locentry-836880.html",
+    "http://www.palagems.com/pakistanoverview"
+   ],
+   "color": "#9DBA3A",
+   "colorFamily": "yellow-green",
+   "order": 1160
+  },
+  {
+   "name": "Opal",
+   "slug": "opal",
+   "level": "family",
+   "parent": null,
+   "menuGem": false,
+   "aliases": [],
+   "species": "Opal (IMA status not checked)",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.gia.edu/opal-description",
+    "https://www.gia.edu/gem-encyclopedia"
+   ],
+   "color": "#E9E6E0",
+   "colorFamily": "multicolor",
+   "order": 1180
+  },
+  {
+   "name": "White opal",
+   "slug": "white-opal",
+   "level": "type",
+   "parent": "opal",
+   "menuGem": false,
+   "aliases": [
+    "light opal"
+   ],
+   "species": "Opal (IMA status not checked)",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.gia.edu/opal-description"
+   ],
+   "color": "#E9E6E0",
+   "colorFamily": "multicolor",
+   "order": 1190
+  },
+  {
+   "name": "Black opal",
+   "slug": "black-opal",
+   "level": "type",
+   "parent": "opal",
+   "menuGem": false,
+   "aliases": [],
+   "species": "Opal (IMA status not checked)",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.gia.edu/opal-description"
+   ],
+   "color": "#2A2A30",
+   "colorFamily": "multicolor",
+   "order": 1200
+  },
+  {
+   "name": "Fire opal",
+   "slug": "fire-opal",
+   "level": "type",
+   "parent": "opal",
+   "menuGem": false,
+   "aliases": [
+    "Mexican opal"
+   ],
+   "species": "Opal (IMA status not checked)",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.gia.edu/opal-description"
+   ],
+   "color": "#D98A3D",
+   "colorFamily": "orange",
+   "order": 1210
+  },
+  {
+   "name": "Boulder opal",
+   "slug": "boulder-opal",
+   "level": "type",
+   "parent": "opal",
+   "menuGem": false,
+   "aliases": [],
+   "species": "Opal (IMA status not checked)",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.gia.edu/opal-description"
+   ],
+   "color": "#8A5A3B",
+   "colorFamily": "multicolor",
+   "order": 1220
+  },
+  {
+   "name": "Crystal opal",
+   "slug": "crystal-opal",
+   "level": "type",
+   "parent": "opal",
+   "menuGem": false,
+   "aliases": [
+    "water opal"
+   ],
+   "species": "Opal (IMA status not checked)",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.gia.edu/opal-description"
+   ],
+   "color": "#E9E6E0",
+   "colorFamily": "multicolor",
+   "order": 1230
+  },
+  {
+   "name": "Jade",
+   "slug": "jade",
+   "level": "family",
+   "parent": null,
+   "menuGem": false,
+   "aliases": [],
+   "species": "Jadeite or nephrite (generic term)",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.gia.edu/jade",
+    "https://www.gia.edu/jade-description"
+   ],
+   "color": "#0F7A4F",
+   "colorFamily": "green",
+   "order": 1240
+  },
+  {
+   "name": "Jadeite",
+   "slug": "jadeite",
+   "level": "gem",
+   "parent": "jade",
+   "menuGem": false,
+   "aliases": [],
+   "species": "Jadeite",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.gia.edu/jade",
+    "https://www.gia.edu/jade-description"
+   ],
+   "color": "#0F7A4F",
+   "colorFamily": "green",
+   "order": 1250
+  },
+  {
+   "name": "Nephrite",
+   "slug": "nephrite",
+   "level": "gem",
+   "parent": "jade",
+   "menuGem": false,
+   "aliases": [],
+   "species": "Actinolite-tremolite material; not a separate species",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.gia.edu/jade",
+    "https://www.mindat.org/min-2881.html"
+   ],
+   "color": "#0F7A4F",
+   "colorFamily": "green",
+   "order": 1260
+  },
+  {
+   "name": "Lapis lazuli",
+   "slug": "lapis-lazuli",
+   "level": "family",
+   "parent": null,
+   "menuGem": false,
+   "aliases": [],
+   "species": "Rock; main mineral lazurite",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.gia.edu/lapis-lazuli/gem-research",
+    "https://www.mindat.org/min-2357.html",
+    "https://www.mindat.org/locentry-1333851.html"
+   ],
+   "color": "#27408B",
+   "colorFamily": "blue",
+   "order": 1280
+  },
+  {
+   "name": "Turquoise",
+   "slug": "turquoise",
+   "level": "family",
+   "parent": null,
+   "menuGem": false,
+   "aliases": [],
+   "species": "Turquoise",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.gia.edu/turquoise",
+    "https://www.mindat.org/min-4060.html"
+   ],
+   "color": "#3FB2B0",
+   "colorFamily": "blue-green",
+   "order": 1300
+  },
+  {
+   "name": "Mineral specimens",
+   "slug": "mineral-specimens",
+   "level": "family",
+   "parent": null,
+   "menuGem": false,
+   "aliases": [],
+   "species": null,
+   "foundInPakistan": false,
+   "sources": [],
+   "color": "#A9A9B4",
+   "colorFamily": null,
+   "order": 9000
+  },
+  {
+   "name": "Actinolite",
+   "slug": "actinolite",
+   "level": "gem",
+   "parent": "mineral-specimens",
+   "menuGem": false,
+   "aliases": [],
+   "species": "Actinolite",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.mindat.org/min-18.html"
+   ],
+   "color": "#A9A9B4",
+   "colorFamily": null,
+   "order": 9010
+  },
+  {
+   "name": "Aegirine",
+   "slug": "aegirine",
+   "level": "gem",
+   "parent": "mineral-specimens",
+   "menuGem": false,
+   "aliases": [],
+   "species": "Aegirine",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.mindat.org/min-31.html"
+   ],
+   "color": "#A9A9B4",
+   "colorFamily": null,
+   "order": 9020
+  },
+  {
+   "name": "Albite",
+   "slug": "albite",
+   "level": "gem",
+   "parent": "mineral-specimens",
+   "menuGem": false,
+   "aliases": [],
+   "species": "Albite",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.mindat.org/min-96.html"
+   ],
+   "color": "#A9A9B4",
+   "colorFamily": null,
+   "order": 9030
+  },
+  {
+   "name": "Astrophyllite",
+   "slug": "astrophyllite",
+   "level": "gem",
+   "parent": "mineral-specimens",
+   "menuGem": false,
+   "aliases": [],
+   "species": "Astrophyllite",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.mindat.org/min-405.html"
+   ],
+   "color": "#A9A9B4",
+   "colorFamily": null,
+   "order": 9080
+  },
+  {
+   "name": "Azurite",
+   "slug": "azurite",
+   "level": "gem",
+   "parent": "mineral-specimens",
+   "menuGem": false,
+   "aliases": [],
+   "species": "Azurite",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.mindat.org/min-447.html"
+   ],
+   "color": "#A9A9B4",
+   "colorFamily": null,
+   "order": 9090
+  },
+  {
+   "name": "Bastnäsite-(Ce)",
+   "slug": "bastnasite-",
+   "level": "gem",
+   "parent": "mineral-specimens",
+   "menuGem": false,
+   "aliases": [],
+   "species": "Bastnäsite-(Ce)",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.mindat.org/min-560.html"
+   ],
+   "color": "#A9A9B4",
+   "colorFamily": null,
+   "order": 9100
+  },
+  {
+   "name": "Calcite",
+   "slug": "calcite",
+   "level": "gem",
+   "parent": "mineral-specimens",
+   "menuGem": false,
+   "aliases": [],
+   "species": "Calcite",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.mindat.org/min-859.html"
+   ],
+   "color": "#A9A9B4",
+   "colorFamily": null,
+   "order": 9120
+  },
+  {
+   "name": "Celestine",
+   "slug": "celestine",
+   "level": "gem",
+   "parent": "mineral-specimens",
+   "menuGem": false,
+   "aliases": [],
+   "species": "Celestine",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.mindat.org/min-927.html"
+   ],
+   "color": "#A9A9B4",
+   "colorFamily": null,
+   "order": 9130
+  },
+  {
+   "name": "Clinozoisite",
+   "slug": "clinozoisite",
+   "level": "gem",
+   "parent": "mineral-specimens",
+   "menuGem": false,
+   "aliases": [],
+   "species": "Clinozoisite",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.mindat.org/min-1087.html"
+   ],
+   "color": "#A9A9B4",
+   "colorFamily": null,
+   "order": 9150
+  },
+  {
+   "name": "Crocoite",
+   "slug": "crocoite",
+   "level": "gem",
+   "parent": "mineral-specimens",
+   "menuGem": false,
+   "aliases": [],
+   "species": "Crocoite",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.mindat.org/min-1157.html"
+   ],
+   "color": "#A9A9B4",
+   "colorFamily": null,
+   "order": 9170
+  },
+  {
+   "name": "Diopside",
+   "slug": "diopside",
+   "level": "gem",
+   "parent": "mineral-specimens",
+   "menuGem": false,
+   "aliases": [],
+   "species": "Diopside",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.mindat.org/min-1294.html"
+   ],
+   "color": "#A9A9B4",
+   "colorFamily": null,
+   "order": 9180
+  },
+  {
+   "name": "Dioptase",
+   "slug": "dioptase",
+   "level": "gem",
+   "parent": "mineral-specimens",
+   "menuGem": false,
+   "aliases": [],
+   "species": "Dioptase",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.mindat.org/min-1295.html"
+   ],
+   "color": "#A9A9B4",
+   "colorFamily": null,
+   "order": 9190
+  },
+  {
+   "name": "Epidote",
+   "slug": "epidote",
+   "level": "gem",
+   "parent": "mineral-specimens",
+   "menuGem": false,
+   "aliases": [],
+   "species": "Epidote",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.mindat.org/min-1389.html"
+   ],
+   "color": "#A9A9B4",
+   "colorFamily": null,
+   "order": 9220
+  },
+  {
+   "name": "Fluorapatite",
+   "slug": "fluorapatite",
+   "level": "gem",
+   "parent": "mineral-specimens",
+   "menuGem": false,
+   "aliases": [],
+   "species": "Fluorapatite",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.mindat.org/min-1572.html"
+   ],
+   "color": "#A9A9B4",
+   "colorFamily": null,
+   "order": 9240
+  },
+  {
+   "name": "Forsterite",
+   "slug": "forsterite",
+   "level": "gem",
+   "parent": "mineral-specimens",
+   "menuGem": false,
+   "aliases": [],
+   "species": "Forsterite",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.mindat.org/min-1584.html"
+   ],
+   "color": "#A9A9B4",
+   "colorFamily": null,
+   "order": 9260
+  },
+  {
+   "name": "Galena",
+   "slug": "galena",
+   "level": "gem",
+   "parent": "mineral-specimens",
+   "menuGem": false,
+   "aliases": [],
+   "species": "Galena",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.mindat.org/min-1641.html"
+   ],
+   "color": "#A9A9B4",
+   "colorFamily": null,
+   "order": 9270
+  },
+  {
+   "name": "Hambergite",
+   "slug": "hambergite",
+   "level": "gem",
+   "parent": "mineral-specimens",
+   "menuGem": false,
+   "aliases": [],
+   "species": "Hambergite",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.mindat.org/min-1811.html"
+   ],
+   "color": "#A9A9B4",
+   "colorFamily": null,
+   "order": 9290
+  },
+  {
+   "name": "Hematite",
+   "slug": "hematite",
+   "level": "gem",
+   "parent": "mineral-specimens",
+   "menuGem": false,
+   "aliases": [],
+   "species": "Hematite",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.mindat.org/min-1856.html"
+   ],
+   "color": "#A9A9B4",
+   "colorFamily": null,
+   "order": 9300
+  },
+  {
+   "name": "Ilmenite",
+   "slug": "ilmenite",
+   "level": "gem",
+   "parent": "mineral-specimens",
+   "menuGem": false,
+   "aliases": [],
+   "species": "Ilmenite",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.mindat.org/min-2013.html"
+   ],
+   "color": "#A9A9B4",
+   "colorFamily": null,
+   "order": 9310
+  },
+  {
+   "name": "Lazurite",
+   "slug": "lazurite",
+   "level": "gem",
+   "parent": "mineral-specimens",
+   "menuGem": false,
+   "aliases": [],
+   "species": "Lazurite",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.mindat.org/min-2357.html"
+   ],
+   "color": "#A9A9B4",
+   "colorFamily": null,
+   "order": 9320
+  },
+  {
+   "name": "Lepidolite",
+   "slug": "lepidolite",
+   "level": "gem",
+   "parent": "mineral-specimens",
+   "menuGem": false,
+   "aliases": [],
+   "species": "Mica series name, not a single species",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.mindat.org/locentry-157533.html"
+   ],
+   "color": "#A9A9B4",
+   "colorFamily": null,
+   "order": 9330
+  },
+  {
+   "name": "Malachite",
+   "slug": "malachite",
+   "level": "gem",
+   "parent": "mineral-specimens",
+   "menuGem": false,
+   "aliases": [],
+   "species": "Malachite",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.mindat.org/min-2550.html"
+   ],
+   "color": "#A9A9B4",
+   "colorFamily": null,
+   "order": 9340
+  },
+  {
+   "name": "Margarite",
+   "slug": "margarite",
+   "level": "gem",
+   "parent": "mineral-specimens",
+   "menuGem": false,
+   "aliases": [],
+   "species": "Margarite",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.mindat.org/min-2573.html"
+   ],
+   "color": "#A9A9B4",
+   "colorFamily": null,
+   "order": 9350
+  },
+  {
+   "name": "Microcline",
+   "slug": "microcline",
+   "level": "gem",
+   "parent": "mineral-specimens",
+   "menuGem": false,
+   "aliases": [],
+   "species": "Microcline",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.mindat.org/min-2704.html"
+   ],
+   "color": "#A9A9B4",
+   "colorFamily": null,
+   "order": 9360
+  },
+  {
+   "name": "Mimetite",
+   "slug": "mimetite",
+   "level": "gem",
+   "parent": "mineral-specimens",
+   "menuGem": false,
+   "aliases": [],
+   "species": "Mimetite",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.mindat.org/min-2714.html"
+   ],
+   "color": "#A9A9B4",
+   "colorFamily": null,
+   "order": 9370
+  },
+  {
+   "name": "Monazite-(Ce)",
+   "slug": "monazite-",
+   "level": "gem",
+   "parent": "mineral-specimens",
+   "menuGem": false,
+   "aliases": [],
+   "species": "Monazite-(Ce)",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.mindat.org/min-2751.html"
+   ],
+   "color": "#A9A9B4",
+   "colorFamily": null,
+   "order": 9380
+  },
+  {
+   "name": "Muscovite",
+   "slug": "muscovite",
+   "level": "gem",
+   "parent": "mineral-specimens",
+   "menuGem": false,
+   "aliases": [],
+   "species": "Muscovite",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.mindat.org/min-2815.html"
+   ],
+   "color": "#A9A9B4",
+   "colorFamily": null,
+   "order": 9400
+  },
+  {
+   "name": "Pargasite",
+   "slug": "pargasite",
+   "level": "gem",
+   "parent": "mineral-specimens",
+   "menuGem": false,
+   "aliases": [],
+   "species": "Pargasite",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.mindat.org/min-3119.html"
+   ],
+   "color": "#A9A9B4",
+   "colorFamily": null,
+   "order": 9410
+  },
+  {
+   "name": "Phenakite",
+   "slug": "phenakite",
+   "level": "gem",
+   "parent": "mineral-specimens",
+   "menuGem": false,
+   "aliases": [],
+   "species": "Phenakite",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.mindat.org/min-3188.html"
+   ],
+   "color": "#A9A9B4",
+   "colorFamily": null,
+   "order": 9420
+  },
+  {
+   "name": "Phlogopite",
+   "slug": "phlogopite",
+   "level": "gem",
+   "parent": "mineral-specimens",
+   "menuGem": false,
+   "aliases": [],
+   "species": "Phlogopite",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.mindat.org/min-3193.html"
+   ],
+   "color": "#A9A9B4",
+   "colorFamily": null,
+   "order": 9430
+  },
+  {
+   "name": "Pollucite",
+   "slug": "pollucite",
+   "level": "gem",
+   "parent": "mineral-specimens",
+   "menuGem": false,
+   "aliases": [],
+   "species": "Pollucite",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.mindat.org/min-3255.html"
+   ],
+   "color": "#A9A9B4",
+   "colorFamily": null,
+   "order": 9440
+  },
+  {
+   "name": "Prehnite",
+   "slug": "prehnite",
+   "level": "gem",
+   "parent": "mineral-specimens",
+   "menuGem": false,
+   "aliases": [],
+   "species": "Prehnite",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.mindat.org/min-3277.html"
+   ],
+   "color": "#A9A9B4",
+   "colorFamily": null,
+   "order": 9450
+  },
+  {
+   "name": "Pyrite",
+   "slug": "pyrite",
+   "level": "gem",
+   "parent": "mineral-specimens",
+   "menuGem": false,
+   "aliases": [],
+   "species": "Pyrite",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.mindat.org/min-3314.html"
+   ],
+   "color": "#A9A9B4",
+   "colorFamily": null,
+   "order": 9460
+  },
+  {
+   "name": "Pyromorphite",
+   "slug": "pyromorphite",
+   "level": "gem",
+   "parent": "mineral-specimens",
+   "menuGem": false,
+   "aliases": [],
+   "species": "Pyromorphite",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.mindat.org/min-3320.html"
+   ],
+   "color": "#A9A9B4",
+   "colorFamily": null,
+   "order": 9470
+  },
+  {
+   "name": "Rhodochrosite",
+   "slug": "rhodochrosite",
+   "level": "gem",
+   "parent": "mineral-specimens",
+   "menuGem": false,
+   "aliases": [],
+   "species": "Rhodochrosite",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.mindat.org/min-3406.html"
+   ],
+   "color": "#A9A9B4",
+   "colorFamily": null,
+   "order": 9490
+  },
+  {
+   "name": "Riebeckite",
+   "slug": "riebeckite",
+   "level": "gem",
+   "parent": "mineral-specimens",
+   "menuGem": false,
+   "aliases": [],
+   "species": "Riebeckite",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.mindat.org/min-3418.html"
+   ],
+   "color": "#A9A9B4",
+   "colorFamily": null,
+   "order": 9500
+  },
+  {
+   "name": "Rutile",
+   "slug": "rutile",
+   "level": "gem",
+   "parent": "mineral-specimens",
+   "menuGem": false,
+   "aliases": [],
+   "species": "Rutile",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.mindat.org/min-3486.html"
+   ],
+   "color": "#A9A9B4",
+   "colorFamily": null,
+   "order": 9530
+  },
+  {
+   "name": "Scheelite",
+   "slug": "scheelite",
+   "level": "gem",
+   "parent": "mineral-specimens",
+   "menuGem": false,
+   "aliases": [],
+   "species": "Scheelite",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.mindat.org/min-3560.html"
+   ],
+   "color": "#A9A9B4",
+   "colorFamily": null,
+   "order": 9540
+  },
+  {
+   "name": "Stellerite",
+   "slug": "stellerite",
+   "level": "gem",
+   "parent": "mineral-specimens",
+   "menuGem": false,
+   "aliases": [],
+   "species": "Stellerite",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.mindat.org/min-3760.html"
+   ],
+   "color": "#A9A9B4",
+   "colorFamily": null,
+   "order": 9600
+  },
+  {
+   "name": "Stibnite",
+   "slug": "stibnite",
+   "level": "gem",
+   "parent": "mineral-specimens",
+   "menuGem": false,
+   "aliases": [],
+   "species": "Stibnite",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.mindat.org/min-3782.html"
+   ],
+   "color": "#A9A9B4",
+   "colorFamily": null,
+   "order": 9610
+  },
+  {
+   "name": "Tremolite",
+   "slug": "tremolite",
+   "level": "gem",
+   "parent": "mineral-specimens",
+   "menuGem": false,
+   "aliases": [],
+   "species": "Tremolite",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.mindat.org/min-4011.html"
+   ],
+   "color": "#A9A9B4",
+   "colorFamily": null,
+   "order": 9640
+  },
+  {
+   "name": "Triplite",
+   "slug": "triplite",
+   "level": "gem",
+   "parent": "mineral-specimens",
+   "menuGem": false,
+   "aliases": [],
+   "species": "Triplite",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.mindat.org/min-4021.html"
+   ],
+   "color": "#A9A9B4",
+   "colorFamily": null,
+   "order": 9650
+  },
+  {
+   "name": "Vanadinite",
+   "slug": "vanadinite",
+   "level": "gem",
+   "parent": "mineral-specimens",
+   "menuGem": false,
+   "aliases": [],
+   "species": "Vanadinite",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.mindat.org/min-4139.html"
+   ],
+   "color": "#A9A9B4",
+   "colorFamily": null,
+   "order": 9660
+  },
+  {
+   "name": "Vesuvianite",
+   "slug": "vesuvianite",
+   "level": "gem",
+   "parent": "mineral-specimens",
+   "menuGem": false,
+   "aliases": [],
+   "species": "Vesuvianite",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.mindat.org/min-4223.html"
+   ],
+   "color": "#A9A9B4",
+   "colorFamily": null,
+   "order": 9670
+  },
+  {
+   "name": "Wulfenite",
+   "slug": "wulfenite",
+   "level": "gem",
+   "parent": "mineral-specimens",
+   "menuGem": false,
+   "aliases": [],
+   "species": "Wulfenite",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.mindat.org/min-4322.html"
+   ],
+   "color": "#A9A9B4",
+   "colorFamily": null,
+   "order": 9680
+  },
+  {
+   "name": "Xenotime",
+   "slug": "xenotime",
+   "level": "gem",
+   "parent": "mineral-specimens",
+   "menuGem": false,
+   "aliases": [],
+   "species": "Xenotime-(Y)",
+   "foundInPakistan": false,
+   "sources": [
+    "https://www.mindat.org/min-6613.html"
+   ],
+   "color": "#A9A9B4",
+   "colorFamily": null,
+   "order": 9690
+  }
+ ]
+}

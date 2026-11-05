@@ -130,6 +130,13 @@ export const MarketplaceSettings: GlobalConfig = {
               type: 'row',
               fields: [
                 { name: 'naturalOnly', type: 'checkbox', defaultValue: true, label: 'Natural stones only' },
+                {
+                  name: 'menuShowAllTypes',
+                  type: 'checkbox',
+                  defaultValue: false,
+                  label: 'Show all gem types in the shop menu',
+                  admin: { description: 'Off: the menu lists only types that have stones on sale.' },
+                },
                 { name: 'allowLabCreated', type: 'checkbox', defaultValue: false, label: 'Allow clearly labeled lab-created' },
               ],
             },

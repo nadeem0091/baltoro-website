@@ -25,7 +25,12 @@
     "browseAll": "Browse all stones",
     "browseAllNote": "Faceted, rough, specimens and parcels from BALTORO and verified sellers.",
     "privateViewing": "Private viewing",
-    "contact": "Contact"
+    "contact": "Contact",
+    "allGems": "All gems A–Z",
+    "findType": "Find a type",
+    "backToGems": "All gems",
+    "allOf": "All {gem}",
+    "noTypeMatch": "No type with that name."
   },
   "footer": {
     "shop": "Shop",
@@ -218,7 +223,9 @@
         "minimumOffer": "Lowest offer you will consider",
         "shortDescription": "Short description",
         "shipsFromCity": "Ships from (city)",
-        "shipsFromCountry": "Ships from (country)"
+        "shipsFromCountry": "Ships from (country)",
+        "specimenMatrix": "On or with",
+        "specimenAssociated": "Associated minerals"
       },
       "hints": {
         "variety": "For example: Paraiba, padparadscha, rubellite.",
@@ -227,7 +234,9 @@
         "treatmentNotes": "For example: heated, minor oil. Write what you know.",
         "price": "Numbers only, for example 1250 or 1250.50.",
         "minimumOffer": "Private. Buyers never see it. Offers below it are declined for you.",
-        "shortDescription": "One or two sentences. No phone numbers or links."
+        "shortDescription": "One or two sentences. No phone numbers or links.",
+        "specimenMatrix": "What it sits on, for example: Aquamarine on Muscovite.",
+        "specimenAssociated": "Separate names with commas."
       },
       "clarity": {
         "loupe-clean": "Loupe clean",
@@ -286,6 +295,24 @@
         "moq": "Minimum order quantity",
         "moqHint": "For parcels and beads, if you have one.",
         "only": "Trade only: show this stone to approved trade buyers only"
+      },
+      "gemPicker": {
+        "search": "Search gems and types",
+        "searchHint": "Rubellite, sphene, faden…",
+        "noMatch": "No name matches. Choose the gem below, then suggest a type.",
+        "gem": "Gem",
+        "type": "Type",
+        "typeGeneral": "General, or not sure",
+        "choose": "Choose",
+        "suggest": "Not listed? Suggest a type",
+        "suggestLabel": "New type of {gem}",
+        "suggestHint": "BALTORO checks each suggestion. You can list your stone now under the gem you chose.",
+        "send": "Send suggestion",
+        "sending": "Sending…",
+        "cancel": "Cancel",
+        "sent": "Sent. BALTORO will check it, and the name stays on your listing as its variety.",
+        "exists": "That name is already on the list. Search for it above.",
+        "tooMany": "Too many suggestions today. Please try again tomorrow."
       }
     },
     "offers": {

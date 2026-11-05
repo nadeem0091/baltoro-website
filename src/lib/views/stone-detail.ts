@@ -1,3 +1,4 @@
+import { sizeClassLabel } from '@/domain/specimen'
 import type { GemType, Lab, Media, Origin, SellerProfile, Shape, Stone, Treatment } from '@/payload-types'
 
 import type { GemArtShape } from '@/components/stone/gem-art'
@@ -40,6 +41,7 @@ export type StoneDetailView = {
   pieces: number | null
   quantity: number
   dimensions: { length: number; width: number; depth: number | null } | null
+  specimen: { matrix: string | null; associated: string[]; sizeClass: string | null } | null
   colorName: string | null
   clarity: string | null
   transparency: string | null
@@ -167,6 +169,14 @@ export function toStoneDetailView(doc: Stone): StoneDetailView | null {
     pieces: doc.pieces ?? null,
     quantity: doc.quantity ?? 1,
     dimensions: d?.length && d?.width ? { length: d.length, width: d.width, depth: d.depth ?? null } : null,
+    specimen:
+      doc.form === 'specimen'
+        ? {
+            matrix: doc.specimen?.matrix ?? null,
+            associated: doc.specimen?.associated ?? [],
+            sizeClass: sizeClassLabel(doc.specimen?.sizeClass),
+          }
+        : null,
     colorName: doc.colorName ?? null,
     clarity: doc.clarity ? (CLARITY[doc.clarity] ?? doc.clarity) : null,
     transparency: doc.transparency ?? null,

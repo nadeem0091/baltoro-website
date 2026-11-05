@@ -33,7 +33,9 @@
     "db:check:production": "node scripts/production.mjs run src/db/schema-check.ts",
     "db:baseline:production": "node scripts/production.mjs run src/db/baseline.ts",
     "migrate:status:production": "node scripts/production.mjs migrate:status",
-    "migrate:production": "node scripts/production.mjs migrate"
+    "migrate:production": "node scripts/production.mjs migrate",
+    "seed:taxonomy": "cross-env NODE_OPTIONS=--no-deprecation payload run src/seed/taxonomy.ts",
+    "seed:taxonomy:production": "node scripts/production.mjs run src/seed/taxonomy.ts"
   },
   "dependencies": {
     "@gsap/react": "^2.1.2",

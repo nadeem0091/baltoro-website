@@ -5,6 +5,7 @@ import { getPayload } from 'payload'
 import { STONE_FORMS } from '@/components/stone/gem-art-options'
 import { COLOR_FAMILIES } from '@/domain/colors'
 import { getGuideIndex } from '@/lib/guide'
+import { getGemCounts, getGemTree } from '@/lib/catalog/gem-tree'
 import { getJournal } from '@/lib/journal'
 import { colorHref, formHref, gemHref, originHref, sellerHref, stoneHref } from '@/lib/links'
 import { getPolicies } from '@/lib/policies'
@@ -31,7 +32,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       select: { slug: true, gemType: true, updatedAt: true },
       populate: { 'gem-types': { slug: true, urlGem: true } },
     }),
-    payload.find({ collection: 'gem-types', overrideAccess: false, depth: 0, limit: 200, pagination: false, select: { slug: true } }),
+    getGemTree(),
     payload.find({ collection: 'origins', overrideAccess: false, depth: 0, limit: 200, pagination: false, select: { slug: true } }),
     payload.find({
       collection: 'seller-profiles',
@@ -47,6 +48,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     getPolicies(),
   ])
 
+  const gemCounts = await getGemCounts(gems)
   const page = (path: string, priority = 0.5, lastModified?: string): MetadataRoute.Sitemap[number] => ({
     url: base + path,
     priority,
@@ -67,7 +69,11 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     page('/private-viewing', 0.4),
     page('/contact', 0.4),
     page('/policies', 0.3),
-    ...gems.docs.map((g) => page(gemHref(g.slug as string), 0.8)),
+    page('/gems', 0.6),
+    // Menu gems and any node with stones; empty type pages stay out of search engines' way
+    ...gems.nodes
+      .filter((g) => g.menuGem || (gemCounts.get(g.id) ?? 0) > 0)
+      .map((g) => page(gemHref(g.slug), 0.8)),
     ...COLOR_FAMILIES.map((c) => page(colorHref(c.value), 0.6)),
     ...origins.docs.map((o) => page(originHref(o.slug as string), 0.6)),
     ...STONE_FORMS.map((f) => page(formHref(f.slug), 0.6)),

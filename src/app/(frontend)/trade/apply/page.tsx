@@ -25,7 +25,7 @@ export default async function TradeApplyPage() {
       depth: 0,
       select: { status: true, decisionNote: true, businessName: true },
     }),
-    payload.find({ collection: 'gem-types', depth: 0, limit: 200, sort: 'order', overrideAccess: false, pagination: false }),
+    payload.find({ collection: 'gem-types', where: { menuGem: { equals: true } }, depth: 0, limit: 200, sort: 'order', overrideAccess: false, pagination: false }),
   ])
   const app = apps.docs[0]
 

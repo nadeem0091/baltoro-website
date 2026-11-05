@@ -7,6 +7,7 @@ import { useCallback, useEffect, useId, useRef, useState } from 'react'
 import { Wordmark } from '@/components/brand/Wordmark'
 import { useLenis } from '@/components/motion/SmoothScroll'
 import { CurrencyMenu } from '@/components/layout/CurrencyMenu'
+import { GemDrillDown, GemMegaColumns, type GemMenuLabels } from '@/components/layout/GemMenu'
 import { useSiteState } from '@/components/layout/SiteState'
 import { Icon } from '@/components/ui/Icon'
 import type { MenuGemType } from '@/lib/queries'
@@ -20,6 +21,11 @@ export type NavLabels = Record<
   | 'story'
   | 'guide'
   | 'byGem'
+  | 'allGems'
+  | 'findType'
+  | 'backToGems'
+  | 'allOf'
+  | 'noTypeMatch'
   | 'byColor'
   | 'byForm'
   | 'browseAll'
@@ -70,6 +76,7 @@ export function HeaderClient({
   whatsapp,
   labels,
 }: Props) {
+  const gemLabels: GemMenuLabels = labels
   const pathname = usePathname()
   const overlay = pathname === '/'
   const lenis = useLenis()
@@ -296,79 +303,68 @@ export function HeaderClient({
           >
             {megaBuilt ? (
               <div className="container-x grid grid-cols-12 gap-10 py-12">
-                <div className="col-span-5">
-                  <p className="label mb-5 text-gold">{labels.byGem}</p>
-                  <ul className="grid grid-cols-2 gap-x-8 gap-y-1">
-                    {gemTypes.map((g) => (
-                      <li key={g.slug}>
+                <GemMegaColumns
+                  gems={gemTypes}
+                  labels={gemLabels}
+                  open={megaOpen}
+                  rest={
+                    <>
+                      <div className="col-span-3">
+                        <p className="label mb-5 text-gold">{labels.byForm}</p>
+                        <ul className="grid gap-1">
+                          {forms.map((f) => (
+                            <li key={f.slug}>
+                              <Link
+                                href={`/form/${f.slug}`}
+                                className="block py-1.5 text-[0.9375rem] text-mist transition-colors hover:text-ivory"
+                              >
+                                {f.label}
+                              </Link>
+                            </li>
+                          ))}
+                        </ul>
+                      </div>
+                      <div className="col-span-4">
+                        <p className="label mb-5 text-gold">{labels.byColor}</p>
+                        <ul className="flex h-24 gap-1" aria-label={labels.byColor}>
+                          {spectrum.map((c) => (
+                            <li key={c.slug} className="flex-1">
+                              <Link
+                                href={`/color/${c.slug}`}
+                                className="group/hue relative block h-full origin-bottom transition-transform duration-500 ease-gem hover:scale-y-[1.08] focus-visible:scale-y-[1.08]"
+                                style={{
+                                  background: `linear-gradient(to top, ${c.hex}, color-mix(in oklab, ${c.hex} 55%, #f3eee5))`,
+                                }}
+                              >
+                                <span className="sr-only">{c.name}</span>
+                                <span
+                                  aria-hidden
+                                  className="pointer-events-none absolute -bottom-6 left-1/2 -translate-x-1/2 text-[0.6875rem] whitespace-nowrap text-mist opacity-0 transition-opacity group-hover/hue:opacity-100 group-focus-visible/hue:opacity-100"
+                                >
+                                  {c.name}
+                                </span>
+                              </Link>
+                            </li>
+                          ))}
+                        </ul>
                         <Link
-                          href={`/gems/${g.slug}`}
-                          className="group/gem flex items-center gap-3 py-1.5 font-display text-[1.375rem] leading-tight text-ivory/90 transition-colors hover:text-ivory"
+                          href="/collection"
+                          className="mt-12 flex items-center justify-between gap-6 border-t border-hairline pt-5 text-ivory transition-colors hover:text-gold"
                         >
-                          <span
-                            aria-hidden
-                            className="size-2 rotate-45 transition-transform duration-500 ease-gem group-hover/gem:scale-150"
-                            style={{ background: g.color }}
-                          />
-                          {g.name}
-                        </Link>
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-                <div className="col-span-3">
-                  <p className="label mb-5 text-gold">{labels.byForm}</p>
-                  <ul className="grid gap-1">
-                    {forms.map((f) => (
-                      <li key={f.slug}>
-                        <Link
-                          href={`/form/${f.slug}`}
-                          className="block py-1.5 text-[0.9375rem] text-mist transition-colors hover:text-ivory"
-                        >
-                          {f.label}
-                        </Link>
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-                <div className="col-span-4">
-                  <p className="label mb-5 text-gold">{labels.byColor}</p>
-                  <ul className="flex h-24 gap-1" aria-label={labels.byColor}>
-                    {spectrum.map((c) => (
-                      <li key={c.slug} className="flex-1">
-                        <Link
-                          href={`/color/${c.slug}`}
-                          className="group/hue relative block h-full origin-bottom transition-transform duration-500 ease-gem hover:scale-y-[1.08] focus-visible:scale-y-[1.08]"
-                          style={{
-                            background: `linear-gradient(to top, ${c.hex}, color-mix(in oklab, ${c.hex} 55%, #f3eee5))`,
-                          }}
-                        >
-                          <span className="sr-only">{c.name}</span>
-                          <span
-                            aria-hidden
-                            className="pointer-events-none absolute -bottom-6 left-1/2 -translate-x-1/2 text-[0.6875rem] whitespace-nowrap text-mist opacity-0 transition-opacity group-hover/hue:opacity-100 group-focus-visible/hue:opacity-100"
-                          >
-                            {c.name}
+                          <span>
+                            <span className="block font-display text-[1.6rem] leading-tight">
+                              {labels.browseAll}
+                            </span>
+                            <span className="mt-1 block text-[0.875rem] text-mist">
+                              {labels.browseAllNote}
+                            </span>
                           </span>
+                          <Icon name="arrow" />
                         </Link>
-                      </li>
-                    ))}
-                  </ul>
-                  <Link
-                    href="/collection"
-                    className="mt-12 flex items-center justify-between gap-6 border-t border-hairline pt-5 text-ivory transition-colors hover:text-gold"
-                  >
-                    <span>
-                      <span className="block font-display text-[1.6rem] leading-tight">
-                        {labels.browseAll}
-                      </span>
-                      <span className="mt-1 block text-[0.875rem] text-mist">
-                        {labels.browseAllNote}
-                      </span>
-                    </span>
-                    <Icon name="arrow" />
-                  </Link>
-                </div>
+                      </div>
+                    </>
+                  }
+                />
               </div>
             ) : null}
           </div>
@@ -415,23 +411,7 @@ export function HeaderClient({
                   <Link href="/collection" className="label text-gold">
                     {labels.allStones}
                   </Link>
-                  <ul className="grid grid-cols-2 gap-x-6 gap-y-2.5">
-                    {gemTypes.map((g) => (
-                      <li key={g.slug}>
-                        <Link
-                          href={`/gems/${g.slug}`}
-                          className="flex items-center gap-2.5 text-[1.0625rem] text-ivory/90"
-                        >
-                          <span
-                            aria-hidden
-                            className="size-1.5 rotate-45"
-                            style={{ background: g.color }}
-                          />
-                          {g.name}
-                        </Link>
-                      </li>
-                    ))}
-                  </ul>
+                  <GemDrillDown gems={gemTypes} labels={gemLabels} />
                   <ul className="flex flex-wrap gap-x-5 gap-y-2 text-[0.9375rem] text-mist">
                     {forms.map((f) => (
                       <li key={f.slug}>

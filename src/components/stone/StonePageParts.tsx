@@ -21,7 +21,7 @@ export function keySpecLine(s: StoneDetailView) {
   return [
     s.pieces && s.pieces > 1 ? `${s.pieces} pcs` : null,
     formatCarats(s.carats) ?? formatGrams(s.grams),
-    s.pieces && s.pieces > 1 ? null : formatDimensions(s.dimensions),
+    s.pieces && s.pieces > 1 ? null : formatDimensions(s.dimensions, s.form === 'specimen' ? 'cm' : 'mm'),
     s.shapeName,
   ]
     .filter(Boolean)
@@ -189,7 +189,10 @@ export function GemPassport({ s }: { s: StoneDetailView }) {
     ['Shape', s.shapeName],
     ['Weight', formatCarats(s.carats) ?? formatGrams(s.grams)],
     ['Pieces', s.pieces && s.pieces > 1 ? String(s.pieces) : null],
-    ['Measurements', formatDimensions(s.dimensions)],
+    ['Measurements', formatDimensions(s.dimensions, s.form === 'specimen' ? 'cm' : 'mm')],
+    ['Size class', s.specimen?.sizeClass ?? null],
+    ['On or with', s.specimen?.matrix ?? null],
+    ['Associated minerals', s.specimen?.associated.length ? s.specimen.associated.join(', ') : null],
     ['Color', s.colorName],
     ['Clarity', s.clarity],
     ['Transparency', s.transparency],

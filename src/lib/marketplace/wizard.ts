@@ -6,12 +6,12 @@ import type { WizardInitial, WizardOptions } from '@/components/selling/ListingW
 import { STONE_FORMS } from '@/components/stone/gem-art-options'
 import { COLOR_FAMILIES } from '@/domain/colors'
 import { fromMinor } from '@/domain/money'
-import type { Media, SellerProfile, Stone } from '@/payload-types'
+import type { GemType, Media, SellerProfile, Stone } from '@/payload-types'
 
 /** Choices for the listing wizard come from the collections the Owner manages (never hard-coded). */
 export async function wizardOptions(payload: Payload, profile: SellerProfile): Promise<WizardOptions> {
   const list = (collection: 'gem-types' | 'treatments' | 'shapes' | 'origins') =>
-    payload.find({ collection, depth: 0, limit: 200, sort: 'order', overrideAccess: false, pagination: false })
+    payload.find({ collection, depth: 0, limit: 2000, sort: 'order', overrideAccess: false, pagination: false })
   const [gems, treatments, shapes, origins, settings, tiers] = await Promise.all([
     list('gem-types'),
     list('treatments'),
@@ -21,7 +21,17 @@ export async function wizardOptions(payload: Payload, profile: SellerProfile): P
     payload.find({ collection: 'trade-tiers', depth: 0, limit: 20, sort: 'rank', overrideAccess: false, pagination: false }),
   ])
   return {
-    gems: gems.docs.map((g) => ({ id: g.id, name: (g as { name: string }).name, color: (g as { color?: string }).color })),
+    gems: gems.docs.map((d) => {
+      const g = d as GemType
+      return {
+        id: g.id,
+        name: g.name,
+        color: g.color,
+        parentId: typeof g.parent === 'object' ? (g.parent?.id ?? null) : (g.parent ?? null),
+        menuGem: Boolean(g.menuGem),
+        aliases: g.aliases ?? [],
+      }
+    }),
     treatments: treatments.docs.map((x) => ({ id: x.id, name: (x as { name: string }).name, isNone: Boolean((x as { isNone?: boolean }).isNone) })),
     shapes: shapes.docs.map((s) => ({ id: s.id, name: (s as { name: string }).name })),
     origins: origins.docs.map((o) => ({ id: o.id, name: (o as { name: string }).name })),
@@ -66,6 +76,8 @@ export function wizardInitial(s: Stone | null): WizardInitial {
       width: str(s.dimensions?.width),
       depth: str(s.dimensions?.depth),
       pieces: str(s.pieces),
+      specimenMatrix: s.specimen?.matrix ?? '',
+      specimenAssociated: (s.specimen?.associated ?? []).join(', '),
       nature: s.nature === 'lab-created' ? 'lab-created' : 'natural',
       treatment: rel(s.treatment),
       treatmentNotes: s.treatmentNotes ?? '',

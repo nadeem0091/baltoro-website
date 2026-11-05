@@ -12,9 +12,11 @@ import { formatMoney } from '@/domain/money'
 import type { ListingInput } from '@/lib/marketplace/listings'
 import { cn } from '@/utilities/ui'
 
+import { GemPicker, type PickerGem } from './GemPicker'
+
 export type Option = { id: number; name: string; color?: string; isNone?: boolean }
 export type WizardOptions = {
-  gems: Option[]
+  gems: (Option & PickerGem)[]
   treatments: Option[]
   shapes: Option[]
   origins: Option[]
@@ -50,6 +52,8 @@ type Draft = {
   width: string
   depth: string
   pieces: string
+  specimenMatrix: string
+  specimenAssociated: string
   nature: string
   treatment: string
   treatmentNotes: string
@@ -82,6 +86,8 @@ const EMPTY: Draft = {
   width: '',
   depth: '',
   pieces: '',
+  specimenMatrix: '',
+  specimenAssociated: '',
   nature: 'natural',
   treatment: '',
   treatmentNotes: '',
@@ -199,6 +205,14 @@ export function ListingWizard({ options, initial }: { options: WizardOptions; in
       grams: num(d.grams),
       dimensions: { length: num(d.length), width: num(d.width), depth: num(d.depth) },
       pieces: int(d.pieces),
+      specimenMatrix: d.form === 'specimen' ? d.specimenMatrix || undefined : undefined,
+      specimenAssociated:
+        d.form === 'specimen'
+          ? d.specimenAssociated
+              .split(',')
+              .map((x) => x.trim())
+              .filter(Boolean)
+          : undefined,
       colorName: d.colorName || undefined,
       colorFamily: d.colorFamily || undefined,
       clarity: (d.clarity || undefined) as ListingInput['clarity'],
@@ -344,7 +358,7 @@ export function ListingWizard({ options, initial }: { options: WizardOptions; in
 
         {step === 'what' ? (
           <div className="grid gap-6 sm:grid-cols-2">
-            <Choice label={t('fields.gem')} required value={d.gemType} onChange={(v) => set('gemType', v)} placeholder={t('choose')} options={options.gems.map((g) => ({ value: String(g.id), label: g.name }))} />
+            <GemPicker gems={options.gems} value={d.gemType} onChange={(v) => set('gemType', v)} onSuggested={(name) => set('variety', name)} control={control} />
             <Text label={t('fields.variety')} hint={t('hints.variety')} value={d.variety} onChange={(v) => set('variety', v)} maxLength={80} />
             <Choice label={t('fields.form')} required value={d.form} onChange={(v) => set('form', v)} options={options.forms} />
             {cut ? <Choice label={t('fields.shape')} value={d.shape} onChange={(v) => set('shape', v)} placeholder={t('choose')} options={options.shapes.map((s) => ({ value: String(s.id), label: s.name }))} /> : null}
@@ -369,6 +383,12 @@ export function ListingWizard({ options, initial }: { options: WizardOptions; in
             <Text label={t('fields.depth')} inputMode="decimal" value={d.depth} onChange={(v) => set('depth', v)} />
             {d.form === 'parcel' || d.form === 'bead' || d.form === 'rough' ? (
               <Text label={t('fields.pieces')} inputMode="numeric" value={d.pieces} onChange={(v) => set('pieces', v)} />
+            ) : null}
+            {d.form === 'specimen' ? (
+              <>
+                <Text label={t('fields.specimenMatrix')} hint={t('hints.specimenMatrix')} value={d.specimenMatrix} onChange={(v) => set('specimenMatrix', v)} maxLength={120} />
+                <Text label={t('fields.specimenAssociated')} hint={t('hints.specimenAssociated')} value={d.specimenAssociated} onChange={(v) => set('specimenAssociated', v)} />
+              </>
             ) : null}
           </div>
         ) : null}

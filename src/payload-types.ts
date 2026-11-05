@@ -4188,6 +4188,10 @@ export interface MarketplaceSetting {
       }[]
     | null;
   naturalOnly?: boolean | null;
+  /**
+   * Off: the menu lists only types that have stones on sale.
+   */
+  menuShowAllTypes?: boolean | null;
   allowLabCreated?: boolean | null;
   minPhotos?: number | null;
   newSellerListingLimit?: number | null;
@@ -4353,6 +4357,7 @@ export interface MarketplaceSettingsSelect<T extends boolean = true> {
         id?: T;
       };
   naturalOnly?: T;
+  menuShowAllTypes?: T;
   allowLabCreated?: T;
   minPhotos?: T;
   newSellerListingLimit?: T;

@@ -7,6 +7,7 @@ import type {
 import { revalidateTag } from 'next/cache'
 import { APIError } from 'payload'
 
+import { specimenSizeClass } from '@/domain/specimen'
 import { isStaffUser } from '@/access'
 import { rankScore, totalUsdMinor } from '@/domain/pricing'
 import { audit } from '@/lib/audit'
@@ -178,6 +179,17 @@ export const prepareStone: CollectionBeforeValidateHook = async ({ data, origina
   if (title && sku) data.slug = slugify(`${title} ${sku}`)
 
   return data
+}
+
+/** Specimens: works out the collector size class from the dimensions, unless one is chosen (B1). */
+export const setSpecimenSizeClass: CollectionBeforeValidateHook = ({ data, originalDoc }) => {
+  if (!data) return data
+  if ((data.form ?? originalDoc?.form) !== 'specimen') return data
+  const chosen = data.specimen?.sizeClass ?? originalDoc?.specimen?.sizeClass
+  const d = data.dimensions ?? originalDoc?.dimensions
+  const worked = specimenSizeClass([d?.length, d?.width, d?.depth])
+  if (chosen || !worked) return data
+  return { ...data, specimen: { ...(originalDoc?.specimen ?? {}), ...(data.specimen ?? {}), sizeClass: worked } }
 }
 
 export const auditStatusChange: CollectionAfterChangeHook = async ({ doc, previousDoc, operation, req }) => {

@@ -27,7 +27,7 @@ export default async function SellPage() {
   const [t, settings, gems] = await Promise.all([
     getTranslations('sell'),
     payload.findGlobal({ slug: 'marketplace-settings', depth: 0, overrideAccess: true }),
-    payload.find({ collection: 'gem-types', depth: 0, limit: 200, sort: 'order', overrideAccess: false, pagination: false, select: { name: true } }),
+    payload.find({ collection: 'gem-types', where: { menuGem: { equals: true } }, depth: 0, limit: 200, sort: 'order', overrideAccess: false, pagination: false, select: { name: true } }),
   ])
   const values = {
     percent: settings.commissionNew ?? settings.commissionDefault ?? 0,

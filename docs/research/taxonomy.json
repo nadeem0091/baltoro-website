@@ -1,0 +1,2764 @@
+{
+  "researched": "2026-11-03",
+  "nodes": [
+    {
+      "name": "Quartz",
+      "slug": "quartz-family",
+      "level": "family",
+      "parent": null,
+      "menuGem": false,
+      "aliases": [],
+      "species": "Quartz",
+      "foundInPakistan": true,
+      "pakistanSource": "https://www.mindat.org/locentries.php?m=3337&p=14323",
+      "sources": [
+        "https://www.mindat.org/min-3337.html",
+        "https://www.gia.edu/gem-encyclopedia"
+      ],
+      "note": "Family node. The slug differs from the shop gem \"quartz\", which keeps its slug."
+    },
+    {
+      "name": "Quartz",
+      "slug": "quartz",
+      "level": "gem",
+      "parent": "quartz-family",
+      "menuGem": true,
+      "aliases": [],
+      "species": "Quartz",
+      "foundInPakistan": true,
+      "pakistanSource": "https://www.mindat.org/locentries.php?m=3337&p=14323",
+      "sources": [
+        "https://www.mindat.org/min-3337.html",
+        "https://www.mindat.org/loc-4515.html"
+      ],
+      "note": "Macrocrystalline quartz types that are not separate menu gems."
+    },
+    {
+      "name": "Amethyst",
+      "slug": "amethyst",
+      "level": "gem",
+      "parent": "quartz-family",
+      "menuGem": true,
+      "aliases": [],
+      "species": "Quartz",
+      "foundInPakistan": true,
+      "pakistanSource": "https://www.mindat.org/locentry-481854.html",
+      "sources": [
+        "https://www.gia.edu/amethyst/gem-overview",
+        "https://www.mindat.org/show.php?id=198",
+        "https://www.mindat.org/loc-220468.html"
+      ],
+      "note": "Violet quartz. Mindat records it at Seyt village (Khaplu), Sinkar and Tormiq Valley."
+    },
+    {
+      "name": "Citrine",
+      "slug": "citrine",
+      "level": "gem",
+      "parent": "quartz-family",
+      "menuGem": true,
+      "aliases": [],
+      "species": "Quartz",
+      "foundInPakistan": false,
+      "pakistanSource": null,
+      "sources": [
+        "https://www.mindat.org/min-1054.html",
+        "https://www.gia.edu/gem-encyclopedia"
+      ],
+      "note": "Yellow to orange quartz. Mindat warns much of it on the market is heated amethyst, so treatment must be disclosed. Pakistan occurrence not confirmed."
+    },
+    {
+      "name": "Rock crystal",
+      "slug": "rock-crystal",
+      "level": "type",
+      "parent": "quartz",
+      "menuGem": false,
+      "aliases": [
+        "colorless quartz"
+      ],
+      "species": "Quartz",
+      "foundInPakistan": true,
+      "pakistanSource": "https://rruff.geo.arizona.edu/doclib/MinMag/Volume_43/43-325-175.htm",
+      "sources": [
+        "https://www.mindat.org/min-3337.html",
+        "https://rruff.geo.arizona.edu/doclib/MinMag/Volume_43/43-325-175.htm"
+      ],
+      "note": "Colorless quartz. Transparent quartz is reported with topaz near Katlang."
+    },
+    {
+      "name": "Smoky quartz",
+      "slug": "smoky-quartz",
+      "level": "type",
+      "parent": "quartz",
+      "menuGem": false,
+      "aliases": [
+        "morion (dark form)"
+      ],
+      "species": "Quartz",
+      "foundInPakistan": true,
+      "pakistanSource": "https://www.mindat.org/locentry-1428123.html",
+      "sources": [
+        "https://www.mindat.org/min-3337.html",
+        "https://www.mindat.org/locentry-1428123.html"
+      ],
+      "note": "Gray to brown to black quartz."
+    },
+    {
+      "name": "Rose quartz",
+      "slug": "rose-quartz",
+      "level": "type",
+      "parent": "quartz",
+      "menuGem": false,
+      "aliases": [],
+      "species": "Quartz",
+      "foundInPakistan": true,
+      "pakistanSource": "https://www.mindat.org/locentry-863001.html",
+      "sources": [
+        "https://www.gia.edu/rose-quartz-description",
+        "https://www.mindat.org/locentry-863001.html"
+      ],
+      "note": "Mindat lists it from Dassu, Braldu Valley."
+    },
+    {
+      "name": "Ametrine",
+      "slug": "ametrine",
+      "level": "type",
+      "parent": "quartz",
+      "menuGem": false,
+      "aliases": [],
+      "species": "Quartz",
+      "foundInPakistan": false,
+      "pakistanSource": null,
+      "sources": [
+        "https://www.gia.edu/ametrine"
+      ],
+      "note": "One crystal with amethyst and citrine zones. GIA names the Anahi mine, Bolivia, as the only commercial source. Pakistan occurrence not confirmed."
+    },
+    {
+      "name": "Prasiolite",
+      "slug": "prasiolite",
+      "level": "type",
+      "parent": "quartz",
+      "menuGem": false,
+      "aliases": [
+        "green quartz"
+      ],
+      "species": "Quartz",
+      "foundInPakistan": false,
+      "pakistanSource": null,
+      "sources": [
+        "https://www.mindat.org/min-3337.html",
+        "https://www.gia.edu/rose-quartz-description"
+      ],
+      "note": "Green quartz. Mindat says most of it is produced by heating amethyst or irradiating colorless quartz, so disclose treatment. Pakistan occurrence not confirmed."
+    },
+    {
+      "name": "Rutilated quartz",
+      "slug": "rutilated-quartz",
+      "level": "type",
+      "parent": "quartz",
+      "menuGem": false,
+      "aliases": [
+        "rutile quartz"
+      ],
+      "species": "Quartz with rutile inclusions",
+      "foundInPakistan": true,
+      "pakistanSource": "https://www.mindat.org/locentry-1428089.html",
+      "sources": [
+        "https://www.mindat.org/min-3485.html",
+        "https://www.mindat.org/gm/3485",
+        "http://www.palagems.com/pakistanoverview"
+      ],
+      "note": "Quartz with rutile needles. Pakistan evidence is Mindat Skardu Area records and its gallery; no gemological paper seen."
+    },
+    {
+      "name": "Tourmalinated quartz",
+      "slug": "tourmalinated-quartz",
+      "level": "type",
+      "parent": "quartz",
+      "menuGem": false,
+      "aliases": [],
+      "species": "Quartz with tourmaline inclusions",
+      "foundInPakistan": false,
+      "pakistanSource": null,
+      "sources": [
+        "https://www.mindat.org/min-26498.html"
+      ],
+      "note": "Quartz with tourmaline needles. A mixture name, not a species. Pakistan occurrence not confirmed."
+    },
+    {
+      "name": "Phantom quartz",
+      "slug": "phantom-quartz",
+      "level": "type",
+      "parent": "quartz",
+      "menuGem": false,
+      "aliases": [],
+      "species": "Quartz",
+      "foundInPakistan": false,
+      "pakistanSource": null,
+      "sources": [
+        "https://www.mindat.org/min-55910.html",
+        "http://www.palagems.com/pakistanoverview"
+      ],
+      "note": "Earlier growth stages show inside the crystal. A dealer page names Waziristan, but no source on the owner's approved list was found. Pakistan occurrence not confirmed."
+    },
+    {
+      "name": "Chlorite-included quartz",
+      "slug": "chlorite-quartz",
+      "level": "type",
+      "parent": "quartz",
+      "menuGem": false,
+      "aliases": [],
+      "species": "Quartz with chlorite inclusions",
+      "foundInPakistan": true,
+      "pakistanSource": "https://www.mindat.org/loc-156911.html",
+      "sources": [
+        "https://www.mindat.org/loc-156911.html",
+        "http://www.palagems.com/pakistanoverview"
+      ],
+      "note": "Mindat notes chlorite inclusions in quartz from Wanna, South Waziristan."
+    },
+    {
+      "name": "Faden quartz",
+      "slug": "faden-quartz",
+      "level": "type",
+      "parent": "quartz",
+      "menuGem": false,
+      "aliases": [
+        "faden"
+      ],
+      "species": "Quartz",
+      "foundInPakistan": true,
+      "pakistanSource": "https://www.mindat.org/loc-7538.html",
+      "sources": [
+        "https://www.mindat.org/min-46656.html",
+        "https://www.mindat.org/loc-7538.html"
+      ],
+      "note": "A white thread of healed growth runs through the crystal. Locality labels on Mindat vary between Waziristan and Dera Ismail Khan."
+    },
+    {
+      "name": "Gwindel quartz",
+      "slug": "gwindel-quartz",
+      "level": "type",
+      "parent": "quartz",
+      "menuGem": false,
+      "aliases": [
+        "gwindel"
+      ],
+      "species": "Quartz",
+      "foundInPakistan": false,
+      "pakistanSource": null,
+      "sources": [
+        "https://www.mindat.org/gm/39374"
+      ],
+      "note": "Crystals twisted along one axis, mostly from Alpine clefts in Switzerland and France. Pakistan occurrence not confirmed."
+    },
+    {
+      "name": "Scepter quartz",
+      "slug": "scepter-quartz",
+      "level": "type",
+      "parent": "quartz",
+      "menuGem": false,
+      "aliases": [
+        "sceptre quartz"
+      ],
+      "species": "Quartz",
+      "foundInPakistan": false,
+      "pakistanSource": null,
+      "sources": [
+        "https://www.mindat.org/min-7620.html"
+      ],
+      "note": "A second-generation tip grows on an earlier crystal. Pakistan occurrence not confirmed."
+    },
+    {
+      "name": "Chalcedony",
+      "slug": "chalcedony",
+      "level": "gem",
+      "parent": "quartz-family",
+      "menuGem": false,
+      "aliases": [],
+      "species": "Quartz (microcrystalline)",
+      "foundInPakistan": false,
+      "pakistanSource": null,
+      "sources": [
+        "https://www.mindat.org/min-960.html",
+        "https://www.gia.edu/gia-news-research/gem-cutters-reveal-beauty-chalcedony"
+      ],
+      "note": "Microcrystalline quartz. Wikipedia names agate in Pakistan, but no approved source was found. Pakistan occurrence not confirmed."
+    },
+    {
+      "name": "Agate",
+      "slug": "agate",
+      "level": "type",
+      "parent": "chalcedony",
+      "menuGem": false,
+      "aliases": [],
+      "species": "Quartz (chalcedony)",
+      "foundInPakistan": false,
+      "pakistanSource": null,
+      "sources": [
+        "https://www.mindat.org/min-960.html",
+        "https://www.gia.edu/gia-news-research/gem-cutters-reveal-beauty-chalcedony"
+      ],
+      "note": "Chalcedony with concentric banding. Pakistan occurrence not confirmed."
+    },
+    {
+      "name": "Carnelian",
+      "slug": "carnelian",
+      "level": "type",
+      "parent": "chalcedony",
+      "menuGem": false,
+      "aliases": [],
+      "species": "Quartz (chalcedony)",
+      "foundInPakistan": false,
+      "pakistanSource": null,
+      "sources": [
+        "https://www.gia.edu/gia-news-research/gem-cutters-reveal-beauty-chalcedony",
+        "https://www.mindat.org/locentry-145646.html"
+      ],
+      "note": "Orange to reddish chalcedony. Pakistan occurrence not confirmed."
+    },
+    {
+      "name": "Onyx",
+      "slug": "onyx",
+      "level": "type",
+      "parent": "chalcedony",
+      "menuGem": false,
+      "aliases": [],
+      "species": "Quartz (chalcedony)",
+      "foundInPakistan": false,
+      "pakistanSource": null,
+      "sources": [
+        "https://www.mindat.org/min-960.html",
+        "https://www.gia.edu/gia-news-research/gem-cutters-reveal-beauty-chalcedony"
+      ],
+      "note": "Banded in straight layers. Many black stones sold as onyx are dyed chalcedony, so disclose dyeing. Pakistan occurrence not confirmed."
+    },
+    {
+      "name": "Chrysoprase",
+      "slug": "chrysoprase",
+      "level": "type",
+      "parent": "chalcedony",
+      "menuGem": false,
+      "aliases": [],
+      "species": "Quartz (chalcedony)",
+      "foundInPakistan": false,
+      "pakistanSource": null,
+      "sources": [
+        "https://www.mindat.org/min-960.html",
+        "https://cms.gia.edu/dam/jcr:37e27e2a-d159-45aa-9b3d-4a29eae86359/Chrysoprase-and-Prase-Opal-from-Haneti-Central-Tanzania.pdf"
+      ],
+      "note": "Green chalcedony colored by nickel. Pakistan occurrence not confirmed."
+    },
+    {
+      "name": "Bloodstone",
+      "slug": "bloodstone",
+      "level": "type",
+      "parent": "chalcedony",
+      "menuGem": false,
+      "aliases": [
+        "heliotrope"
+      ],
+      "species": "Quartz (chalcedony)",
+      "foundInPakistan": false,
+      "pakistanSource": null,
+      "sources": [
+        "https://www.mindat.org/min-7616.html",
+        "https://www.gia.edu/gia-news-research/glory-green-gems"
+      ],
+      "note": "Dark green with red spots. Pakistan occurrence not confirmed."
+    },
+    {
+      "name": "Beryl",
+      "slug": "beryl",
+      "level": "family",
+      "parent": null,
+      "menuGem": false,
+      "aliases": [],
+      "species": "Beryl",
+      "foundInPakistan": true,
+      "pakistanSource": "https://www.mindat.org/locentries.php?m=819&p=14323",
+      "sources": [
+        "https://www.mindat.org/min-819.html",
+        "https://www.gia.edu/gems-gemology/spring-2020-color-characteristics-blue-to-yellow-beryl"
+      ],
+      "note": ""
+    },
+    {
+      "name": "Aquamarine",
+      "slug": "aquamarine",
+      "level": "gem",
+      "parent": "beryl",
+      "menuGem": true,
+      "aliases": [],
+      "species": "Beryl",
+      "foundInPakistan": true,
+      "pakistanSource": "https://pgjdc.org/gnjdata.php?cId=61",
+      "sources": [
+        "https://www.gia.edu/aquamarine",
+        "https://www.mindat.org/min-289.html",
+        "https://www.mindat.org/locentry-482029.html",
+        "https://www.mindat.org/loc-123425.html"
+      ],
+      "note": "PGJDC lists many Gilgit-Baltistan localities. Mindat records Haramosh Peak and Chumar Bakhoor."
+    },
+    {
+      "name": "Emerald",
+      "slug": "emerald",
+      "level": "gem",
+      "parent": "beryl",
+      "menuGem": true,
+      "aliases": [],
+      "species": "Beryl",
+      "foundInPakistan": true,
+      "pakistanSource": "https://gia.edu/gems-gemology/fall-1982-gemstones-pakistan-gubelin",
+      "sources": [
+        "https://www.gia.edu/emerald",
+        "https://gia.edu/gems-gemology/fall-1982-gemstones-pakistan-gubelin",
+        "https://www.mindat.org/locentry-84515.html",
+        "https://www.mindat.org/loc-109648.html"
+      ],
+      "note": "Swat Valley is the classic source. Mindat also records Khaltaro."
+    },
+    {
+      "name": "Morganite",
+      "slug": "morganite",
+      "level": "gem",
+      "parent": "beryl",
+      "menuGem": true,
+      "aliases": [],
+      "species": "Beryl",
+      "foundInPakistan": true,
+      "pakistanSource": "https://pgjdc.org/gnjdata.php?cId=61",
+      "sources": [
+        "https://www.gia.edu/morganite",
+        "https://pgjdc.org/gnjdata.php?cId=61",
+        "https://www.mindat.org/loc-156278.html"
+      ],
+      "note": "Pink to orange-pink beryl colored by manganese."
+    },
+    {
+      "name": "Heliodor",
+      "slug": "heliodor",
+      "level": "gem",
+      "parent": "beryl",
+      "menuGem": false,
+      "aliases": [
+        "golden beryl"
+      ],
+      "species": "Beryl",
+      "foundInPakistan": true,
+      "pakistanSource": "https://www.mindat.org/loc-156278.html",
+      "sources": [
+        "https://www.gia.edu/gems-gemology/spring-2020-color-characteristics-blue-to-yellow-beryl",
+        "https://www.mindat.org/min-819.html",
+        "https://www.mindat.org/loc-156278.html"
+      ],
+      "note": "Yellow beryl. Pakistan evidence is the Mindat Braldu Valley mineral list only."
+    },
+    {
+      "name": "Goshenite",
+      "slug": "goshenite",
+      "level": "gem",
+      "parent": "beryl",
+      "menuGem": false,
+      "aliases": [
+        "colorless beryl"
+      ],
+      "species": "Beryl",
+      "foundInPakistan": true,
+      "pakistanSource": "https://www.mindat.org/loc-4515.html",
+      "sources": [
+        "https://www.gia.edu/gems-gemology/winter-2023-inclusions-beryl",
+        "https://www.mindat.org/min-819.html",
+        "https://www.mindat.org/loc-4515.html"
+      ],
+      "note": "Colorless to near-colorless beryl. Pakistan evidence is the Mindat Skardu Area mineral list only."
+    },
+    {
+      "name": "Red beryl",
+      "slug": "red-beryl",
+      "level": "gem",
+      "parent": "beryl",
+      "menuGem": false,
+      "aliases": [
+        "bixbite"
+      ],
+      "species": "Beryl",
+      "foundInPakistan": false,
+      "pakistanSource": null,
+      "sources": [
+        "https://www.gia.edu/dam/migrated-assets/docs/doc1/Winter-2003-Gems-Gemology-Red-Beryl-Utah-Review-Update.pdf",
+        "https://www.mindat.org/min-819.html"
+      ],
+      "note": "GIA names one commercial gem source, in Utah. \"Bixbite\" never became standard and is easily confused with the mineral bixbyite. Pakistan occurrence not confirmed."
+    },
+    {
+      "name": "Corundum",
+      "slug": "corundum",
+      "level": "family",
+      "parent": null,
+      "menuGem": false,
+      "aliases": [],
+      "species": "Corundum",
+      "foundInPakistan": true,
+      "pakistanSource": "https://gia.edu/gems-gemology/fall-1982-gemstones-pakistan-gubelin",
+      "sources": [
+        "https://www.mindat.org/min-1136.html",
+        "https://gia.edu/gems-gemology/fall-1982-gemstones-pakistan-gubelin",
+        "https://pgjdc.org/gnjdata.php?cId=61"
+      ],
+      "note": ""
+    },
+    {
+      "name": "Ruby",
+      "slug": "ruby",
+      "level": "gem",
+      "parent": "corundum",
+      "menuGem": true,
+      "aliases": [],
+      "species": "Corundum",
+      "foundInPakistan": true,
+      "pakistanSource": "https://gia.edu/gems-gemology/fall-1982-gemstones-pakistan-gubelin",
+      "sources": [
+        "https://www.gia.edu/ruby",
+        "https://gia.edu/gems-gemology/fall-1982-gemstones-pakistan-gubelin",
+        "https://www.mindat.org/loc-7058.html"
+      ],
+      "note": "Marble-hosted. Mindat now places the Aliabad and Ganish mines in Nagar District, not Hunza District."
+    },
+    {
+      "name": "Star ruby",
+      "slug": "star-ruby",
+      "level": "type",
+      "parent": "ruby",
+      "menuGem": false,
+      "aliases": [],
+      "species": "Corundum",
+      "foundInPakistan": false,
+      "pakistanSource": null,
+      "sources": [
+        "https://www.gia.edu/gems-gemology-summary-guide-to-phenomenal-gems"
+      ],
+      "note": "Usually shows a six-rayed star. The Pakistani sources read do not describe star material. Pakistan occurrence not confirmed."
+    },
+    {
+      "name": "Sapphire",
+      "slug": "sapphire",
+      "level": "gem",
+      "parent": "corundum",
+      "menuGem": true,
+      "aliases": [],
+      "species": "Corundum",
+      "foundInPakistan": true,
+      "pakistanSource": "https://gia.edu/gems-gemology/fall-1982-gemstones-pakistan-gubelin",
+      "sources": [
+        "https://www.gia.edu/sapphire",
+        "https://www.gia.edu/sapphire-description",
+        "https://gia.edu/gems-gemology/fall-1982-gemstones-pakistan-gubelin",
+        "https://www.mindat.org/loc-7058.html"
+      ],
+      "note": "Color-level origin in Pakistan is confirmed only where shown on the type."
+    },
+    {
+      "name": "Blue sapphire",
+      "slug": "blue-sapphire",
+      "level": "type",
+      "parent": "sapphire",
+      "menuGem": false,
+      "aliases": [],
+      "species": "Corundum",
+      "foundInPakistan": false,
+      "pakistanSource": null,
+      "sources": [
+        "https://www.gia.edu/sapphire-description"
+      ],
+      "note": "Ranges from greenish to violetish blue. Pakistan occurrence not confirmed."
+    },
+    {
+      "name": "Pink sapphire",
+      "slug": "pink-sapphire",
+      "level": "type",
+      "parent": "sapphire",
+      "menuGem": false,
+      "aliases": [],
+      "species": "Corundum",
+      "foundInPakistan": false,
+      "pakistanSource": null,
+      "sources": [
+        "https://www.gia.edu/sapphire-description"
+      ],
+      "note": "One of the fancy colors. Pakistan occurrence not confirmed."
+    },
+    {
+      "name": "Yellow sapphire",
+      "slug": "yellow-sapphire",
+      "level": "type",
+      "parent": "sapphire",
+      "menuGem": false,
+      "aliases": [],
+      "species": "Corundum",
+      "foundInPakistan": false,
+      "pakistanSource": null,
+      "sources": [
+        "https://www.gia.edu/sapphire-description"
+      ],
+      "note": "One of the fancy colors. Pakistan occurrence not confirmed."
+    },
+    {
+      "name": "Orange sapphire",
+      "slug": "orange-sapphire",
+      "level": "type",
+      "parent": "sapphire",
+      "menuGem": false,
+      "aliases": [],
+      "species": "Corundum",
+      "foundInPakistan": false,
+      "pakistanSource": null,
+      "sources": [
+        "https://www.gia.edu/sapphire-description"
+      ],
+      "note": "One of the fancy colors. Pakistan occurrence not confirmed."
+    },
+    {
+      "name": "Purple sapphire",
+      "slug": "purple-sapphire",
+      "level": "type",
+      "parent": "sapphire",
+      "menuGem": false,
+      "aliases": [],
+      "species": "Corundum",
+      "foundInPakistan": false,
+      "pakistanSource": null,
+      "sources": [
+        "https://www.gia.edu/sapphire-description",
+        "https://my.gia.edu/ongoing-research/sapphires-reportedly-from-the-batakundi-basil-area",
+        "https://archive.gia.edu/doc/batakundi_sapphire.pdf"
+      ],
+      "note": "A GIA report describes purple stones only as \"reportedly\" from Batakundi/Basil, so origin stays open. The color comes from a search excerpt of its PDF. Pakistan occurrence not confirmed."
+    },
+    {
+      "name": "Green sapphire",
+      "slug": "green-sapphire",
+      "level": "type",
+      "parent": "sapphire",
+      "menuGem": false,
+      "aliases": [],
+      "species": "Corundum",
+      "foundInPakistan": false,
+      "pakistanSource": null,
+      "sources": [
+        "https://www.gia.edu/sapphire-description"
+      ],
+      "note": "One of the fancy colors. Pakistan occurrence not confirmed."
+    },
+    {
+      "name": "White sapphire",
+      "slug": "white-sapphire",
+      "level": "type",
+      "parent": "sapphire",
+      "menuGem": false,
+      "aliases": [
+        "colorless sapphire"
+      ],
+      "species": "Corundum",
+      "foundInPakistan": false,
+      "pakistanSource": null,
+      "sources": [
+        "https://www.gia.edu/sapphire-description"
+      ],
+      "note": "The pure, colorless form of corundum. Pakistan occurrence not confirmed."
+    },
+    {
+      "name": "Padparadscha sapphire",
+      "slug": "padparadscha-sapphire",
+      "level": "type",
+      "parent": "sapphire",
+      "menuGem": false,
+      "aliases": [
+        "padparadscha"
+      ],
+      "species": "Corundum",
+      "foundInPakistan": false,
+      "pakistanSource": null,
+      "sources": [
+        "https://www.gia.edu/sapphire-description",
+        "https://www.gia.edu/gia-faq-sapphire-real-padparadscha",
+        "https://www.gemsociety.org/gems/padparadscha-sapphire/"
+      ],
+      "note": "Pinkish orange. The lab committee (LMHC) definition also limits treatment; its sheet was not opened, so confirm exact wording before use. Pakistan occurrence not confirmed."
+    },
+    {
+      "name": "Star sapphire",
+      "slug": "star-sapphire",
+      "level": "type",
+      "parent": "sapphire",
+      "menuGem": false,
+      "aliases": [],
+      "species": "Corundum",
+      "foundInPakistan": false,
+      "pakistanSource": null,
+      "sources": [
+        "https://www.gia.edu/sapphire-description"
+      ],
+      "note": "Six-rayed star on a cabochon. Pakistan occurrence not confirmed."
+    },
+    {
+      "name": "Color-change sapphire",
+      "slug": "color-change-sapphire",
+      "level": "type",
+      "parent": "sapphire",
+      "menuGem": false,
+      "aliases": [],
+      "species": "Corundum",
+      "foundInPakistan": false,
+      "pakistanSource": null,
+      "sources": [
+        "https://www.gia.edu/sapphire-description"
+      ],
+      "note": "Most often blue in daylight and purple under incandescent light. Pakistan occurrence not confirmed."
+    },
+    {
+      "name": "Parti-colored sapphire",
+      "slug": "parti-colored-sapphire",
+      "level": "type",
+      "parent": "sapphire",
+      "menuGem": false,
+      "aliases": [
+        "bi-color sapphire"
+      ],
+      "species": "Corundum",
+      "foundInPakistan": false,
+      "pakistanSource": null,
+      "sources": [
+        "https://www.gia.edu/sapphire-description"
+      ],
+      "note": "Added from GIA. Several colors in one stone. Pakistan occurrence not confirmed."
+    },
+    {
+      "name": "Black sapphire",
+      "slug": "black-sapphire",
+      "level": "type",
+      "parent": "sapphire",
+      "menuGem": false,
+      "aliases": [],
+      "species": "Corundum",
+      "foundInPakistan": false,
+      "pakistanSource": null,
+      "sources": [
+        "https://www.gia.edu/sapphire-description"
+      ],
+      "note": "Added from GIA, which lists gray, black and brown sapphire. Pakistan occurrence not confirmed."
+    },
+    {
+      "name": "Tourmaline",
+      "slug": "tourmaline-family",
+      "level": "family",
+      "parent": null,
+      "menuGem": false,
+      "aliases": [],
+      "species": "Tourmaline group",
+      "foundInPakistan": true,
+      "pakistanSource": "https://www.mindat.org/locentries.php?m=4003&p=14323",
+      "sources": [
+        "https://www.gia.edu/tourmaline",
+        "https://www.gia.edu/tourmaline-description"
+      ],
+      "note": "A group of species, not one mineral."
+    },
+    {
+      "name": "Tourmaline",
+      "slug": "tourmaline",
+      "level": "gem",
+      "parent": "tourmaline-family",
+      "menuGem": true,
+      "aliases": [],
+      "species": "Tourmaline group",
+      "foundInPakistan": true,
+      "pakistanSource": "https://www.mindat.org/loc-2533.html",
+      "sources": [
+        "https://www.gia.edu/tourmaline-description",
+        "https://www.mindat.org/loc-2533.html",
+        "https://pgjdc.org/gnjdata.php?cId=61"
+      ],
+      "note": "Mindat calls Stak Nala the best-known tourmaline pegmatite in Pakistan."
+    },
+    {
+      "name": "Rubellite",
+      "slug": "rubellite",
+      "level": "type",
+      "parent": "tourmaline",
+      "menuGem": false,
+      "aliases": [],
+      "species": "Tourmaline group (usually elbaite)",
+      "foundInPakistan": true,
+      "pakistanSource": "https://www.mindat.org/loc-2533.html",
+      "sources": [
+        "https://www.gia.edu/tourmaline-description",
+        "https://www.gia.edu/gia-gem-project-tourmaline"
+      ],
+      "note": "Trade name for pink to red. Traders disagree on whether pink qualifies. Mindat notes red hues at Stak Nala, without using this name."
+    },
+    {
+      "name": "Indicolite",
+      "slug": "indicolite",
+      "level": "type",
+      "parent": "tourmaline",
+      "menuGem": false,
+      "aliases": [
+        "indigolite"
+      ],
+      "species": "Tourmaline group (usually elbaite)",
+      "foundInPakistan": true,
+      "pakistanSource": "https://www.mindat.org/loc-218428.html",
+      "sources": [
+        "https://www.gia.edu/tourmaline-description",
+        "https://www.gia.edu/gia-gem-project-tourmaline"
+      ],
+      "note": "Trade name for dark blue to greenish blue. Mindat says most blue material labeled Stak Nala really comes from Chamachhu."
+    },
+    {
+      "name": "Paraíba tourmaline",
+      "slug": "paraiba-tourmaline",
+      "level": "type",
+      "parent": "tourmaline",
+      "menuGem": false,
+      "aliases": [
+        "copper-bearing tourmaline"
+      ],
+      "species": "Tourmaline group",
+      "foundInPakistan": false,
+      "pakistanSource": null,
+      "sources": [
+        "https://www.gia.edu/tourmaline",
+        "https://www.gia.edu/tourmaline-description"
+      ],
+      "note": "Intense blue to green colored by copper, first known from Paraíba state, Brazil. Pakistan occurrence not confirmed."
+    },
+    {
+      "name": "Verdelite",
+      "slug": "verdelite",
+      "level": "type",
+      "parent": "tourmaline",
+      "menuGem": false,
+      "aliases": [],
+      "species": "Elbaite",
+      "foundInPakistan": true,
+      "pakistanSource": "https://www.mindat.org/loc-2533.html",
+      "sources": [
+        "https://www.gia.edu/gia-gem-project-tourmaline",
+        "https://www.gia.edu/gia-news-research/glory-green-gems"
+      ],
+      "note": "Green elbaite. Mindat notes green dominates at Stak Nala, without using this name."
+    },
+    {
+      "name": "Chrome tourmaline",
+      "slug": "chrome-tourmaline",
+      "level": "type",
+      "parent": "tourmaline",
+      "menuGem": false,
+      "aliases": [],
+      "species": "Dravite or uvite",
+      "foundInPakistan": false,
+      "pakistanSource": null,
+      "sources": [
+        "https://www.gia.edu/tourmaline-description"
+      ],
+      "note": "Intense green. GIA says the color is mostly from vanadium despite the name. Pakistan occurrence not confirmed."
+    },
+    {
+      "name": "Watermelon tourmaline",
+      "slug": "watermelon-tourmaline",
+      "level": "type",
+      "parent": "tourmaline",
+      "menuGem": false,
+      "aliases": [],
+      "species": "Tourmaline group",
+      "foundInPakistan": false,
+      "pakistanSource": null,
+      "sources": [
+        "https://www.gia.edu/tourmaline",
+        "https://www.gia.edu/tourmaline-description"
+      ],
+      "note": "Pink center with a green rim. Pakistan occurrence not confirmed."
+    },
+    {
+      "name": "Bi-color tourmaline",
+      "slug": "bi-color-tourmaline",
+      "level": "type",
+      "parent": "tourmaline",
+      "menuGem": false,
+      "aliases": [
+        "parti-colored tourmaline"
+      ],
+      "species": "Tourmaline group",
+      "foundInPakistan": false,
+      "pakistanSource": null,
+      "sources": [
+        "https://www.gia.edu/tourmaline-description"
+      ],
+      "note": "Two or more distinct colors. GIA says parti-colored. Pakistan occurrence not confirmed."
+    },
+    {
+      "name": "Cat's-eye tourmaline",
+      "slug": "cats-eye-tourmaline",
+      "level": "type",
+      "parent": "tourmaline",
+      "menuGem": false,
+      "aliases": [],
+      "species": "Tourmaline group",
+      "foundInPakistan": false,
+      "pakistanSource": null,
+      "sources": [
+        "https://www.gia.edu/tourmaline-description"
+      ],
+      "note": "Added from GIA. Chatoyant cabochon. Pakistan occurrence not confirmed."
+    },
+    {
+      "name": "Savannah tourmaline",
+      "slug": "savannah-tourmaline",
+      "level": "type",
+      "parent": "tourmaline",
+      "menuGem": false,
+      "aliases": [],
+      "species": "Dravite-uvite mixture",
+      "foundInPakistan": false,
+      "pakistanSource": null,
+      "sources": [
+        "https://www.gia.edu/tourmaline-description"
+      ],
+      "note": "Added from GIA. Bright yellow, iron-colored. Pakistan occurrence not confirmed."
+    },
+    {
+      "name": "Elbaite",
+      "slug": "elbaite",
+      "level": "type",
+      "parent": "tourmaline",
+      "menuGem": false,
+      "aliases": [],
+      "species": "Elbaite",
+      "foundInPakistan": true,
+      "pakistanSource": "https://www.mindat.org/locentry-43200.html",
+      "sources": [
+        "https://www.mindat.org/min-1364.html",
+        "https://www.gia.edu/tourmaline-description"
+      ],
+      "note": "Added species. Widest color range. Recorded at Stak Nala."
+    },
+    {
+      "name": "Liddicoatite",
+      "slug": "liddicoatite",
+      "level": "type",
+      "parent": "tourmaline",
+      "menuGem": false,
+      "aliases": [],
+      "species": "Liddicoatite (name as used by GIA; IMA form not checked)",
+      "foundInPakistan": false,
+      "pakistanSource": null,
+      "sources": [
+        "https://www.gia.edu/tourmaline-description"
+      ],
+      "note": "Added species. Calcium-rich with zoned patterns. Pakistan occurrence not confirmed."
+    },
+    {
+      "name": "Schorl",
+      "slug": "schorl",
+      "level": "type",
+      "parent": "tourmaline",
+      "menuGem": false,
+      "aliases": [],
+      "species": "Schorl",
+      "foundInPakistan": true,
+      "pakistanSource": "https://www.mindat.org/loc-231789.html",
+      "sources": [
+        "https://www.mindat.org/min-3578.html",
+        "https://www.gia.edu/tourmaline-description"
+      ],
+      "note": "Black, iron-rich, the most common tourmaline. Recorded at Khaltaro and the Alchuri clefts."
+    },
+    {
+      "name": "Dravite",
+      "slug": "dravite",
+      "level": "type",
+      "parent": "tourmaline",
+      "menuGem": false,
+      "aliases": [],
+      "species": "Dravite",
+      "foundInPakistan": false,
+      "pakistanSource": null,
+      "sources": [
+        "https://www.mindat.org/min-1318.html",
+        "https://www.gia.edu/tourmaline-description"
+      ],
+      "note": "Sodium-magnesium species. Pakistan occurrence not confirmed."
+    },
+    {
+      "name": "Garnet",
+      "slug": "garnet-family",
+      "level": "family",
+      "parent": null,
+      "menuGem": false,
+      "aliases": [],
+      "species": "Garnet group",
+      "foundInPakistan": true,
+      "pakistanSource": "https://www.mindat.org/locentry-863002.html",
+      "sources": [
+        "https://www.gia.edu/garnet",
+        "https://www.gia.edu/garnet-description"
+      ],
+      "note": ""
+    },
+    {
+      "name": "Garnet",
+      "slug": "garnet",
+      "level": "gem",
+      "parent": "garnet-family",
+      "menuGem": true,
+      "aliases": [],
+      "species": "Garnet group",
+      "foundInPakistan": true,
+      "pakistanSource": "https://www.mindat.org/locentry-863002.html",
+      "sources": [
+        "https://www.gia.edu/garnet-description",
+        "https://www.mindat.org/locentry-863002.html",
+        "http://www.palagems.com/pakistanoverview"
+      ],
+      "note": ""
+    },
+    {
+      "name": "Almandine",
+      "slug": "almandine",
+      "level": "type",
+      "parent": "garnet",
+      "menuGem": false,
+      "aliases": [
+        "almandite"
+      ],
+      "species": "Almandine",
+      "foundInPakistan": true,
+      "pakistanSource": "https://www.mindat.org/loc-156278.html",
+      "sources": [
+        "https://www.mindat.org/min-452.html",
+        "https://www.gia.edu/garnet-description"
+      ],
+      "note": "Mindat records Dassu; Shigar Valley material is logged as an almandine-spessartine series."
+    },
+    {
+      "name": "Pyrope",
+      "slug": "pyrope",
+      "level": "type",
+      "parent": "garnet",
+      "menuGem": false,
+      "aliases": [],
+      "species": "Pyrope",
+      "foundInPakistan": false,
+      "pakistanSource": null,
+      "sources": [
+        "https://www.mindat.org/min-3321.html",
+        "https://www.gia.edu/garnet-description"
+      ],
+      "note": "Pakistan occurrence not confirmed."
+    },
+    {
+      "name": "Rhodolite",
+      "slug": "rhodolite",
+      "level": "type",
+      "parent": "garnet",
+      "menuGem": false,
+      "aliases": [],
+      "species": "Pyrope-almandine",
+      "foundInPakistan": false,
+      "pakistanSource": null,
+      "sources": [
+        "https://www.gia.edu/garnet-description"
+      ],
+      "note": "Purple-red garnet. Mixed composition is standard gemology; the page read does not state the formula. Pakistan occurrence not confirmed."
+    },
+    {
+      "name": "Spessartine",
+      "slug": "spessartine",
+      "level": "type",
+      "parent": "garnet",
+      "menuGem": false,
+      "aliases": [
+        "spessartite"
+      ],
+      "species": "Spessartine",
+      "foundInPakistan": true,
+      "pakistanSource": "https://www.mindat.org/locentry-863002.html",
+      "sources": [
+        "https://www.mindat.org/min-3725.html",
+        "https://www.gia.edu/garnet-description"
+      ],
+      "note": "Orange garnet. Recorded at Dassu and the Namlook Mine."
+    },
+    {
+      "name": "Grossular",
+      "slug": "grossular",
+      "level": "type",
+      "parent": "garnet",
+      "menuGem": false,
+      "aliases": [
+        "grossularite"
+      ],
+      "species": "Grossular",
+      "foundInPakistan": false,
+      "pakistanSource": null,
+      "sources": [
+        "https://www.mindat.org/min-1755.html",
+        "https://www.gia.edu/garnet-description"
+      ],
+      "note": "Pakistan occurrence not confirmed."
+    },
+    {
+      "name": "Tsavorite",
+      "slug": "tsavorite",
+      "level": "subtype",
+      "parent": "grossular",
+      "menuGem": false,
+      "aliases": [],
+      "species": "Grossular",
+      "foundInPakistan": false,
+      "pakistanSource": null,
+      "sources": [
+        "https://www.gia.edu/garnet-description",
+        "https://www.gia.edu/gia-gem-project-garnet"
+      ],
+      "note": "Green grossular. Pakistan occurrence not confirmed."
+    },
+    {
+      "name": "Hessonite",
+      "slug": "hessonite",
+      "level": "subtype",
+      "parent": "grossular",
+      "menuGem": false,
+      "aliases": [],
+      "species": "Grossular",
+      "foundInPakistan": false,
+      "pakistanSource": null,
+      "sources": [
+        "https://www.gia.edu/garnet/buyers-guide",
+        "https://www.gia.edu/gia-gem-project-garnet",
+        "https://gia.edu/doc/garnet-grossular-hessonite-33293.pdf"
+      ],
+      "note": "Orange to brownish red grossular. Pakistan occurrence not confirmed."
+    },
+    {
+      "name": "Andradite",
+      "slug": "andradite",
+      "level": "type",
+      "parent": "garnet",
+      "menuGem": false,
+      "aliases": [],
+      "species": "Andradite",
+      "foundInPakistan": true,
+      "pakistanSource": "https://iris.cnr.it/handle/20.500.14243/295489",
+      "sources": [
+        "https://www.mindat.org/min-223.html",
+        "https://www.gia.edu/garnet-description"
+      ],
+      "note": "Recorded through the demantoid study at Muslim Bagh."
+    },
+    {
+      "name": "Demantoid",
+      "slug": "demantoid",
+      "level": "subtype",
+      "parent": "andradite",
+      "menuGem": false,
+      "aliases": [],
+      "species": "Andradite",
+      "foundInPakistan": true,
+      "pakistanSource": "https://iris.cnr.it/handle/20.500.14243/295489",
+      "sources": [
+        "https://www.gia.edu/garnet-description",
+        "https://iris.cnr.it/handle/20.500.14243/295489"
+      ],
+      "note": "Green andradite. A 2015 Journal of Gemmology paper covers Balochistan stones, from Muslim Bagh, usually under 1 ct."
+    },
+    {
+      "name": "Uvarovite",
+      "slug": "uvarovite",
+      "level": "type",
+      "parent": "garnet",
+      "menuGem": false,
+      "aliases": [],
+      "species": "Uvarovite",
+      "foundInPakistan": false,
+      "pakistanSource": null,
+      "sources": [
+        "https://www.gia.edu/garnet-description"
+      ],
+      "note": "Added from GIA. Green, usually too small to cut. Pakistan occurrence not confirmed."
+    },
+    {
+      "name": "Color-change garnet",
+      "slug": "color-change-garnet",
+      "level": "type",
+      "parent": "garnet",
+      "menuGem": false,
+      "aliases": [],
+      "species": "Garnet group",
+      "foundInPakistan": false,
+      "pakistanSource": null,
+      "sources": [
+        "https://www.gia.edu/garnet-description"
+      ],
+      "note": "Added from GIA. Shows a change like alexandrite. Pakistan occurrence not confirmed."
+    },
+    {
+      "name": "Topaz",
+      "slug": "topaz-family",
+      "level": "family",
+      "parent": null,
+      "menuGem": false,
+      "aliases": [],
+      "species": "Topaz",
+      "foundInPakistan": true,
+      "pakistanSource": "https://www.mindat.org/locentries.php?m=3996&p=14323",
+      "sources": [
+        "https://www.mindat.org/min-3996.html",
+        "https://www.gia.edu/topaz"
+      ],
+      "note": ""
+    },
+    {
+      "name": "Topaz",
+      "slug": "topaz",
+      "level": "gem",
+      "parent": "topaz-family",
+      "menuGem": true,
+      "aliases": [],
+      "species": "Topaz",
+      "foundInPakistan": true,
+      "pakistanSource": "https://gia.edu/gems-gemology/fall-1986-pink-topaz-gubelin",
+      "sources": [
+        "https://www.gia.edu/topaz-description",
+        "https://gia.edu/gems-gemology/fall-1986-pink-topaz-gubelin",
+        "https://pgjdc.org/gnjdata.php?cId=61"
+      ],
+      "note": "Katlang is the key Pakistani deposit."
+    },
+    {
+      "name": "Imperial topaz",
+      "slug": "imperial-topaz",
+      "level": "type",
+      "parent": "topaz",
+      "menuGem": false,
+      "aliases": [],
+      "species": "Topaz",
+      "foundInPakistan": false,
+      "pakistanSource": null,
+      "sources": [
+        "https://www.gia.edu/topaz-description"
+      ],
+      "note": "Medium reddish orange to orange-red. Dealers apply the name to Katlang stones, but the 1986 G&G abstract names only pink, reddish brown, tan and colorless there. Pakistan occurrence not confirmed."
+    },
+    {
+      "name": "Golden / sherry topaz",
+      "slug": "sherry-topaz",
+      "level": "type",
+      "parent": "topaz",
+      "menuGem": false,
+      "aliases": [
+        "golden topaz",
+        "precious topaz"
+      ],
+      "species": "Topaz",
+      "foundInPakistan": true,
+      "pakistanSource": "https://pgjdc.org/gnjdata.php?cId=61",
+      "sources": [
+        "https://www.gia.edu/topaz-description",
+        "https://pgjdc.org/gnjdata.php?cId=61"
+      ],
+      "note": "Yellowish brown to orange. PGJDC names Shigar and Goyungo for golden topaz."
+    },
+    {
+      "name": "Pink topaz",
+      "slug": "pink-topaz",
+      "level": "type",
+      "parent": "topaz",
+      "menuGem": false,
+      "aliases": [],
+      "species": "Topaz",
+      "foundInPakistan": true,
+      "pakistanSource": "https://gia.edu/gems-gemology/fall-1986-pink-topaz-gubelin",
+      "sources": [
+        "https://www.gia.edu/topaz-description",
+        "https://gia.edu/gems-gemology/fall-1986-pink-topaz-gubelin",
+        "https://rruff.geo.arizona.edu/doclib/MinMag/Volume_43/43-325-175.htm"
+      ],
+      "note": "Crystals up to 3 cm in calcite veins north of Katlang. Pink comes mainly from chromium, per a 1986 G&G paper."
+    },
+    {
+      "name": "Blue topaz",
+      "slug": "blue-topaz",
+      "level": "type",
+      "parent": "topaz",
+      "menuGem": false,
+      "aliases": [],
+      "species": "Topaz",
+      "foundInPakistan": false,
+      "pakistanSource": null,
+      "sources": [
+        "https://www.gia.edu/topaz-description",
+        "https://www.gia.edu/topaz"
+      ],
+      "note": "GIA says the blue is almost always from treatment, so disclose it. Pakistan occurrence not confirmed."
+    },
+    {
+      "name": "Colorless topaz",
+      "slug": "colorless-topaz",
+      "level": "type",
+      "parent": "topaz",
+      "menuGem": false,
+      "aliases": [
+        "white topaz"
+      ],
+      "species": "Topaz",
+      "foundInPakistan": true,
+      "pakistanSource": "https://gia.edu/gems-gemology/fall-1986-pink-topaz-gubelin",
+      "sources": [
+        "https://www.gia.edu/topaz-description",
+        "https://gia.edu/gems-gemology/fall-1986-pink-topaz-gubelin",
+        "https://pgjdc.org/gnjdata.php?cId=61"
+      ],
+      "note": "Reported at Katlang, where G&G says irradiation and heat may improve it, so disclose treatment. PGJDC calls it white."
+    },
+    {
+      "name": "Feldspar",
+      "slug": "feldspar",
+      "level": "family",
+      "parent": null,
+      "menuGem": false,
+      "aliases": [],
+      "species": "Feldspar group",
+      "foundInPakistan": true,
+      "pakistanSource": "https://www.mindat.org/locentry-862959.html",
+      "sources": [
+        "https://www.gia.edu/moonstone-description",
+        "https://www.gia.edu/sunstone-description",
+        "https://www.mindat.org/article.php/1852/The+Feldspars"
+      ],
+      "note": "Pakistan evidence covers specimen albite and microcline, not the gem types below."
+    },
+    {
+      "name": "Moonstone",
+      "slug": "moonstone",
+      "level": "gem",
+      "parent": "feldspar",
+      "menuGem": false,
+      "aliases": [],
+      "species": "Orthoclase intergrown with albite",
+      "foundInPakistan": false,
+      "pakistanSource": null,
+      "sources": [
+        "https://www.gia.edu/moonstone-description",
+        "https://www.gia.edu/moonstone"
+      ],
+      "note": "Wikipedia lists it for Gilgit-Baltistan with no approved source behind it. Pakistan occurrence not confirmed."
+    },
+    {
+      "name": "Sunstone",
+      "slug": "sunstone",
+      "level": "gem",
+      "parent": "feldspar",
+      "menuGem": false,
+      "aliases": [],
+      "species": "Plagioclase or orthoclase",
+      "foundInPakistan": false,
+      "pakistanSource": null,
+      "sources": [
+        "https://www.gia.edu/sunstone",
+        "https://www.gia.edu/sunstone-description"
+      ],
+      "note": "Sparkle comes from small flat inclusions. Pakistan occurrence not confirmed."
+    },
+    {
+      "name": "Labradorite",
+      "slug": "labradorite",
+      "level": "gem",
+      "parent": "feldspar",
+      "menuGem": false,
+      "aliases": [],
+      "species": "Plagioclase feldspar",
+      "foundInPakistan": false,
+      "pakistanSource": null,
+      "sources": [
+        "https://www.gia.edu/moonstone-description",
+        "https://www.mindat.org/gm/2308"
+      ],
+      "note": "Mindat treats feldspar variety names inconsistently. Pakistan occurrence not confirmed."
+    },
+    {
+      "name": "Rainbow moonstone",
+      "slug": "rainbow-moonstone",
+      "level": "type",
+      "parent": "labradorite",
+      "menuGem": false,
+      "aliases": [],
+      "species": "Plagioclase feldspar",
+      "foundInPakistan": false,
+      "pakistanSource": null,
+      "sources": [
+        "https://www.gia.edu/moonstone-description"
+      ],
+      "note": "Added from GIA. A trade name: it is transparent labradorite, not true moonstone. Pakistan occurrence not confirmed."
+    },
+    {
+      "name": "Amazonite",
+      "slug": "amazonite",
+      "level": "gem",
+      "parent": "feldspar",
+      "menuGem": false,
+      "aliases": [],
+      "species": "Microcline",
+      "foundInPakistan": false,
+      "pakistanSource": null,
+      "sources": [
+        "https://www.mindat.org/article.php/1852/The+Feldspars",
+        "https://www.mindat.org/min-2704.html"
+      ],
+      "note": "Green to blue microcline. No GIA encyclopedia page exists for it. Pakistan occurrence not confirmed."
+    },
+    {
+      "name": "Spodumene",
+      "slug": "spodumene",
+      "level": "family",
+      "parent": null,
+      "menuGem": false,
+      "aliases": [],
+      "species": "Spodumene",
+      "foundInPakistan": true,
+      "pakistanSource": "https://www.mindat.org/locentry-951272.html",
+      "sources": [
+        "https://www.mindat.org/min-3733.html",
+        "https://www.gia.edu/kunzite"
+      ],
+      "note": "Recorded from Drot Valley, Astore. A Mindat article warns of irradiated green material and Afghan stones sold as Pakistani."
+    },
+    {
+      "name": "Kunzite",
+      "slug": "kunzite",
+      "level": "gem",
+      "parent": "spodumene",
+      "menuGem": false,
+      "aliases": [],
+      "species": "Spodumene",
+      "foundInPakistan": false,
+      "pakistanSource": null,
+      "sources": [
+        "https://www.gia.edu/kunzite",
+        "https://www.mindat.org/min-2289.html",
+        "https://www.mindat.org/locentry-374296.html"
+      ],
+      "note": "Mindat has one Chitral entry, but its own Chitral page doubts it. Pakistan occurrence not confirmed."
+    },
+    {
+      "name": "Hiddenite",
+      "slug": "hiddenite",
+      "level": "gem",
+      "parent": "spodumene",
+      "menuGem": false,
+      "aliases": [],
+      "species": "Spodumene",
+      "foundInPakistan": false,
+      "pakistanSource": null,
+      "sources": [
+        "https://www.gia.edu/kunzite",
+        "https://www.mindat.org/min-3733.html"
+      ],
+      "note": "Green spodumene. Pakistan occurrence not confirmed."
+    },
+    {
+      "name": "Triphane",
+      "slug": "triphane",
+      "level": "gem",
+      "parent": "spodumene",
+      "menuGem": false,
+      "aliases": [],
+      "species": "Spodumene",
+      "foundInPakistan": false,
+      "pakistanSource": null,
+      "sources": [
+        "https://www.gia.edu/kunzite"
+      ],
+      "note": "Added from GIA. Yellow spodumene. Pakistan occurrence not confirmed."
+    },
+    {
+      "name": "Chrysoberyl",
+      "slug": "chrysoberyl",
+      "level": "family",
+      "parent": null,
+      "menuGem": false,
+      "aliases": [],
+      "species": "Chrysoberyl",
+      "foundInPakistan": false,
+      "pakistanSource": null,
+      "sources": [
+        "https://www.mindat.org/min-1039.html",
+        "https://www.gia.edu/alexandrite"
+      ],
+      "note": "Pakistan occurrence not confirmed."
+    },
+    {
+      "name": "Alexandrite",
+      "slug": "alexandrite",
+      "level": "gem",
+      "parent": "chrysoberyl",
+      "menuGem": false,
+      "aliases": [],
+      "species": "Chrysoberyl",
+      "foundInPakistan": false,
+      "pakistanSource": null,
+      "sources": [
+        "https://www.gia.edu/alexandrite",
+        "https://www.mindat.org/min-1039.html"
+      ],
+      "note": "Rare color-change chrysoberyl. Pakistan occurrence not confirmed."
+    },
+    {
+      "name": "Cat's-eye alexandrite",
+      "slug": "cats-eye-alexandrite",
+      "level": "type",
+      "parent": "alexandrite",
+      "menuGem": false,
+      "aliases": [],
+      "species": "Chrysoberyl",
+      "foundInPakistan": false,
+      "pakistanSource": null,
+      "sources": [
+        "https://www.gia.edu/gems-gemology/winter-2017-labnotes-cats-eye-alexandrite-unique-inclusion-pattern",
+        "https://www.gia.edu/gems-gemology-summary-guide-to-phenomenal-gems"
+      ],
+      "note": "Added from GIA. Color change plus chatoyancy. Pakistan occurrence not confirmed."
+    },
+    {
+      "name": "Cat's-eye chrysoberyl",
+      "slug": "cats-eye-chrysoberyl",
+      "level": "gem",
+      "parent": "chrysoberyl",
+      "menuGem": false,
+      "aliases": [
+        "cymophane",
+        "cat's-eye"
+      ],
+      "species": "Chrysoberyl",
+      "foundInPakistan": false,
+      "pakistanSource": null,
+      "sources": [
+        "https://www.gia.edu/gems-gemology-summary-guide-to-phenomenal-gems",
+        "https://www.mindat.org/min-1039.html"
+      ],
+      "note": "Unqualified \"cat's-eye\" means chrysoberyl in the trade. Pakistan occurrence not confirmed."
+    },
+    {
+      "name": "Zoisite",
+      "slug": "zoisite",
+      "level": "family",
+      "parent": null,
+      "menuGem": false,
+      "aliases": [],
+      "species": "Zoisite",
+      "foundInPakistan": true,
+      "pakistanSource": "https://www.mindat.org/loc-2528.html",
+      "sources": [
+        "https://www.mindat.org/min-4430.html",
+        "https://www.gia.edu/gia-gem-project-various-gems-t-z"
+      ],
+      "note": "Mindat records attractive specimens from Alchuri."
+    },
+    {
+      "name": "Tanzanite",
+      "slug": "tanzanite",
+      "level": "gem",
+      "parent": "zoisite",
+      "menuGem": false,
+      "aliases": [],
+      "species": "Zoisite",
+      "foundInPakistan": false,
+      "pakistanSource": null,
+      "sources": [
+        "https://www.gia.edu/tanzanite",
+        "https://gemkids.gia.edu/gem/tanzanite"
+      ],
+      "note": "GIA gives one source, Merelani in Tanzania. Do not list as Pakistani. Pakistan occurrence not confirmed."
+    },
+    {
+      "name": "Spinel",
+      "slug": "spinel-family",
+      "level": "family",
+      "parent": null,
+      "menuGem": false,
+      "aliases": [],
+      "species": "Spinel",
+      "foundInPakistan": true,
+      "pakistanSource": "https://gia.edu/gems-gemology/fall-1982-gemstones-pakistan-gubelin",
+      "sources": [
+        "https://www.mindat.org/min-3729.html",
+        "https://www.gia.edu/spinel"
+      ],
+      "note": ""
+    },
+    {
+      "name": "Spinel",
+      "slug": "spinel",
+      "level": "gem",
+      "parent": "spinel-family",
+      "menuGem": true,
+      "aliases": [],
+      "species": "Spinel",
+      "foundInPakistan": true,
+      "pakistanSource": "https://gia.edu/gems-gemology/fall-1982-gemstones-pakistan-gubelin",
+      "sources": [
+        "https://www.gia.edu/spinel",
+        "https://gia.edu/gems-gemology/fall-1982-gemstones-pakistan-gubelin",
+        "https://www.mindat.org/loc-7058.html"
+      ],
+      "note": "Gem and specimen crystals occur in Hunza marble beds."
+    },
+    {
+      "name": "Red spinel",
+      "slug": "red-spinel",
+      "level": "type",
+      "parent": "spinel",
+      "menuGem": false,
+      "aliases": [],
+      "species": "Spinel",
+      "foundInPakistan": false,
+      "pakistanSource": null,
+      "sources": [
+        "https://www.gia.edu/spinel"
+      ],
+      "note": "Color not confirmed at type level for Pakistan. Pakistan occurrence not confirmed."
+    },
+    {
+      "name": "Pink spinel",
+      "slug": "pink-spinel",
+      "level": "type",
+      "parent": "spinel",
+      "menuGem": false,
+      "aliases": [],
+      "species": "Spinel",
+      "foundInPakistan": false,
+      "pakistanSource": null,
+      "sources": [
+        "https://www.gia.edu/spinel"
+      ],
+      "note": "Vivid pink is among the most valued colors. Pakistan occurrence not confirmed."
+    },
+    {
+      "name": "Orange spinel",
+      "slug": "orange-spinel",
+      "level": "type",
+      "parent": "spinel",
+      "menuGem": false,
+      "aliases": [],
+      "species": "Spinel",
+      "foundInPakistan": false,
+      "pakistanSource": null,
+      "sources": [
+        "https://www.gia.edu/spinel"
+      ],
+      "note": "Added from GIA. Pakistan occurrence not confirmed."
+    },
+    {
+      "name": "Cobalt blue spinel",
+      "slug": "cobalt-blue-spinel",
+      "level": "type",
+      "parent": "spinel",
+      "menuGem": false,
+      "aliases": [],
+      "species": "Spinel",
+      "foundInPakistan": false,
+      "pakistanSource": null,
+      "sources": [
+        "https://www.gia.edu/spinel"
+      ],
+      "note": "Added from GIA. Pakistan occurrence not confirmed."
+    },
+    {
+      "name": "Blue spinel",
+      "slug": "blue-spinel",
+      "level": "type",
+      "parent": "spinel",
+      "menuGem": false,
+      "aliases": [],
+      "species": "Spinel",
+      "foundInPakistan": false,
+      "pakistanSource": null,
+      "sources": [
+        "https://www.gia.edu/spinel"
+      ],
+      "note": "Added from GIA. Pakistan occurrence not confirmed."
+    },
+    {
+      "name": "Purple spinel",
+      "slug": "purple-spinel",
+      "level": "type",
+      "parent": "spinel",
+      "menuGem": false,
+      "aliases": [],
+      "species": "Spinel",
+      "foundInPakistan": false,
+      "pakistanSource": null,
+      "sources": [
+        "https://www.gia.edu/spinel"
+      ],
+      "note": "Added from GIA. Pakistan occurrence not confirmed."
+    },
+    {
+      "name": "Black spinel",
+      "slug": "black-spinel",
+      "level": "type",
+      "parent": "spinel",
+      "menuGem": false,
+      "aliases": [],
+      "species": "Spinel",
+      "foundInPakistan": false,
+      "pakistanSource": null,
+      "sources": [
+        "https://www.gia.edu/spinel"
+      ],
+      "note": "Added from GIA. Pakistan occurrence not confirmed."
+    },
+    {
+      "name": "Olivine",
+      "slug": "olivine",
+      "level": "family",
+      "parent": null,
+      "menuGem": false,
+      "aliases": [],
+      "species": "Forsterite (olivine group)",
+      "foundInPakistan": true,
+      "pakistanSource": "https://www.mindat.org/locentry-26316.html",
+      "sources": [
+        "https://www.mindat.org/min-1584.html",
+        "https://www.gia.edu/peridot-description"
+      ],
+      "note": ""
+    },
+    {
+      "name": "Peridot",
+      "slug": "peridot",
+      "level": "gem",
+      "parent": "olivine",
+      "menuGem": true,
+      "aliases": [],
+      "species": "Forsterite",
+      "foundInPakistan": true,
+      "pakistanSource": "https://www.gia.edu/peridot-description",
+      "sources": [
+        "https://www.gia.edu/peridot-description",
+        "https://www.mindat.org/locentry-26316.html",
+        "https://pgjdc.org/gnjdata.php?cId=61"
+      ],
+      "note": "GIA names Sappat, Kohistan. Mindat spells it Sapat Gali. PGJDC lists Kohistan."
+    },
+    {
+      "name": "Apatite",
+      "slug": "apatite-family",
+      "level": "family",
+      "parent": null,
+      "menuGem": false,
+      "aliases": [],
+      "species": "Apatite group",
+      "foundInPakistan": true,
+      "pakistanSource": "https://www.mindat.org/locentry-836876.html",
+      "sources": [
+        "https://www.mindat.org/min-32275.html",
+        "https://www.mindat.org/min-1572.html"
+      ],
+      "note": ""
+    },
+    {
+      "name": "Apatite",
+      "slug": "apatite",
+      "level": "gem",
+      "parent": "apatite-family",
+      "menuGem": true,
+      "aliases": [],
+      "species": "Fluorapatite (most common member)",
+      "foundInPakistan": true,
+      "pakistanSource": "https://www.mindat.org/locentry-836876.html",
+      "sources": [
+        "https://www.mindat.org/min-1572.html",
+        "https://www.mindat.org/loc-123425.html",
+        "http://www.palagems.com/pakistanoverview"
+      ],
+      "note": "No GIA encyclopedia page exists. Mindat records Shigar Valley and Chumar Bakhoor."
+    },
+    {
+      "name": "Zircon",
+      "slug": "zircon-family",
+      "level": "family",
+      "parent": null,
+      "menuGem": false,
+      "aliases": [],
+      "species": "Zircon",
+      "foundInPakistan": true,
+      "pakistanSource": "https://www.mindat.org/loc-51430.html",
+      "sources": [
+        "https://www.mindat.org/min-4421.html",
+        "https://www.gia.edu/zircon"
+      ],
+      "note": ""
+    },
+    {
+      "name": "Zircon",
+      "slug": "zircon",
+      "level": "gem",
+      "parent": "zircon-family",
+      "menuGem": false,
+      "aliases": [],
+      "species": "Zircon",
+      "foundInPakistan": true,
+      "pakistanSource": "https://www.mindat.org/loc-51430.html",
+      "sources": [
+        "https://www.gia.edu/zircon",
+        "https://www.mindat.org/min-4421.html",
+        "http://www.palagems.com/pakistanoverview"
+      ],
+      "note": "Mindat lists it at Zagi Mountain. A dealer overview names Chilas."
+    },
+    {
+      "name": "Fluorite",
+      "slug": "fluorite-family",
+      "level": "family",
+      "parent": null,
+      "menuGem": false,
+      "aliases": [],
+      "species": "Fluorite",
+      "foundInPakistan": true,
+      "pakistanSource": "https://www.mindat.org/locentries.php?m=1576&p=14323",
+      "sources": [
+        "https://www.mindat.org/min-1576.html"
+      ],
+      "note": ""
+    },
+    {
+      "name": "Fluorite",
+      "slug": "fluorite",
+      "level": "gem",
+      "parent": "fluorite-family",
+      "menuGem": false,
+      "aliases": [],
+      "species": "Fluorite",
+      "foundInPakistan": true,
+      "pakistanSource": "https://www.mindat.org/loc-123425.html",
+      "sources": [
+        "https://www.mindat.org/min-1576.html",
+        "https://www.mindat.org/loc-123425.html"
+      ],
+      "note": "Mostly a collector mineral. Soft for jewelry use."
+    },
+    {
+      "name": "Pink fluorite",
+      "slug": "pink-fluorite",
+      "level": "type",
+      "parent": "fluorite",
+      "menuGem": false,
+      "aliases": [],
+      "species": "Fluorite",
+      "foundInPakistan": true,
+      "pakistanSource": "https://www.mindat.org/loc-123425.html",
+      "sources": [
+        "https://www.mindat.org/loc-123425.html"
+      ],
+      "note": "Added. Mindat cites a 2007 Mineralogical Record article on Chumar Bakhoor."
+    },
+    {
+      "name": "Titanite",
+      "slug": "titanite-family",
+      "level": "family",
+      "parent": null,
+      "menuGem": false,
+      "aliases": [],
+      "species": "Titanite",
+      "foundInPakistan": true,
+      "pakistanSource": "https://www.mindat.org/locentry-11052.html",
+      "sources": [
+        "https://www.mindat.org/min-3977.html"
+      ],
+      "note": ""
+    },
+    {
+      "name": "Titanite",
+      "slug": "titanite",
+      "level": "gem",
+      "parent": "titanite-family",
+      "menuGem": false,
+      "aliases": [
+        "sphene"
+      ],
+      "species": "Titanite",
+      "foundInPakistan": true,
+      "pakistanSource": "https://www.mindat.org/locentry-11052.html",
+      "sources": [
+        "https://www.mindat.org/min-3977.html",
+        "https://www.mindat.org/locentry-836880.html",
+        "http://www.palagems.com/pakistanoverview"
+      ],
+      "note": "Sphene is the trade name. Mindat records Alchuri, Shigar Valley and Zagi Mountain."
+    },
+    {
+      "name": "Opal",
+      "slug": "opal-family",
+      "level": "family",
+      "parent": null,
+      "menuGem": false,
+      "aliases": [],
+      "species": "Opal (IMA status not checked)",
+      "foundInPakistan": false,
+      "pakistanSource": null,
+      "sources": [
+        "https://www.gia.edu/opal-description"
+      ],
+      "note": "Pakistan occurrence not confirmed."
+    },
+    {
+      "name": "Opal",
+      "slug": "opal",
+      "level": "gem",
+      "parent": "opal-family",
+      "menuGem": false,
+      "aliases": [],
+      "species": "Opal (IMA status not checked)",
+      "foundInPakistan": false,
+      "pakistanSource": null,
+      "sources": [
+        "https://www.gia.edu/opal-description",
+        "https://www.gia.edu/gem-encyclopedia"
+      ],
+      "note": "Pakistan occurrence not confirmed."
+    },
+    {
+      "name": "White opal",
+      "slug": "white-opal",
+      "level": "type",
+      "parent": "opal",
+      "menuGem": false,
+      "aliases": [
+        "light opal"
+      ],
+      "species": "Opal (IMA status not checked)",
+      "foundInPakistan": false,
+      "pakistanSource": null,
+      "sources": [
+        "https://www.gia.edu/opal-description"
+      ],
+      "note": "Added from GIA. Play-of-color on a light body. Pakistan occurrence not confirmed."
+    },
+    {
+      "name": "Black opal",
+      "slug": "black-opal",
+      "level": "type",
+      "parent": "opal",
+      "menuGem": false,
+      "aliases": [],
+      "species": "Opal (IMA status not checked)",
+      "foundInPakistan": false,
+      "pakistanSource": null,
+      "sources": [
+        "https://www.gia.edu/opal-description"
+      ],
+      "note": "Added from GIA. Play-of-color on a dark body. Pakistan occurrence not confirmed."
+    },
+    {
+      "name": "Fire opal",
+      "slug": "fire-opal",
+      "level": "type",
+      "parent": "opal",
+      "menuGem": false,
+      "aliases": [
+        "Mexican opal"
+      ],
+      "species": "Opal (IMA status not checked)",
+      "foundInPakistan": false,
+      "pakistanSource": null,
+      "sources": [
+        "https://www.gia.edu/opal-description"
+      ],
+      "note": "Added from GIA. Brown, yellow, orange or red body, often without play-of-color. Pakistan occurrence not confirmed."
+    },
+    {
+      "name": "Boulder opal",
+      "slug": "boulder-opal",
+      "level": "type",
+      "parent": "opal",
+      "menuGem": false,
+      "aliases": [],
+      "species": "Opal (IMA status not checked)",
+      "foundInPakistan": false,
+      "pakistanSource": null,
+      "sources": [
+        "https://www.gia.edu/opal-description"
+      ],
+      "note": "Added from GIA. Host rock is part of the finished gem. Pakistan occurrence not confirmed."
+    },
+    {
+      "name": "Crystal opal",
+      "slug": "crystal-opal",
+      "level": "type",
+      "parent": "opal",
+      "menuGem": false,
+      "aliases": [
+        "water opal"
+      ],
+      "species": "Opal (IMA status not checked)",
+      "foundInPakistan": false,
+      "pakistanSource": null,
+      "sources": [
+        "https://www.gia.edu/opal-description"
+      ],
+      "note": "Added from GIA. Clear body with strong play-of-color. Pakistan occurrence not confirmed."
+    },
+    {
+      "name": "Jade",
+      "slug": "jade",
+      "level": "family",
+      "parent": null,
+      "menuGem": false,
+      "aliases": [],
+      "species": "Jadeite or nephrite (generic term)",
+      "foundInPakistan": true,
+      "pakistanSource": "https://www.mindat.org/min-2881.html",
+      "sources": [
+        "https://www.gia.edu/jade",
+        "https://www.gia.edu/jade-description"
+      ],
+      "note": "A trade term covering two materials. GIA also allows some green omphacite."
+    },
+    {
+      "name": "Jadeite",
+      "slug": "jadeite",
+      "level": "gem",
+      "parent": "jade",
+      "menuGem": false,
+      "aliases": [],
+      "species": "Jadeite",
+      "foundInPakistan": false,
+      "pakistanSource": null,
+      "sources": [
+        "https://www.gia.edu/jade",
+        "https://www.gia.edu/jade-description"
+      ],
+      "note": "Rarer of the two. Pakistan occurrence not confirmed."
+    },
+    {
+      "name": "Nephrite",
+      "slug": "nephrite",
+      "level": "gem",
+      "parent": "jade",
+      "menuGem": false,
+      "aliases": [],
+      "species": "Actinolite-tremolite material; not a separate species",
+      "foundInPakistan": true,
+      "pakistanSource": "https://www.mindat.org/min-2881.html",
+      "sources": [
+        "https://www.gia.edu/jade",
+        "https://www.mindat.org/min-2881.html"
+      ],
+      "note": "Mindat lists Zhob District and the Suweer Lusht deposit, Chitral."
+    },
+    {
+      "name": "Lapis lazuli",
+      "slug": "lapis-lazuli-family",
+      "level": "family",
+      "parent": null,
+      "menuGem": false,
+      "aliases": [],
+      "species": "Rock; main mineral lazurite",
+      "foundInPakistan": true,
+      "pakistanSource": "https://www.mindat.org/locentry-1353738.html",
+      "sources": [
+        "https://www.gia.edu/lapis-lazuli/gem-research",
+        "https://www.mindat.org/min-2357.html"
+      ],
+      "note": ""
+    },
+    {
+      "name": "Lapis lazuli",
+      "slug": "lapis-lazuli",
+      "level": "gem",
+      "parent": "lapis-lazuli-family",
+      "menuGem": false,
+      "aliases": [],
+      "species": "Rock; main mineral lazurite",
+      "foundInPakistan": true,
+      "pakistanSource": "https://www.mindat.org/locentry-1353738.html",
+      "sources": [
+        "https://www.gia.edu/lapis-lazuli/gem-research",
+        "https://www.mindat.org/min-2357.html",
+        "https://www.mindat.org/locentry-1333851.html"
+      ],
+      "note": "Rock of lazurite, calcite and pyrite. Mindat records Mohmand District only; no gemological paper was found, and no Chagai record."
+    },
+    {
+      "name": "Turquoise",
+      "slug": "turquoise-family",
+      "level": "family",
+      "parent": null,
+      "menuGem": false,
+      "aliases": [],
+      "species": "Turquoise",
+      "foundInPakistan": false,
+      "pakistanSource": null,
+      "sources": [
+        "https://www.gia.edu/turquoise",
+        "https://www.mindat.org/min-4060.html"
+      ],
+      "note": "Pakistan occurrence not confirmed."
+    },
+    {
+      "name": "Turquoise",
+      "slug": "turquoise",
+      "level": "gem",
+      "parent": "turquoise-family",
+      "menuGem": false,
+      "aliases": [],
+      "species": "Turquoise",
+      "foundInPakistan": false,
+      "pakistanSource": null,
+      "sources": [
+        "https://www.gia.edu/turquoise",
+        "https://www.mindat.org/min-4060.html"
+      ],
+      "note": "Hydrated copper and aluminum phosphate. Wikipedia lists Balochistan with no approved source behind it. Pakistan occurrence not confirmed."
+    }
+  ],
+  "specimens": [
+    {
+      "name": "Actinolite",
+      "species": "Actinolite",
+      "mindat": "https://www.mindat.org/min-18.html",
+      "foundInPakistan": true,
+      "pakistanSource": "https://www.mindat.org/locentry-1428022.html",
+      "note": "Skardu Area."
+    },
+    {
+      "name": "Aegirine",
+      "species": "Aegirine",
+      "mindat": "https://www.mindat.org/min-31.html",
+      "foundInPakistan": true,
+      "pakistanSource": "https://www.mindat.org/locentry-241122.html",
+      "note": "Zagi Mountain."
+    },
+    {
+      "name": "Albite",
+      "species": "Albite",
+      "mindat": "https://www.mindat.org/min-96.html",
+      "foundInPakistan": true,
+      "pakistanSource": "https://www.mindat.org/locentry-40247.html",
+      "note": "Stak Nala; also Dassu."
+    },
+    {
+      "name": "Almandine",
+      "species": "Almandine",
+      "mindat": "https://www.mindat.org/min-452.html",
+      "foundInPakistan": true,
+      "pakistanSource": "https://www.mindat.org/loc-156278.html",
+      "note": "Dassu, Braldu Valley."
+    },
+    {
+      "name": "Amethyst (quartz)",
+      "species": "Quartz",
+      "mindat": "https://www.mindat.org/show.php?id=198",
+      "foundInPakistan": true,
+      "pakistanSource": "https://www.mindat.org/locentry-481854.html",
+      "note": "Sinkar; also Seyt village and Tormiq Valley."
+    },
+    {
+      "name": "Andradite (demantoid)",
+      "species": "Andradite",
+      "mindat": "https://www.mindat.org/min-223.html",
+      "foundInPakistan": true,
+      "pakistanSource": "https://iris.cnr.it/handle/20.500.14243/295489",
+      "note": "Muslim Bagh, Balochistan. Crystals are small."
+    },
+    {
+      "name": "Aquamarine (beryl)",
+      "species": "Beryl",
+      "mindat": "https://www.mindat.org/min-289.html",
+      "foundInPakistan": true,
+      "pakistanSource": "https://www.mindat.org/locentry-482029.html",
+      "note": "Haramosh Peak; also Chumar Bakhoor."
+    },
+    {
+      "name": "Astrophyllite",
+      "species": "Astrophyllite",
+      "mindat": "https://www.mindat.org/min-405.html",
+      "foundInPakistan": true,
+      "pakistanSource": "https://www.mindat.org/locentry-241125.html",
+      "note": "Zagi Mountain."
+    },
+    {
+      "name": "Azurite",
+      "species": "Azurite",
+      "mindat": "https://www.mindat.org/min-447.html",
+      "foundInPakistan": true,
+      "pakistanSource": "https://www.mindat.org/loc-206908.html",
+      "note": "Saindak, Chagai District."
+    },
+    {
+      "name": "Bastnäsite-(Ce)",
+      "species": "Bastnäsite-(Ce)",
+      "mindat": "https://www.mindat.org/min-560.html",
+      "foundInPakistan": true,
+      "pakistanSource": "https://www.mindat.org/locentry-241119.html",
+      "note": "Zagi Mountain, noted for fine crystals."
+    },
+    {
+      "name": "Beryl",
+      "species": "Beryl",
+      "mindat": "https://www.mindat.org/min-819.html",
+      "foundInPakistan": true,
+      "pakistanSource": "https://www.mindat.org/locentries.php?m=819&p=14323",
+      "note": "Includes Shengus and Nyet Bruk records."
+    },
+    {
+      "name": "Calcite",
+      "species": "Calcite",
+      "mindat": "https://www.mindat.org/min-859.html",
+      "foundInPakistan": true,
+      "pakistanSource": "https://www.mindat.org/locentries.php?p=4515&m=859",
+      "note": "Skardu Area, including Alchuri."
+    },
+    {
+      "name": "Celestine",
+      "species": "Celestine",
+      "mindat": "https://www.mindat.org/min-927.html",
+      "foundInPakistan": false,
+      "pakistanSource": null,
+      "note": "Global collector staple. Pakistan occurrence not confirmed (no Pakistan record was looked up)."
+    },
+    {
+      "name": "Chrysoberyl",
+      "species": "Chrysoberyl",
+      "mindat": "https://www.mindat.org/min-1039.html",
+      "foundInPakistan": false,
+      "pakistanSource": null,
+      "note": "A Mindat search found no Pakistan record. Not confirmed."
+    },
+    {
+      "name": "Clinozoisite",
+      "species": "Clinozoisite",
+      "mindat": "https://www.mindat.org/min-1087.html",
+      "foundInPakistan": true,
+      "pakistanSource": "https://www.mindat.org/locentry-396458.html",
+      "note": "Alchuri. Mindat rates these among the best of the species."
+    },
+    {
+      "name": "Corundum (ruby)",
+      "species": "Corundum",
+      "mindat": "https://www.mindat.org/min-1136.html",
+      "foundInPakistan": true,
+      "pakistanSource": "https://www.mindat.org/loc-7058.html",
+      "note": "Aliabad marbles, Nagar District."
+    },
+    {
+      "name": "Crocoite",
+      "species": "Crocoite",
+      "mindat": "https://www.mindat.org/min-1157.html",
+      "foundInPakistan": false,
+      "pakistanSource": null,
+      "note": "Global collector staple. Pakistan occurrence not confirmed (no Pakistan record was looked up)."
+    },
+    {
+      "name": "Diopside",
+      "species": "Diopside",
+      "mindat": "https://www.mindat.org/min-1294.html",
+      "foundInPakistan": true,
+      "pakistanSource": "https://www.mindat.org/loc-2528.html",
+      "note": "Alchuri, chromium-rich."
+    },
+    {
+      "name": "Dioptase",
+      "species": "Dioptase",
+      "mindat": "https://www.mindat.org/min-1295.html",
+      "foundInPakistan": false,
+      "pakistanSource": null,
+      "note": "Global collector staple. Pakistan occurrence not confirmed (no Pakistan record was looked up)."
+    },
+    {
+      "name": "Elbaite",
+      "species": "Elbaite",
+      "mindat": "https://www.mindat.org/min-1364.html",
+      "foundInPakistan": true,
+      "pakistanSource": "https://www.mindat.org/locentry-43200.html",
+      "note": "Stak Nala."
+    },
+    {
+      "name": "Emerald (beryl)",
+      "species": "Beryl",
+      "mindat": "https://www.mindat.org/min-1375.html",
+      "foundInPakistan": true,
+      "pakistanSource": "https://www.mindat.org/locentries.php?m=1375&p=14323",
+      "note": "Mingora and other Swat records."
+    },
+    {
+      "name": "Epidote",
+      "species": "Epidote",
+      "mindat": "https://www.mindat.org/min-1389.html",
+      "foundInPakistan": true,
+      "pakistanSource": "https://www.mindat.org/loc-2528.html",
+      "note": "Alchuri."
+    },
+    {
+      "name": "Faden quartz",
+      "species": "Quartz",
+      "mindat": "https://www.mindat.org/min-46656.html",
+      "foundInPakistan": true,
+      "pakistanSource": "https://www.mindat.org/loc-7538.html",
+      "note": "Tole, South Waziristan. Locality labels vary."
+    },
+    {
+      "name": "Fluorapatite",
+      "species": "Fluorapatite",
+      "mindat": "https://www.mindat.org/min-1572.html",
+      "foundInPakistan": true,
+      "pakistanSource": "https://www.mindat.org/loc-123425.html",
+      "note": "Chumar Bakhoor; also Shigar Valley."
+    },
+    {
+      "name": "Fluorite",
+      "species": "Fluorite",
+      "mindat": "https://www.mindat.org/min-1576.html",
+      "foundInPakistan": true,
+      "pakistanSource": "https://www.mindat.org/loc-123425.html",
+      "note": "Pink, often twinned, at Chumar Bakhoor."
+    },
+    {
+      "name": "Forsterite (peridot)",
+      "species": "Forsterite",
+      "mindat": "https://www.mindat.org/min-1584.html",
+      "foundInPakistan": true,
+      "pakistanSource": "https://www.mindat.org/locentry-26316.html",
+      "note": "Sapat Gali, with ludwigite inclusions in some crystals."
+    },
+    {
+      "name": "Galena",
+      "species": "Galena",
+      "mindat": "https://www.mindat.org/min-1641.html",
+      "foundInPakistan": true,
+      "pakistanSource": "https://www.mindat.org/loc-156278.html",
+      "note": "Dassu entry, seen in an excerpt only."
+    },
+    {
+      "name": "Grossular",
+      "species": "Grossular",
+      "mindat": "https://www.mindat.org/min-1755.html",
+      "foundInPakistan": false,
+      "pakistanSource": null,
+      "note": "No Pakistan record was looked up beyond general searches. Not confirmed."
+    },
+    {
+      "name": "Hambergite",
+      "species": "Hambergite",
+      "mindat": "https://www.mindat.org/min-1811.html",
+      "foundInPakistan": true,
+      "pakistanSource": "https://www.mindat.org/loc-2534.html",
+      "note": "Haramosh Mountains. Mindat ID taken from its gallery link."
+    },
+    {
+      "name": "Hematite",
+      "species": "Hematite",
+      "mindat": "https://www.mindat.org/min-1856.html",
+      "foundInPakistan": true,
+      "pakistanSource": "https://www.mindat.org/locentry-430228.html",
+      "note": "Alchuri."
+    },
+    {
+      "name": "Ilmenite",
+      "species": "Ilmenite",
+      "mindat": "https://www.mindat.org/min-2013.html",
+      "foundInPakistan": true,
+      "pakistanSource": "https://www.mindat.org/locentry-241117.html",
+      "note": "Zagi Mountain."
+    },
+    {
+      "name": "Lazurite (lapis lazuli)",
+      "species": "Lazurite",
+      "mindat": "https://www.mindat.org/min-2357.html",
+      "foundInPakistan": true,
+      "pakistanSource": "https://www.mindat.org/locentry-1353738.html",
+      "note": "Mohmand District. Mindat record only."
+    },
+    {
+      "name": "Lepidolite",
+      "species": "Mica series name, not a single species",
+      "mindat": "https://www.mindat.org/locentry-157533.html",
+      "foundInPakistan": true,
+      "pakistanSource": "https://www.mindat.org/locentry-157533.html",
+      "note": "Stak Nala. Link is the locality record because the species page was not verified. Confirm the current IMA naming."
+    },
+    {
+      "name": "Malachite",
+      "species": "Malachite",
+      "mindat": "https://www.mindat.org/min-2550.html",
+      "foundInPakistan": true,
+      "pakistanSource": "https://www.mindat.org/loc-206624.html",
+      "note": "Saindak, from photo data with wulfenite."
+    },
+    {
+      "name": "Margarite",
+      "species": "Margarite",
+      "mindat": "https://www.mindat.org/min-2573.html",
+      "foundInPakistan": true,
+      "pakistanSource": "https://www.mindat.org/loc-7058.html",
+      "note": "Aliabad marbles."
+    },
+    {
+      "name": "Microcline",
+      "species": "Microcline",
+      "mindat": "https://www.mindat.org/min-2704.html",
+      "foundInPakistan": true,
+      "pakistanSource": "https://www.mindat.org/locentry-862959.html",
+      "note": "Gone, Dassu."
+    },
+    {
+      "name": "Mimetite",
+      "species": "Mimetite",
+      "mindat": "https://www.mindat.org/min-2714.html",
+      "foundInPakistan": false,
+      "pakistanSource": null,
+      "note": "Global collector staple. Pakistan occurrence not confirmed (no Pakistan record was looked up)."
+    },
+    {
+      "name": "Monazite-(Ce)",
+      "species": "Monazite-(Ce)",
+      "mindat": "https://www.mindat.org/min-2751.html",
+      "foundInPakistan": true,
+      "pakistanSource": "https://www.mindat.org/locentry-677545.html",
+      "note": "Zagi Mountain."
+    },
+    {
+      "name": "Morganite (beryl)",
+      "species": "Beryl",
+      "mindat": "https://www.mindat.org/min-819.html",
+      "foundInPakistan": true,
+      "pakistanSource": "https://pgjdc.org/gnjdata.php?cId=61",
+      "note": "PGJDC list; Mindat Braldu Valley list. Link is the beryl page."
+    },
+    {
+      "name": "Muscovite",
+      "species": "Muscovite",
+      "mindat": "https://www.mindat.org/min-2815.html",
+      "foundInPakistan": true,
+      "pakistanSource": "https://www.mindat.org/loc-123425.html",
+      "note": "Matrix at Chumar Bakhoor."
+    },
+    {
+      "name": "Pargasite",
+      "species": "Pargasite",
+      "mindat": "https://www.mindat.org/min-3119.html",
+      "foundInPakistan": true,
+      "pakistanSource": "https://www.mindat.org/loc-7058.html",
+      "note": "Aliabad marbles."
+    },
+    {
+      "name": "Phenakite",
+      "species": "Phenakite",
+      "mindat": "https://www.mindat.org/min-3188.html",
+      "foundInPakistan": true,
+      "pakistanSource": "https://www.mindat.org/loc-156278.html",
+      "note": "Braldu Valley list."
+    },
+    {
+      "name": "Phlogopite",
+      "species": "Phlogopite",
+      "mindat": "https://www.mindat.org/min-3193.html",
+      "foundInPakistan": true,
+      "pakistanSource": "https://www.mindat.org/loc-7058.html",
+      "note": "Aliabad marbles."
+    },
+    {
+      "name": "Pollucite",
+      "species": "Pollucite",
+      "mindat": "https://www.mindat.org/min-3255.html",
+      "foundInPakistan": true,
+      "pakistanSource": "https://www.mindat.org/loc-156278.html",
+      "note": "Dassu entry, seen in an excerpt only."
+    },
+    {
+      "name": "Prehnite",
+      "species": "Prehnite",
+      "mindat": "https://www.mindat.org/min-3277.html",
+      "foundInPakistan": true,
+      "pakistanSource": "https://www.mindat.org/loc-2528.html",
+      "note": "Alchuri."
+    },
+    {
+      "name": "Pyrite",
+      "species": "Pyrite",
+      "mindat": "https://www.mindat.org/min-3314.html",
+      "foundInPakistan": true,
+      "pakistanSource": "https://www.mindat.org/loc-7058.html",
+      "note": "Aliabad marbles."
+    },
+    {
+      "name": "Pyromorphite",
+      "species": "Pyromorphite",
+      "mindat": "https://www.mindat.org/min-3320.html",
+      "foundInPakistan": false,
+      "pakistanSource": null,
+      "note": "Global collector staple. Pakistan occurrence not confirmed (no Pakistan record was looked up)."
+    },
+    {
+      "name": "Quartz",
+      "species": "Quartz",
+      "mindat": "https://www.mindat.org/min-3337.html",
+      "foundInPakistan": true,
+      "pakistanSource": "https://www.mindat.org/locentries.php?m=3337&p=14323",
+      "note": "Many Pakistani localities."
+    },
+    {
+      "name": "Rhodochrosite",
+      "species": "Rhodochrosite",
+      "mindat": "https://www.mindat.org/min-3406.html",
+      "foundInPakistan": true,
+      "pakistanSource": "https://www.mindat.org/loc-407126.html",
+      "note": "Listed on the Skardu District page only. Weak evidence: confirm before marketing."
+    },
+    {
+      "name": "Riebeckite",
+      "species": "Riebeckite",
+      "mindat": "https://www.mindat.org/min-3418.html",
+      "foundInPakistan": true,
+      "pakistanSource": "https://www.mindat.org/loc-51430.html",
+      "note": "Zagi Mountain."
+    },
+    {
+      "name": "Rose quartz",
+      "species": "Quartz",
+      "mindat": "https://www.mindat.org/min-3337.html",
+      "foundInPakistan": true,
+      "pakistanSource": "https://www.mindat.org/locentry-863001.html",
+      "note": "Dassu. Link is the quartz page."
+    },
+    {
+      "name": "Rutilated quartz",
+      "species": "Quartz",
+      "mindat": "https://www.mindat.org/min-3485.html",
+      "foundInPakistan": true,
+      "pakistanSource": "https://www.mindat.org/locentry-1428089.html",
+      "note": "Skardu Area."
+    },
+    {
+      "name": "Rutile",
+      "species": "Rutile",
+      "mindat": "https://www.mindat.org/min-3486.html",
+      "foundInPakistan": true,
+      "pakistanSource": "https://www.mindat.org/locentry-241118.html",
+      "note": "Zagi Mountain; also Skardu Area."
+    },
+    {
+      "name": "Scheelite",
+      "species": "Scheelite",
+      "mindat": "https://www.mindat.org/min-3560.html",
+      "foundInPakistan": true,
+      "pakistanSource": "https://www.mindat.org/loc-5420.html",
+      "note": "Shigar Valley list."
+    },
+    {
+      "name": "Schorl",
+      "species": "Schorl",
+      "mindat": "https://www.mindat.org/min-3578.html",
+      "foundInPakistan": true,
+      "pakistanSource": "https://www.mindat.org/loc-231789.html",
+      "note": "Alchuri clefts; also Khaltaro."
+    },
+    {
+      "name": "Smoky quartz",
+      "species": "Quartz",
+      "mindat": "https://www.mindat.org/min-3337.html",
+      "foundInPakistan": true,
+      "pakistanSource": "https://www.mindat.org/locentry-1428123.html",
+      "note": "Skardu Area. Link is the quartz page."
+    },
+    {
+      "name": "Spessartine",
+      "species": "Spessartine",
+      "mindat": "https://www.mindat.org/min-3725.html",
+      "foundInPakistan": true,
+      "pakistanSource": "https://www.mindat.org/locentry-863002.html",
+      "note": "Dassu; also the Namlook Mine."
+    },
+    {
+      "name": "Spinel",
+      "species": "Spinel",
+      "mindat": "https://www.mindat.org/min-3729.html",
+      "foundInPakistan": true,
+      "pakistanSource": "https://www.mindat.org/loc-7058.html",
+      "note": "Aliabad marbles."
+    },
+    {
+      "name": "Spodumene",
+      "species": "Spodumene",
+      "mindat": "https://www.mindat.org/min-3733.html",
+      "foundInPakistan": true,
+      "pakistanSource": "https://www.mindat.org/locentry-951272.html",
+      "note": "Drot Valley. Mindat warns of irradiated material in this trade."
+    },
+    {
+      "name": "Stellerite",
+      "species": "Stellerite",
+      "mindat": "https://www.mindat.org/min-3760.html",
+      "foundInPakistan": true,
+      "pakistanSource": "https://www.mindat.org/locentry-863003.html",
+      "note": "Dassu."
+    },
+    {
+      "name": "Stibnite",
+      "species": "Stibnite",
+      "mindat": "https://www.mindat.org/min-3782.html",
+      "foundInPakistan": false,
+      "pakistanSource": null,
+      "note": "Global collector staple. Pakistan occurrence not confirmed (no Pakistan record was looked up)."
+    },
+    {
+      "name": "Titanite (sphene)",
+      "species": "Titanite",
+      "mindat": "https://www.mindat.org/min-3977.html",
+      "foundInPakistan": true,
+      "pakistanSource": "https://www.mindat.org/locentry-11052.html",
+      "note": "Alchuri."
+    },
+    {
+      "name": "Topaz",
+      "species": "Topaz",
+      "mindat": "https://www.mindat.org/min-3996.html",
+      "foundInPakistan": true,
+      "pakistanSource": "https://www.mindat.org/locentry-862963.html",
+      "note": "Gone, Dassu; Katlang for pink."
+    },
+    {
+      "name": "Tremolite",
+      "species": "Tremolite",
+      "mindat": "https://www.mindat.org/min-4011.html",
+      "foundInPakistan": true,
+      "pakistanSource": "https://www.mindat.org/loc-2528.html",
+      "note": "Alchuri."
+    },
+    {
+      "name": "Triplite",
+      "species": "Triplite",
+      "mindat": "https://www.mindat.org/min-4021.html",
+      "foundInPakistan": true,
+      "pakistanSource": "https://www.mindat.org/loc-253692.html",
+      "note": "Namlook Mine, Dassu."
+    },
+    {
+      "name": "Vanadinite",
+      "species": "Vanadinite",
+      "mindat": "https://www.mindat.org/min-4139.html",
+      "foundInPakistan": false,
+      "pakistanSource": null,
+      "note": "Global collector staple. Pakistan occurrence not confirmed (no Pakistan record was looked up)."
+    },
+    {
+      "name": "Vesuvianite",
+      "species": "Vesuvianite",
+      "mindat": "https://www.mindat.org/min-4223.html",
+      "foundInPakistan": true,
+      "pakistanSource": "https://www.mindat.org/locentry-1428107.html",
+      "note": "Skardu Area."
+    },
+    {
+      "name": "Wulfenite",
+      "species": "Wulfenite",
+      "mindat": "https://www.mindat.org/min-4322.html",
+      "foundInPakistan": true,
+      "pakistanSource": "https://www.mindat.org/loc-206624.html",
+      "note": "Saindak; crystals to about 5 mm in one gallery photo."
+    },
+    {
+      "name": "Xenotime",
+      "species": "Xenotime-(Y)",
+      "mindat": "https://www.mindat.org/min-6613.html",
+      "foundInPakistan": false,
+      "pakistanSource": null,
+      "note": "A dealer page names Peshawar. No approved source seen. Not confirmed."
+    },
+    {
+      "name": "Zircon",
+      "species": "Zircon",
+      "mindat": "https://www.mindat.org/min-4421.html",
+      "foundInPakistan": true,
+      "pakistanSource": "https://www.mindat.org/loc-51430.html",
+      "note": "Zagi Mountain."
+    },
+    {
+      "name": "Zoisite",
+      "species": "Zoisite",
+      "mindat": "https://www.mindat.org/min-4430.html",
+      "foundInPakistan": true,
+      "pakistanSource": "https://www.mindat.org/loc-2528.html",
+      "note": "Alchuri."
+    }
+  ],
+  "sizeClasses": [
+    {
+      "name": "Thumbnail",
+      "max": "2.5 cm (1 in) cube in competition rules (AFMS, as quoted by club and forum sources). About 3 cm (1¼ in) in dealer use (Mindat directory notice; McDougall). iRocks: usually no larger than 1 in, fits a 1.25 in box. Mikon: about 0.5-2.5 cm.",
+      "sources": [
+        "https://www.mindat.org/mesg-338886.html",
+        "https://mineralsocal.org/wp-content/uploads/2017/03/2012_jun.pdf",
+        "https://www.mindat.org/directorynews_11458.html",
+        "https://mcdougallminerals.com/?p=33",
+        "https://www.irocks.com/size-matters-collecting-miniature-mineral-specimens",
+        "https://mikon-online.com/mikon_en/zinclipscombite-xl-silver-coin-mine-nv-usa-cab-unique-piece-fut.html"
+      ]
+    },
+    {
+      "name": "Miniature",
+      "max": "5 cm (2 in) cube in competition rules (AFMS, as quoted on Mindat forum). 5 cm (McDougall; Mindat directory notice). iRocks: close to 2 in, usually fits a 2.5 in cube. Mikon: about 2.5-5 cm.",
+      "sources": [
+        "https://www.mindat.org/mesg-338886.html",
+        "https://www.mindat.org/directorynews_11458.html",
+        "https://mcdougallminerals.com/?p=33",
+        "https://www.irocks.com/size-matters-collecting-miniature-mineral-specimens",
+        "https://mikon-online.com/mikon_en/zinclipscombite-xl-silver-coin-mine-nv-usa-cab-unique-piece-fut.html"
+      ]
+    },
+    {
+      "name": "Small cabinet",
+      "max": "10 cm (4 in) (McDougall; a Mindat forum member gives 5-10 cm). About 9.4 cm (3¾ in) (Mindat directory notice). About 5-9 cm (Mikon).",
+      "sources": [
+        "https://mcdougallminerals.com/?p=33",
+        "https://www.mindat.org/mesg-338886.html",
+        "https://www.mindat.org/directorynews_11458.html",
+        "https://mikon-online.com/mikon_en/zinclipscombite-xl-silver-coin-mine-nv-usa-cab-unique-piece-fut.html"
+      ]
+    },
+    {
+      "name": "Cabinet",
+      "max": "Fits a 5 in (12.7 cm) cube in competition rules (AFMS, as quoted on Mindat forum). Dealer use differs: over 10 cm in any dimension with no stated top (McDougall); about 9-15 cm (Mikon).",
+      "sources": [
+        "https://www.mindat.org/mesg-338886.html",
+        "https://mcdougallminerals.com/?p=33",
+        "https://mikon-online.com/mikon_en/zinclipscombite-xl-silver-coin-mine-nv-usa-cab-unique-piece-fut.html"
+      ]
+    },
+    {
+      "name": "Museum",
+      "max": "No numeric limit found in any source. The nearest figure is Mikon's \"large cabinet\", about 15-30 cm, with anything bigger as \"very large cabinet\".",
+      "sources": [
+        "https://mikon-online.com/mikon_en/zinclipscombite-xl-silver-coin-mine-nv-usa-cab-unique-piece-fut.html",
+        "https://gamineral.org/writings/whymicro-gray.html"
+      ]
+    }
+  ],
+  "openQuestions": [
+    "Mindat.org refuses automated reading (HTTP 403). Every Mindat-based claim comes from search-result titles and excerpts, not an opened page. Someone should spot-check key Mindat links in a browser before they are shown publicly.",
+    "Some Mindat links were cleaned or derived from the ID in another Mindat URL (for example titanite, hematite, prehnite, hambergite, calcite, topaz, fluorite, emerald). They follow the site pattern but were not opened.",
+    "Which size scale should the shop use? Competition cube rules and dealer ranges differ. This is an owner decision. The strict AFMS text itself was not obtained, only quotes of it.",
+    "Should ruby and spinel labels say Hunza or Nagar? Older papers say Hunza Valley; Mindat now places Aliabad and Ganish in Nagar District.",
+    "Sapphire near Batakundi: a GIA excerpt says stones were reportedly mined in Pakistan-controlled Kashmir, while Mindat places Batakundi in Mansehra, Khyber Pakhtunkhwa. Marked not confirmed at color level. How should origin be worded, and should any listing use \"Kashmir\"?",
+    "Lapis lazuli rests on Mindat records for Mohmand District only. Keep it marked as Pakistani, or wait for a seller document or GSP source?",
+    "Rhodochrosite, galena, pollucite, heliodor and goshenite rest on one Mindat list excerpt each. Confirm before using them in marketing.",
+    "Color-level Pakistan claims are limited: red spinel, blue sapphire, pink sapphire and Katlang \"imperial\" topaz are widely said by dealers but were not confirmed in an approved source. The full Gübelin 1982 and 1986 papers may settle some of this.",
+    "The GSP report \"Gems and Gemmology in Pakistan\" (2010) was too large to open, and the Gübelin 1982 PDF and G&G Fall 2010 locality chart could not be parsed here. They should be read by hand; they may upgrade several \"not confirmed\" entries.",
+    "IMA names were not all checked against the IMA list because Mindat could not be opened: liddicoatite, opal, lepidolite and the feldspar variety names need a check.",
+    "The LMHC padparadscha information sheet was not opened. Confirm its exact wording before writing a public definition.",
+    "A \"false\" foundInPakistan means not confirmed in this research. It does not mean the stone is absent from Pakistan. For the global staples no Pakistan search was run."
+  ]
+}

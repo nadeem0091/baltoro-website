@@ -8,7 +8,7 @@ import { STONE_FORMS } from '@/components/stone/gem-art-options'
 
 import { stoneReviewEndpoints } from '@/endpoints/marketplace-admin'
 
-import { auditStatusChange, prepareStone, revalidateStone } from './hooks'
+import { auditStatusChange, prepareStone, setSpecimenSizeClass, revalidateStone } from './hooks'
 
 export const PUBLIC_STATUSES = ['live', 'reserved', 'sold'] as const
 
@@ -65,7 +65,7 @@ export const Stones: CollectionConfig = {
   },
   endpoints: stoneReviewEndpoints,
   hooks: {
-    beforeValidate: [prepareStone],
+    beforeValidate: [prepareStone, setSpecimenSizeClass],
     afterChange: [auditStatusChange, revalidateStone],
     afterDelete: [revalidateStone],
   },

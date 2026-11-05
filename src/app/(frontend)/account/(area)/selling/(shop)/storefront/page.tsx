@@ -18,7 +18,7 @@ export default async function StorefrontPage() {
   const payload = await getPayload({ config: configPromise })
   const profile = (await mySellerProfile(payload, user))!
   const [gems, t] = await Promise.all([
-    payload.find({ collection: 'gem-types', depth: 0, limit: 200, sort: 'order', overrideAccess: false, pagination: false }),
+    payload.find({ collection: 'gem-types', where: { menuGem: { equals: true } }, depth: 0, limit: 200, sort: 'order', overrideAccess: false, pagination: false }),
     getTranslations('selling.storefront'),
   ])
   return (

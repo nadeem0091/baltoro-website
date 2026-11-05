@@ -1,6 +1,7 @@
 'use server'
 
 import configPromise from '@payload-config'
+import { getTranslations } from 'next-intl/server'
 import { revalidatePath } from 'next/cache'
 import { redirect } from 'next/navigation'
 import { getPayload } from 'payload'
@@ -10,6 +11,7 @@ import type { DealAction } from '@/domain/deal'
 import { parseMajorInput } from '@/domain/money'
 import { act, DealError } from '@/lib/commerce/deal-service'
 import { replyToReview, respondToOffer } from '@/lib/marketplace/conversations'
+import { suggestGemType } from '@/lib/marketplace/gem-suggestions'
 import { duplicateListing, listingSchema, payoutPreview, saveListing, setListingStatus, type ListingInput } from '@/lib/marketplace/listings'
 import { changePayoutMethod, MarketplaceError, submitApplication, updateStorefront, type PrivateFile } from '@/lib/marketplace/sellers'
 import type { FormState } from '@/lib/forms'
@@ -99,6 +101,19 @@ export async function saveListingAction(input: ListingInput, stoneId: number | n
 }
 
 /** "You'll receive $X after BALTORO's commission" (computed on the server). */
+/** "Not listed? Suggest a type": goes to the Owner's queue, hidden until approved (Update 02+03 B4). */
+export async function suggestGemTypeAction(parentId: number, name: string): Promise<{ ok: boolean; message: string }> {
+  const { user, payload } = await seller()
+  const t = await getTranslations('selling.wizard.gemPicker')
+  if (!(await rateLimit(payload, `gem-suggest:${user.id}`, 10, 86400))) return { ok: false, message: t('tooMany') }
+  try {
+    const result = await suggestGemType(payload, { user, parentId, name })
+    return { ok: true, message: result === 'exists' ? t('exists') : t('sent') }
+  } catch (e) {
+    return { ok: false, message: friendly(e) }
+  }
+}
+
 export async function payoutPreviewAction(form: string, price: string, pricingUnit: string, carats?: number, grams?: number) {
   const { user, payload } = await seller()
   const unit = parseMajorInput(price)

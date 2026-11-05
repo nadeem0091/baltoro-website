@@ -27,7 +27,7 @@ export default async function TradeCatalogPage({ searchParams }: Props) {
   const [{ rows, total }, options, gemTypes] = await Promise.all([
     tradeCatalog(payload, user, ctx, filters),
     getFacetOptions(),
-    payload.find({ collection: 'gem-types', depth: 0, limit: 200, sort: 'order', overrideAccess: false, pagination: false, select: { name: true } }),
+    payload.find({ collection: 'gem-types', where: { menuGem: { equals: true } }, depth: 0, limit: 200, sort: 'order', overrideAccess: false, pagination: false, select: { name: true } }),
   ])
   const qs = (patch: Parameters<typeof toQueryString>[1]) => '/trade/catalog' + toQueryString(filters, { ...patch, page: 1 }, {})
   const listQs = toQueryString(filters, { page: 1 }, {})

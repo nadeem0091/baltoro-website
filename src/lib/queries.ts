@@ -4,6 +4,10 @@ import configPromise from '@payload-config'
 import { unstable_cache } from 'next/cache'
 import { getPayload, type Where } from 'payload'
 
+import { descendantsOf, menuGems, type GemNode } from '@/domain/gem-tree'
+
+import { getGemCounts, getGemTree } from './catalog/gem-tree'
+import { getPublicMarketplaceFacts } from './settings'
 import { STONE_CARD_SELECT, toStoneCardView, type StoneCardView } from './views/stone'
 
 /**
@@ -47,21 +51,22 @@ export const getStoneCards = unstable_cache(
   { tags: ['stones'], revalidate: 300 },
 )
 
-export type MenuGemType = { name: string; slug: string; color: string }
+export type MenuGemKind = { name: string; slug: string; color: string; count: number }
+export type MenuGemType = MenuGemKind & { types: MenuGemKind[] }
 
-export const getMenuGemTypes = unstable_cache(
-  async (): Promise<MenuGemType[]> => {
-    const payload = await getPayload({ config: configPromise })
-    const result = await payload.find({
-      collection: 'gem-types',
-      overrideAccess: false,
-      depth: 0,
-      limit: 40,
-      sort: 'order',
-      select: { name: true, slug: true, color: true },
-    })
-    return result.docs.map((g) => ({ name: g.name, slug: g.slug ?? '', color: g.color }))
-  },
-  ['menu-gem-types'],
-  { tags: ['gem-types'], revalidate: 3600 },
-)
+/**
+ * The shop menu (Update 02+03 B2): each menu gem with the types beneath it and live counts.
+ * Types without stones are left out unless Marketplace Settings says to show all.
+ */
+export async function getMenuGemTypes(): Promise<MenuGemType[]> {
+  const [tree, facts] = await Promise.all([getGemTree(), getPublicMarketplaceFacts()])
+  const counts = await getGemCounts(tree)
+  const kind = (n: GemNode): MenuGemKind => ({ name: n.name, slug: n.slug, color: n.color, count: counts.get(n.id) ?? 0 })
+  return menuGems(tree).map((gem) => ({
+    ...kind(gem),
+    types: descendantsOf(tree, gem)
+      .slice(1)
+      .filter((t) => facts.menuShowAllTypes || (counts.get(t.id) ?? 0) > 0)
+      .map(kind),
+  }))
+}

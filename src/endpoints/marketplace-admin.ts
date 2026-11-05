@@ -1,6 +1,7 @@
 import type { Endpoint, PayloadRequest, Where } from 'payload'
 
 import { formatMoney } from '@/domain/money'
+import { mergeGemType } from '@/lib/marketplace/gem-merge'
 import { moderateListing } from '@/lib/marketplace/listings'
 import { decideApplication, MarketplaceError } from '@/lib/marketplace/sellers'
 import type { User } from '@/payload-types'
@@ -103,6 +104,48 @@ const listHref = (slug: string, where: Where) => {
 
 /** Dashboard "what needs me today" queues (spec 12) and the sales/commission CSV (Owner). */
 export const marketplaceAdminEndpoints: Endpoint[] = [
+  // Stones on sale per gem node, for the admin list (Update 02+03 B4)
+  {
+    path: '/gem-counts',
+    method: 'get',
+    handler: async (req) => {
+      if (!staffUser(req)) return json({ error: 'Forbidden' }, 403)
+      const [gems, stones] = await Promise.all([
+        req.payload.find({ collection: 'gem-types', limit: 5000, pagination: false, depth: 0, overrideAccess: true, select: { parent: true } }),
+        req.payload.find({ collection: 'stones', limit: 20000, pagination: false, depth: 0, overrideAccess: true, where: { status: { in: ['live', 'reserved'] } }, select: { gemType: true } }),
+      ])
+      const parentOf = new Map(gems.docs.map((g) => [g.id, typeof g.parent === 'object' ? (g.parent?.id ?? null) : (g.parent ?? null)]))
+      const counts: Record<string, { own: number; total: number }> = {}
+      for (const g of gems.docs) counts[g.id] = { own: 0, total: 0 }
+      for (const s of stones.docs) {
+        let at: number | null = (typeof s.gemType === 'object' ? s.gemType?.id : s.gemType) ?? null
+        if (at !== null && counts[at]) counts[at].own++
+        for (let i = 0; at !== null && i < 8; i++) {
+          if (counts[at]) counts[at].total++
+          at = parentOf.get(at) ?? null
+        }
+      }
+      return json(counts)
+    },
+  },
+  // Merge a duplicate or misspelled gem node into another (B4)
+  {
+    path: '/gem-merge',
+    method: 'post',
+    handler: async (req) => {
+      if (!staffUser(req)) return json({ error: 'Forbidden' }, 403)
+      const body = (await req.json?.().catch(() => null)) as { from?: unknown; into?: unknown } | null
+      const from = Number(body?.from)
+      const into = Number(body?.into)
+      if (!Number.isInteger(from) || !Number.isInteger(into)) return json({ error: 'Choose a gem to merge into.' }, 400)
+      try {
+        return json(await mergeGemType(req.payload, req, from, into))
+      } catch (e) {
+        if (e instanceof MarketplaceError) return json({ error: e.message }, 400)
+        throw e
+      }
+    },
+  },
   {
     path: '/admin-queues',
     method: 'get',
@@ -110,11 +153,12 @@ export const marketplaceAdminEndpoints: Endpoint[] = [
       const user = staffUser(req)
       if (!user) return json({ error: 'Forbidden' }, 403)
       const p = req.payload
-      const defs: { key: string; label: string; slug: 'deals' | 'stones' | 'seller-applications' | 'reports' | 'orders' | 'trade-applications' | 'quote-requests' | 'sell-offers' | 'inquiries'; where: Where; ownerOnly?: boolean }[] = [
+      const defs: { key: string; label: string; slug: 'deals' | 'stones' | 'seller-applications' | 'reports' | 'orders' | 'trade-applications' | 'quote-requests' | 'sell-offers' | 'inquiries' | 'gem-types'; where: Where; ownerOnly?: boolean }[] = [
         { key: 'payments', label: 'Payments to confirm', slug: 'orders', where: { status: { equals: 'payment_review' } }, ownerOnly: true },
         { key: 'quotes', label: 'Shipping quotes to set', slug: 'orders', where: { status: { equals: 'awaiting_quote' } } },
         { key: 'applications', label: 'Seller applications', slug: 'seller-applications', where: { status: { equals: 'submitted' } } },
         { key: 'listings', label: 'Listings to review', slug: 'stones', where: { status: { equals: 'pending' } } },
+        { key: 'gemSuggestions', label: 'Gem types suggested by sellers', slug: 'gem-types', where: { status: { equals: 'pending' } } },
         { key: 'trade', label: 'Trade applications', slug: 'trade-applications', where: { status: { equals: 'submitted' } } },
         { key: 'quotes', label: 'Quote requests for BALTORO', slug: 'quote-requests', where: { and: [{ isHouse: { equals: true } }, { status: { equals: 'open' } }] } },
         { key: 'arriving', label: 'Stones arriving (Route A)', slug: 'deals', where: { status: { equals: 'shipped_to_baltoro' } } },
