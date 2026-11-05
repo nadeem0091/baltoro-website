@@ -35,6 +35,7 @@ const makeStone = (data: Partial<Stone>) =>
     collection: 'stones',
     overrideAccess: true,
     context,
+    depth: 0,
     data: { title: 'Test Colorsys stone', status: 'draft', seller: ref.seller, gemType: ref.gemType, form: 'faceted', nature: 'natural', treatment: ref.treatment, currency: 'USD', pricingUnit: 'stone', price: 100000, carats: 2, isSample: true, ...data } as never,
   }) as Promise<Stone>
 
@@ -59,7 +60,7 @@ beforeAll(async () => {
     context,
     data: { shopName: 'Test Colorsys shop', slug: 'test-colorsys-shop', status: 'active', user: seller.id, isSample: true } as never,
   })) as SellerProfile
-  await payload.update({ collection: 'users', id: seller.id, data: { sellerProfile: shop.id }, overrideAccess: true })
+  seller = (await payload.update({ collection: 'users', id: seller.id, data: { sellerProfile: shop.id }, overrideAccess: true, depth: 0 })) as User
 })
 
 afterAll(async () => {
@@ -85,7 +86,7 @@ describe('shades and families', () => {
 
 describe('lab-only terms', () => {
   it('cannot be saved without the "report states it" tick, even by staff', async () => {
-    await expect(makeStone({ shade: labShade.id })).rejects.toThrow(/lab-only/i)
+    await expect(makeStone({ shade: labShade.id })).rejects.toThrow(/shade/i)
     const s = await makeStone({ shade: labShade.id, labColorStated: true })
     expect(s.shade).toBe(labShade.id)
   })

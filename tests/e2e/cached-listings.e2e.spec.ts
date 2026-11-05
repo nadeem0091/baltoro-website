@@ -23,8 +23,11 @@ test('filters in the address change the results', async ({ request }) => {
 test('clicking a filter updates the results and keeps the public address', async ({ page }) => {
   await page.goto('/collection')
   const before = await page.locator('article').count()
-  await page.locator('aside').getByText('Ruby', { exact: true }).first().click()
-  await expect(page).toHaveURL(/\/collection\?gem=ruby$/)
+  // On a busy machine the first click can land before the page's JavaScript has started
+  await expect(async () => {
+    await page.locator('aside').getByText('Ruby', { exact: true }).first().click()
+    await expect(page).toHaveURL(/\/collection\?gem=ruby$/, { timeout: 3000 })
+  }).toPass({ timeout: 30_000 })
   await expect.poll(() => page.locator('article').count()).toBeLessThan(before)
   await expect(page).not.toHaveURL(/\/l\//)
 })
