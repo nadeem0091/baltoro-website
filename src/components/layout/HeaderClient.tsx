@@ -22,6 +22,7 @@ export type NavLabels = Record<
   | 'sell'
   | 'story'
   | 'guide'
+  | 'origins'
   | 'journal'
   | 'byGem'
   | 'allColors'
@@ -65,6 +66,7 @@ const NAV = [
   { key: 'trade', href: '/trade' },
   { key: 'sell', href: '/sell' },
   { key: 'story', href: '/our-story' },
+  { key: 'origins', href: '/origins' },
   { key: 'guide', href: '/gem-guide' },
 ] as const
 

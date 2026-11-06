@@ -26,6 +26,7 @@ export async function Header() {
     sell: t('sell'),
     story: t('story'),
     guide: t('guide'),
+    origins: t('origins'),
     journal: t('journal'),
     byGem: t('byGem'),
     allColors: t('allColors'),
