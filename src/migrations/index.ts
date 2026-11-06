@@ -4,6 +4,10 @@ import * as migration_20261103_071752_menu_setting from './20261103_071752_menu_
 import * as migration_20261105_164339_color_system from './20261105_164339_color_system';
 import * as migration_20261105_192504_videos from './20261105_192504_videos';
 import * as migration_20261106_020710_origins_tree from './20261106_020710_origins_tree';
+import * as migration_20261106_060149_shipping_days from './20261106_060149_shipping_days';
+import * as migration_20261106_061400_announcement_short from './20261106_061400_announcement_short';
+import * as migration_20261106_061748_rank_photos from './20261106_061748_rank_photos';
+import * as migration_20261106_064557_login_codes from './20261106_064557_login_codes';
 
 export const migrations = [
   {
@@ -34,6 +38,26 @@ export const migrations = [
   {
     up: migration_20261106_020710_origins_tree.up,
     down: migration_20261106_020710_origins_tree.down,
-    name: '20261106_020710_origins_tree'
+    name: '20261106_020710_origins_tree',
+  },
+  {
+    up: migration_20261106_060149_shipping_days.up,
+    down: migration_20261106_060149_shipping_days.down,
+    name: '20261106_060149_shipping_days',
+  },
+  {
+    up: migration_20261106_061400_announcement_short.up,
+    down: migration_20261106_061400_announcement_short.down,
+    name: '20261106_061400_announcement_short',
+  },
+  {
+    up: migration_20261106_061748_rank_photos.up,
+    down: migration_20261106_061748_rank_photos.down,
+    name: '20261106_061748_rank_photos',
+  },
+  {
+    up: migration_20261106_064557_login_codes.up,
+    down: migration_20261106_064557_login_codes.down,
+    name: '20261106_064557_login_codes'
   },
 ];

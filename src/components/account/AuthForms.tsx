@@ -3,7 +3,7 @@
 import Link from 'next/link'
 import { useActionState } from 'react'
 
-import { forgotPassword, resetPassword, signIn, signUp } from '@/app/(frontend)/actions/account'
+import { forgotPassword, resetPassword, sendSignInCode, signIn, signInWithCode, signUp } from '@/app/(frontend)/actions/account'
 import { Checkbox, Field, FormMessage, Submit, Turnstile } from '@/components/ui/Form'
 import { idle } from '@/lib/forms'
 
@@ -85,6 +85,60 @@ export function ResetPasswordForm({ token }: { token: string }) {
       <Field label="New password" name="password" type="password" autoComplete="new-password" minLength={10} required hint="At least 10 characters." />
       <FormMessage state={state} />
       <Submit pendingLabel="Saving…">Save new password</Submit>
+    </form>
+  )
+}
+
+/**
+ * Sign in with a code sent by email (Update 02+03 E5): no password needed, and a new
+ * buyer account is made on the way, so checkout needs only an email address.
+ */
+export function EmailCodeForm({ next }: { next: string }) {
+  const [sent, send] = useActionState(sendSignInCode, idle)
+  const [checked, check] = useActionState(signInWithCode, idle)
+  const email = checked.fields?.email ?? sent.fields?.email
+  if (sent.status === 'ok' || checked.status === 'error') {
+    return (
+      <form action={check} className="grid gap-5">
+        <input type="hidden" name="next" value={next} />
+        <input type="hidden" name="email" value={email ?? ''} />
+        <p className="text-[0.9375rem] text-ivory">
+          We sent a 6-digit code to <span className="text-gold">{email}</span>. It works for 10 minutes.
+        </p>
+        <Field
+          label="Code"
+          name="code"
+          inputMode="numeric"
+          autoComplete="one-time-code"
+          pattern="[0-9 ]{6,7}"
+          maxLength={7}
+          required
+          autoFocus
+          className="max-w-[12rem] [&_input]:data [&_input]:text-[1.375rem] [&_input]:tracking-[0.4em]"
+        />
+        <Field label="Your name" name="name" autoComplete="name" maxLength={120} hint="Only if you are new to BALTORO." />
+        <FormMessage state={checked} />
+        <Submit pendingLabel="Checking…">Continue</Submit>
+        <p className="text-[0.8125rem] text-mist">
+          By continuing you accept the{' '}
+          <Link href="/policies/terms" className="text-glacier underline-offset-4 hover:underline">
+            terms
+          </Link>{' '}
+          and the{' '}
+          <Link href="/policies/privacy" className="text-glacier underline-offset-4 hover:underline">
+            privacy policy
+          </Link>
+          .
+        </p>
+      </form>
+    )
+  }
+  return (
+    <form action={send} className="grid gap-5">
+      <Field label="Email" name="email" type="email" autoComplete="email" required />
+      <Turnstile />
+      <FormMessage state={sent} />
+      <Submit pendingLabel="Sending…">Email me a code</Submit>
     </form>
   )
 }

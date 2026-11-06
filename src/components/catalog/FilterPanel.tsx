@@ -7,10 +7,22 @@ import { STONE_FORMS } from '@/components/stone/gem-art-options'
 import { SATURATIONS, TONES } from '@/domain/colors'
 import type { CatalogFilters } from '@/lib/catalog/filters'
 import type { FacetOptions } from '@/lib/catalog/queries'
+import { cn } from '@/utilities/ui'
 
 import { useCatalog } from './CatalogProvider'
 
-type ListKey = 'gem' | 'color' | 'shade' | 'tone' | 'saturation' | 'form' | 'shape' | 'origin' | 'treatment' | 'nature' | 'shipsFrom'
+type ListKey =
+  | 'gem'
+  | 'color'
+  | 'shade'
+  | 'tone'
+  | 'saturation'
+  | 'form'
+  | 'shape'
+  | 'origin'
+  | 'treatment'
+  | 'nature'
+  | 'shipsFrom'
 
 function Section({
   title,
@@ -41,23 +53,31 @@ function Check({
   checked,
   onChange,
   children,
+  count,
 }: {
   checked: boolean
   onChange: (v: boolean) => void
   children: ReactNode
+  /** Stones on sale with this option; at zero the option is disabled unless already chosen (E6) */
+  count?: number
 }) {
+  const off = count === 0 && !checked
   return (
-    <label className="check-row">
+    <label className={cn('check-row', off && 'cursor-default opacity-40')}>
       <input
         type="checkbox"
         className="sr-only"
         checked={checked}
+        disabled={off}
         onChange={(e) => onChange(e.target.checked)}
       />
       <span aria-hidden className="check-box">
         <SpriteIcon id={SPRITE.check} viewBox="0 0 12 12" />
       </span>
       <span className="flex min-w-0 flex-1 items-center gap-2">{children}</span>
+      {count !== undefined ? (
+        <span className="data text-[0.75rem] text-mist-dim">{count}</span>
+      ) : null}
     </label>
   )
 }
@@ -77,7 +97,11 @@ function ColorCheck({
       <span
         aria-hidden
         className="size-3.5 shrink-0 border border-white/15"
-        style={{ background: color.hex2 ? `linear-gradient(135deg, ${color.hex}, ${color.hex2})` : color.hex }}
+        style={{
+          background: color.hex2
+            ? `linear-gradient(135deg, ${color.hex}, ${color.hex2})`
+            : color.hex,
+        }}
       />
       <span className="min-w-0 flex-1 truncate">{color.name}</span>
       <span className="data text-[0.75rem] text-mist-dim">{color.count}</span>
@@ -264,11 +288,24 @@ export function FilterPanel({ options, className }: { options: FacetOptions; cla
                 const shades = options.shades.filter((s) => s.family === c.slug)
                 return (
                   <div key={c.slug}>
-                    <ColorCheck color={c} checked={has('color', c.slug)} onChange={(on) => toggle('color', c.slug, on)} />
+                    <ColorCheck
+                      color={c}
+                      checked={has('color', c.slug)}
+                      onChange={(on) => toggle('color', c.slug, on)}
+                    />
                     {has('color', c.slug) && shades.length ? (
-                      <div className="ms-7 grid gap-0.5 border-s border-hairline ps-3" role="group" aria-label={`${c.name} shades`}>
+                      <div
+                        className="ms-7 grid gap-0.5 border-s border-hairline ps-3"
+                        role="group"
+                        aria-label={`${c.name} shades`}
+                      >
                         {shades.map((s) => (
-                          <ColorCheck key={s.slug} color={s} checked={has('shade', s.slug)} onChange={(on) => toggle('shade', s.slug, on)} />
+                          <ColorCheck
+                            key={s.slug}
+                            color={s}
+                            checked={has('shade', s.slug)}
+                            onChange={(on) => toggle('shade', s.slug, on)}
+                          />
                         ))}
                       </div>
                     ) : null}
@@ -283,7 +320,12 @@ export function FilterPanel({ options, className }: { options: FacetOptions; cla
             {options.shades
               .filter((s) => s.family === fixed.color?.[0])
               .map((s) => (
-                <ColorCheck key={s.slug} color={s} checked={has('shade', s.slug)} onChange={(on) => toggle('shade', s.slug, on)} />
+                <ColorCheck
+                  key={s.slug}
+                  color={s}
+                  checked={has('shade', s.slug)}
+                  onChange={(on) => toggle('shade', s.slug, on)}
+                />
               ))}
           </div>
         </Section>
@@ -292,7 +334,11 @@ export function FilterPanel({ options, className }: { options: FacetOptions; cla
       <Section title="Tone">
         <div className="grid gap-0.5">
           {TONES.map((t) => (
-            <Check key={t.value} checked={has('tone', t.value)} onChange={(on) => toggle('tone', t.value, on)}>
+            <Check
+              key={t.value}
+              checked={has('tone', t.value)}
+              onChange={(on) => toggle('tone', t.value, on)}
+            >
               {t.label}
             </Check>
           ))}
@@ -302,7 +348,11 @@ export function FilterPanel({ options, className }: { options: FacetOptions; cla
       <Section title="Saturation">
         <div className="grid gap-0.5">
           {SATURATIONS.map((s) => (
-            <Check key={s.value} checked={has('saturation', s.value)} onChange={(on) => toggle('saturation', s.value, on)}>
+            <Check
+              key={s.value}
+              checked={has('saturation', s.value)}
+              onChange={(on) => toggle('saturation', s.value, on)}
+            >
               {s.label}
             </Check>
           ))}
@@ -359,6 +409,7 @@ export function FilterPanel({ options, className }: { options: FacetOptions; cla
                 key={t.slug}
                 checked={has('treatment', t.slug)}
                 onChange={(on) => toggle('treatment', t.slug, on)}
+                count={t.count}
               >
                 {t.name}
               </Check>
@@ -415,15 +466,18 @@ export function FilterPanel({ options, className }: { options: FacetOptions; cla
       {!fixed.origin && options.origins.length ? (
         <Section title="Origin" open={filters.origin.length > 0}>
           <div className="grid gap-0.5">
-            {options.origins.map((o) => (
-              <Check
-                key={o.slug}
-                checked={has('origin', o.slug)}
-                onChange={(on) => toggle('origin', o.slug, on)}
-              >
-                {o.name}
-              </Check>
-            ))}
+            {options.origins
+              .filter((o) => o.count > 0 || has('origin', o.slug))
+              .map((o) => (
+                <Check
+                  key={o.slug}
+                  checked={has('origin', o.slug)}
+                  onChange={(on) => toggle('origin', o.slug, on)}
+                  count={o.count}
+                >
+                  {o.name}
+                </Check>
+              ))}
           </div>
         </Section>
       ) : null}
@@ -435,6 +489,7 @@ export function FilterPanel({ options, className }: { options: FacetOptions; cla
               key={s.slug}
               checked={has('shape', s.slug)}
               onChange={(on) => toggle('shape', s.slug, on)}
+              count={s.count}
             >
               {s.name}
             </Check>

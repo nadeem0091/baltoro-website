@@ -5,6 +5,7 @@ import { getPayload } from 'payload'
 
 import { removeFromCart } from '@/app/(frontend)/actions/buying'
 import { CheckoutForm } from '@/components/account/AccountForms'
+import { BagTotals, type BagGroup } from '@/components/cart/BagTotals'
 import { GemArt } from '@/components/stone/GemArt'
 import { ButtonLink } from '@/components/ui/Button'
 import { formatMoney } from '@/domain/money'
@@ -34,7 +35,7 @@ export default async function CartPage() {
         depth: 1,
         limit: 30,
         select: { ...STONE_CARD_SELECT, sku: true },
-        populate: CARD_POPULATE,
+        populate: { ...CARD_POPULATE, 'seller-profiles': { ...CARD_POPULATE['seller-profiles'], level: true } },
       })
     : { docs: [] }
   // An accepted offer sets this buyer's price (the same rule checkout uses on the server)
@@ -56,6 +57,21 @@ export default async function CartPage() {
   const totals = new Map<string, number>()
   for (const i of items) if (i.view!.status === 'live' && i.total) totals.set(i.currency, (totals.get(i.currency) ?? 0) + i.total)
   const unavailable = items.filter((i) => i.view!.status !== 'live')
+  // One shipment per seller and currency, as checkout makes one deal each (E2)
+  const groups = new Map<string, BagGroup>()
+  for (const d of res.docs) {
+    const i = items.find((x) => x.view!.id === d.id)
+    if (!i || i.view!.status !== 'live' || !i.total) continue
+    const seller = typeof d.seller === 'object' ? d.seller : null
+    const key = `${seller?.id ?? 0}:${i.currency}`
+    const g = groups.get(key) ?? {
+      currency: i.currency,
+      subtotal: 0,
+      baltoroShips: Boolean(seller?.isHouse) || !facts.allowRouteB || seller?.level !== 'trusted',
+    }
+    g.subtotal += i.total
+    groups.set(key, g)
+  }
 
   return (
     <div className="container-x grid gap-12 pt-10 pb-24 lg:grid-cols-12 lg:gap-14 lg:pt-16">
@@ -109,18 +125,7 @@ export default async function CartPage() {
       {items.length ? (
         <aside className="lg:col-span-5" aria-label="Checkout">
           <div className="grid gap-8 border border-hairline p-6 sm:p-8 lg:sticky lg:top-[calc(var(--bar-h)+var(--nav-h)+1.5rem)]">
-            <dl className="grid gap-3">
-              {[...totals].map(([currency, n]) => (
-                <div key={currency} className="flex justify-between gap-4">
-                  <dt className="text-mist">Stones{totals.size > 1 ? ` (${currency})` : ''}</dt>
-                  <dd className="data text-ivory">{formatMoney(n, currency)}</dd>
-                </div>
-              ))}
-              <div className="flex justify-between gap-4 text-[0.9375rem]">
-                <dt className="text-mist">Insured shipping</dt>
-                <dd className="text-mist">Added at the next step</dd>
-              </div>
-            </dl>
+            <BagTotals groups={[...groups.values()]} rows={facts.shipping} />
             {totals.size > 1 ? (
               <p className="text-[0.875rem] text-mist">Stones priced in different currencies become separate orders.</p>
             ) : null}
@@ -133,10 +138,11 @@ export default async function CartPage() {
             </p>
             {!user ? (
               <div className="grid gap-3">
-                <ButtonLink href="/account/sign-in?next=/cart">Sign in to check out</ButtonLink>
-                <ButtonLink href="/account/sign-up" variant="secondary">
-                  Create a free account
+                <ButtonLink href="/account/sign-in?next=/cart&method=code">Check out with your email</ButtonLink>
+                <ButtonLink href="/account/sign-in?next=/cart" variant="secondary">
+                  Sign in with a password
                 </ButtonLink>
+                <p className="text-[0.8125rem] text-mist">No password needed: we email you a code, and your account is made on the way.</p>
               </div>
             ) : !user._verified ? (
               <p className="text-ivory">Please confirm your email address (check your inbox) before buying.</p>

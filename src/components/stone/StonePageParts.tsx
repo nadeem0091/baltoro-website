@@ -13,6 +13,7 @@ import { formatCarats, formatDimensions, formatGrams } from '@/lib/format'
 import { gemHref, originHref, sellerHref } from '@/lib/links'
 import type { StoneDetailView } from '@/lib/views/stone-detail'
 import { OriginPin } from '@/components/maps/OriginPin'
+import { replyLabel } from '@/domain/response-time'
 
 import { ShareButton } from './StoneClientBits'
 
@@ -75,6 +76,7 @@ export function Actions({ s, whatsapp, url, inspectionDays }: { s: StoneDetailVi
                 Make an offer
               </ButtonLink>
             ) : null}
+            <AfterYouPay s={s} inspectionDays={inspectionDays} />
           </>
         ) : s.status === 'reserved' ? (
           <div className="border border-gold/40 px-5 py-4 text-[0.9375rem] text-ivory">
@@ -119,6 +121,17 @@ export function Actions({ s, whatsapp, url, inspectionDays }: { s: StoneDetailVi
             </a>
           </li>
         ) : null}
+        {s.certificate?.verifyUrl ? (
+          <li>
+            <a href={s.certificate.verifyUrl} rel="noopener" target="_blank" className={secondary}>
+              <svg aria-hidden viewBox="0 0 24 24" className="size-[18px]" fill="none" stroke="currentColor" strokeWidth="1.25">
+                <path d="M6 3.5h9l3 3v14H6zM9 12.5l2.2 2.2L15.5 10" strokeLinejoin="round" strokeLinecap="round" />
+              </svg>
+              Verify certificate{s.certificate.lab ? ` on the ${s.certificate.lab} website` : ''}
+              {s.certificate.reportNumber ? <span className="data text-[0.75rem] text-mist">{s.certificate.reportNumber}</span> : null}
+            </a>
+          </li>
+        ) : null}
         {s.seller.isHouse && s.status !== 'sold' ? (
           <li>
             <Link href={`/private-viewing?stone=${s.sku}`} className={secondary}>
@@ -141,6 +154,57 @@ export function Actions({ s, whatsapp, url, inspectionDays }: { s: StoneDetailVi
 
       <ProtectionNote s={s} inspectionDays={inspectionDays} />
     </div>
+  )
+}
+
+/**
+ * "What happens after I pay?" next to the buy button (E7): the Secure Deal steps for this
+ * stone, closed by default. House stones ship from BALTORO; marketplace stones go through
+ * BALTORO for inspection first (Route A), and the seller is paid only after acceptance.
+ */
+function AfterYouPay({ s, inspectionDays }: { s: StoneDetailView; inspectionDays: number }) {
+  const steps = s.seller.isHouse
+    ? [
+        <>
+          You pay BALTORO using a method on the{' '}
+          <Link href="/how-to-pay" className="text-glacier underline-offset-4 hover:underline">
+            How to pay
+          </Link>{' '}
+          page.
+        </>,
+        <>We confirm your payment and prepare the stone.</>,
+        <>We ship it to you, insured.</>,
+        <>You have {inspectionDays} days after delivery to accept it or report a problem.</>,
+      ]
+    : [
+        <>
+          You pay BALTORO, not the seller, using a method on the{' '}
+          <Link href="/how-to-pay" className="text-glacier underline-offset-4 hover:underline">
+            How to pay
+          </Link>{' '}
+          page.
+        </>,
+        <>We confirm your payment, and the seller sends the stone to BALTORO.</>,
+        <>We inspect it against the listing and ship it to you, insured.</>,
+        <>You have {inspectionDays} days after delivery to accept it. Only then is the seller paid.</>,
+      ]
+  return (
+    <details className="group text-[0.875rem]">
+      <summary className="inline-flex min-h-11 cursor-pointer list-none items-center gap-2 text-mist hover:text-ivory [&::-webkit-details-marker]:hidden">
+        <span aria-hidden className="text-gold transition-transform duration-500 ease-gem group-open:rotate-45">
+          +
+        </span>
+        What happens after I pay?
+      </summary>
+      <ol className="mt-2 grid gap-3 border-s border-gold/30 ps-5">
+        {steps.map((step, i) => (
+          <li key={i} className="relative leading-relaxed text-ivory/90">
+            <span aria-hidden className="absolute -start-[1.6rem] top-[0.45em] size-1.5 rotate-45 bg-gold" />
+            {step}
+          </li>
+        ))}
+      </ol>
+    </details>
   )
 }
 
@@ -291,7 +355,7 @@ export function SoldByCard({ s }: { s: StoneDetailView }) {
       ? `${seller.ratingAverage.toFixed(1)} / 5 from ${seller.ratingCount} ${seller.ratingCount === 1 ? 'review' : 'reviews'}`
       : null,
     seller.completedSales > 0 ? `${seller.completedSales} completed ${seller.completedSales === 1 ? 'sale' : 'sales'}` : null,
-    seller.responseHours ? `Usually replies within ${seller.responseHours} h` : null,
+    replyLabel(seller.responseHours),
   ].filter(Boolean)
 
   return (

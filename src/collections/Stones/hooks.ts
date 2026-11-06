@@ -150,6 +150,7 @@ export const prepareStone: CollectionBeforeValidateHook = async ({ data, origina
   const settings = await req.payload.findGlobal({ slug: 'marketplace-settings', overrideAccess: true, depth: 0, req })
   data.rankScore = rankScore(
     {
+      hasPhotos: Array.isArray(merged.images) && merged.images.length > 0,
       hasVideo: data.hasVideo,
       sellerVerified,
       baltoroVerified: Boolean(merged.inspection?.verified),

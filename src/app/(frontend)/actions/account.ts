@@ -7,6 +7,7 @@ import { getPayload } from 'payload'
 import { z } from 'zod'
 
 import { DISPLAY_CURRENCIES } from '@/domain/money'
+import { CodeError, redeemCode, sendCode } from '@/lib/auth/email-code'
 import { addressSchema, type FormState } from '@/lib/forms'
 import {
   clearSessionCookie,
@@ -87,6 +88,46 @@ export async function signIn(_: FormState, form: FormData): Promise<FormState> {
       return { status: 'error', message: 'Please confirm your email first. Check your inbox for the link.' }
     if (name === 'LockedAuth') return { status: 'error', message: 'Too many attempts. This account is locked for 15 minutes.' }
     return { status: 'error', message: 'That email and password do not match.' }
+  }
+  redirect(safeNext(form.get('next')))
+}
+
+/** Step 1 of "sign in with an email code" (E5): sends a 6-digit code. */
+export async function sendSignInCode(_: FormState, form: FormData): Promise<FormState> {
+  const email = String(form.get('email') ?? '').trim().toLowerCase()
+  if (!z.email().max(200).safeParse(email).success) return { status: 'error', message: 'Enter a valid email address.' }
+  const payload = await payloadP()
+  const ip = await clientIp()
+  if (!(await rateLimit(payload, `code:${email}`, 5, 3600)) || !(await rateLimit(payload, `code-ip:${ip}`, 20, 3600)))
+    return { status: 'error', message: 'Too many codes asked for. Please try again in an hour.' }
+  if (!(await verifyTurnstile(String(form.get('cf-turnstile-response') ?? ''), ip)))
+    return { status: 'error', message: 'Please complete the security check.' }
+  try {
+    await sendCode(payload, email)
+  } catch (e) {
+    payload.logger.error(e)
+    return { status: 'error', message: 'The email could not be sent. Please try again in a minute.' }
+  }
+  return { status: 'ok', message: email, fields: { email } }
+}
+
+/** Step 2: checks the code, creates the account if new, signs in. */
+export async function signInWithCode(_: FormState, form: FormData): Promise<FormState> {
+  const email = String(form.get('email') ?? '').trim().toLowerCase()
+  const code = String(form.get('code') ?? '')
+  const name = String(form.get('name') ?? '')
+  if (!z.email().safeParse(email).success) return { status: 'error', message: 'Start again with your email address.' }
+  const payload = await payloadP()
+  const ip = await clientIp()
+  if (!(await rateLimit(payload, `code-try:${ip}`, 30, 900)))
+    return { status: 'error', message: 'Too many tries. Please wait 15 minutes.', fields: { email } }
+  try {
+    const { token, exp } = await redeemCode(payload, { email, code, name })
+    await setSessionCookie(token, exp)
+  } catch (e) {
+    if (e instanceof CodeError) return { status: 'error', message: e.message, fields: { email } }
+    payload.logger.error(e)
+    return { status: 'error', message: 'Sign-in failed. Please try again.', fields: { email } }
   }
   redirect(safeNext(form.get('next')))
 }

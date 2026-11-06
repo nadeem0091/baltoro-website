@@ -62,9 +62,10 @@ export type FacetOptions = {
   colors: { slug: string; name: string; hex: string; hex2: string | null; count: number }[]
   /** Shades with live stones */
   shades: { slug: string; name: string; hex: string; hex2: string | null; family: string; count: number }[]
-  shapes: { slug: string; name: string }[]
-  origins: { slug: string; name: string }[]
-  treatments: { slug: string; name: string; isNone: boolean }[]
+  /** Counts are stones on sale (E6); an origin's count includes the places inside it */
+  shapes: { slug: string; name: string; count: number }[]
+  origins: { slug: string; name: string; count: number }[]
+  treatments: { slug: string; name: string; isNone: boolean; count: number }[]
   sellers: { slug: string; name: string }[]
   countries: string[]
 }
@@ -88,9 +89,9 @@ export const getFacetOptions = unstable_cache(
         count: counts.get(n.id) ?? 0,
       }))
     const [shapes, origins, treatments, sellers, stones] = await Promise.all([
-      list<{ slug: string; name: string }>('shapes', { slug: true, name: true }),
-      list<{ slug: string; name: string }>('origins', { slug: true, name: true }),
-      list<{ slug: string; name: string; isNone: boolean }>('treatments', { slug: true, name: true, isNone: true }),
+      list<{ id: number; slug: string; name: string }>('shapes', { slug: true, name: true }),
+      list<{ id: number; slug: string; name: string }>('origins', { slug: true, name: true }),
+      list<{ id: number; slug: string; name: string; isNone: boolean }>('treatments', { slug: true, name: true, isNone: true }),
       payload.find({
         collection: 'seller-profiles',
         overrideAccess: false,
@@ -105,9 +106,24 @@ export const getFacetOptions = unstable_cache(
         overrideAccess: false,
         depth: 0,
         limit: 2000,
-        select: { shipsFrom: true },
+        select: { shipsFrom: true, status: true, shape: true, origin: true, treatment: true },
       }),
     ])
+    // How many stones on sale each shape, origin and treatment has (E6)
+    const rel = (v: unknown) => (typeof v === 'object' && v ? (v as { id: number }).id : (v as number | null | undefined)) ?? null
+    const tally = (key: 'shape' | 'origin' | 'treatment') => {
+      const m = new Map<number, number>()
+      for (const st of stones.docs) {
+        if (st.status !== 'live' && st.status !== 'reserved') continue
+        const id = rel(st[key])
+        if (id) m.set(id, (m.get(id) ?? 0) + 1)
+      }
+      return m
+    }
+    const [shapeCount, originOwn, treatmentCount] = [tally('shape'), tally('origin'), tally('treatment')]
+    const links = await getOriginLinks()
+    const originCount = (slug: string) =>
+      expandOriginSlugs(links, [slug]).reduce((n, s) => n + (originOwn.get(links.find((l) => l.slug === s)?.id ?? -1) ?? 0), 0)
     const countries = [
       ...new Set(stones.docs.map((s) => s.shipsFrom?.country?.trim()).filter((c): c is string => Boolean(c))),
     ].sort()
@@ -117,9 +133,9 @@ export const getFacetOptions = unstable_cache(
       shades: colorTree.shades
         .filter((s) => (colorCounts.shades[s.slug] ?? 0) > 0)
         .map((s) => ({ slug: s.slug, name: s.name, hex: s.hex, hex2: s.hex2, family: s.family, count: colorCounts.shades[s.slug] ?? 0 })),
-      shapes,
-      origins,
-      treatments: treatments.map((t) => ({ ...t, isNone: Boolean(t.isNone) })),
+      shapes: shapes.map((x) => ({ slug: x.slug, name: x.name, count: shapeCount.get(x.id) ?? 0 })),
+      origins: origins.map((o) => ({ slug: o.slug, name: o.name, count: originCount(o.slug) })),
+      treatments: treatments.map((t) => ({ slug: t.slug, name: t.name, isNone: Boolean(t.isNone), count: treatmentCount.get(t.id) ?? 0 })),
       sellers: sellers.docs.map((s) => ({ slug: s.slug, name: s.shopName })),
       countries,
     }

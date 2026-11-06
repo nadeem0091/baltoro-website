@@ -12,6 +12,7 @@ import {
 import { getCatalogPage, getFacetOptions } from '@/lib/catalog/queries'
 
 import { ActiveChips } from './ActiveChips'
+import { ListingScrollMemory } from './ListingScrollMemory'
 import { Breadcrumbs, type Crumb } from './Breadcrumbs'
 import { CatalogProvider, PendingResults } from './CatalogProvider'
 import { DealerTable } from './DealerTable'
@@ -56,14 +57,16 @@ export async function CollectionView({
 
   return (
     <CatalogProvider filters={filters} fixed={fixed} basePath={basePath}>
-      <div className="container-x pt-10 pb-24 lg:pt-16">
-        <header className="grid gap-8 border-b border-hairline pb-10 lg:grid-cols-12 lg:pb-14">
+      {/* Compact header, so stones show in the first screen on phones and computers (E6) */}
+      <ListingScrollMemory />
+      <div className="container-x pt-6 pb-24 lg:pt-10">
+        <header className="grid gap-5 border-b border-hairline pb-6 lg:grid-cols-12 lg:gap-8 lg:pb-8">
           <div className="lg:col-span-7">
-            {crumbs ? <Breadcrumbs crumbs={crumbs} className="mb-5" /> : null}
-            <h1 className="text-d1 text-ivory">{title}</h1>
-            {intro ? <div className="mt-6 max-w-[56ch] text-lede text-mist">{intro}</div> : null}
+            {crumbs ? <Breadcrumbs crumbs={crumbs} className="mb-3" /> : null}
+            <h1 className="text-d2 text-ivory">{title}</h1>
+            {intro ? <div className="mt-3 line-clamp-3 max-w-[60ch] text-[1.0625rem] leading-relaxed text-mist lg:mt-4 lg:line-clamp-none">{intro}</div> : null}
           </div>
-          {aside ? <div className="lg:col-span-5 lg:self-end">{aside}</div> : null}
+          {aside ? <div className="hidden lg:col-span-5 lg:block lg:self-end">{aside}</div> : null}
           {below ? <div className="lg:col-span-12">{below}</div> : null}
         </header>
 

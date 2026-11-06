@@ -337,3 +337,63 @@ Collection page: 615 KB → 169 KB raw (83 KB of it HTML markup, the rest React'
 **Sellers can add a place.** In the listing form: "Not in the list? Add a place" (place, country, optional region, and an optional tap-twice world map for the rough area). Missing country and region levels are created too. Everything new is hidden (`pending`) until the Owner approves it. It appears in the admin queue "Places added by sellers", and Merge a duplicate moves stones, videos and child places, keeps the old name as a spelling and redirects the old address. The listing's free-text "Country of origin" box is replaced by this. Old values stay on existing stones. Place-name search was not added: it would need an outside geocoding service.
 
 **Data step for the live site.** `npm run seed:origins:production` (after `migrate:production`). It is safe to run again, never overwrites the Owner's edits, prints before/after counts, and fails if any stone loses its origin.
+
+## 2026-11-06: Parts B, C, D live; Part E built
+
+**Live update.** The owner made the Neon backup branch `backup-2026-11-06`. The baseline was marked from a temporary copy of the live code: the baseline check compares against the code that is checked out, and the local code already had the new tables. Then the 5 migrations ran, followed by the gem tree, colors and origins data steps.
+- Stones: 26 before and after, and no stone address changed.
+- Two stones moved to a more specific type (garnet → spessartine, tourmaline → rubellite). Their addresses stayed the same.
+- All 26 stones have a color family, and all 15 stones with an origin kept it.
+- After the push, the key pages answer 200. /videos and /journal answer 404 until something is published.
+
+**E1 shipping under the price.** The line shows "Insured shipping to [country]: $X · Arrives in N–M business days", plus a duties note. It reads the owner's existing shipping table, which gained "Arrives in, from / to" business-day columns.
+- The days are shown only when both are filled.
+- The whole line is hidden until the table has rows.
+- The country comes from Vercel's `x-vercel-ip-country` header through the existing per-visitor `/next/me` call, so stone pages stay cached for everyone. A visitor's own choice is remembered on their device.
+- It is shown only where BALTORO ships: house stones and Route A. A Route B (trusted seller ships) stone shows nothing. One matching function in `src/domain/shipping.ts` now serves checkout, the bag and the stone page.
+
+**E2 bag total before sign-in.** The bag shows stones + insured shipping = total for the chosen country, one shipment per seller (as checkout makes one deal each).
+- Shipping that the table cannot price shows "Quoted before you pay".
+- The bag says "No other fees from BALTORO", which is true of checkout: the buyer pays the stones plus shipping, and commission is the seller's. Checkout on the server stays the source of truth.
+
+**E3 phone search.** A search icon next to the bag opens a full-screen search with a real Search button, recent searches (kept only on that device, saved on submit or when leaving the box, not for every letter typed) and the most-stocked gems. It is rendered on the page itself, because the header's blur traps fixed panels inside it.
+
+**E4 smarter search.** `src/domain/query.ts` reads the query against a vocabulary built from the database: gem names and trade names, color families with the synonyms in their names, shades and synonyms, places and spellings, and treatments.
+- Filler words (stone, gem…) are ignored.
+- "unheated / no heat / untreated" means untreated, and "heated" is the Heated treatment.
+- "3-5 ct" is a range. "3 ct" means about 3 carats (±10%).
+- When something is understood, the search page shows the collection itself (filters, removable chips, counts) with "Understood as …". Leftover words are kept as free text only if they still give results.
+- When nothing is understood, the typed text is searched exactly as before, which keeps stock numbers like BAL-AQ-00024 working.
+- The spec's tests ("pakistan", "unheated", "pink stone") are covered by unit and browser tests.
+
+**E6 listings.**
+- Compact header: smaller title, intro clamped to 3 lines on phones, and the side picture only on large screens. Stones now show in the first screen.
+- Shape, origin and treatment filters show counts of stones on sale, and options with none are greyed out unless already chosen. An origin counts the places inside it. The counts are site-wide, not recomputed for each combination of filters: per-combination faceting can come later if the catalog grows.
+- Back from a stone page returns to the same place in the list. The position is saved when a stone is opened, restored only on Back, and kept for 30 minutes in that tab.
+
+**E7 stone page.**
+- "Verify certificate" button (with the lab's name and the report number) next to the other actions. "Ask on WhatsApp" already existed for BALTORO stones.
+- "What happens after I pay?": four steps, closed by default, different for BALTORO stones and marketplace stones (pay BALTORO → payment confirmed / seller sends to BALTORO → inspected and shipped insured → inspection period, then the seller is paid). Payment methods are linked ("How to pay" page) rather than listed, because the Site Settings field holds account details.
+- Seller reply time is now calculated: the median over 90 days from a buyer's first message to the first answer, shown only after 3 answered conversations, updated whenever a seller or BALTORO replies. It is shown as words ("Usually replies within a few hours").
+
+**E8.** On phones the announcement bar shows a short line: the new optional "Text on phones" field, or the text up to the first "·". No rotation.
+
+**E9 photos.**
+- A "How to photograph a stone" guide in the listing form: face up, daylight, side, scale, short video, inclusions. It uses line drawings, with no stock photos.
+- Each photo is checked in the browser for size (long side under 1,200 px) and softness (variance of the Laplacian on the middle half of the photo, where the stone usually is, so a plain background does not count as blur). The result is advice only; the photo is never refused.
+- A nudge to add a 10–15 s video once photos exist. It is true, because video already lifts the Recommended sort.
+- Real photos now add to the ranking (new "Real photos" weight, default 3, in Marketplace Settings). `npm run rerank` (`rerank:production`) re-saves stones so their ranking follows. It touches no other data, unlike `reindex`, which also re-seeds reference lists.
+
+**E5 lighter sign-in: email codes.** "Email me a code" on the sign-in page, and in the bag "Check out with your email" (the code form comes first). How it works:
+- The code is 6 digits. Only a SHA-256 hash of email + code + server secret is kept, in a `login-codes` collection that nobody can read through the API or admin.
+- A code works for 10 minutes and allows 5 tries. A new code replaces the old one.
+- Sending is rate-limited per email (5 an hour) and per connection (20 an hour), with the Turnstile check. Tries are rate-limited per connection.
+- The right code signs in through Payload's own session system (`addSessionToUser` + `jwtSign`, the same steps as a password login), with the same cookie and expiry.
+- If the email is new, a buyer account is created on the spot, already verified (the code proved the address), with a random password the buyer can replace with "Forgot password". The form notes the terms and privacy policy.
+- Suspended and banned accounts are refused.
+
+Tests: the code is hashed and unreadable, wrong codes lock it, the right code makes a verified buyer whose token Payload accepts, the code works once, and suspended accounts are refused.
+
+**Still waiting on the owner:**
+- "Continue with Google" needs a Google Cloud OAuth client.
+- Phone/WhatsApp codes for sellers need an SMS provider, which is not chosen yet.

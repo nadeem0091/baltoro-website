@@ -3,6 +3,7 @@
 import { useRouter } from 'next/navigation'
 import { useEffect, useRef, useState, useTransition } from 'react'
 
+import { rememberSearch } from '@/components/layout/MobileSearch'
 import { Icon } from '@/components/ui/Icon'
 
 /** Instant search: results update as you type (the URL keeps the query, so it can be shared). */
@@ -31,6 +32,7 @@ export function SearchBox({ initial }: { initial: string }) {
       action="/search"
       onSubmit={(e) => {
         e.preventDefault()
+        rememberSearch(value)
         go(value)
       }}
       className="relative border-b border-gold/50 focus-within:border-gold"
@@ -47,6 +49,7 @@ export function SearchBox({ initial }: { initial: string }) {
         autoComplete="off"
         placeholder="Aquamarine, Hunza, BAL-AQ-00012…"
         value={value}
+        onBlur={() => rememberSearch(value)}
         onChange={(e) => {
           setValue(e.target.value)
           go(e.target.value)

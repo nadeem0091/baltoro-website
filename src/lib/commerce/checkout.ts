@@ -9,6 +9,7 @@ import { maxSuffix, nextCounter } from '@/lib/counters'
 import { getRates } from '@/lib/currency'
 import { allTiers, tierOf, tradeUnitPrice } from '@/lib/trade/pricing'
 import type { Order, SellerProfile, Stone, User } from '@/payload-types'
+import { matchShipping } from '@/domain/shipping'
 
 import { DealError } from './deal-service'
 import { notifyTeam, notifyUser } from './notify'
@@ -45,14 +46,7 @@ export function shippingFeeUsd(
   country: string,
   valueUsd: number,
 ): number | null {
-  const c = country.trim().toUpperCase()
-  for (const r of rows) {
-    const list = r.countries.split(',').map((x) => x.trim().toUpperCase())
-    if (!list.includes(c) && !list.includes('*')) continue
-    if (typeof r.upToValueUsd === 'number' && valueUsd > r.upToValueUsd) continue
-    return r.feeUsd
-  }
-  return null
+  return matchShipping(rows, country, valueUsd)?.feeUsd ?? null
 }
 
 const relId = (v: unknown): number | null =>

@@ -37,12 +37,16 @@ export function totalUsdMinor(input: PricingInput, ratesPerUsd: Record<string, n
   return Math.round(total / rate)
 }
 
-/** Recommended-sort score (spec 4.10): favors video, verified sellers and BALTORO Verified. */
+/**
+ * Recommended-sort score (spec 4.10): favors real photos (E9: above the drawn placeholder),
+ * video, verified sellers and BALTORO Verified.
+ */
 export function rankScore(
-  s: { hasVideo: boolean; sellerVerified: boolean; baltoroVerified: boolean; featured: boolean },
-  weights: { video?: number | null; verifiedSeller?: number | null; baltoroVerified?: number | null },
+  s: { hasPhotos?: boolean; hasVideo: boolean; sellerVerified: boolean; baltoroVerified: boolean; featured: boolean },
+  weights: { photos?: number | null; video?: number | null; verifiedSeller?: number | null; baltoroVerified?: number | null },
 ): number {
   return (
+    (s.hasPhotos ? (weights.photos ?? 3) : 0) +
     (s.hasVideo ? (weights.video ?? 3) : 0) +
     (s.sellerVerified ? (weights.verifiedSeller ?? 2) : 0) +
     (s.baltoroVerified ? (weights.baltoroVerified ?? 4) : 0) +

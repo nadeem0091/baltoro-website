@@ -9,12 +9,14 @@ import { payoutPreviewAction, saveListingAction } from '@/app/(frontend)/actions
 import { DirectUpload, type UploadedMedia } from '@/components/upload/DirectUpload'
 import { Button } from '@/components/ui/Button'
 import { formatMoney } from '@/domain/money'
+import type { PhotoWarning } from '@/domain/photo'
 import type { ListingInput } from '@/lib/marketplace/listings'
 import { cn } from '@/utilities/ui'
 
 import { ColorFields, type WizardColor, type WizardShade } from './ColorFields'
 import { GemPicker, type PickerGem } from './GemPicker'
 import { OriginPicker } from './OriginPicker'
+import { PhotoGuide } from './PhotoGuide'
 
 export type Option = { id: number; name: string; color?: string; isNone?: boolean }
 export type WizardOptions = {
@@ -313,7 +315,13 @@ export function ListingWizard({ options, initial }: { options: WizardOptions; in
       return next
     })
 
-  const onUploaded = (m: UploadedMedia) => (m.kind === 'video' ? setVideos((v) => [...v, { id: m.id, url: m.url }]) : setImages((i) => [...i, { id: m.id, url: m.url }]))
+  // Photo advice per photo (E9): too small or soft. Kept for this session only.
+  const [photoWarn, setPhotoWarn] = useState<Record<number, PhotoWarning[]>>({})
+  const onUploaded = (m: UploadedMedia) => {
+    if (m.kind === 'video') return setVideos((v) => [...v, { id: m.id, url: m.url }])
+    setImages((i) => [...i, { id: m.id, url: m.url }])
+    if (m.warnings?.length) setPhotoWarn((w) => ({ ...w, [m.id]: m.warnings! }))
+  }
 
   const unitLabel = useMemo(() => ({ stone: t('unit.stone'), carat: t('unit.carat'), gram: t('unit.gram'), kg: t('unit.kg'), lot: t('unit.lot') }), [t])
 
@@ -364,6 +372,9 @@ export function ListingWizard({ options, initial }: { options: WizardOptions; in
                       <Image src={m.url} alt="" fill sizes="160px" className="object-cover" />
                       {i === 0 ? <span className="label absolute start-1.5 top-1.5 bg-obsidian/80 px-1.5 py-0.5 text-[0.625rem] text-gold">{t('cover')}</span> : null}
                     </div>
+                    {photoWarn[m.id]?.length ? (
+                      <p className="text-[0.75rem] leading-snug text-gold">{photoWarn[m.id].map((w) => t(`photoWarn.${w}`)).join(' ')}</p>
+                    ) : null}
                     <div className="flex justify-between text-[0.75rem]">
                       <button type="button" className="min-h-9 px-1 text-mist hover:text-ivory disabled:opacity-30" disabled={i === 0} onClick={() => moveImage(i, i - 1)} aria-label={t('moveEarlier')}>
                         ‹
@@ -391,7 +402,10 @@ export function ListingWizard({ options, initial }: { options: WizardOptions; in
                 ))}
               </ul>
             ) : null}
-            <p className="text-[0.875rem] text-mist">{t('photoTips')}</p>
+            {images.length && !videos.length ? (
+              <p className="border border-gold/40 px-4 py-3 text-[0.875rem] text-ivory">{t('videoNudge')}</p>
+            ) : null}
+            <PhotoGuide />
           </div>
         ) : null}
 

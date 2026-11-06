@@ -5,7 +5,12 @@ import { VerifiedSellerMark } from '@/components/brand/Marks'
 import { SearchBox } from '@/components/catalog/SearchBox'
 import { StoneCard } from '@/components/stone/StoneCard'
 import { ButtonLink } from '@/components/ui/Button'
+import { CollectionView } from '@/components/catalog/CollectionView'
+import { parseQuery } from '@/domain/query'
+import { parseFilters, type CatalogFilters } from '@/lib/catalog/filters'
+import { getCatalogPage } from '@/lib/catalog/queries'
 import { search } from '@/lib/catalog/search'
+import { getSearchVocabulary } from '@/lib/catalog/search-vocab'
 import { getGuideIndex } from '@/lib/guide'
 import { getJournal } from '@/lib/journal'
 import { getPolicies } from '@/lib/policies'
@@ -18,7 +23,22 @@ export const metadata: Metadata = { title: 'Search', robots: { index: false, fol
 export default async function SearchPage({ searchParams }: Props) {
   const raw = (await searchParams).q
   const q = (Array.isArray(raw) ? raw[0] : raw) ?? ''
-  const [r, guides, stories, policies] = await Promise.all([search(q), getGuideIndex(), getJournal(100), getPolicies()])
+  const [r, guides, stories, policies, vocab] = await Promise.all([search(q), getGuideIndex(), getJournal(100), getPolicies(), getSearchVocabulary()])
+
+  // "unheated pink stone from pakistan 3-5 ct" → filters (E4). Shown with the collection's
+  // filters and removable chips; words it could not place are kept as free text when they help.
+  const parsed = parseQuery(q.slice(0, 80), vocab)
+  let filters: CatalogFilters | null = null
+  if (parsed.understood.length) {
+    const { gem, color, shade, origin, treatment, untreated, ctMin, ctMax, rest } = parsed
+    const base = { ...parseFilters({}), gem, color, shade, origin, treatment, untreated, ctMin, ctMax }
+    for (const candidate of rest ? [{ ...base, q: rest }, base] : [base]) {
+      if ((await getCatalogPage(candidate)).total > 0) {
+        filters = candidate
+        break
+      }
+    }
+  }
   const needle = r.q.toLowerCase()
   const hit = (text: string | null | undefined) => needle.length >= 2 && Boolean(text?.toLowerCase().includes(needle))
   const quick = [
@@ -30,6 +50,43 @@ export default async function SearchPage({ searchParams }: Props) {
     ...policies.filter((p) => hit(p.title) || hit(p.summary)).slice(0, 5).map((p) => ({ href: `/policies/${p.slug}`, label: p.title, kind: 'Policy', color: null, verified: false })),
   ]
 
+  const quickLinks = quick.length ? (
+    <ul className="flex flex-wrap gap-2" aria-label="Gems, origins, sellers, guides and policies">
+      {quick.map((x) => (
+        <li key={x.href}>
+          <Link href={x.href} className="inline-flex h-11 items-center gap-2.5 border border-graphite px-4 text-[0.9375rem] text-ivory hover:border-gold">
+            {x.color ? <span aria-hidden className="size-2 rotate-45" style={{ background: x.color }} /> : null}
+            <span className="label text-mist">{x.kind}</span>
+            {x.label}
+            {x.verified ? <VerifiedSellerMark className="size-4" /> : null}
+          </Link>
+        </li>
+      ))}
+    </ul>
+  ) : null
+
+  if (filters) {
+    return (
+      <>
+        <div className="container-x grid gap-8 pt-10 lg:pt-16">
+          <SearchBox initial={q} />
+          {quickLinks}
+        </div>
+        <CollectionView
+          filters={filters}
+          basePath="/collection"
+          title={`Results for “${r.q}”`}
+          intro={
+            <>
+              Understood as {parsed.understood.map((u) => u.label).join(', ')}
+              {filters.q ? `, with “${filters.q}”` : ''}. Change or remove any filter below.
+            </>
+          }
+        />
+      </>
+    )
+  }
+
   return (
     <div className="container-x pt-10 pb-24 lg:pt-16">
       <h1 className="sr-only">Search</h1>
@@ -37,23 +94,7 @@ export default async function SearchPage({ searchParams }: Props) {
 
       {r.q.length >= 2 ? (
         <div className="mt-12 grid gap-14">
-          {quick.length ? (
-            <ul className="flex flex-wrap gap-2" aria-label="Gems, origins, sellers, guides and policies">
-              {quick.map((x) => (
-                <li key={x.href}>
-                  <Link
-                    href={x.href}
-                    className="inline-flex h-11 items-center gap-2.5 border border-graphite px-4 text-[0.9375rem] text-ivory hover:border-gold"
-                  >
-                    {x.color ? <span aria-hidden className="size-2 rotate-45" style={{ background: x.color }} /> : null}
-                    <span className="label text-mist">{x.kind}</span>
-                    {x.label}
-                    {x.verified ? <VerifiedSellerMark className="size-4" /> : null}
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          ) : null}
+          {quickLinks}
 
           <section aria-labelledby="stone-results">
             <div className="mb-8 flex flex-wrap items-end justify-between gap-4">

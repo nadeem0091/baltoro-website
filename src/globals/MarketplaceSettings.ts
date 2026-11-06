@@ -77,6 +77,20 @@ export const MarketplaceSettings: GlobalConfig = {
                     { name: 'feeUsd', type: 'number', required: true, min: 0, admin: { description: 'Fee in USD' } },
                   ],
                 },
+                {
+                  type: 'row',
+                  fields: [
+                    {
+                      name: 'daysMin',
+                      type: 'number',
+                      min: 1,
+                      max: 60,
+                      label: 'Arrives in, from (business days)',
+                      admin: { description: 'e.g. 3. Stone pages show "Arrives in 3–5 business days" once both are filled.' },
+                    },
+                    { name: 'daysMax', type: 'number', min: 1, max: 60, label: 'to (business days)', admin: { description: 'e.g. 5' } },
+                  ],
+                },
               ],
             },
             {
@@ -155,6 +169,7 @@ export const MarketplaceSettings: GlobalConfig = {
                 {
                   type: 'row',
                   fields: [
+                    { name: 'photos', type: 'number', defaultValue: 3, label: 'Real photos' },
                     { name: 'video', type: 'number', defaultValue: 3 },
                     { name: 'verifiedSeller', type: 'number', defaultValue: 2 },
                     { name: 'baltoroVerified', type: 'number', defaultValue: 4 },

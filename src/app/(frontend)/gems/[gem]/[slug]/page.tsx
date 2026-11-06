@@ -3,6 +3,7 @@ import Link from 'next/link'
 import { notFound, permanentRedirect } from 'next/navigation'
 
 import { MediaStage } from '@/components/stone/MediaStage'
+import { ShippingEstimate } from '@/components/stone/ShippingEstimate'
 import { StoneCard } from '@/components/stone/StoneCard'
 import { MobileActionBar, RecentlyViewed } from '@/components/stone/StoneClientBits'
 import {
@@ -162,7 +163,13 @@ export default async function StonePage({ params }: Props) {
                 </p>
                 <Badges s={s} />
               </div>
-              <PriceBlock s={s} />
+              <div className="grid gap-3">
+                <PriceBlock s={s} />
+                {/* BALTORO ships house stones and Route A sales; a trusted seller ships Route B itself */}
+                {s.seller.isHouse || !facts.allowRouteB || s.seller.level !== 'trusted' ? (
+                  <ShippingEstimate rows={facts.shipping} valueUsd={s.status === 'sold' ? null : s.valueUsd} />
+                ) : null}
+              </div>
               {s.shortDescription ? <p className="max-w-[48ch] text-ivory/90">{s.shortDescription}</p> : null}
               <Actions s={s} whatsapp={settings.whatsapp ?? null} url={siteUrl + stoneHref(s)} inspectionDays={facts.inspectionDays} />
             </div>

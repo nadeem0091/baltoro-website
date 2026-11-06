@@ -106,6 +106,7 @@ export interface Config {
     pages: Page;
     posts: Post;
     videos: Video;
+    'login-codes': LoginCode;
     categories: Category;
     'audit-log': AuditLog;
     redirects: Redirect;
@@ -164,6 +165,7 @@ export interface Config {
     pages: PagesSelect<false> | PagesSelect<true>;
     posts: PostsSelect<false> | PostsSelect<true>;
     videos: VideosSelect<false> | VideosSelect<true>;
+    'login-codes': LoginCodesSelect<false> | LoginCodesSelect<true>;
     categories: CategoriesSelect<false> | CategoriesSelect<true>;
     'audit-log': AuditLogSelect<false> | AuditLogSelect<true>;
     redirects: RedirectsSelect<false> | RedirectsSelect<true>;
@@ -2379,6 +2381,19 @@ export interface Video {
   _status?: ('draft' | 'published') | null;
 }
 /**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "login-codes".
+ */
+export interface LoginCode {
+  id: number;
+  email: string;
+  codeHash: string;
+  expiresAt: string;
+  attempts?: number | null;
+  updatedAt: string;
+  createdAt: string;
+}
+/**
  * Who changed what, and when. Entries can never be edited or deleted.
  *
  * This interface was referenced by `Config`'s JSON-Schema
@@ -2770,6 +2785,10 @@ export interface PayloadLockedDocument {
     | ({
         relationTo: 'videos';
         value: number | Video;
+      } | null)
+    | ({
+        relationTo: 'login-codes';
+        value: number | LoginCode;
       } | null)
     | ({
         relationTo: 'categories';
@@ -4052,6 +4071,18 @@ export interface VideosSelect<T extends boolean = true> {
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "login-codes_select".
+ */
+export interface LoginCodesSelect<T extends boolean = true> {
+  email?: T;
+  codeHash?: T;
+  expiresAt?: T;
+  attempts?: T;
+  updatedAt?: T;
+  createdAt?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "categories_select".
  */
 export interface CategoriesSelect<T extends boolean = true> {
@@ -4397,6 +4428,10 @@ export interface SiteSetting {
   announcement?: {
     enabled?: boolean | null;
     text?: string | null;
+    /**
+     * A shorter line for small screens. Empty: phones show the text up to the first "·".
+     */
+    shortText?: string | null;
     link?: string | null;
   };
   /**
@@ -4471,6 +4506,14 @@ export interface MarketplaceSetting {
          * Fee in USD
          */
         feeUsd: number;
+        /**
+         * e.g. 3. Stone pages show "Arrives in 3–5 business days" once both are filled.
+         */
+        daysMin?: number | null;
+        /**
+         * e.g. 5
+         */
+        daysMax?: number | null;
         id?: string | null;
       }[]
     | null;
@@ -4510,6 +4553,7 @@ export interface MarketplaceSetting {
    * Recommended sort favors these.
    */
   defaultSortBoost?: {
+    photos?: number | null;
     video?: number | null;
     verifiedSeller?: number | null;
     baltoroVerified?: number | null;
@@ -4611,6 +4655,7 @@ export interface SiteSettingsSelect<T extends boolean = true> {
     | {
         enabled?: T;
         text?: T;
+        shortText?: T;
         link?: T;
       };
   trustLine?:
@@ -4653,6 +4698,8 @@ export interface MarketplaceSettingsSelect<T extends boolean = true> {
         countries?: T;
         upToValueUsd?: T;
         feeUsd?: T;
+        daysMin?: T;
+        daysMax?: T;
         id?: T;
       };
   offerCheckoutHours?: T;
@@ -4675,6 +4722,7 @@ export interface MarketplaceSettingsSelect<T extends boolean = true> {
   defaultSortBoost?:
     | T
     | {
+        photos?: T;
         video?: T;
         verifiedSeller?: T;
         baltoroVerified?: T;

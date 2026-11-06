@@ -5,6 +5,7 @@ import { formatMoney, toMinor } from '@/domain/money'
 import { audit } from '@/lib/audit'
 import { notifyTeam, notifyUser } from '@/lib/commerce/notify'
 import type { Offer, SellerProfile, Stone, User } from '@/payload-types'
+import { medianReplyHours } from '@/domain/response-time'
 
 import { MarketplaceError } from './sellers'
 
@@ -143,7 +144,51 @@ export async function sendMessage(
     overrideAccess: true,
     data: { lastMessageAt: now.toISOString(), lastPreview: masked.text.slice(0, 140), read },
   })
+  // A reply updates the seller's typical reply time (E7); never blocks the message
+  if (role !== 'buyer') await refreshReplyTime(payload, relId(thread.seller)!).catch((e) => payload.logger.error(e))
   return { message, masked: masked.masked }
+}
+
+/**
+ * Typical reply time for storefronts and stone pages (E7): median over the last 90 days,
+ * shown only after three answered conversations. Stored in whole hours, rounded up.
+ */
+export async function refreshReplyTime(payload: Payload, sellerId: number) {
+  const since = new Date(Date.now() - 90 * 86_400_000).toISOString()
+  const threads = await payload.find({
+    collection: 'threads',
+    overrideAccess: true,
+    depth: 0,
+    limit: 200,
+    pagination: false,
+    where: { and: [{ seller: { equals: sellerId } }, { createdAt: { greater_than: since } }] },
+    select: { createdAt: true },
+  })
+  let hours: number | null = null
+  if (threads.docs.length >= 3) {
+    const messages = await payload.find({
+      collection: 'messages',
+      overrideAccess: true,
+      depth: 0,
+      limit: 5000,
+      pagination: false,
+      where: { thread: { in: threads.docs.map((t) => t.id) } },
+      select: { thread: true, authorRole: true, createdAt: true },
+    })
+    const median = medianReplyHours(
+      messages.docs.map((m) => ({ thread: relId(m.thread)!, role: m.authorRole, at: new Date(m.createdAt).getTime() })),
+    )
+    hours = median === null ? null : Math.max(1, Math.ceil(median))
+  }
+  const profile = await payload.findByID({ collection: 'seller-profiles', id: sellerId, depth: 0, overrideAccess: true })
+  if ((profile.stats?.responseHours ?? null) === hours) return
+  await payload.update({
+    collection: 'seller-profiles',
+    id: sellerId,
+    overrideAccess: true,
+    data: { stats: { ...profile.stats, responseHours: hours } },
+    context: { disableRevalidate: true },
+  })
 }
 
 export async function markThreadRead(payload: Payload, { user, threadId }: { user: User; threadId: number }) {

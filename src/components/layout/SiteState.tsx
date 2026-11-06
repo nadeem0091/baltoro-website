@@ -6,18 +6,22 @@ import { createContext, useContext, useEffect, useState, type ReactNode } from '
 import { formatMoney } from '@/domain/money'
 import { cn } from '@/utilities/ui'
 
-type Me = { signedIn: boolean; name: string | null; currency: string | null; cartCount: number; unread: number; wishlist: number[] }
+type Me = { signedIn: boolean; name: string | null; currency: string | null; cartCount: number; unread: number; wishlist: number[]; country: string | null }
 type State = {
   me: Me | null
   currency: string
   setCurrency: (c: string) => void
   rates: Record<string, number>
+  /** Where the visitor ships to: their choice, else their connection's country (E1) */
+  shipCountry: string | null
+  setShipCountry: (c: string) => void
 }
 
 const SiteStateContext = createContext<State | null>(null)
 export const useSiteState = () => useContext(SiteStateContext)
 
 const KEY = 'baltoro:currency'
+const SHIP_KEY = 'baltoro:ship-country'
 
 /**
  * Per-visitor state, loaded after the page (so every public page stays
@@ -27,6 +31,7 @@ export function SiteStateProvider({ rates, defaultCurrency, children }: { rates:
   const pathname = usePathname()
   const [me, setMe] = useState<Me | null>(null)
   const [currency, setCurrencyState] = useState(defaultCurrency)
+  const [shipCountry, setShipCountryState] = useState<string | null>(null)
 
   useEffect(() => {
     let alive = true
@@ -41,6 +46,11 @@ export function SiteStateProvider({ rates, defaultCurrency, children }: { rates:
         } catch {}
         const pick = saved || data.currency
         if (pick && rates[pick]) setCurrencyState(pick)
+        let ship: string | null = null
+        try {
+          ship = window.localStorage.getItem(SHIP_KEY)
+        } catch {}
+        setShipCountryState(ship || data.country)
       })
       .catch(() => {})
     return () => {
@@ -55,7 +65,14 @@ export function SiteStateProvider({ rates, defaultCurrency, children }: { rates:
     } catch {}
   }
 
-  return <SiteStateContext.Provider value={{ me, currency, setCurrency, rates }}>{children}</SiteStateContext.Provider>
+  const setShipCountry = (c: string) => {
+    setShipCountryState(c)
+    try {
+      window.localStorage.setItem(SHIP_KEY, c)
+    } catch {}
+  }
+
+  return <SiteStateContext.Provider value={{ me, currency, setCurrency, rates, shipCountry, setShipCountry }}>{children}</SiteStateContext.Provider>
 }
 
 /**

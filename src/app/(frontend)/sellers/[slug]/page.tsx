@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import Image from 'next/image'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
+import { replyLabel } from '@/domain/response-time'
 
 import { VerifiedSellerMark } from '@/components/brand/Marks'
 import { ReviewList, Stars } from '@/components/marketplace/Reviews'
@@ -50,7 +51,7 @@ export default async function StorefrontPage({ params }: Props) {
     s.rating !== null && s.ratingCount ? { k: 'Rating', v: `${s.rating.toFixed(1)} / 5`, extra: <Stars value={s.rating} /> } : null,
     { k: 'Completed sales', v: String(s.sales) },
     { k: 'Member since', v: String(new Date(s.memberSince).getFullYear()) },
-      s.responseHours ? { k: 'Usually replies', v: `within ${s.responseHours} h` } : null,
+      replyLabel(s.responseHours) ? { k: 'Replies', v: replyLabel(s.responseHours)!.replace('Usually replies ', '') } : null,
     ] as (Fact | null)[]
   ).filter((x): x is Fact => x !== null)
 

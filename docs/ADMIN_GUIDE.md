@@ -192,6 +192,20 @@ An empty field is simply not shown on the site. While any of WhatsApp, email, ph
 - **Same place twice?** Open the wrong one → **Merge a duplicate** → choose the right one → **Merge**. Its stones move over, the old name becomes a spelling, and the old address keeps working.
 - **Home-page drawing:** Gilgit-Baltistan places are placed on it from their coordinates. To move a marker by hand, fill **Fine-tune on the Gilgit-Baltistan drawing** (0–100 from the left and from the top).
 
+## Shipping cost and delivery time on stone pages
+
+**Marketplace Settings → Insured shipping fees.** Each row is a zone: countries (codes like US, GB, AE, or * for everywhere else), an optional order-value limit, the fee in USD, and **Arrives in, from / to** business days.
+- Stone pages and the bag show "Insured shipping to Germany: $45 · Arrives in 5–8 business days" for the visitor's country. Nothing shows until the table has rows, and the days show once both are filled.
+- First matching row wins, so put specific countries above `*`.
+
+## Announcement bar on phones
+
+**Site Settings → Announcement → Text on phones.** A shorter line for small screens. Left empty, phones show the text up to the first "·".
+
+## Ranking ("Recommended" order)
+
+**Marketplace Settings → Default Sort Boost** ("Recommended sort favors these"). Points for real photos, a video, a verified seller and BALTORO Verified. Higher scores show first. After changing them, run `npm run rerank:production` so existing stones follow.
+
 ## Marketplace rules
 
 **Settings → Marketplace Settings**: reservation hours, ship deadline, inspection days, commission, shipping fee table, natural-only, minimum photos, message masking, and how long ID documents are kept. **Allow checkout of stones from other sellers** turns the marketplace on.

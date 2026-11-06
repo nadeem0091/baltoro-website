@@ -196,6 +196,23 @@
       "remove": "Remove",
       "videoAdded": "Video added",
       "photoTips": "Tips: clean the stone, use daylight near a window, no filters. Show inclusions honestly.",
+      "photoWarn": {
+        "small": "Small photo: buyers may not see detail. Use the full camera size.",
+        "blurry": "This photo looks soft. Tap the stone on your screen to focus, then take it again."
+      },
+      "videoNudge": "Add a 10–15 second video of the stone turning in daylight. Listings with a video are shown higher in the collection.",
+      "photoGuide": {
+        "title": "How to photograph a stone",
+        "intro": "Clear, honest photos sell stones. A phone camera is enough.",
+        "shots": {
+          "face": { "title": "Face up", "text": "The stone flat on a plain white, grey or black background, filling most of the frame." },
+          "light": { "title": "Daylight", "text": "Near a window, out of direct sun. No filters, no color editing, no flash." },
+          "profile": { "title": "From the side", "text": "Shows the depth and the shape of the pavilion." },
+          "scale": { "title": "For scale", "text": "Next to a ruler or a coin, so buyers see the real size." },
+          "video": { "title": "A short video", "text": "10–15 seconds, turning the stone slowly in daylight." },
+          "honest": { "title": "Inclusions", "text": "Show them honestly. Buyers trust what they can see." }
+        }
+      },
       "choose": "Choose…",
       "originUnknown": "Not known",
       "natural": "Natural",

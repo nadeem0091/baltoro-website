@@ -40,7 +40,9 @@
     "seed:colors:production": "node scripts/production.mjs run src/seed/colors.ts",
     "seed:origins": "cross-env NODE_OPTIONS=--no-deprecation payload run src/seed/origins.ts",
     "seed:origins:production": "node scripts/production.mjs run src/seed/origins.ts",
-    "map:build": "node scripts/build-world-map.mjs"
+    "map:build": "node scripts/build-world-map.mjs",
+    "rerank": "cross-env NODE_OPTIONS=--no-deprecation payload run src/seed/rerank.ts",
+    "rerank:production": "node scripts/production.mjs run src/seed/rerank.ts"
   },
   "dependencies": {
     "@gsap/react": "^2.1.2",

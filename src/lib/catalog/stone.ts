@@ -36,6 +36,8 @@ const DETAIL_SELECT = {
   certificatePdf: true,
   inspection: { verified: true, date: true },
   compareAtPrice: true,
+  // The listed total in USD, for the insured-shipping estimate (E1). Not a trade price.
+  priceUsd: true,
   acceptOffers: true,
   shipsFrom: true,
   specimen: true,

@@ -3,9 +3,11 @@
 import { useRef, useState } from 'react'
 
 import { registerUpload, signUpload, type UploadKind } from '@/app/(frontend)/actions/uploads'
+import { photoWarnings, sharpness, toGrey, type PhotoWarning } from '@/domain/photo'
 import { cn } from '@/utilities/ui'
 
-export type UploadedMedia = { id: number; url: string; kind: UploadKind }
+/** warnings: photo advice for the seller (E9), never a reason to refuse the file */
+export type UploadedMedia = { id: number; url: string; kind: UploadKind; warnings?: PhotoWarning[] }
 
 type Item = {
   key: string
@@ -22,19 +24,40 @@ const CHUNK = 2 * 1024 * 1024 // small pieces for weak mobile connections
 const MAX_VIDEO = 100 * 1024 * 1024
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms))
 
+/**
+ * Is the photo big and sharp enough? Measured on a small copy of its middle half, where the
+ * stone usually is, so a plain background does not count as blur (E9).
+ */
+function checkPhoto(bitmap: ImageBitmap): PhotoWarning[] {
+  try {
+    const crop = { x: bitmap.width / 4, y: bitmap.height / 4, w: bitmap.width / 2, h: bitmap.height / 2 }
+    const scale = Math.min(1, 480 / Math.max(crop.w, crop.h))
+    const canvas = document.createElement('canvas')
+    canvas.width = Math.max(3, Math.round(crop.w * scale))
+    canvas.height = Math.max(3, Math.round(crop.h * scale))
+    const ctx = canvas.getContext('2d', { willReadFrequently: true })!
+    ctx.drawImage(bitmap, crop.x, crop.y, crop.w, crop.h, 0, 0, canvas.width, canvas.height)
+    const { data } = ctx.getImageData(0, 0, canvas.width, canvas.height)
+    return photoWarnings({ width: bitmap.width, height: bitmap.height, sharpness: sharpness(toGrey(data, canvas.width, canvas.height), canvas.width, canvas.height) })
+  } catch {
+    return []
+  }
+}
+
 /** Re-encodes a photo in the browser: smaller to send, and the GPS/EXIF data is dropped. */
-async function prepareImage(file: File): Promise<Blob> {
+async function prepareImage(file: File): Promise<{ blob: Blob; warnings: PhotoWarning[] }> {
   try {
     const bitmap = await createImageBitmap(file, { imageOrientation: 'from-image' })
+    const warnings = checkPhoto(bitmap)
     const scale = Math.min(1, 3200 / Math.max(bitmap.width, bitmap.height))
     const canvas = document.createElement('canvas')
     canvas.width = Math.round(bitmap.width * scale)
     canvas.height = Math.round(bitmap.height * scale)
     canvas.getContext('2d')!.drawImage(bitmap, 0, 0, canvas.width, canvas.height)
     const blob = await new Promise<Blob | null>((r) => canvas.toBlob(r, 'image/jpeg', 0.9))
-    return blob ?? file
+    return { blob: blob ?? file, warnings }
   } catch {
-    return file // e.g. HEIC on some browsers: Cloudinary still strips metadata on arrival
+    return { blob: file, warnings: [] } // e.g. HEIC on some browsers: Cloudinary still strips metadata on arrival
   }
 }
 
@@ -99,13 +122,14 @@ export function DirectUpload({
   const run = async (item: Item) => {
     try {
       update(item.key, { status: 'preparing', error: undefined })
-      const blob = item.kind === 'image' && item.file instanceof File ? await prepareImage(item.file) : item.file
+      const prepared = item.kind === 'image' && item.file instanceof File ? await prepareImage(item.file) : { blob: item.file, warnings: [] }
+      const blob = prepared.blob
       update(item.key, { status: 'uploading', file: blob })
       const media = await uploadChunked(blob, item.kind, purpose, (p, retrying) =>
         update(item.key, { progress: p, status: retrying ? 'retrying' : 'uploading' }),
       )
       update(item.key, { status: 'done', progress: 1 })
-      onUploaded(media)
+      onUploaded({ ...media, warnings: prepared.warnings })
       window.setTimeout(() => setItems((list) => list.filter((i) => i.key !== item.key)), 1500)
     } catch (e) {
       update(item.key, { status: 'error', error: e instanceof Error ? e.message : 'Upload failed' })

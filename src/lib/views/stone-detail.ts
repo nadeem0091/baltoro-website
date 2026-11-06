@@ -82,6 +82,8 @@ export type StoneDetailView = {
   baltoroVerified: { date: string | null } | null
   price: { minor: number; currency: string; unit: string } | null
   perCarat: number | null
+  /** Listed total in US dollars (whole units), for matching the shipping table; null on request */
+  valueUsd: number | null
   compareAt: number | null
   priceOnRequest: boolean
   acceptOffers: boolean
@@ -249,6 +251,7 @@ export function toStoneDetailView(doc: Stone): StoneDetailView | null {
         : null,
     baltoroVerified: doc.inspection?.verified ? { date: doc.inspection.date ?? null } : null,
     price,
+    valueUsd: price && typeof doc.priceUsd === 'number' ? doc.priceUsd / 100 : null,
     perCarat:
       price && (price.unit === 'stone' || price.unit === 'lot')
         ? perCaratMinor(price.minor, doc.carats ?? 0)

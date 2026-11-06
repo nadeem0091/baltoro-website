@@ -10,6 +10,7 @@ import { Media } from './collections/Media'
 import { Pages } from './collections/Pages'
 import { Posts } from './collections/Posts'
 import { Videos } from './collections/Videos'
+import { LoginCodes } from './collections/LoginCodes'
 import { Users } from './collections/Users'
 import { AuditLog } from './collections/AuditLog'
 import { ColorFamilies, ColorShades, GemTypes, Labs, Origins, Shapes, Treatments } from './collections/catalog'
@@ -134,6 +135,7 @@ export default buildConfig({
     Pages,
     Posts,
     Videos,
+    LoginCodes,
     Categories,
     AuditLog,
   ],

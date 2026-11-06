@@ -21,7 +21,20 @@ export const getPublicMarketplaceFacts = unstable_cache(
   async () => {
     const payload = await getPayload({ config: configPromise })
     const s = await payload.findGlobal({ slug: 'marketplace-settings', overrideAccess: true, depth: 0 })
-    return { inspectionDays: s.inspectionDays ?? 7, menuShowAllTypes: Boolean(s.menuShowAllTypes) }
+    return {
+      inspectionDays: s.inspectionDays ?? 7,
+      menuShowAllTypes: Boolean(s.menuShowAllTypes),
+      allowRouteB: Boolean(s.allowRouteB),
+      // The owner's insured-shipping table: public on purpose (stone pages and the bag show it, E1/E2)
+      shipping: (s.shippingFees ?? []).map((r) => ({
+        zone: r.zone,
+        countries: r.countries,
+        upToValueUsd: r.upToValueUsd ?? null,
+        feeUsd: r.feeUsd,
+        daysMin: r.daysMin ?? null,
+        daysMax: r.daysMax ?? null,
+      })),
+    }
   },
   ['marketplace-public-facts'],
   { tags: ['global_marketplace-settings'] },

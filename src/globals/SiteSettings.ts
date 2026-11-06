@@ -94,6 +94,12 @@ export const SiteSettings: GlobalConfig = {
                   type: 'text',
                   defaultValue: 'Secure Deal buyer protection · Insured worldwide shipping',
                 },
+                {
+                  name: 'shortText',
+                  type: 'text',
+                  label: 'Text on phones (optional)',
+                  admin: { description: 'A shorter line for small screens. Empty: phones show the text up to the first "·".' },
+                },
                 { name: 'link', type: 'text' },
               ],
             },

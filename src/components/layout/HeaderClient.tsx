@@ -9,6 +9,7 @@ import { useLenis } from '@/components/motion/SmoothScroll'
 import { CurrencyMenu } from '@/components/layout/CurrencyMenu'
 import { ColorDrillDown, ColorMegaColumns, type MenuColor } from '@/components/layout/ColorMenu'
 import { GemDrillDown, GemMegaColumns, type GemMenuLabels } from '@/components/layout/GemMenu'
+import { MobileSearch } from '@/components/layout/MobileSearch'
 import { useSiteState } from '@/components/layout/SiteState'
 import { Icon } from '@/components/ui/Icon'
 import type { MenuGemType } from '@/lib/queries'
@@ -235,6 +236,7 @@ export function HeaderClient({
                 {me?.unread ? `, ${me.unread} new notifications` : ''}
               </span>
             </Link>
+            <MobileSearch gems={gemTypes} label={labels.search} className="lg:hidden" />
             <Link href="/cart" className={cn(iconButton, 'relative -me-3')}>
               <Icon name="bag" />
               {me?.cartCount ? (
