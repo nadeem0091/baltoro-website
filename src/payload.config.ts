@@ -10,6 +10,7 @@ import { Media } from './collections/Media'
 import { Pages } from './collections/Pages'
 import { Posts } from './collections/Posts'
 import { Videos } from './collections/Videos'
+import { GemGuides } from './collections/GemGuides'
 import { LoginCodes } from './collections/LoginCodes'
 import { Users } from './collections/Users'
 import { AuditLog } from './collections/AuditLog'
@@ -135,6 +136,7 @@ export default buildConfig({
     Pages,
     Posts,
     Videos,
+    GemGuides,
     LoginCodes,
     Categories,
     AuditLog,

@@ -18,7 +18,7 @@ const rel = (v: unknown) => (typeof v === 'object' && v ? (v as { id: number }).
 export const getOriginMap = unstable_cache(
   async (): Promise<OriginMapData> => {
     const payload = await getPayload({ config: configPromise })
-    const [origins, stones, gems] = await Promise.all([
+    const [origins, stones, gems, guides] = await Promise.all([
       payload.find({
         collection: 'origins',
         overrideAccess: false,
@@ -45,7 +45,25 @@ export const getOriginMap = unstable_cache(
         pagination: false,
         select: { name: true, slug: true },
       }),
+      // Published Gem Guides: their locality rows feed "All known places" (Update 02+03 F1)
+      payload.find({
+        collection: 'gem-guides',
+        overrideAccess: false,
+        depth: 0,
+        limit: 1000,
+        pagination: false,
+        select: { gem: true, localities: true },
+      }),
     ])
+    const guideGems = new Map<number, Set<number>>()
+    for (const g of guides.docs) {
+      const gem = rel(g.gem)
+      if (!gem) continue
+      for (const l of g.localities ?? []) {
+        const o = rel(l.origin)
+        if (o) guideGems.set(o, (guideGems.get(o) ?? new Set()).add(gem))
+      }
+    }
     const gemById = new Map(gems.docs.map((g) => [g.id, { name: g.name, slug: g.slug as string }]))
     const ids = new Set(origins.docs.map((o) => o.id))
 
@@ -80,7 +98,7 @@ export const getOriginMap = unstable_cache(
       const lng = o.lng as number
       const { x, y } = project(frame, lng, lat)
       const override = o.mapPosition && typeof o.mapPosition.x === 'number' && typeof o.mapPosition.y === 'number'
-      const gemIds = [...new Set([...(o.gems ?? []).map(rel), ...(stoneGems.get(o.id) ?? [])])]
+      const gemIds = [...new Set([...(o.gems ?? []).map(rel), ...(stoneGems.get(o.id) ?? []), ...(guideGems.get(o.id) ?? [])])]
       points.push({
         slug: o.slug as string,
         name: o.name,
@@ -118,7 +136,7 @@ export const getOriginMap = unstable_cache(
     return { points, tree: sortTree(build(null)) }
   },
   ['origin-map'],
-  { tags: ['origins', 'stones', 'gem-types'], revalidate: 600 },
+  { tags: ['origins', 'stones', 'gem-types', 'gem-guides'], revalidate: 600 },
 )
 
 /** The localities drawn on the Gilgit-Baltistan map (home page, Our Story). */

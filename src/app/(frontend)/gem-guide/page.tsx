@@ -4,6 +4,8 @@ import Link from 'next/link'
 import { getGuideIndex } from '@/lib/guide'
 import { getJournal } from '@/lib/journal'
 
+const slugify = (t: string) => t.toLowerCase().replace(/[^a-z0-9]+/g, '-')
+
 export const metadata: Metadata = {
   title: 'Gem Guide',
   description:
@@ -16,6 +18,9 @@ export const revalidate = 3600
 export default async function GemGuidePage() {
   const [gems, journal] = await Promise.all([getGuideIndex(), getJournal(3)])
   const ready = gems.filter((g) => g.status === 'published')
+  const groups = new Map<string, typeof ready>()
+  for (const g of ready) groups.set(g.family ?? 'Other gems', [...(groups.get(g.family ?? 'Other gems') ?? []), g])
+  const families = [...groups].sort(([a], [b]) => a.localeCompare(b))
 
   return (
     <div className="surface-ivory">
@@ -30,30 +35,29 @@ export default async function GemGuidePage() {
           </p>
         </header>
 
-        {/* Only published guides are public; drafts never show as tiles (A6) */}
-        {ready.length ? (
-          <ul className="grid grid-cols-2 border-s border-[var(--ink)]/15 sm:grid-cols-3 lg:grid-cols-4">
-            {ready.map((g) => (
-              <li key={g.slug} className="border-e border-b border-[var(--ink)]/15">
-                <Link
-                  href={`/gem-guide/${g.slug}`}
-                  className="block min-h-40 p-6 transition-colors hover:bg-[var(--ink)]/[0.04]"
-                >
-                  <span className="block h-1.5 w-10" style={{ background: g.color }} aria-hidden />
-                  <span className="mt-5 block font-display text-[1.75rem] leading-tight text-[var(--ink)]">
-                    {g.name}
-                  </span>
-                  <span className="mt-1 block text-[0.875rem] text-[var(--ink-soft)]">
-                    {[g.mohs ? `${g.mohs} Mohs` : null, g.birthstone].filter(Boolean).join(', ') ||
-                      'Read the guide'}
-                  </span>
-                </Link>
-              </li>
-            ))}
-          </ul>
-        ) : null}
+        {/* Only published guides are public, grouped by family; drafts never show as tiles (A6) */}
+        {families.map(([family, list]) => (
+          <section key={family} aria-labelledby={`fam-${slugify(family)}`} className="mt-12">
+            <h2 id={`fam-${slugify(family)}`} className="label text-[var(--gold-deep)]">
+              {family}
+            </h2>
+            <ul className="mt-4 grid grid-cols-2 border-s border-t border-[var(--ink)]/15 sm:grid-cols-3 lg:grid-cols-4">
+              {list.map((g) => (
+                <li key={g.slug} className="border-e border-b border-[var(--ink)]/15">
+                  <Link href={`/gem-guide/${g.slug}`} className="block min-h-40 p-6 transition-colors hover:bg-[var(--ink)]/[0.04]">
+                    <span className="block h-1.5 w-10" style={{ background: g.color }} aria-hidden />
+                    <span className="mt-5 block font-display text-[1.75rem] leading-tight text-[var(--ink)]">{g.name}</span>
+                    <span className="mt-1 block text-[0.875rem] text-[var(--ink-soft)]">
+                      {[g.mohs ? `${g.mohs} Mohs` : null, g.birthstone, g.foundInPakistan ? 'Found in Pakistan' : null].filter(Boolean).join(', ') || 'Read the guide'}
+                    </span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </section>
+        ))}
         {ready.length < gems.length ? (
-          <p className="mt-8 text-[0.9375rem] text-[var(--ink-soft)]">More guides coming soon.</p>
+          <p className="mt-10 text-[0.9375rem] text-[var(--ink-soft)]">More guides coming soon.</p>
         ) : null}
 
         {journal.length ? (

@@ -106,6 +106,7 @@ export interface Config {
     pages: Page;
     posts: Post;
     videos: Video;
+    'gem-guides': GemGuide;
     'login-codes': LoginCode;
     categories: Category;
     'audit-log': AuditLog;
@@ -165,6 +166,7 @@ export interface Config {
     pages: PagesSelect<false> | PagesSelect<true>;
     posts: PostsSelect<false> | PostsSelect<true>;
     videos: VideosSelect<false> | VideosSelect<true>;
+    'gem-guides': GemGuidesSelect<false> | GemGuidesSelect<true>;
     'login-codes': LoginCodesSelect<false> | LoginCodesSelect<true>;
     categories: CategoriesSelect<false> | CategoriesSelect<true>;
     'audit-log': AuditLogSelect<false> | AuditLogSelect<true>;
@@ -540,7 +542,7 @@ export interface GemType {
    */
   summary?: string | null;
   /**
-   * The Gem Guide page for this gem. Plain text: leave a blank line between paragraphs.
+   * Old Gem Guide fields, moved to Content → Gem Guides.
    */
   guide?: {
     status?: ('none' | 'draft' | 'published') | null;
@@ -2381,6 +2383,291 @@ export interface Video {
   _status?: ('draft' | 'published') | null;
 }
 /**
+ * Deep guides for each gem (Update 02+03 F). Only Published guides show on the site, and only the Owner can publish. Every row cites its sources by key from the Sources tab.
+ *
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "gem-guides".
+ */
+export interface GemGuide {
+  id: number;
+  /**
+   * Only the Owner can set Published.
+   */
+  status: 'draft' | 'review' | 'published';
+  /**
+   * One main guide per gem. Its types get sections below.
+   */
+  gem: number | GemType;
+  /**
+   * The address /gem-guide/… Filled from the gem when empty.
+   */
+  slug?: string | null;
+  /**
+   * Empty = the setting in Marketplace Settings → Gem Guide (Hidden to start).
+   */
+  priceVisibility?: ('public' | 'trade' | 'hidden') | null;
+  /**
+   * Shown as "Last reviewed [month year]" once published. Set when you publish.
+   */
+  lastReviewed?: string | null;
+  /**
+   * 12 months after the last review, unless you change it.
+   */
+  reviewAgain?: string | null;
+  reviewer?: (number | null) | User;
+  /**
+   * The gem name as the page title, e.g. Aquamarine.
+   */
+  title: string;
+  /**
+   * Two or three sentences under the title, and for search results.
+   */
+  summary?: string | null;
+  glance?: {
+    /**
+     * Mineral species or group, e.g. Beryl
+     */
+    family?: string | null;
+    /**
+     * e.g. Pale sky blue to deep blue, often slightly greenish
+     */
+    colorRange?: string | null;
+    /**
+     * e.g. 7.5–8
+     */
+    hardness?: string | null;
+    birthstone?: string | null;
+    anniversary?: string | null;
+    mainOrigins?: string | null;
+    /**
+     * e.g. Most pale stones are affordable; deep blue clean stones over 5 ct are costly.
+     */
+    priceOverview?: string | null;
+    durability?: string | null;
+    pakistan?: ('yes' | 'no' | 'unconfirmed') | null;
+    /**
+     * e.g. Pegmatites of the Shigar and Braldu valleys, Gilgit-Baltistan
+     */
+    pakistanNote?: string | null;
+    /**
+     * Keys from the Sources tab, separated by commas, e.g. gia-aquamarine, gemdat-beryl
+     */
+    cite?: string | null;
+  };
+  /**
+   * What it is, what gives it color, how it forms, history.
+   */
+  about?: string | null;
+  /**
+   * What drives color and value, and the trade names used.
+   */
+  colorNotes?: string | null;
+  /**
+   * Keys from the Sources tab, separated by commas, e.g. gia-aquamarine, gemdat-beryl
+   */
+  aboutCite?: string | null;
+  /**
+   * Shown in the mono lab-report table. Leave a line empty when sources are thin, or write "not well documented".
+   */
+  properties?: {
+    formula?: string | null;
+    crystalSystem?: string | null;
+    hardness?: string | null;
+    toughness?: string | null;
+    refractiveIndex?: string | null;
+    birefringence?: string | null;
+    specificGravity?: string | null;
+    luster?: string | null;
+    cleavage?: string | null;
+    fracture?: string | null;
+    pleochroism?: string | null;
+    fluorescence?: string | null;
+    phenomena?: string | null;
+    /**
+     * Keys from the Sources tab, separated by commas, e.g. gia-aquamarine, gemdat-beryl
+     */
+    cite?: string | null;
+  };
+  /**
+   * A section per type (150–400 words each). Link the type in the gem tree so it links to its collection page.
+   */
+  types?:
+    | {
+        name: string;
+        gemType?: (number | null) | GemType;
+        /**
+         * Optional hex like #2F6FA8, when the type is not in the gem tree.
+         */
+        color?: string | null;
+        description?: string | null;
+        colors?: string | null;
+        tellApart?: string | null;
+        rarity?: string | null;
+        /**
+         * Keys from the Sources tab, separated by commas, e.g. gia-aquamarine, gemdat-beryl
+         */
+        cite?: string | null;
+        id?: string | null;
+      }[]
+    | null;
+  localitiesIntro?: string | null;
+  /**
+   * One row per country, region or mining area. Link the place in Origins so it shows on the map ("All known places").
+   */
+  localities?:
+    | {
+        origin?: (number | null) | Origin;
+        country: string;
+        region?: string | null;
+        locality?: string | null;
+        /**
+         * Colors, sizes, quality
+         */
+        produces?: string | null;
+        activity?: ('active' | 'sporadic' | 'historic' | 'unknown') | null;
+        reputation?: string | null;
+        /**
+         * Keys from the Sources tab, separated by commas, e.g. gia-aquamarine, gemdat-beryl
+         */
+        cite?: string | null;
+        id?: string | null;
+      }[]
+    | null;
+  /**
+   * Explained before the table.
+   */
+  priceFactors?: string | null;
+  /**
+   * Indicative ranges only, each from at least 2 independent sources with a confidence level. Amounts are in cents (12000 = $120).
+   */
+  prices?:
+    | {
+        /**
+         * e.g. Aquamarine, Santa Maria
+         */
+        type?: string | null;
+        /**
+         * e.g. Any, Brazil, Pakistan
+         */
+        origin?: string | null;
+        tier: 'commercial' | 'good' | 'fine' | 'exceptional';
+        sizeBand: 'any' | 'under-1' | '1-3' | '3-5' | '5-10' | '10-plus';
+        treatment?: ('either' | 'treated' | 'untreated' | 'unknown') | null;
+        /**
+         * Cents
+         */
+        low: number;
+        /**
+         * Cents
+         */
+        high: number;
+        currency: string;
+        unit: 'carat' | 'gram' | 'kg';
+        market: 'retail' | 'wholesale';
+        asOf: string;
+        confidence: 'high' | 'medium' | 'low';
+        /**
+         * e.g. Few public sales above 20 ct
+         */
+        note?: string | null;
+        /**
+         * Keys from the Sources tab, separated by commas, e.g. gia-aquamarine, gemdat-beryl
+         */
+        cite?: string | null;
+        id?: string | null;
+      }[]
+    | null;
+  treatmentsIntro?: string | null;
+  treatments?:
+    | {
+        treatment: string;
+        prevalence?: ('common' | 'occasional' | 'rare' | 'unknown') | null;
+        stability?: string | null;
+        detection?: string | null;
+        valueEffect?: string | null;
+        care?: string | null;
+        /**
+         * Keys from the Sources tab, separated by commas, e.g. gia-aquamarine, gemdat-beryl
+         */
+        cite?: string | null;
+        id?: string | null;
+      }[]
+    | null;
+  imitations?:
+    | {
+        name: string;
+        kind: 'synthetic' | 'simulant' | 'lookalike';
+        howToTell?: string | null;
+        /**
+         * Keys from the Sources tab, separated by commas, e.g. gia-aquamarine, gemdat-beryl
+         */
+        cite?: string | null;
+        id?: string | null;
+      }[]
+    | null;
+  quality?: string | null;
+  /**
+   * Keys from the Sources tab, separated by commas, e.g. gia-aquamarine, gemdat-beryl
+   */
+  qualityCite?: string | null;
+  care?: string | null;
+  /**
+   * Keys from the Sources tab, separated by commas, e.g. gia-aquamarine, gemdat-beryl
+   */
+  careCite?: string | null;
+  /**
+   * Shown under a "Folklore" label. Legends are told as legends, never as fact.
+   */
+  folklore?: string | null;
+  /**
+   * Keys from the Sources tab, separated by commas, e.g. gia-aquamarine, gemdat-beryl
+   */
+  folkloreCite?: string | null;
+  /**
+   * Shown with FAQ markup for search engines.
+   */
+  faq?:
+    | {
+        question: string;
+        answer: string;
+        /**
+         * Keys from the Sources tab, separated by commas, e.g. gia-aquamarine, gemdat-beryl
+         */
+        cite?: string | null;
+        id?: string | null;
+      }[]
+    | null;
+  /**
+   * Every fact on the page comes from here. Key = the short name rows cite.
+   */
+  sources?:
+    | {
+        /**
+         * e.g. gia-aquamarine
+         */
+        key: string;
+        title: string;
+        publisher?: string | null;
+        accessed?: string | null;
+        /**
+         * As the source states it
+         */
+        published?: string | null;
+        /**
+         * https://…
+         */
+        url?: string | null;
+        id?: string | null;
+      }[]
+    | null;
+  /**
+   * Where the research notes are kept, e.g. docs/research/gems/aquamarine.md (staff only).
+   */
+  researchNotes?: string | null;
+  updatedAt: string;
+  createdAt: string;
+}
+/**
  * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "login-codes".
  */
@@ -2785,6 +3072,10 @@ export interface PayloadLockedDocument {
     | ({
         relationTo: 'videos';
         value: number | Video;
+      } | null)
+    | ({
+        relationTo: 'gem-guides';
+        value: number | GemGuide;
       } | null)
     | ({
         relationTo: 'login-codes';
@@ -4071,6 +4362,154 @@ export interface VideosSelect<T extends boolean = true> {
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "gem-guides_select".
+ */
+export interface GemGuidesSelect<T extends boolean = true> {
+  status?: T;
+  gem?: T;
+  slug?: T;
+  priceVisibility?: T;
+  lastReviewed?: T;
+  reviewAgain?: T;
+  reviewer?: T;
+  title?: T;
+  summary?: T;
+  glance?:
+    | T
+    | {
+        family?: T;
+        colorRange?: T;
+        hardness?: T;
+        birthstone?: T;
+        anniversary?: T;
+        mainOrigins?: T;
+        priceOverview?: T;
+        durability?: T;
+        pakistan?: T;
+        pakistanNote?: T;
+        cite?: T;
+      };
+  about?: T;
+  colorNotes?: T;
+  aboutCite?: T;
+  properties?:
+    | T
+    | {
+        formula?: T;
+        crystalSystem?: T;
+        hardness?: T;
+        toughness?: T;
+        refractiveIndex?: T;
+        birefringence?: T;
+        specificGravity?: T;
+        luster?: T;
+        cleavage?: T;
+        fracture?: T;
+        pleochroism?: T;
+        fluorescence?: T;
+        phenomena?: T;
+        cite?: T;
+      };
+  types?:
+    | T
+    | {
+        name?: T;
+        gemType?: T;
+        color?: T;
+        description?: T;
+        colors?: T;
+        tellApart?: T;
+        rarity?: T;
+        cite?: T;
+        id?: T;
+      };
+  localitiesIntro?: T;
+  localities?:
+    | T
+    | {
+        origin?: T;
+        country?: T;
+        region?: T;
+        locality?: T;
+        produces?: T;
+        activity?: T;
+        reputation?: T;
+        cite?: T;
+        id?: T;
+      };
+  priceFactors?: T;
+  prices?:
+    | T
+    | {
+        type?: T;
+        origin?: T;
+        tier?: T;
+        sizeBand?: T;
+        treatment?: T;
+        low?: T;
+        high?: T;
+        currency?: T;
+        unit?: T;
+        market?: T;
+        asOf?: T;
+        confidence?: T;
+        note?: T;
+        cite?: T;
+        id?: T;
+      };
+  treatmentsIntro?: T;
+  treatments?:
+    | T
+    | {
+        treatment?: T;
+        prevalence?: T;
+        stability?: T;
+        detection?: T;
+        valueEffect?: T;
+        care?: T;
+        cite?: T;
+        id?: T;
+      };
+  imitations?:
+    | T
+    | {
+        name?: T;
+        kind?: T;
+        howToTell?: T;
+        cite?: T;
+        id?: T;
+      };
+  quality?: T;
+  qualityCite?: T;
+  care?: T;
+  careCite?: T;
+  folklore?: T;
+  folkloreCite?: T;
+  faq?:
+    | T
+    | {
+        question?: T;
+        answer?: T;
+        cite?: T;
+        id?: T;
+      };
+  sources?:
+    | T
+    | {
+        key?: T;
+        title?: T;
+        publisher?: T;
+        accessed?: T;
+        published?: T;
+        url?: T;
+        id?: T;
+      };
+  researchNotes?: T;
+  updatedAt?: T;
+  createdAt?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "login-codes_select".
  */
 export interface LoginCodesSelect<T extends boolean = true> {
@@ -4558,6 +4997,14 @@ export interface MarketplaceSetting {
     verifiedSeller?: number | null;
     baltoroVerified?: number | null;
   };
+  /**
+   * Applies to every guide unless a guide sets its own. Hidden prices are never sent to the browser.
+   */
+  guidePriceVisibility: 'public' | 'trade' | 'hidden';
+  /**
+   * The median and range per carat from our own sales appear only once this many deals exist for a gem. Never fewer than 3, so no single sale can be read off.
+   */
+  marketDataMinDeals: number;
   maskContacts?: boolean | null;
   /**
    * Delete ID and business documents this many days after an application is rejected or a shop is banned. Active and suspended sellers keep theirs.
@@ -4727,6 +5174,8 @@ export interface MarketplaceSettingsSelect<T extends boolean = true> {
         verifiedSeller?: T;
         baltoroVerified?: T;
       };
+  guidePriceVisibility?: T;
+  marketDataMinDeals?: T;
   maskContacts?: T;
   idRetentionDays?: T;
   updatedAt?: T;

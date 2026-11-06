@@ -1,0 +1,489 @@
+{
+  "gem": "aquamarine",
+  "title": "Aquamarine",
+  "summary": "Aquamarine is the blue to greenish blue variety of beryl, the mineral of emerald and morganite. It grows as large, clean crystals, and most stones sold today have been gently heated toward a purer blue. The pegmatite valleys of Gilgit-Baltistan, in northern Pakistan, are among its sources.",
+  "glance": {
+    "family": "Beryl",
+    "colorRange": "Light greenish blue to blue. The most valued stones are a moderately strong, slightly greenish to pure blue.",
+    "hardness": "7.5–8",
+    "birthstone": "March",
+    "anniversary": "19th",
+    "mainOrigins": "Brazil, Mozambique, Madagascar, Nigeria, Pakistan, and pegmatite regions elsewhere",
+    "priceOverview": "Pale stones cost little. Saturated blue costs hundreds of dollars per carat.",
+    "durability": "Good for daily wear with sensible care. Hard enough to resist scratches from dust, but brittle: protect corners and avoid hard knocks.",
+    "pakistan": "yes",
+    "pakistanNote": "The Shigar, Braldu, Hunza and Nagar valleys of Gilgit-Baltistan.",
+    "cite": "gia-aquamarine, igs-info, gia-pakistan-2018"
+  },
+  "about": "Aquamarine is beryl colored blue by iron. GIA defines it as the green-blue to blue variety of the mineral, the same species as green emerald and pink morganite. Its name joins the Latin words for water and sea, and most aquamarine does look like clear seawater: a light, slightly greenish blue.\n\nBeryl is a beryllium aluminum silicate. It grows as six-sided prisms, mostly in granite pegmatites: very coarse-grained granitic rocks. In their cavities and veins the crystals can grow large, and aquamarine is known for large, well-formed and relatively clean crystals. GIA notes crystals of up to about 45 kg, and a Brazilian crystal found in Minas Gerais in 1910 weighed 110 kg.\n\n## Where the color comes from\n\nIron is the coloring element in all aquamarine. Ferrous iron (Fe2+) gives blue. Ferric iron (Fe3+) adds a yellowish component, and the two together give the usual greenish blue. Gentle heating changes ferric iron to ferrous iron, which removes the yellow and leaves a purer blue. That is why most aquamarine on the market has been heated, and why the result is permanent.\n\n## Two colors in one crystal\n\nAquamarine is dichroic: it shows two different colors in two directions. Looking along the length of the crystal it can appear almost colorless; across the crystal it shows its stronger blue. A good cutter orients the stone so the blue faces up. Natural aquamarine shows its stronger blue in the opposite direction to irradiated Maxixe-type beryl, which helps laboratories separate them.\n\n## Aquamarine and Pakistan\n\nGIA describes northern Pakistan as an increasingly important source, with most of its aquamarine coming from the Shigar, Hunza and Braldu valleys of Gilgit-Baltistan. The crystals grow in zoned pegmatites in the Karakoram, often on white albite feldspar with silvery muscovite mica and black schorl tourmaline. Aquamarine mining at Dassu (spelled Daso at the time), in the Braldu valley, was described by the Geological Survey of India in 1918. The Chumar Bakhoor mines in Nagar district have been worked for about four decades. The Shigar Valley in particular is famous for large, fine crystals, which mineral collectors prize.",
+  "colorNotes": "The color range is narrow. GIA describes it as running from blue through slightly greenish blue to strongly greenish blue. Most stones are light in tone and soft in saturation.\n\nValue follows depth and purity of blue. GIA names a moderately strong, dark blue to slightly greenish blue as the most valuable color. Gray, green and yellowish tints lower the value. In most deposits an intense color needs a large stone, usually over 5 carats, because a small stone holds too little color. Some small stones from Nigeria, Madagascar and Mozambique are the exception: they can be intensely colored even in small sizes.\n\nThe trade name \"Santa Maria\" comes from the Santa Maria de Itabira mine in Minas Gerais, Brazil, known for deep, saturated blue. That mine is now considered mined out, and the name describes a color, not an origin. Since 2022 one laboratory, AIGS in Bangkok, has issued a \"Santa Maria\" color grade for medium-saturated blue stones without brown or yellow, from any source. Names like \"Brazilian\" or \"Madagascar\" aquamarine may also describe color only, so ask for documents if origin matters to you.",
+  "aboutCite": "gia-description, gia-aquamarine, gia-quality, gemdat-aquamarine, igs-enhancements, gia-adamo-2008, gia-pakistan-2018, gia-chumar-2025, gsi-daso-1918, sothebys-shigar-2023, gemguide-santa-maria, igr-aigs-2023, igs-info",
+  "properties": {
+    "formula": "Be3Al2Si6O18 (beryl), with iron",
+    "crystalSystem": "Hexagonal; six-sided prisms",
+    "hardness": "7.5–8",
+    "toughness": "Good, but brittle: can chip or break if struck",
+    "refractiveIndex": "1.567–1.592 (references differ; GIA gives 1.577–1.583)",
+    "birefringence": "0.004–0.009 (references differ)",
+    "specificGravity": "2.66–2.80 (GIA gives 2.72; Pakistani samples 2.60–2.72)",
+    "luster": "Vitreous",
+    "cleavage": "Indistinct to imperfect, basal",
+    "fracture": "Conchoidal to uneven",
+    "pleochroism": "Distinct: near colorless to pale blue, and stronger blue",
+    "fluorescence": "Usually none; weak bluish white in some Pakistani stones",
+    "phenomena": "Cat's-eye; star (rare)",
+    "cite": "gia-aquamarine, igs-info, gemdat-aquamarine, webmineral-beryl, igs-durability, gia-pakistan-2018"
+  },
+  "types": [
+    {
+      "name": "Fine blue (\"Santa Maria\" color)",
+      "color": "#2F6FA8",
+      "description": "The most sought-after aquamarine is a saturated, medium to medium-dark blue with little or no green, gray or yellow. The trade calls this color \"Santa Maria\", after the Brazilian mine where it was first known. The original mine is now considered worked out, and most stones sold under the name today come from Brazil's older production or from African deposits, mainly Mozambique, Madagascar and Nigeria.\n\nBecause the name is a color description, two stones called \"Santa Maria\" can come from different countries. The AIGS laboratory in Bangkok has issued a Santa Maria color grade since 2022. It covers blue, medium-saturated stones without brown or yellow tints, whatever their origin. Pale, dark or included stones do not qualify. Other laboratories do not use the term in the same way.",
+      "colors": "Saturated medium to medium-dark blue",
+      "tellApart": "By color alone. Ask whether \"Santa Maria\" describes the color or the origin, and which laboratory, if any, graded it.",
+      "rarity": "Uncommon; IGS estimates top grades at about a tenth of supply",
+      "cite": "gemguide-santa-maria, igr-aigs-2023, igs-grading, gemsworld-2026"
+    },
+    {
+      "name": "Light and greenish blue",
+      "color": "#9FCFD3",
+      "description": "Most aquamarine is light to medium-light greenish blue. This is the color of most commercial jewelry and most rough. It is often heated to remove some of the green, though some buyers prefer the natural greenish tone. Clean light stones are plentiful, so even large sizes are affordable, and the color shows best in bigger stones and in cuts with a long, deep body.",
+      "colors": "Pale sky blue to greenish blue",
+      "tellApart": "Compare in daylight with a white background: a gray or yellowish cast lowers value more than a light tone does.",
+      "rarity": "Common",
+      "cite": "gia-quality, gia-aquamarine, igs-enhancements"
+    },
+    {
+      "name": "Cat's-eye and star aquamarine",
+      "color": "#7FB8C2",
+      "description": "Some aquamarine contains many fine, parallel growth tubes or fluid channels. Cut as a smooth dome (cabochon), these reflect light as a single bright line: a cat's-eye. Very rarely, the inclusions run in more than one direction and give a star. IGS notes that good cat's-eye stones can approach the price of clean faceted stones of the same color. GIA's encyclopedia shows a 13.37 ct grayish blue star aquamarine.",
+      "colors": "Usually light blue to grayish blue",
+      "tellApart": "A sharp, centered line that moves as the stone turns. A refractive index reading or a laboratory confirms that the stone is beryl.",
+      "rarity": "Cat's-eye uncommon; star rare",
+      "cite": "igs-info, gia-quality, gia-aquamarine"
+    },
+    {
+      "name": "Crystal specimens",
+      "color": "#8DC6CF",
+      "description": "Because aquamarine crystals are often large, clean and well formed, mineral collectors prize them uncut. Specimens still on their matrix are rarer than loose crystals, and crystals terminated at both ends on matrix rarer still.\n\nThe Shigar Valley in Gilgit-Baltistan is famous for large, fine aquamarine crystals, often on albite with muscovite. Nagar's Chumar Bakhoor mines have produced well-formed light blue crystals, including one of 1,418 carats. Mount Antero in Colorado is another source of crystals, often with smoky quartz.",
+      "colors": "Light blue to blue, on white albite or with mica",
+      "tellApart": "Look for natural, undamaged faces and terminations. Ask about repairs and whether a crystal was re-attached to its matrix.",
+      "rarity": "Fine specimens on matrix are rare",
+      "cite": "gia-description, sothebys-shigar-2023, gia-pakistan-2018, gia-chumar-2025, colorado-gs"
+    }
+  ],
+  "localitiesIntro": "Aquamarine is found in granite pegmatites on every inhabited continent. GIA's survey of active gem localities for 2000–2010 lists beryl of aquamarine, heliodor and morganite type in more than twenty countries. Brazil has been the main source of fine material for about three centuries. Much of today's supply comes from Africa, including Mozambique, Madagascar and Nigeria. Northern Pakistan has supplied aquamarine steadily in recent decades, and its Shigar Valley is famous for crystals.\n\nWe found no published price premium for any origin of aquamarine: the sources tie price to color and size. Origin can only be suggested by an advanced laboratory, from inclusions and trace elements, and not always.",
+  "localities": [
+    {
+      "origin": "shigar-valley",
+      "country": "Pakistan",
+      "region": "Gilgit-Baltistan",
+      "locality": "Shigar Valley",
+      "produces": "Pale blue to greenish blue gem rough, and large, fine crystals, often on albite with muscovite and schorl. Mines include those around Mungo and Yuno.",
+      "activity": "active",
+      "reputation": "Famous for large, fine crystal specimens",
+      "cite": "gia-pakistan-2018, sothebys-shigar-2023, gemdat-aquamarine"
+    },
+    {
+      "origin": "braldu",
+      "country": "Pakistan",
+      "region": "Gilgit-Baltistan",
+      "locality": "Braldu Valley, with Dassu",
+      "produces": "Aquamarine from pegmatites at many named workings (GIA lists twelve). The Dassu (Daso) mines were described by the Geological Survey of India in 1918.",
+      "activity": "active",
+      "reputation": "Mined since at least 1918",
+      "cite": "gia-pakistan-2018, gia-localities-2010, gsi-daso-1918, gemdat-aquamarine"
+    },
+    {
+      "origin": "hunza",
+      "country": "Pakistan",
+      "region": "Gilgit-Baltistan",
+      "locality": "Hunza Valley",
+      "produces": "Aquamarine from pegmatites; one of the three main Pakistani valleys named by GIA.",
+      "activity": "active",
+      "reputation": null,
+      "cite": "gia-pakistan-2018, gia-localities-2010"
+    },
+    {
+      "origin": "nagar",
+      "country": "Pakistan",
+      "region": "Gilgit-Baltistan",
+      "locality": "Nagar, with Chumar Bakhoor",
+      "produces": "Light blue, well-formed hexagonal crystals with muscovite; one crystal of 1,418 carats. Worked for about four decades.",
+      "activity": "active",
+      "reputation": "Chumar Bakhoor mines described by GIA as well known and highly productive",
+      "cite": "gia-chumar-2025, gemdat-aquamarine, gia-localities-2010"
+    },
+    {
+      "origin": "haramosh",
+      "country": "Pakistan",
+      "region": "Gilgit-Baltistan",
+      "locality": "Haramosh and the Indus valley sites (Shengus, Sabsar, Baralooma)",
+      "produces": "Listed among the beryl localities of the Haramosh range and the Indus valley. Aquamarine-specific detail is not well documented.",
+      "activity": "unknown",
+      "reputation": null,
+      "cite": "gia-localities-2010, gemdat-aquamarine"
+    },
+    {
+      "origin": "minas-gerais",
+      "country": "Brazil",
+      "region": "Minas Gerais",
+      "locality": "Teófilo Otoni, Pedra Azul, Medina, Santa Maria de Itabira and others",
+      "produces": "Large, relatively clean crystals, usually greenish blue and often heated. The source of the Dom Pedro and Roosevelt aquamarines, and of the \"Santa Maria\" color name.",
+      "activity": "active",
+      "reputation": "Main historic source of fine material",
+      "cite": "igs-sources, gia-localities-2010, gemdat-aquamarine, gemguide-santa-maria"
+    },
+    {
+      "origin": "brazil",
+      "country": "Brazil",
+      "region": "Bahia, Espírito Santo and other states",
+      "locality": null,
+      "produces": "Aquamarine from pegmatites in several states; IGS counts more than twenty active sources in Brazil.",
+      "activity": "active",
+      "reputation": null,
+      "cite": "igs-sources, gia-localities-2010"
+    },
+    {
+      "origin": "mozambique",
+      "country": "Mozambique",
+      "region": "Zambézia and Nampula",
+      "locality": "Muiâne, Mocuba, Murrua",
+      "produces": "Stones that can be intensely blue even in small sizes; much of today's \"Santa Maria\" color comes from Africa.",
+      "activity": "active",
+      "reputation": "Source of small, intensely colored stones",
+      "cite": "gia-localities-2010, gemdat-aquamarine, gia-quality, gemguide-santa-maria"
+    },
+    {
+      "origin": "madagascar",
+      "country": "Madagascar",
+      "region": null,
+      "locality": "Betafo and Mount Bity area, and many others",
+      "produces": "Fine blue material from more than fifty localities; small stones can be intensely colored.",
+      "activity": "active",
+      "reputation": null,
+      "cite": "igs-info, gia-localities-2010, gia-quality"
+    },
+    {
+      "origin": "nigeria",
+      "country": "Nigeria",
+      "region": "Kaduna, Nasarawa, Plateau",
+      "locality": "Jos Plateau and others",
+      "produces": "Small stones that can be intensely colored. Some Nigerian stones are low in alkalis, which matters when laboratories separate natural from synthetic.",
+      "activity": "active",
+      "reputation": null,
+      "cite": "gia-localities-2010, igs-info, gia-quality, gia-adamo-2008"
+    },
+    {
+      "origin": "afghanistan",
+      "country": "Afghanistan",
+      "region": "Kunar and Nuristan",
+      "locality": "Dara-e-Pech, Paprok, Mawi",
+      "produces": "Aquamarine from the pegmatite fields of Kunar and Nuristan.",
+      "activity": "unknown",
+      "reputation": null,
+      "cite": "gia-localities-2010, gemdat-aquamarine"
+    },
+    {
+      "country": "Namibia",
+      "region": "Erongo",
+      "locality": "Erongo Mountains, Klein Spitzkoppe",
+      "produces": "Aquamarine from pegmatites of the Erongo region.",
+      "activity": "unknown",
+      "reputation": null,
+      "cite": "gia-localities-2010, gemdat-aquamarine"
+    },
+    {
+      "country": "Zambia",
+      "region": "Eastern Province",
+      "locality": "Lundazi",
+      "produces": "Aquamarine from pegmatites.",
+      "activity": "unknown",
+      "reputation": null,
+      "cite": "gia-localities-2010, gemdat-aquamarine"
+    },
+    {
+      "country": "Russia",
+      "region": "Urals and Transbaikalia",
+      "locality": "Alabashka, Sherlova Gora",
+      "produces": "Aquamarine from pegmatites of the Urals and Transbaikalia.",
+      "activity": "unknown",
+      "reputation": null,
+      "cite": "gia-localities-2010, gemdat-aquamarine"
+    },
+    {
+      "country": "Sri Lanka",
+      "region": "Sabaragamuwa",
+      "locality": "Ratnapura, Balangoda",
+      "produces": "Aquamarine from the gem gravels.",
+      "activity": "unknown",
+      "reputation": null,
+      "cite": "gia-localities-2010, gemdat-aquamarine"
+    },
+    {
+      "country": "United States",
+      "region": "Colorado",
+      "locality": "Mount Antero",
+      "produces": "Crystals from pegmatites high on the mountain, often with smoky quartz. Aquamarine is Colorado's state gem (1971).",
+      "activity": "unknown",
+      "reputation": null,
+      "cite": "colorado-gs, igs-info, gemdat-aquamarine"
+    }
+  ],
+  "priceFactors": "Color sets the price of aquamarine more than anything else. A deeper, purer blue costs more at every size. Clarity comes next: most faceted aquamarine is eye-clean, so visible inclusions lower the price sharply. Cut matters because the color is light, and a well-oriented stone shows more blue.\n\nSize works in an unusual way. Saturated color usually needs a stone over 5 carats, so price per carat rises with size up to a point. Above about 25 carats it falls again, because very large stones are hard to set and wear. Dealers report the most demand for stones of 5 to 10 carats, and the quickest sales for 1 to 2 carats.\n\nNearly all aquamarine is heated, and heating usually cannot be detected, so treatment changes the price less than it does for many gems. Origin changes it little; we found no public price data that separates Pakistani aquamarine from other sources.\n\nTwo figures are not in the table because only one source gives them. One dealer reported in 2026 that top \"Santa Maria\" color sells for more than $2,000 per carat. Another quoted medium colors at $50–70 per carat at wholesale. Dealers also report that prices for top colors rose 50–100% over three years while medium colors stayed flat. Prices for rough by the gram are not well documented.",
+  "prices": [
+    {
+      "type": "Light color",
+      "origin": "Any",
+      "tier": "commercial",
+      "sizeBand": "any",
+      "treatment": "either",
+      "low": 5,
+      "high": 10,
+      "currency": "USD",
+      "unit": "carat",
+      "market": "wholesale",
+      "asOf": "2026-11-01T00:00:00.000Z",
+      "confidence": "low",
+      "note": "One trade quote; a 2021 auction of pastel stones (about $57/ct) sits above it at retail level.",
+      "cite": "gemsworld-2026, bonhams-2021"
+    },
+    {
+      "type": "Medium blue",
+      "origin": "Any",
+      "tier": "good",
+      "sizeBand": "1-3",
+      "treatment": "either",
+      "low": 145,
+      "high": 250,
+      "currency": "USD",
+      "unit": "carat",
+      "market": "retail",
+      "asOf": "2026-11-01T00:00:00.000Z",
+      "confidence": "low",
+      "note": "Auction results 2021 (2–5 ct, with buyer's premium) and a 2016 trade report. Few public results.",
+      "cite": "bonhams-2021, natjeweler-2016"
+    },
+    {
+      "type": "Saturated blue (\"Santa Maria\" color)",
+      "origin": "Any",
+      "tier": "fine",
+      "sizeBand": "1-3",
+      "treatment": "either",
+      "low": 200,
+      "high": 500,
+      "currency": "USD",
+      "unit": "carat",
+      "market": "wholesale",
+      "asOf": "2026-11-01T00:00:00.000Z",
+      "confidence": "medium",
+      "note": "Smaller sizes. Both sources agree on several hundred dollars per carat.",
+      "cite": "gemsworld-2026, igs-grading"
+    },
+    {
+      "type": "Saturated blue",
+      "origin": "Any",
+      "tier": "fine",
+      "sizeBand": "5-10",
+      "treatment": "either",
+      "low": 400,
+      "high": 700,
+      "currency": "USD",
+      "unit": "carat",
+      "market": "wholesale",
+      "asOf": "2026-11-01T00:00:00.000Z",
+      "confidence": "low",
+      "note": "A dealer's 7.19 ct stone at about $400/ct, and $500–700 for larger fine stones in a 2025 review that does not say retail or wholesale.",
+      "cite": "gemsworld-2026, igr-geography-2025"
+    },
+    {
+      "type": "Medium to saturated blue",
+      "origin": "Any",
+      "tier": "good",
+      "sizeBand": "10-plus",
+      "treatment": "either",
+      "low": 30,
+      "high": 190,
+      "currency": "USD",
+      "unit": "carat",
+      "market": "retail",
+      "asOf": "2026-11-01T00:00:00.000Z",
+      "confidence": "medium",
+      "note": "Auction results 2018–2023 for stones of 15 to about 1,300 ct, with buyer's premium. Price per carat falls above about 25 ct.",
+      "cite": "bonhams-2018, bonhams-2020, bonhams-2023, gia-quality, igs-info"
+    }
+  ],
+  "treatmentsIntro": "Almost every aquamarine on the market has been heated. Heating is gentle, the result is permanent, and in most cases no laboratory can prove it was done, because heat underground can give the same result. For that reason a pure blue aquamarine is best treated as probably heated, whatever the label says. Other treatments are rare. BALTORO states the treatment of every stone: heated, untreated, or not known.",
+  "treatments": [
+    {
+      "treatment": "Heating",
+      "prevalence": "common",
+      "stability": "Permanent under normal wear",
+      "detection": "Generally not detectable, even by laboratories",
+      "valueEffect": "Accepted by the trade; an untreated claim needs evidence",
+      "care": "Avoid a jeweler's torch: strong heat can change the color",
+      "cite": "igs-enhancements, igs-info, gia-quality, gia-treatment"
+    },
+    {
+      "treatment": "Irradiation (Maxixe-type blue)",
+      "prevalence": "rare",
+      "stability": "Unstable: fades in light, sometimes within one to two weeks of sunlight",
+      "detection": "Laboratories: reversed dichroism and a distinctive spectrum",
+      "valueEffect": "Not accepted by the trade as aquamarine",
+      "care": "Keep away from light and heat",
+      "cite": "igs-enhancements, gia-maxixe-1981, gia-adamo-2008, gia-treatment"
+    },
+    {
+      "treatment": "Fracture filling",
+      "prevalence": "rare",
+      "stability": "Not well documented for aquamarine",
+      "detection": "Usually visible to a gemologist with magnification",
+      "valueEffect": "Lowers value; must be disclosed",
+      "care": "Clean only with warm soapy water",
+      "cite": "gia-treatment, igs-enhancements, gia-care"
+    }
+  ],
+  "imitations": [
+    {
+      "name": "Blue topaz",
+      "kind": "lookalike",
+      "howToTell": "The most common substitute: colorless topaz irradiated and heated to blue. It is much heavier (specific gravity about 3.5 against about 2.7) and has a higher refractive index (about 1.62). Fine aquamarine sells for far more than blue topaz of the same look.",
+      "cite": "gia-topaz, gia-quality, gemdat-aquamarine"
+    },
+    {
+      "name": "Maxixe and Maxixe-type beryl",
+      "kind": "lookalike",
+      "howToTell": "Deep blue beryl colored by natural or artificial radiation, not by iron. Its stronger blue shows down the length of the crystal, the opposite of aquamarine, and its color fades in light or mild heat. Maxixe beryl was first found in Brazil in 1917; irradiated Maxixe-type material appeared around 1973.",
+      "cite": "gia-adamo-2008, gia-maxixe-2020, gia-maxixe-1981"
+    },
+    {
+      "name": "Synthetic blue beryl (hydrothermal)",
+      "kind": "synthetic",
+      "howToTell": "Grown in Russia and Italy since the late 1980s, in small volumes. Refractive index and specific gravity overlap with natural aquamarine, so a laboratory looks for irregular, step-like growth patterns, seed-plate remains, and chemistry (one producer's material contains copper).",
+      "cite": "gia-adamo-2008, gia-schmetzer-1990, igs-synthetics"
+    },
+    {
+      "name": "Synthetic blue spinel",
+      "kind": "simulant",
+      "howToTell": "Singly refractive, so it shows no change of color with direction, and its refractive index (about 1.72) is far above aquamarine's. Cobalt-colored synthetic spinel can glow red under long-wave ultraviolet light and look red through a Chelsea filter.",
+      "cite": "igs-imitations, gia-spinel, gemdat-aquamarine"
+    },
+    {
+      "name": "Blue zircon",
+      "kind": "lookalike",
+      "howToTell": "Much higher refractive index and strong doubling of the facet edges seen through the stone; much heavier.",
+      "cite": "igs-imitations, gia-zircon"
+    },
+    {
+      "name": "Blue apatite",
+      "kind": "lookalike",
+      "howToTell": "Heavier (specific gravity about 3.2) and with a higher refractive index (about 1.63–1.64). It often glows under ultraviolet light; aquamarine usually does not.",
+      "cite": "igs-imitations, gemdat-aquamarine"
+    },
+    {
+      "name": "Glass",
+      "kind": "simulant",
+      "howToTell": "Singly refractive, so it shows no change of color with direction. A refractometer or a laboratory separates it.",
+      "cite": "igs-imitations"
+    }
+  ],
+  "quality": "## Color\n\nJudge color first, in daylight or a neutral white light, face up. Look for blue rather than green, and for depth: the deeper and purer the blue, the higher the value. Gray or yellowish tints lower the value. A pale stone can still be lovely, especially in a large size; it should simply cost less.\n\n## Clarity\n\nMost faceted aquamarine is eye-clean, so you can expect a clean stone. Visible inclusions lower the price sharply, and heavily included material is usually cut as cabochons, beads or carvings. Fine parallel tubes are typical of aquamarine and, in the right stone, give a cat's-eye.\n\n## Cut\n\nBecause the color is light, a good cut matters. Emerald cuts and oval or round brilliants are common. Look at the stone face up: the color should spread across the whole face, and the blue should face up, not out of the side.\n\n## Size\n\nAquamarine is one of the few gems available clean in large sizes. Intense color usually needs more than 5 carats, except some small African stones. Above about 25 carats the price per carat usually falls.\n\n## Questions to ask\n\n- Is the stone heated? Expect \"yes\" or \"probably\". An \"unheated\" claim needs evidence.\n- Does \"Santa Maria\" or a country name describe the color or the origin? If origin matters to you, ask for a laboratory report.\n- Is the stone natural beryl? A report from an independent laboratory settles questions of synthetics and look-alikes.",
+  "qualityCite": "gia-quality, igs-info, igs-enhancements, gemguide-santa-maria",
+  "care": "Aquamarine is 7.5 to 8 on the Mohs scale, harder than the dust in a home, so it resists everyday scratches. It is brittle, though, and can chip at the corners or girdle if knocked. For rings worn every day, choose a protective setting or a shape without sharp corners.\n\n- Warm soapy water and a soft brush are always safe.\n- Ultrasonic and steam cleaners are usually safe, but not for stones with fractures, liquid inclusions or fillings.\n- Keep it away from strong heat. Ask the jeweler to remove the stone before any repair with a torch.\n- Hydrofluoric acid, found in some rust removers, attacks it.\n- The color of natural and heated aquamarine is stable to light. Irradiated Maxixe-type blue is not.",
+  "careCite": "gia-care, igs-durability",
+  "folklore": "The name comes from the Latin for seawater. In legend, aquamarine calmed the waves and kept sailors safe at sea. It was also said to bring happiness to marriages, and older lore held that beryl protected its wearer in battle and in lawsuits and quickened the mind. These are stories from history, not properties of the stone.\n\n## Famous stones\n\n- **The Dom Pedro.** A 10,363 ct obelisk cut by Bernd Munsteiner from a crystal found at Pedra Azul, Minas Gerais, in the 1980s. It is in the Smithsonian's National Museum of Natural History in Washington, and is often described as the largest cut aquamarine.\n- **The Roosevelt aquamarine.** A 1,298 ct stone presented by Brazil's President Getúlio Vargas for Eleanor Roosevelt in 1936. She gave it to the Roosevelt Library in 1947.\n- **Colorado's state gem.** Aquamarine became the official gemstone of Colorado in 1971, for the crystals of Mount Antero.",
+  "folkloreCite": "gia-lore, gia-aquamarine, igs-famous, wikipedia-dom-pedro, fdr-library, colorado-gs",
+  "faq": [
+    {
+      "question": "Is aquamarine expensive?",
+      "answer": "It depends on the color. Pale stones cost a few dollars per carat at wholesale. Saturated blue stones cost hundreds of dollars per carat, and the finest colors more. Fine aquamarine still costs far more than blue topaz, which can look similar.",
+      "cite": "gemsworld-2026, igs-grading, gia-quality"
+    },
+    {
+      "question": "Is all aquamarine heated?",
+      "answer": "Nearly all. Heating removes a yellowish component and leaves a purer blue. It is permanent and accepted by the trade, and usually cannot be detected, so an untreated claim needs evidence.",
+      "cite": "igs-enhancements, gia-quality"
+    },
+    {
+      "question": "Will the color fade?",
+      "answer": "No. The color of natural and heated aquamarine is stable to light. Only irradiated Maxixe-type beryl fades, which is one reason it is not sold as aquamarine.",
+      "cite": "gia-care, gia-maxixe-1981"
+    },
+    {
+      "question": "Can I wear aquamarine every day?",
+      "answer": "Yes, with sensible care. It is hard enough to resist scratches from dust, but it can chip if knocked. A protective setting helps in a ring.",
+      "cite": "gia-care, igs-durability"
+    },
+    {
+      "question": "What is Santa Maria aquamarine?",
+      "answer": "A trade name for saturated, medium to medium-dark blue, after a Brazilian mine that is now worked out. Today it describes a color, not an origin. One laboratory, AIGS, has issued a Santa Maria color grade since 2022.",
+      "cite": "gemguide-santa-maria, igr-aigs-2023"
+    },
+    {
+      "question": "Is aquamarine found in Pakistan?",
+      "answer": "Yes. GIA describes northern Pakistan as an increasingly important source, mainly the Shigar, Hunza and Braldu valleys of Gilgit-Baltistan. The region is especially known for fine crystal specimens.",
+      "cite": "gia-pakistan-2018, sothebys-shigar-2023"
+    },
+    {
+      "question": "Why does the stone look more blue from one side?",
+      "answer": "Aquamarine is dichroic: it shows a stronger blue in one direction and is almost colorless in another. Cutters orient the stone so the blue faces up.",
+      "cite": "gia-quality, gia-aquamarine"
+    },
+    {
+      "question": "Which birthstone and anniversary is aquamarine?",
+      "answer": "It is the birthstone for March and the traditional gem for the 19th wedding anniversary.",
+      "cite": "gia-aquamarine, igs-info"
+    }
+  ],
+  "sources": [
+    { "key": "gia-aquamarine", "title": "Aquamarine (Gem Encyclopedia)", "publisher": "GIA", "url": "https://www.gia.edu/aquamarine", "accessed": "2026-11-06T00:00:00.000Z" },
+    { "key": "gia-description", "title": "Aquamarine Description", "publisher": "GIA", "url": "https://www.gia.edu/aquamarine-description", "accessed": "2026-11-06T00:00:00.000Z" },
+    { "key": "gia-quality", "title": "Aquamarine Quality Factors", "publisher": "GIA", "url": "https://www.gia.edu/aquamarine-quality-factor", "accessed": "2026-11-06T00:00:00.000Z" },
+    { "key": "gia-lore", "title": "Aquamarine History and Lore", "publisher": "GIA", "url": "https://www.gia.edu/aquamarine-history-lore", "accessed": "2026-11-06T00:00:00.000Z" },
+    { "key": "gia-care", "title": "Aquamarine Care and Cleaning Guide", "publisher": "GIA", "url": "https://www.gia.edu/aquamarine-care-cleaning", "accessed": "2026-11-06T00:00:00.000Z" },
+    { "key": "gia-treatment", "title": "Gemstone Treatments", "publisher": "GIA", "url": "https://www.gia.edu/gem-treatment", "accessed": "2026-11-06T00:00:00.000Z" },
+    { "key": "gia-pakistan-2018", "title": "Aquamarine from Pakistan (Y. Hu and R. Lu)", "publisher": "GIA, Gems & Gemology", "published": "Spring 2018", "url": "https://www.gia.edu/gems-gemology/spring-2018-gemnews-aquamarine-from-pakistan", "accessed": "2026-11-06T00:00:00.000Z" },
+    { "key": "gia-chumar-2025", "title": "Fluorite inclusions in aquamarine (R. E. Behnke)", "publisher": "GIA, Gems & Gemology", "published": "Spring 2025", "url": "https://www.gia.edu/gems-gemology/spring-2025-microworld-aquamarine-fluorite-inclusions", "accessed": "2026-11-06T00:00:00.000Z" },
+    { "key": "gia-adamo-2008", "title": "Aquamarine, Maxixe-type beryl, and hydrothermal synthetic blue beryl: analysis and identification (Adamo et al.)", "publisher": "GIA, Gems & Gemology", "published": "Fall 2008", "url": "https://www.gia.edu/gems-gemology/fall-2008-aquamarine-beryl-analysis-identification-adamo", "accessed": "2026-11-06T00:00:00.000Z" },
+    { "key": "gia-schmetzer-1990", "title": "Hydrothermally grown synthetic aquamarine manufactured in Novosibirsk, USSR (K. Schmetzer)", "publisher": "GIA, Gems & Gemology", "published": "Fall 1990", "url": "https://cms.gia.edu/dam/jcr:f23d474b-4b99-414d-bcfc-36ef7572b601/Hydrothermally-Grown-Synthetic-Aquamarine-Manufactured-in-Novosibirsk-USSR.pdf", "accessed": "2026-11-06T00:00:00.000Z" },
+    { "key": "gia-maxixe-2020", "title": "Unusual violet Maxixe beryl", "publisher": "GIA, Gems & Gemology", "published": "Fall 2020", "url": "https://www.gia.edu/gems-gemology/fall-2020-gemnews-unusual-violet-maxixe-beryl", "accessed": "2026-11-06T00:00:00.000Z" },
+    { "key": "gia-maxixe-1981", "title": "Nonfading Maxixe-type beryl? (K. Nassau and B. E. Prescott)", "publisher": "GIA, Gems & Gemology", "published": "Winter 1981", "url": "https://www.gia.edu/gems-gemology/winter-1981-beryl-nassau", "accessed": "2026-11-06T00:00:00.000Z" },
+    { "key": "gia-localities-2010", "title": "Diamond and colored stone localities active 2000–2010 (data depository)", "publisher": "GIA, Gems & Gemology", "published": "Fall 2010", "url": "https://www.gia.edu/doc/Fall-2010-Gems-Gemology-Diamond-Colored-Stone-Localities.pdf", "accessed": "2026-11-06T00:00:00.000Z" },
+    { "key": "gia-topaz", "title": "Topaz (Gem Encyclopedia)", "publisher": "GIA", "url": "https://www.gia.edu/topaz", "accessed": "2026-11-06T00:00:00.000Z" },
+    { "key": "gia-spinel", "title": "Spinel (Gem Encyclopedia)", "publisher": "GIA", "url": "https://www.gia.edu/spinel", "accessed": "2026-11-06T00:00:00.000Z" },
+    { "key": "gia-zircon", "title": "Zircon (Gem Encyclopedia)", "publisher": "GIA", "url": "https://www.gia.edu/zircon", "accessed": "2026-11-06T00:00:00.000Z" },
+    { "key": "igs-info", "title": "Aquamarine Value, Price, and Jewelry Information", "publisher": "International Gem Society", "published": "Updated July 2025", "url": "https://www.gemsociety.org/article/aquamarine-jewelry-and-gemstone-information/", "accessed": "2026-11-06T00:00:00.000Z" },
+    { "key": "igs-enhancements", "title": "Aquamarine Enhancements", "publisher": "International Gem Society", "published": "Updated January 2024", "url": "https://www.gemsociety.org/article/aquamarine-enhancements/", "accessed": "2026-11-06T00:00:00.000Z" },
+    { "key": "igs-synthetics", "title": "Synthetic Aquamarines", "publisher": "International Gem Society", "published": "Updated January 2024", "url": "https://www.gemsociety.org/article/synthetic-aquamarines/", "accessed": "2026-11-06T00:00:00.000Z" },
+    { "key": "igs-imitations", "title": "Distinguishing Aquamarine Imitations", "publisher": "International Gem Society", "published": "Updated February 2025", "url": "https://www.gemsociety.org/article/distinguishing-aquamarine-imitations/", "accessed": "2026-11-06T00:00:00.000Z" },
+    { "key": "igs-durability", "title": "Aquamarine Durability", "publisher": "International Gem Society", "published": "Updated August 2024", "url": "https://www.gemsociety.org/article/aquamarine-durability/", "accessed": "2026-11-06T00:00:00.000Z" },
+    { "key": "igs-grading", "title": "Aquamarine Grading and Pricing", "publisher": "International Gem Society", "published": "Updated August 2021 (2020 wholesale data)", "url": "https://www.gemsociety.org/article/aquamarine-grading-and-pricing", "accessed": "2026-11-06T00:00:00.000Z" },
+    { "key": "igs-sources", "title": "Aquamarine Sources", "publisher": "International Gem Society", "published": "Updated March 2025", "url": "https://www.gemsociety.org/article/aquamarine-sources/", "accessed": "2026-11-06T00:00:00.000Z" },
+    { "key": "igs-famous", "title": "Six Famous Aquamarines", "publisher": "International Gem Society", "published": "Updated February 2025", "url": "https://www.gemsociety.org/article/famous-aquamarines/", "accessed": "2026-11-06T00:00:00.000Z" },
+    { "key": "gemdat-aquamarine", "title": "Aquamarine", "publisher": "Gemdat.org", "url": "https://www.gemdat.org/gem-289.html", "accessed": "2026-11-06T00:00:00.000Z" },
+    { "key": "gemdat-beryl", "title": "Beryl", "publisher": "Gemdat.org", "url": "https://www.gemdat.org/gem-819.html", "accessed": "2026-11-06T00:00:00.000Z" },
+    { "key": "webmineral-beryl", "title": "Beryl Mineral Data", "publisher": "Webmineral", "url": "http://webmineral.com/data/Beryl.shtml", "accessed": "2026-11-06T00:00:00.000Z" },
+    { "key": "gemguide-santa-maria", "title": "Gem Focus: 'Santa Maria' Aquamarine (B. Branstrator)", "publisher": "Gemworld International (GemGuide)", "published": "October 2024", "url": "https://www.gemguide.com/gem-focus-october-2024-featuring-santa-maria-aquamarine-the-best-of-the-best-for-the-blue-gem/", "accessed": "2026-11-06T00:00:00.000Z" },
+    { "key": "igr-aigs-2023", "title": "Santa Maria aquamarine, a new quality grade codified by AIGS", "publisher": "Italian Gemological Review", "published": "March 2023", "url": "https://www.rivistaitalianadigemmologia.com/en/2023/03/24/santa-maria-aquamarine-a-new-quality-grade-codified-by-aigs/", "accessed": "2026-11-06T00:00:00.000Z" },
+    { "key": "igr-geography-2025", "title": "Geography of Aquamarines: a study of science, color and price", "publisher": "Italian Gemological Review", "published": "June 2025", "url": "https://www.rivistaitalianadigemmologia.com/en/2025/06/24/geography-of-aquamarines-a-study-of-science-color-and-price/", "accessed": "2026-11-06T00:00:00.000Z" },
+    { "key": "gemsworld-2026", "title": "GemsWorld 2026: aquamarine (dealer interviews)", "publisher": "JNA (Jewellery News Asia)", "published": "2026", "url": "https://news.jewellerynet.com/uploads/ebook/Supplement/GEMSWORLDS-2026/35", "accessed": "2026-11-06T00:00:00.000Z" },
+    { "key": "natjeweler-2016", "title": "Rocks On: Aquamarine's Reawakening", "publisher": "National Jeweler", "published": "July 2016", "url": "https://nationaljeweler.com/articles/diamonds-gems/supply/4450-rocks-on-aquamarine-s-reawakening", "accessed": "2026-11-06T00:00:00.000Z" },
+    { "key": "bonhams-2018", "title": "Lots 4068 and 4076, sale 24619 (Los Angeles)", "publisher": "Bonhams", "published": "May 2018", "url": "https://www.bonhams.com/auction/24619/lot/4068/exceptional-aquamarine", "accessed": "2026-11-06T00:00:00.000Z" },
+    { "key": "bonhams-2020", "title": "Lots 319 and 322, sale 26081", "publisher": "Bonhams", "published": "August 2020", "url": "https://www.bonhams.com/auction/26081/lot/322/impressive-aquamarine-the-1000-carats-club", "accessed": "2026-11-06T00:00:00.000Z" },
+    { "key": "bonhams-2021", "title": "Lots 4018, 4019 and 4020, sale 27119", "publisher": "Bonhams", "published": "July 2021", "url": "https://www.bonhams.com/auction/27119/lot/4019/aquamarine", "accessed": "2026-11-06T00:00:00.000Z" },
+    { "key": "bonhams-2023", "title": "Lots 5, 7 and 8, sale 28233", "publisher": "Bonhams", "published": "May 2023", "url": "https://www.bonhams.com/auction/28233/lot/5/beryl-var-aquamarine", "accessed": "2026-11-06T00:00:00.000Z" },
+    { "key": "sothebys-shigar-2023", "title": "Aquamarine on albite (Natural History sale, lot 63)", "publisher": "Sotheby's", "published": "July 2023", "url": "https://www.sothebys.com/en/buy/auction/2023/natural-history/aquamarine-on-albite", "accessed": "2026-11-06T00:00:00.000Z" },
+    { "key": "gsi-daso-1918", "title": "Review of: Note on the aquamarine mines of Daso, Baltistan (Middlemiss and Parshad, Records of the Geological Survey of India, 1918)", "publisher": "Geological Magazine (Cambridge Core)", "published": "1919", "url": "https://www.cambridge.org/core/journals/geological-magazine/article/abs/vnote-on-the-aquamarine-mines-of-daso-baltistan-by-c-s-middlemiss-and-l-g-parshad-rec-geol-surv-india-vol-xlix-pt-iii-pp-161172-with-5-plates-1918/C4E5D582F4ED3DCADCA056F69F966F07", "accessed": "2026-11-06T00:00:00.000Z" },
+    { "key": "colorado-gs", "title": "Gemstones", "publisher": "Colorado Geological Survey", "url": "https://coloradogeologicalsurvey.org/geology/gemstones/", "accessed": "2026-11-06T00:00:00.000Z" },
+    { "key": "fdr-library", "title": "From the Museum: Aquamarine Stone", "publisher": "FDR Library, National Archives", "published": "November 2012", "url": "https://fdr.blogs.archives.gov/2012/11/27/from-the-museum-45", "accessed": "2026-11-06T00:00:00.000Z" },
+    { "key": "wikipedia-dom-pedro", "title": "Dom Pedro aquamarine", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Dom_Pedro_aquamarine", "accessed": "2026-11-06T00:00:00.000Z" }
+  ],
+  "origins": [
+    { "slug": "brazil", "name": "Brazil", "kind": "country", "lat": -10, "lng": -55, "sources": ["https://en.wikipedia.org/wiki/Geography_of_Brazil"] },
+    { "slug": "minas-gerais", "name": "Minas Gerais", "kind": "region", "parent": "brazil", "lat": -19.8, "lng": -44, "sources": ["https://en.wikipedia.org/wiki/Minas_Gerais"] },
+    { "slug": "mozambique", "name": "Mozambique", "kind": "country", "lat": -18.3, "lng": 35, "sources": ["https://en.wikipedia.org/wiki/Geography_of_Mozambique"] },
+    { "slug": "madagascar", "name": "Madagascar", "kind": "country", "lat": -20, "lng": 47, "sources": ["https://en.wikipedia.org/wiki/Geography_of_Madagascar"] },
+    { "slug": "nigeria", "name": "Nigeria", "kind": "country", "lat": 9.1, "lng": 8.7, "sources": ["https://en.wikipedia.org/wiki/Geography_of_Nigeria"] },
+    { "slug": "afghanistan", "name": "Afghanistan", "kind": "country", "lat": 33, "lng": 65, "sources": ["https://en.wikipedia.org/wiki/Geography_of_Afghanistan"] }
+  ]
+}

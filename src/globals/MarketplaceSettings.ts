@@ -180,6 +180,33 @@ export const MarketplaceSettings: GlobalConfig = {
           ],
         },
         {
+          label: 'Gem Guide',
+          fields: [
+            {
+              name: 'guidePriceVisibility',
+              type: 'select',
+              required: true,
+              defaultValue: 'hidden',
+              label: 'Price guide on Gem Guide pages',
+              options: [
+                { value: 'public', label: 'Public' },
+                { value: 'trade', label: 'Trade members only' },
+                { value: 'hidden', label: 'Hidden' },
+              ],
+              admin: { description: 'Applies to every guide unless a guide sets its own. Hidden prices are never sent to the browser.' },
+            },
+            {
+              name: 'marketDataMinDeals',
+              type: 'number',
+              required: true,
+              defaultValue: 10,
+              min: 3,
+              label: 'Completed deals before "BALTORO market data" shows',
+              admin: { description: 'The median and range per carat from our own sales appear only once this many deals exist for a gem. Never fewer than 3, so no single sale can be read off.' },
+            },
+          ],
+        },
+        {
           label: 'Messages & privacy',
           fields: [
             { name: 'maskContacts', type: 'checkbox', defaultValue: true, label: 'Mask phone numbers, emails and links until a deal is paid' },

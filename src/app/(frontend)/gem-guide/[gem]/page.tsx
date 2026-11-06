@@ -1,10 +1,12 @@
 import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
 
-import { GuideArticle } from '@/components/reading/GuideArticle'
+import { GuideArticle } from '@/components/guide/GuideArticle'
 import { JsonLd } from '@/components/seo/JsonLd'
-import { getGuide, getGuideIndex } from '@/lib/guide'
+import { getGuideIndex, getPublishedGuide } from '@/lib/guide'
 import { getServerSideURL } from '@/utilities/getURL'
+
+import { guideExtras, guideJsonLd } from './guide-data'
 
 type Props = { params: Promise<{ gem: string }> }
 
@@ -15,24 +17,26 @@ export async function generateStaticParams() {
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
-  const g = await getGuide((await params).gem)
-  if (!g || g.status !== 'published') return {}
+  const g = await getPublishedGuide((await params).gem)
+  if (!g) return {}
   return {
     title: `${g.name}: Gem Guide`,
-    description: g.summary ?? g.sections[0]?.text.slice(0, 155),
+    description: g.summary ?? g.about?.slice(0, 155),
     alternates: { canonical: `/gem-guide/${g.slug}` },
   }
 }
 
-/** Published guides only. Drafts are previewed by staff at /gem-guide/[gem]/preview. */
+/** Published guides only. Drafts and guides in review are previewed by staff at /gem-guide/[gem]/preview. */
 export default async function GuidePage({ params }: Props) {
-  const g = await getGuide((await params).gem)
-  if (!g || g.status !== 'published') notFound()
-  const url = `${getServerSideURL()}/gem-guide/${g.slug}`
+  const g = await getPublishedGuide((await params).gem)
+  if (!g) notFound()
+  const base = getServerSideURL()
+  const url = `${base}/gem-guide/${g.slug}`
+  const { stones, market } = await guideExtras(g)
   return (
     <>
-      <JsonLd data={{ '@context': 'https://schema.org', '@type': 'Article', headline: `${g.name}: Gem Guide`, about: g.name, description: g.summary ?? undefined, url, mainEntityOfPage: url }} />
-      <GuideArticle g={g} />
+      <JsonLd data={guideJsonLd(g, url, base)} />
+      <GuideArticle g={g} stones={stones} market={market} />
     </>
   )
 }

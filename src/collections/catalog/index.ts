@@ -189,7 +189,8 @@ const gemTypesBase = choiceList(
       name: 'guide',
       type: 'group',
       label: 'Gem Guide',
-      admin: { description: 'The Gem Guide page for this gem. Plain text: leave a blank line between paragraphs.' },
+      // Replaced by the Gem Guides collection (Update 02+03 F). Hidden, and kept until the move's counts are confirmed.
+      admin: { hidden: true, description: 'Old Gem Guide fields, moved to Content → Gem Guides.' },
       fields: [
         { name: 'preview', type: 'ui', admin: { components: { Field: '@/components/admin/GuidePreviewLink#GuidePreviewLink' } } },
         {

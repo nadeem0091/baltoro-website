@@ -8,6 +8,7 @@ import * as migration_20261106_060149_shipping_days from './20261106_060149_ship
 import * as migration_20261106_061400_announcement_short from './20261106_061400_announcement_short';
 import * as migration_20261106_061748_rank_photos from './20261106_061748_rank_photos';
 import * as migration_20261106_064557_login_codes from './20261106_064557_login_codes';
+import * as migration_20261106_080313_gem_guides from './20261106_080313_gem_guides';
 
 export const migrations = [
   {
@@ -58,6 +59,11 @@ export const migrations = [
   {
     up: migration_20261106_064557_login_codes.up,
     down: migration_20261106_064557_login_codes.down,
-    name: '20261106_064557_login_codes'
+    name: '20261106_064557_login_codes',
+  },
+  {
+    up: migration_20261106_080313_gem_guides.up,
+    down: migration_20261106_080313_gem_guides.down,
+    name: '20261106_080313_gem_guides'
   },
 ];

@@ -42,7 +42,11 @@
     "seed:origins:production": "node scripts/production.mjs run src/seed/origins.ts",
     "map:build": "node scripts/build-world-map.mjs",
     "rerank": "cross-env NODE_OPTIONS=--no-deprecation payload run src/seed/rerank.ts",
-    "rerank:production": "node scripts/production.mjs run src/seed/rerank.ts"
+    "rerank:production": "node scripts/production.mjs run src/seed/rerank.ts",
+    "guides:move": "cross-env NODE_OPTIONS=--no-deprecation payload run src/seed/gem-guides-move.ts",
+    "guides:move:production": "node scripts/production.mjs run src/seed/gem-guides-move.ts",
+    "guides:import": "cross-env NODE_OPTIONS=--no-deprecation payload run src/seed/guide-import.ts",
+    "guides:import:production": "node scripts/production.mjs run src/seed/guide-import.ts"
   },
   "dependencies": {
     "@gsap/react": "^2.1.2",

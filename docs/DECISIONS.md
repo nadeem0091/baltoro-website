@@ -404,3 +404,30 @@ The owner asked for the name "BALTORO GEMS" on the site, because baltoro.com bel
 - The logo outline stays "BALTORO" exactly as designed. Any words the brand name adds after BALTORO follow it as a small gold label (`Wordmark`), so the name can change again in the admin without code.
 - The Urdu signature بلتورو and the Baltoro Glacier story are unchanged.
 - Emails still send as "BALTORO <onboarding@resend.dev>" until a real domain is verified in Resend. Resend's test sender only reaches the account owner's own address.
+
+## 2026-11-06: Part F, the Gem Guide system and the Aquamarine sample
+
+**A collection of its own.** `gem-guides` (Content → Gem Guides) holds one guide per gem, linked to its node in the gem tree (unique). It has every F1 part as structured fields: at a glance, the properties table, type sections, locality rows (linked to Origins), price rows, treatments, synthetics and look-alikes, quality, care, folklore, questions and sources. Status is Draft / In review / Published.
+- **Only the Owner publishes.** Staff can save Drafts and set In review; the server refuses Published from anyone else.
+- **Review dates.** Publishing stamps "Last reviewed" (shown on the page as "Last reviewed November 2026", only once published) and sets "Review again by" to 12 months later.
+- **The address stays.** The guide's slug is the gem's slug, so `/gem-guide/aquamarine` keeps working.
+
+**Citations by key.** Every row has a "Sources" box with short keys (`gia-aquamarine, igs-info`) from the guide's own source list. The server refuses a key that is not in the list, so no fact on the page can point to nothing. The page numbers the sources in the order they are first cited and shows small linked footnotes; a run like 4, 5, 6, 7 shows as 4–7.
+
+**Price guide visibility.** A new Marketplace Settings tab "Gem Guide": Public / Trade members only / Hidden (default Hidden), which a guide can override. The rule sits in the price rows' field access, so it holds for the page, the raw `/api` and any future use: anonymous and buyer reads get no rows unless Public; trade members get them when Trade only; staff always. A "Trade only" page stays cached for everyone and loads the table for a signed-in trade member from `/next/guide-prices` (never cached). Price rows are integers in cents with a currency code, per carat, gram or kg, retail or wholesale, as-of month, confidence, and at least 2 sources (checked by the import script).
+
+**BALTORO market data.** Median and range per carat of completed deals for the gem and its types, in USD, single-stone lines only. It appears when at least N deals exist (setting, default 10), and never below 3 whatever the setting, so no single sale can be read off the range. No deal is shown on its own. Today there are none, so the block does not appear.
+
+**Map and places.** The guide page reuses the origins `WorldMap` with both layers: "Available now" (stones of this gem on sale, by place) and "All known places" (the guide's locality rows). Published guides also add their gems to those places on `/origins`. Places a research import needs that are not in Origins yet are created at area level (0.1°) as hidden ("waiting"), with a note, and approved automatically when the Owner publishes the guide. The staff preview shows them. Coordinates come from Wikipedia infoboxes (each place lists its source); the CIA World Factbook was the first choice but was retired in February 2026.
+
+**Locality table.** Pakistan rows are highlighted with a gold edge and tint, and Gilgit-Baltistan rows carry a small "Gilgit-Baltistan" label. The flag is worked out from the row's country and region rather than stored, so it cannot disagree with them.
+
+**The 14 old drafts.** `npm run guides:move` (dry run with `DRY_RUN=1`) copies the old guide text from each gem into a Draft guide, skips gems that already have one, and prints the counts. Development: 14 drafts before, 14 created, 14 drafts after. The old fields on gem types are hidden in the admin and kept until the live counts are confirmed; a later migration removes them. The content seed now writes to Gem Guides.
+
+**Research into the admin.** `GUIDE=aquamarine npm run guides:import` reads `docs/research/gems/aquamarine.json` (written from the notes file next to it), checks every citation and price row first, and saves the guide as a Draft. It never overwrites a Published guide, and running it again changes nothing else.
+
+**Aquamarine sample.** About 2,700 words plus tables: 4 types (trade color categories and specimens; aquamarine has no sub-types in the tree), 16 localities (5 in Pakistan), 5 price rows, 3 treatments, 7 look-alikes, 8 questions, 41 sources. A helper gathered sourced notes; I reopened the key sources (GIA, IGS, GIA's 2018 Pakistan and 2025 Chumar Bakhoor notes, GemsWorld 2026, Bonhams lots, Gemdat) before writing. Left out where only one source exists: Chitral as a locality, top "Santa Maria" at $2,000+/ct, medium colors at $50–70/ct wholesale (both from one publication), rough per gram. No Pakistan-specific price data exists publicly, and the page says so. Folklore is under a "Folklore" heading with a line saying the legends are not claims of fact.
+
+**Migration.** `20261106_080313_gem_guides`: new tables and two settings columns only; the down uses IF EXISTS throughout (tested on development: down then up). `scripts/migration-down-if-exists.mjs` makes a generated down safe this way.
+
+**Not done yet (later in Part F):** the guide index filters (color, hardness, birthstone, found in Pakistan) and search on `/gem-guide`; stone pages pulling their education snippet from the type-level guide; origin pages linking to guides. The index is grouped by family and shows only published guides.

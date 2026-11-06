@@ -120,7 +120,9 @@ The seller sees the payment and the reference in their **Earnings**.
 
 ## Gem Guide and policies
 
-- **Gem Guide:** **Catalog setup → Gem types** → open a gem → **Gem Guide**. Read the draft, tap **Preview this guide on the site**, correct anything, then set **Status: Published**.
+- **Gem Guide:** **Content → Gem Guides** → open a guide. Read it, tap **Preview this guide on the site**, correct anything, then set **Status: Published** (only you can publish; staff can set **In review**). Publishing stamps "Last reviewed" with this month and sets "Review again by" to 12 months later. Places that the guide's research added to the map wait, hidden, until you publish the guide.
+- **Sources:** every row cites sources by short key (e.g. `gia-aquamarine`) from the **Sources** tab. The admin refuses a key that is not in the list. The research notes for each guide are in `docs/research/gems/<gem>.md`.
+- **Price guide:** **Settings → Marketplace Settings → Gem Guide → Price guide on Gem Guide pages**: Hidden (start), Trade members only, or Public. A guide can override it in its sidebar. Hidden prices are never sent to the browser. Amounts are typed in cents (12000 = $120). "Completed deals before BALTORO market data shows" (default 10, never under 3) controls when our own sales median appears.
 - **Policies:** **Content → Policies**. They are drafts for your lawyer. Fill in every "To be added: …" (shown as `[OWNER: …]` in the admin). Numbers in `{braces}` come from Marketplace Settings automatically: don't type numbers there. When checked, set **Review: Reviewed**.
 - **Journal:** see **Write an article** below.
 
