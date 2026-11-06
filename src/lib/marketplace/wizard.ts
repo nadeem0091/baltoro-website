@@ -5,9 +5,38 @@ import type { Payload } from 'payload'
 import type { WizardInitial, WizardOptions } from '@/components/selling/ListingWizard'
 import { STONE_FORMS } from '@/components/stone/gem-art-options'
 import { fromMinor } from '@/domain/money'
-import type { GemType, Media, SellerProfile, Stone } from '@/payload-types'
+import type { GemType, Media, Origin, SellerProfile, Stone } from '@/payload-types'
 
 /** Choices for the listing wizard come from the collections the Owner manages (never hard-coded). */
+/**
+ * Origins as "Hunza, Gilgit-Baltistan" so places with the same name stay apart, plus the
+ * places this seller added that are still waiting for approval (Update 02+03 D).
+ */
+async function originOptions(payload: Payload, approved: Origin[], profile: SellerProfile) {
+  const userId = typeof profile.user === 'object' ? profile.user?.id : profile.user
+  const mine = userId
+    ? (
+        await payload.find({
+          collection: 'origins',
+          depth: 0,
+          limit: 200,
+          pagination: false,
+          overrideAccess: true,
+          where: { and: [{ status: { equals: 'pending' } }, { suggestedBy: { equals: userId } }] },
+          select: { name: true, kind: true, country: true, region: true },
+        })
+      ).docs
+    : []
+  const label = (o: Pick<Origin, 'name' | 'kind' | 'country' | 'region'>) =>
+    o.kind === 'country' ? o.name : [o.name, o.kind === 'locality' ? (o.region ?? o.country) : o.country].filter(Boolean).join(', ')
+  return [
+    ...approved.map((o) => ({ id: o.id, name: label(o), sort: `${o.country ?? ''} ${o.region ?? ''} ${o.kind === 'country' ? '' : o.name}` })),
+    ...mine.map((o) => ({ id: o.id, name: `${label(o as Origin)} (waiting for approval)`, sort: `~${o.name}` })),
+  ]
+    .sort((a, b) => a.sort.localeCompare(b.sort))
+    .map(({ id, name }) => ({ id, name }))
+}
+
 export async function wizardOptions(payload: Payload, profile: SellerProfile): Promise<WizardOptions> {
   const list = (collection: 'gem-types' | 'treatments' | 'shapes' | 'origins') =>
     payload.find({ collection, depth: 0, limit: 2000, sort: 'order', overrideAccess: false, pagination: false })
@@ -36,7 +65,7 @@ export async function wizardOptions(payload: Payload, profile: SellerProfile): P
     }),
     treatments: treatments.docs.map((x) => ({ id: x.id, name: (x as { name: string }).name, isNone: Boolean((x as { isNone?: boolean }).isNone) })),
     shapes: shapes.docs.map((s) => ({ id: s.id, name: (s as { name: string }).name })),
-    origins: origins.docs.map((o) => ({ id: o.id, name: (o as { name: string }).name })),
+    origins: await originOptions(payload, origins.docs as Origin[], profile),
     forms: STONE_FORMS.map((f) => ({ value: f.value, label: f.label })),
     colors: families.docs.map((c) => ({ id: c.id, name: c.name, slug: c.slug as string, hex: c.hex })),
     // Lab-only terms are never offered to sellers: staff set them from the lab report

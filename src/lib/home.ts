@@ -6,6 +6,7 @@ import { getPayload } from 'payload'
 
 import { menuGems } from '@/domain/gem-tree'
 import { getGemCounts, getGemTree } from '@/lib/catalog/gem-tree'
+import { getGbMarkers } from '@/lib/origin-map'
 import { CARD_POPULATE } from '@/lib/catalog/queries'
 import { STONE_CARD_SELECT, toStoneCardView, type StoneCardView } from '@/lib/views/stone'
 
@@ -137,43 +138,5 @@ export const getTestimonials = unstable_cache(
   { tags: ['testimonials'], revalidate: 600 },
 )
 
-/** Origins with map positions and available stone counts (origin map). */
-export const getOriginMarkers = unstable_cache(
-  async () => {
-    const payload = await getPayload({ config: configPromise })
-    const [origins, stones] = await Promise.all([
-      payload.find({
-        collection: 'origins',
-        overrideAccess: false,
-        depth: 0,
-        limit: 50,
-        sort: 'order',
-        select: { name: true, slug: true, mapPosition: true },
-      }),
-      payload.find({
-        collection: 'stones',
-        overrideAccess: false,
-        depth: 0,
-        limit: 5000,
-        where: PUBLIC_AVAILABLE,
-        select: { origin: true },
-      }),
-    ])
-    const counts = new Map<number, number>()
-    for (const s of stones.docs) {
-      const id = typeof s.origin === 'object' ? s.origin?.id : s.origin
-      if (id) counts.set(id, (counts.get(id) ?? 0) + 1)
-    }
-    return origins.docs
-      .filter((o) => typeof o.mapPosition?.x === 'number' && typeof o.mapPosition?.y === 'number')
-      .map((o) => ({
-        name: o.name,
-        slug: o.slug,
-        x: o.mapPosition!.x as number,
-        y: o.mapPosition!.y as number,
-        count: counts.get(o.id) ?? 0,
-      }))
-  },
-  ['origin-markers'],
-  { tags: ['stones', 'origins'], revalidate: 600 },
-)
+/** Gilgit-Baltistan localities with live stone counts, placed from their coordinates (origin map). */
+export const getOriginMarkers = getGbMarkers

@@ -1,3 +1,4 @@
+import Link from 'next/link'
 import type { Metadata } from 'next'
 import { Fragment } from 'react'
 
@@ -116,6 +117,9 @@ export default async function OurStoryPage() {
           </div>
           <div className="lg:col-span-6">
             <OriginMap markers={markers} />
+            <Link href="/origins" className="mt-4 inline-block text-[0.875rem] text-glacier underline-offset-4 hover:underline">
+              See every origin on the world map
+            </Link>
           </div>
         </div>
       </section>

@@ -1,5 +1,7 @@
 import type { Payload } from 'payload'
 
+import { ensureOriginTree } from './origins-data'
+
 /**
  * Reference data the real site needs (not samples): gem types, localities,
  * treatments, shapes, labs and BALTORO's own seller profile.
@@ -24,15 +26,6 @@ export const GEM_TYPES: { name: string; colorFamily: string; color: string; mohs
 ]
 
 // Localities named in the brief (spec 2). Map positions are for the stylized map only.
-export const ORIGINS = [
-  { name: 'Hunza', x: 30, y: 24 },
-  { name: 'Nagar', x: 35, y: 31 },
-  { name: 'Haramosh', x: 42, y: 47 },
-  { name: 'Shigar Valley', x: 60, y: 50 },
-  { name: 'Braldu', x: 67, y: 42 },
-  { name: 'Skardu', x: 57, y: 62 },
-]
-
 export const TREATMENTS = [
   { name: 'None', isNone: true, explanation: 'No treatment of any kind. The stone is as it came from the ground, cut and polished.' },
   { name: 'Heated', explanation: 'Heated to improve color or clarity. Common, stable and permanent for most gems.' },
@@ -113,14 +106,10 @@ export async function seedCatalog(payload: Payload) {
   }
   for (const [i, g] of GEM_TYPES.entries())
     ids.gem[g.name] = (await upsert(payload, 'gem-types', { ...g, order: (i + 1) * 10 })) as number
-  for (const [i, o] of ORIGINS.entries())
-    ids.origin[o.name] = (await upsert(payload, 'origins', {
-      name: o.name,
-      country: 'Pakistan',
-      region: 'Gilgit-Baltistan',
-      mapPosition: { x: o.x, y: o.y },
-      order: (i + 1) * 10,
-    })) as number
+  // Origins: Pakistan → Gilgit-Baltistan → localities, with map coordinates (Update 02+03 D)
+  await ensureOriginTree(payload)
+  for (const o of (await payload.find({ collection: 'origins', limit: 500, pagination: false, depth: 0, overrideAccess: true })).docs)
+    ids.origin[o.name] = o.id
   for (const [i, t] of TREATMENTS.entries())
     ids.treatment[t.name] = (await upsert(payload, 'treatments', { ...t, order: (i + 1) * 10 })) as number
   for (const [i, s] of SHAPES.entries())

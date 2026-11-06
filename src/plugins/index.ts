@@ -78,8 +78,8 @@ export const plugins: Plugin[] = [
     },
   }),
   nestedDocsPlugin({
-    // gem-types: the gem tree, Family → Gem → Type (Update 02+03 B1)
-    collections: ['categories', 'gem-types'],
+    // gem-types: the gem tree, Family → Gem → Type (Update 02+03 B1); origins: Country → Region → Locality (D)
+    collections: ['categories', 'gem-types', 'origins'],
     generateURL: (docs) => docs.reduce((url, doc) => `${url}/${doc.slug}`, ''),
     generateLabel: (_, doc) => String(doc.title ?? doc.name ?? ''),
   }),

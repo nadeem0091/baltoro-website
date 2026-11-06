@@ -1105,7 +1105,7 @@ export interface Treatment {
   createdAt: string;
 }
 /**
- * Gem localities. Only add facts you can stand behind.
+ * Where stones come from: Country → Region → Locality. Only add facts you can stand behind.
  *
  * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "origins".
@@ -1118,13 +1118,41 @@ export interface Origin {
    */
   generateSlug?: boolean | null;
   slug: string;
+  /**
+   * A locality sits under its region, a region under its country.
+   */
+  kind: 'country' | 'region' | 'locality';
+  /**
+   * Places added by sellers are hidden from the site and the maps until you approve them.
+   */
+  status?: ('approved' | 'pending') | null;
+  suggestedBy?: (number | null) | User;
+  /**
+   * Approximate, e.g. 35.4. Rounded to 0.1° (about 10 km) when saved.
+   */
+  lat?: number | null;
+  /**
+   * e.g. 75.7. Never enter an exact mine point.
+   */
+  lng?: number | null;
+  /**
+   * Filled in from the tree when saved (the country above this place).
+   */
   country: string;
   /**
-   * e.g. Gilgit-Baltistan
+   * Filled in from the tree when saved, e.g. Gilgit-Baltistan.
    */
   region?: string | null;
   /**
-   * Position on the origin map, 0–100 from the left and from the top.
+   * Other spellings and names buyers search for (e.g. Shiger for Shigar).
+   */
+  aliases?: string[] | null;
+  /**
+   * From research (with a source below). Gems of stones on sale here are added on the map automatically.
+   */
+  gems?: (number | GemType)[] | null;
+  /**
+   * The home-page drawing places Gilgit-Baltistan localities from their coordinates. Set 0–100 from the left and from the top only to move a marker by hand.
    */
   mapPosition?: {
     x?: number | null;
@@ -1133,9 +1161,23 @@ export interface Origin {
   story?: string | null;
   photos?: (number | Media)[] | null;
   /**
+   * Links that back up the facts above.
+   */
+  sources?: string[] | null;
+  suggestionNote?: string | null;
+  /**
    * Lower numbers show first.
    */
   order?: number | null;
+  parent?: (number | null) | Origin;
+  breadcrumbs?:
+    | {
+        doc?: (number | null) | Origin;
+        url?: string | null;
+        label?: string | null;
+        id?: string | null;
+      }[]
+    | null;
   updatedAt: string;
   createdAt: string;
 }
@@ -3299,8 +3341,15 @@ export interface OriginsSelect<T extends boolean = true> {
   name?: T;
   generateSlug?: T;
   slug?: T;
+  kind?: T;
+  status?: T;
+  suggestedBy?: T;
+  lat?: T;
+  lng?: T;
   country?: T;
   region?: T;
+  aliases?: T;
+  gems?: T;
   mapPosition?:
     | T
     | {
@@ -3309,7 +3358,18 @@ export interface OriginsSelect<T extends boolean = true> {
       };
   story?: T;
   photos?: T;
+  sources?: T;
+  suggestionNote?: T;
   order?: T;
+  parent?: T;
+  breadcrumbs?:
+    | T
+    | {
+        doc?: T;
+        url?: T;
+        label?: T;
+        id?: T;
+      };
   updatedAt?: T;
   createdAt?: T;
 }

@@ -20,6 +20,7 @@
     "guide": "Gem Guide",
     "journal": "Journal",
     "videos": "Videos",
+    "origins": "Origins",
     "allStones": "All stones",
     "byGem": "By gem",
     "byColor": "By color",
@@ -319,6 +320,25 @@
         "sent": "Sent. BALTORO will check it, and the name stays on your listing as its variety.",
         "exists": "That name is already on the list. Search for it above.",
         "tooMany": "Too many suggestions today. Please try again tomorrow."
+      },
+      "originPicker": {
+        "add": "Not in the list? Add a place",
+        "addTitle": "Add a place",
+        "addHint": "BALTORO checks every new place, fixes the spelling and approves it. Until then your stone shows no origin. Never give an exact mine location.",
+        "name": "Place (valley, mine area or town)",
+        "country": "Country",
+        "region": "Region or province (optional)",
+        "mapLabel": "Where is it, roughly? (optional)",
+        "mapHint": "Tap the map once to zoom in, then tap again to mark the area. It is kept only to about 10 km.",
+        "mapReset": "Start again",
+        "marked": "Area marked",
+        "send": "Add place",
+        "sending": "Adding…",
+        "cancel": "Cancel",
+        "sent": "Added. It is chosen for this stone and waits for BALTORO's approval.",
+        "exists": "That place is already on the list. It is now chosen for this stone.",
+        "invalid": "Enter the place and its country.",
+        "tooMany": "Too many new places today. Please try again tomorrow."
       },
       "color": {
         "family": "Color family",

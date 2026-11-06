@@ -28,6 +28,7 @@ const COLUMNS = [
     key: 'house',
     links: [
       { key: 'nav.story', href: '/our-story' },
+      { key: 'nav.origins', href: '/origins' },
       { key: 'nav.guide', href: '/gem-guide' },
       { key: 'nav.journal', href: '/journal', needs: 'stories' },
       { key: 'nav.videos', href: '/videos', needs: 'videos' },

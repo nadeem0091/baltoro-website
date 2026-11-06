@@ -47,7 +47,7 @@ const DETAIL_POPULATE = {
   'color-families': { name: true, slug: true },
   'color-shades': { name: true, labOnly: true, hex: true },
   'gem-types': { name: true, slug: true, urlGem: true, color: true, mohs: true, birthstone: true, summary: true },
-  origins: { name: true, slug: true, region: true, country: true, story: true, mapPosition: true },
+  origins: { name: true, slug: true, region: true, country: true, story: true, mapPosition: true, lat: true, lng: true },
   treatments: { name: true, isNone: true, explanation: true },
   labs: { name: true, verifyUrlTemplate: true },
   'seller-profiles': {

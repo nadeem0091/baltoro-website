@@ -12,6 +12,7 @@ import { parseMajorInput } from '@/domain/money'
 import { act, DealError } from '@/lib/commerce/deal-service'
 import { replyToReview, respondToOffer } from '@/lib/marketplace/conversations'
 import { suggestGemType } from '@/lib/marketplace/gem-suggestions'
+import { suggestOrigin } from '@/lib/marketplace/origin-suggestions'
 import { duplicateListing, listingSchema, payoutPreview, saveListing, setListingStatus, type ListingInput } from '@/lib/marketplace/listings'
 import { changePayoutMethod, MarketplaceError, submitApplication, updateStorefront, type PrivateFile } from '@/lib/marketplace/sellers'
 import type { FormState } from '@/lib/forms'
@@ -109,6 +110,29 @@ export async function suggestGemTypeAction(parentId: number, name: string): Prom
   try {
     const result = await suggestGemType(payload, { user, parentId, name })
     return { ok: true, message: result === 'exists' ? t('exists') : t('sent') }
+  } catch (e) {
+    return { ok: false, message: friendly(e) }
+  }
+}
+
+const originInput = z.object({
+  name: z.string().trim().min(2).max(80),
+  country: z.string().trim().min(2).max(60),
+  region: z.string().trim().max(80).optional(),
+  lat: z.number().min(-90).max(90).nullable().optional(),
+  lng: z.number().min(-180).max(180).nullable().optional(),
+})
+
+/** "Not in the list? Add a place": hidden until the Owner approves it (Update 02+03 D). */
+export async function addOriginAction(input: unknown): Promise<{ ok: boolean; message: string; id?: number; label?: string }> {
+  const { user, payload } = await seller()
+  const t = await getTranslations('selling.wizard.originPicker')
+  const parsed = originInput.safeParse(input)
+  if (!parsed.success) return { ok: false, message: t('invalid') }
+  if (!(await rateLimit(payload, `origin-suggest:${user.id}`, 10, 86400))) return { ok: false, message: t('tooMany') }
+  try {
+    const r = await suggestOrigin(payload, { user, ...parsed.data })
+    return { ok: true, id: r.id, label: r.label, message: r.result === 'exists' ? t('exists') : t('sent') }
   } catch (e) {
     return { ok: false, message: friendly(e) }
   }

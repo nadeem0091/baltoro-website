@@ -2,6 +2,7 @@ import type { Endpoint, PayloadRequest, Where } from 'payload'
 
 import { formatMoney } from '@/domain/money'
 import { mergeGemType } from '@/lib/marketplace/gem-merge'
+import { mergeOrigin } from '@/lib/marketplace/origin-merge'
 import { moderateListing } from '@/lib/marketplace/listings'
 import { decideApplication, MarketplaceError } from '@/lib/marketplace/sellers'
 import type { User } from '@/payload-types'
@@ -146,6 +147,24 @@ export const marketplaceAdminEndpoints: Endpoint[] = [
       }
     },
   },
+  // Merge a duplicate or misspelled origin into another (D)
+  {
+    path: '/origin-merge',
+    method: 'post',
+    handler: async (req) => {
+      if (!staffUser(req)) return json({ error: 'Forbidden' }, 403)
+      const body = (await req.json?.().catch(() => null)) as { from?: unknown; into?: unknown } | null
+      const from = Number(body?.from)
+      const into = Number(body?.into)
+      if (!Number.isInteger(from) || !Number.isInteger(into)) return json({ error: 'Choose a place to merge into.' }, 400)
+      try {
+        return json(await mergeOrigin(req.payload, req, from, into))
+      } catch (e) {
+        if (e instanceof MarketplaceError) return json({ error: e.message }, 400)
+        throw e
+      }
+    },
+  },
   {
     path: '/admin-queues',
     method: 'get',
@@ -153,12 +172,13 @@ export const marketplaceAdminEndpoints: Endpoint[] = [
       const user = staffUser(req)
       if (!user) return json({ error: 'Forbidden' }, 403)
       const p = req.payload
-      const defs: { key: string; label: string; slug: 'deals' | 'stones' | 'seller-applications' | 'reports' | 'orders' | 'trade-applications' | 'quote-requests' | 'sell-offers' | 'inquiries' | 'gem-types'; where: Where; ownerOnly?: boolean }[] = [
+      const defs: { key: string; label: string; slug: 'deals' | 'stones' | 'seller-applications' | 'reports' | 'orders' | 'trade-applications' | 'quote-requests' | 'sell-offers' | 'inquiries' | 'gem-types' | 'origins'; where: Where; ownerOnly?: boolean }[] = [
         { key: 'payments', label: 'Payments to confirm', slug: 'orders', where: { status: { equals: 'payment_review' } }, ownerOnly: true },
         { key: 'quotes', label: 'Shipping quotes to set', slug: 'orders', where: { status: { equals: 'awaiting_quote' } } },
         { key: 'applications', label: 'Seller applications', slug: 'seller-applications', where: { status: { equals: 'submitted' } } },
         { key: 'listings', label: 'Listings to review', slug: 'stones', where: { status: { equals: 'pending' } } },
         { key: 'gemSuggestions', label: 'Gem types suggested by sellers', slug: 'gem-types', where: { status: { equals: 'pending' } } },
+        { key: 'originSuggestions', label: 'Places added by sellers', slug: 'origins', where: { status: { equals: 'pending' } } },
         { key: 'trade', label: 'Trade applications', slug: 'trade-applications', where: { status: { equals: 'submitted' } } },
         { key: 'quotes', label: 'Quote requests for BALTORO', slug: 'quote-requests', where: { and: [{ isHouse: { equals: true } }, { status: { equals: 'open' } }] } },
         { key: 'arriving', label: 'Stones arriving (Route A)', slug: 'deals', where: { status: { equals: 'shipped_to_baltoro' } } },

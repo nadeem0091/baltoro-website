@@ -12,6 +12,7 @@ import { formatMoney } from '@/domain/money'
 import { formatCarats, formatDimensions, formatGrams } from '@/lib/format'
 import { gemHref, originHref, sellerHref } from '@/lib/links'
 import type { StoneDetailView } from '@/lib/views/stone-detail'
+import { OriginPin } from '@/components/maps/OriginPin'
 
 import { ShareButton } from './StoneClientBits'
 
@@ -344,8 +345,12 @@ export function OriginBlock({ s }: { s: StoneDetailView }) {
   return (
     <section aria-labelledby="origin-and-gem" className="grid grid-cols-[minmax(0,1fr)] gap-10 lg:grid-cols-2">
       <div className="relative overflow-hidden border border-hairline p-6 sm:p-8">
-        <div aria-hidden className="contours absolute inset-0 opacity-90" />
-        {s.origin?.map ? (
+        {s.origin?.point ? (
+          <OriginPin lat={s.origin.point.lat} lng={s.origin.point.lng} label={s.origin.name} className="absolute inset-0 aspect-auto opacity-80" />
+        ) : (
+          <div aria-hidden className="contours absolute inset-0 opacity-90" />
+        )}
+        {!s.origin?.point && s.origin?.map ? (
           <span
             aria-hidden
             className="absolute size-3 -translate-x-1/2 -translate-y-1/2 rotate-45 bg-gold shadow-[0_0_24px_8px_rgba(198,161,91,0.35)]"

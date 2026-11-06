@@ -10,6 +10,7 @@ import { revalidateTag } from 'next/cache'
 
 import { anyone, approvedOrStaff, staffOnly } from '@/access'
 import { legacyColorOptions } from '@/domain/colors'
+import { roundCoord } from '@/domain/geo'
 import { GEM_ART_SHAPES } from '@/components/stone/gem-art-options'
 
 /**
@@ -269,26 +270,167 @@ export const GemTypes: CollectionConfig = {
   },
 }
 
-export const Origins = choiceList(
+const originsBase = choiceList(
   'origins',
   { singular: 'Origin', plural: 'Origins' },
   [
-    { name: 'country', type: 'text', required: true, defaultValue: 'Pakistan' },
-    { name: 'region', type: 'text', admin: { description: 'e.g. Gilgit-Baltistan' } },
+    // Place in the tree (Update 02+03 D): Country → Region → Locality.
+    // "parent" and "breadcrumbs" are added by the nested-docs plugin (src/plugins).
+    {
+      name: 'kind',
+      type: 'select',
+      required: true,
+      defaultValue: 'locality',
+      options: [
+        { label: 'Country', value: 'country' },
+        { label: 'Region (province, state)', value: 'region' },
+        { label: 'Locality (mine area, valley)', value: 'locality' },
+      ],
+      admin: { position: 'sidebar', description: 'A locality sits under its region, a region under its country.' },
+    },
+    {
+      name: 'status',
+      type: 'select',
+      defaultValue: 'approved',
+      options: [
+        { label: 'Approved', value: 'approved' },
+        { label: 'Added by a seller (waiting for you)', value: 'pending' },
+      ],
+      admin: { position: 'sidebar', description: 'Places added by sellers are hidden from the site and the maps until you approve them.' },
+    },
+    {
+      name: 'suggestedBy',
+      type: 'relationship',
+      relationTo: 'users',
+      admin: { position: 'sidebar', readOnly: true, condition: (d) => Boolean(d?.suggestedBy) },
+    },
+    {
+      name: 'merge',
+      type: 'ui',
+      admin: { components: { Field: '@/components/admin/OriginTools#OriginMergeField' } },
+    },
+    {
+      type: 'row',
+      fields: [
+        {
+          name: 'lat',
+          type: 'number',
+          label: 'Latitude',
+          min: -90,
+          max: 90,
+          admin: { width: '50%', description: 'Approximate, e.g. 35.4. Rounded to 0.1° (about 10 km) when saved.' },
+        },
+        {
+          name: 'lng',
+          type: 'number',
+          label: 'Longitude',
+          min: -180,
+          max: 180,
+          admin: { width: '50%', description: 'e.g. 75.7. Never enter an exact mine point.' },
+        },
+      ],
+    },
+    {
+      name: 'country',
+      type: 'text',
+      required: true,
+      defaultValue: 'Pakistan',
+      admin: { description: 'Filled in from the tree when saved (the country above this place).' },
+    },
+    { name: 'region', type: 'text', admin: { description: 'Filled in from the tree when saved, e.g. Gilgit-Baltistan.' } },
+    {
+      name: 'aliases',
+      type: 'text',
+      hasMany: true,
+      admin: { description: 'Other spellings and names buyers search for (e.g. Shiger for Shigar).' },
+    },
+    {
+      name: 'gems',
+      type: 'relationship',
+      relationTo: 'gem-types',
+      hasMany: true,
+      label: 'Gems found here',
+      admin: { description: 'From research (with a source below). Gems of stones on sale here are added on the map automatically.' },
+    },
     {
       name: 'mapPosition',
       type: 'group',
-      admin: { description: 'Position on the origin map, 0–100 from the left and from the top.' },
+      label: 'Fine-tune on the Gilgit-Baltistan drawing (optional)',
+      admin: {
+        description:
+          'The home-page drawing places Gilgit-Baltistan localities from their coordinates. Set 0–100 from the left and from the top only to move a marker by hand.',
+      },
       fields: [
         { name: 'x', type: 'number', min: 0, max: 100 },
         { name: 'y', type: 'number', min: 0, max: 100 },
       ],
     },
-    { name: 'story', type: 'textarea' },
+    { name: 'story', type: 'textarea', label: 'Short description' },
     { name: 'photos', type: 'upload', relationTo: 'media', hasMany: true },
+    {
+      name: 'sources',
+      type: 'text',
+      hasMany: true,
+      admin: { description: 'Links that back up the facts above.' },
+    },
+    { name: 'suggestionNote', type: 'textarea', admin: { condition: (d) => d?.status === 'pending' } },
   ],
-  'Gem localities. Only add facts you can stand behind.',
+  'Where stones come from: Country → Region → Locality. Only add facts you can stand behind.',
 )
+
+/**
+ * Rounds coordinates to area level (0.1°) and fills country and region from the tree,
+ * so "Shigar Valley" under "Gilgit-Baltistan" under "Pakistan" always says so.
+ */
+const prepareOrigin: CollectionBeforeChangeHook = async ({ data, originalDoc, req }) => {
+  const next = { ...data }
+  for (const k of ['lat', 'lng'] as const) {
+    if (typeof next[k] === 'number') next[k] = roundCoord(next[k])
+  }
+  const kind = next.kind ?? originalDoc?.kind ?? 'locality'
+  const name = next.name ?? originalDoc?.name
+  let country: string | undefined = kind === 'country' ? name : undefined
+  let region: string | undefined = kind === 'region' ? name : undefined
+  let parent: unknown = 'parent' in next ? next.parent : originalDoc?.parent
+  for (let depth = 0; parent && depth < 6; depth++) {
+    const id = typeof parent === 'object' ? (parent as { id: number }).id : (parent as number)
+    const p = await req.payload.findByID({ collection: 'origins', id, depth: 0, overrideAccess: true, req }).catch(() => null)
+    if (!p) break
+    if (p.kind === 'region' && !region) region = p.name
+    if (p.kind === 'country' && !country) country = p.name
+    parent = p.parent
+  }
+  if (country) next.country = country
+  if (region) next.region = region
+  else if (kind === 'country') next.region = null
+  return next
+}
+
+/** Children keep the right country and region when a place above them is renamed or moved. */
+const cascadeOrigin: CollectionAfterChangeHook = async ({ doc, previousDoc, req, context }) => {
+  if (!previousDoc || (previousDoc.name === doc.name && previousDoc.country === doc.country && previousDoc.region === doc.region)) return doc
+  const children = await req.payload.find({ collection: 'origins', where: { parent: { equals: doc.id } }, depth: 0, limit: 500, overrideAccess: true, req })
+  for (const child of children.docs) {
+    await req.payload.update({ collection: 'origins', id: child.id, data: { name: child.name }, overrideAccess: true, req, context })
+  }
+  return doc
+}
+
+export const Origins: CollectionConfig = {
+  ...originsBase,
+  admin: {
+    ...originsBase.admin,
+    defaultColumns: ['name', 'kind', 'parent', 'country', 'status', 'order'],
+    listSearchableFields: ['name', 'aliases', 'country', 'region'],
+  },
+  // Places sellers add stay hidden until approved (D)
+  access: { ...originsBase.access, read: approvedOrStaff },
+  hooks: {
+    ...originsBase.hooks,
+    beforeChange: [prepareOrigin],
+    afterChange: [...(originsBase.hooks?.afterChange ?? []), cascadeOrigin],
+  },
+}
 
 export const Treatments = choiceList(
   'treatments',

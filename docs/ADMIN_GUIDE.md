@@ -179,6 +179,19 @@ An empty field is simply not shown on the site. While any of WhatsApp, email, ph
 - **Lab-only terms** (pigeon's blood, royal blue, padparadscha, Paraíba and others): sellers cannot choose these. If a stone's lab report states one: open the stone → tick **The lab report states this color term** → choose the shade → **Save**. The stone page shows "per lab report".
 - **Colors a gem occurs in:** open the gem in **Gems & types** → **Colors it occurs in**. The listing form suggests these first.
 
+## Origins and the map
+
+**Catalog setup → Origins** holds every place stones come from, as a tree: **Country → Region → Locality** (for example Pakistan → Gilgit-Baltistan → Shigar Valley). Every approved place with a latitude and longitude appears on the map at **/origins**, with its live stone count.
+
+- **Add a place:** **Origins** → **Create new** → name → **Kind** (sidebar) → **Parent** (the country or region above it) → **Latitude** and **Longitude** → **Save**.
+  - To find the numbers, open the place on Wikipedia. Its coordinates are at the top right.
+  - The site rounds them to about 10 km by itself. **Never enter the exact location of a mine.**
+- **Other spellings** (Shiger for Shigar): add them under **Aliases**, so search finds them.
+- **Gems found here:** add a gem only with a source (put the link under **Sources**). Gems of stones on sale from a place show on the map by themselves.
+- **Places added by sellers** show in the dashboard queue **Places added by sellers**. Open one, fix the spelling, check its parent and position, set **Status** to **Approved** → **Save**. Until then it is hidden everywhere.
+- **Same place twice?** Open the wrong one → **Merge a duplicate** → choose the right one → **Merge**. Its stones move over, the old name becomes a spelling, and the old address keeps working.
+- **Home-page drawing:** Gilgit-Baltistan places are placed on it from their coordinates. To move a marker by hand, fill **Fine-tune on the Gilgit-Baltistan drawing** (0–100 from the left and from the top).
+
 ## Marketplace rules
 
 **Settings → Marketplace Settings**: reservation hours, ship deadline, inspection days, commission, shipping fee table, natural-only, minimum photos, message masking, and how long ID documents are kept. **Allow checkout of stones from other sellers** turns the marketplace on.

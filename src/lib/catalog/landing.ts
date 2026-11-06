@@ -31,7 +31,7 @@ export const getOriginBySlug = unstable_cache(
       depth: 0,
       limit: 1,
       where: { slug: { equals: slug } },
-      select: { name: true, slug: true, country: true, region: true, story: true },
+      select: { name: true, slug: true, country: true, region: true, story: true, kind: true, lat: true, lng: true },
     })
     return res.docs[0] ?? null
   },

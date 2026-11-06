@@ -11,7 +11,9 @@ import { getColorCounts, getColorTree, swatchCss } from '@/lib/catalog/color-tre
 import { ancestorsOf, childrenOf, type GemNode } from '@/domain/gem-tree'
 import { getGemCounts, getGemTree } from '@/lib/catalog/gem-tree'
 import { getCatalogPage } from '@/lib/catalog/queries'
-import { gemHref } from '@/lib/links'
+import { gemHref, originHref } from '@/lib/links'
+import { OriginPin } from '@/components/maps/OriginPin'
+import { getOriginLinks, originAncestors } from '@/lib/catalog/origin-tree'
 import { getCachedRedirects } from '@/utilities/getRedirects'
 import { parseFilters } from '@/lib/catalog/filters'
 import { getGemTypeBySlug, getOriginBySlug } from '@/lib/catalog/landing'
@@ -353,13 +355,25 @@ export async function Listing({
       const o = await getOriginBySlug(listKey)
       if (!o) notFound()
       const fixed = { origin: [o.slug] }
+      const above = originAncestors(await getOriginLinks(), o.slug)
       return (
         <CollectionView
           filters={{ ...chosen, ...fixed }}
           fixed={fixed}
           basePath={`/origin/${o.slug}`}
           title={o.name}
-          intro={o.story || [o.region, o.country].filter(Boolean).join(', ')}
+          intro={o.story || [o.kind !== 'region' ? o.region : null, o.kind !== 'country' ? o.country : null].filter(Boolean).join(', ') || undefined}
+          crumbs={[{ name: 'Origins', href: '/origins' }, ...above.map((a) => ({ name: a.name, href: originHref(a.slug) }))]}
+          aside={
+            typeof o.lat === 'number' && typeof o.lng === 'number' ? (
+              <figure>
+                <OriginPin lat={o.lat} lng={o.lng} label={o.name} span={o.kind === 'country' ? 320 : 140} className="facet-frame [--facet-fill:transparent] [--facet:14px]" />
+                <figcaption className="mt-2 text-[0.75rem] text-mist-dim">
+                  Approximate area. <Link href="/origins" className="text-glacier underline-offset-4 hover:underline">See all origins on the map</Link>
+                </figcaption>
+              </figure>
+            ) : undefined
+          }
         />
       )
     }

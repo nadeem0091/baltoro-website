@@ -68,6 +68,8 @@ export type StoneDetailView = {
     country: string | null
     story: string | null
     map: { x: number; y: number } | null
+    /** Area-level coordinates (0.1°) for the small map pin, never a mine point */
+    point: { lat: number; lng: number } | null
   } | null
   mine: string | null
   certificate: {
@@ -227,9 +229,10 @@ export function toStoneDetailView(doc: Stone): StoneDetailView | null {
             typeof origin.mapPosition?.x === 'number' && typeof origin.mapPosition?.y === 'number'
               ? { x: origin.mapPosition.x, y: origin.mapPosition.y }
               : null,
+          point: typeof origin.lat === 'number' && typeof origin.lng === 'number' ? { lat: origin.lat, lng: origin.lng } : null,
         }
       : doc.originCountry
-        ? { name: doc.originCountry, slug: null, region: null, country: doc.originCountry, story: null, map: null }
+        ? { name: doc.originCountry, slug: null, region: null, country: doc.originCountry, story: null, map: null, point: null }
         : null,
     mine: doc.mine ?? null,
     certificate:

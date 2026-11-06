@@ -14,6 +14,7 @@ import { cn } from '@/utilities/ui'
 
 import { ColorFields, type WizardColor, type WizardShade } from './ColorFields'
 import { GemPicker, type PickerGem } from './GemPicker'
+import { OriginPicker } from './OriginPicker'
 
 export type Option = { id: number; name: string; color?: string; isNone?: boolean }
 export type WizardOptions = {
@@ -190,6 +191,7 @@ export function ListingWizard({ options, initial }: { options: WizardOptions; in
   const [tradePrices, setTradePrices] = useState<Record<string, string>>(initial.tradePrices)
   const [images, setImages] = useState(initial.images)
   const [videos, setVideos] = useState(initial.videos)
+  const [origins, setOrigins] = useState(options.origins)
   const [id, setId] = useState(initial.id)
   const [error, setError] = useState('')
   const [notice, setNotice] = useState('')
@@ -452,8 +454,15 @@ export function ListingWizard({ options, initial }: { options: WizardOptions; in
             <div className="sm:col-span-2">
               <Text label={t('fields.treatmentNotes')} hint={t('hints.treatmentNotes')} multiline maxLength={1000} value={d.treatmentNotes} onChange={(v) => set('treatmentNotes', v)} />
             </div>
-            <Choice label={t('fields.origin')} value={d.origin} onChange={(v) => set('origin', v)} placeholder={t('originUnknown')} options={options.origins.map((o) => ({ value: String(o.id), label: o.name }))} />
-            <Text label={t('fields.originCountry')} value={d.originCountry} onChange={(v) => set('originCountry', v)} maxLength={80} />
+            <OriginPicker
+              label={t('fields.origin')}
+              placeholder={t('originUnknown')}
+              options={origins}
+              value={d.origin}
+              onChange={(v) => set('origin', v)}
+              onAdded={(o) => setOrigins((list) => (list.some((x) => x.id === o.id) ? list : [...list, o]))}
+              control={control}
+            />
             <p className="text-[0.875rem] text-mist sm:col-span-2">{t('disclosure')}</p>
           </div>
         ) : null}

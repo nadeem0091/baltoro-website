@@ -11,6 +11,7 @@ import { getColorCounts, getColorTree } from './color-tree'
 import { getGemCounts, getGemTree } from './gem-tree'
 
 import { PAGE_SIZE, SORTS, toQueryString, toWhere, type CatalogFilters } from './filters'
+import { expandOriginSlugs, getOriginLinks } from './origin-tree'
 
 export const CARD_POPULATE = {
   'gem-types': { name: true, slug: true, urlGem: true, color: true },
@@ -39,7 +40,12 @@ export const getCatalogPage = unstable_cache(
       page: 1,
       sort: [...SORTS[filters.sort].sort],
       // A gem includes its types: Quartz shows Amethyst and Rose quartz too (Update 02+03 B3)
-      where: toWhere({ ...filters, gem: expandGemSlugs(await getGemTree(), filters.gem) }),
+      // …and a country or region includes the places inside it (Update 02+03 D)
+      where: toWhere({
+        ...filters,
+        gem: expandGemSlugs(await getGemTree(), filters.gem),
+        origin: expandOriginSlugs(await getOriginLinks(), filters.origin),
+      }),
       select: { ...STONE_CARD_SELECT, sku: true },
       populate: CARD_POPULATE,
     })
