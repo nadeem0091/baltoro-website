@@ -397,3 +397,10 @@ Tests: the code is hashed and unreadable, wrong codes lock it, the right code ma
 **Still waiting on the owner:**
 - "Continue with Google" needs a Google Cloud OAuth client.
 - Phone/WhatsApp codes for sellers need an SMS provider, which is not chosen yet.
+
+## 2026-11-06: Brand shown as "BALTORO GEMS" (owner request)
+
+The owner asked for the name "BALTORO GEMS" on the site, because baltoro.com belongs to someone else (baltorogems.com was unregistered on 6 Nov). Site Settings → Brand name is now "BALTORO GEMS" on both databases, so page titles, social previews and the footer use it.
+- The logo outline stays "BALTORO" exactly as designed. Any words the brand name adds after BALTORO follow it as a small gold label (`Wordmark`), so the name can change again in the admin without code.
+- The Urdu signature بلتورو and the Baltoro Glacier story are unchanged.
+- Emails still send as "BALTORO <onboarding@resend.dev>" until a real domain is verified in Resend. Resend's test sender only reaches the account owner's own address.
