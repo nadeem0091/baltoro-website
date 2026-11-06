@@ -1,0 +1,643 @@
+{
+  "gem": "morganite",
+  "title": "Morganite",
+  "summary": "Morganite is the pink to orange-pink variety of beryl, the mineral of emerald and aquamarine. Manganese gives it its color, and most stones on the market have been gently heated to remove orange. It is named after the financier J. P. Morgan. Gilgit-Baltistan, in northern Pakistan, is among its smaller sources.",
+  "glance": {
+    "family": "Beryl",
+    "colorRange": "Pale pink to rose and purplish pink; peach, salmon and orange-pink in untreated stones. Always light to medium in tone.",
+    "hardness": "7.5–8",
+    "mainOrigins": "Brazil (most of today's supply), Madagascar, Mozambique, Afghanistan, Pakistan, Namibia, Nigeria and the United States",
+    "priceOverview": "Affordable for a gem of its size. Saturated pink costs more than pale or peach stones, and very large stones cost less per carat.",
+    "durability": "Good for daily wear with sensible care. Hard enough to resist everyday scratches; a protective setting helps in a ring.",
+    "pakistan": "yes",
+    "pakistanNote": "A minor source: pegmatites of the Shigar, Braldu and Indus valleys and the Haramosh area of Gilgit-Baltistan.",
+    "cite": "gia-morganite, gia-description, gia-4cs-blog, igs-info, gemdat-morganite, pala-pakistan-overview"
+  },
+  "about": "Morganite is beryl colored pink by manganese. GIA defines it as the pink to orange-pink variety of the mineral, the same species as green emerald and blue aquamarine. It is also called pink beryl or rose beryl. The trade name \"pink emerald\" is misleading, and IGS advises against it.\n\nBeryl is a beryllium aluminum silicate. Like aquamarine, morganite grows in granite pegmatites: very coarse-grained granitic rocks that crystallize slowly and leave open pockets where crystals can grow freely. Morganite crystals are six-sided, but they tend to be flatter than the long prisms of aquamarine. Brazilian miners have found crystals of up to about 10 kg. Faceted stones are often clean, because the crystals often grow with few inclusions.\n\n## Where the color comes from\n\nTraces of manganese replace some of the aluminum in the beryl structure and absorb part of the light. All the references we checked agree on manganese. They differ on the detail: Gemdat and Wikipedia name divalent manganese (Mn2+), while a 2024 Gems & Gemology report and a 2023 conference paper on treatment link the pink to trivalent manganese (Mn3+), alone or with Mn2+. Where iron is present as well, it adds a yellowish to orange component. That is why so much rough comes out of the ground peach or salmon rather than pink.\n\nMorganite is never dark. IGS notes that its tone stays light to medium, so a stone needs some size and depth to show strong color. Cutters often give pale stones a deep pavilion for this reason.\n\n## Two colors in one crystal\n\nMorganite is dichroic: it shows two colors in two directions. GIA describes them as pale pink and a deeper bluish pink. The richer color shows when looking along the length of the crystal, so cutters orient the rough to bring it face up.\n\n## How it got its name\n\nIn 1910 a new deposit of rose-colored beryl was found in Madagascar. George Frederick Kunz, the chief gemologist of Tiffany & Co., proposed the name morganite on 5 December 1910, at a meeting of the New York Academy of Sciences. He named it for his friend and client John Pierpont Morgan, the banker and collector who gave gems to museums in New York and Paris and whose collection was partly assembled through Tiffany. Some references give 1911 as the year of naming, which is when the material reached the market. Kunz also noted that morganite glows an intense red under X-rays.\n\n## Morganite and Pakistan\n\nPakistan is a minor source of morganite, not a major one. GIA lists it with Afghanistan, Mozambique, Namibia and the United States as places whose production is small and inconsistent. Within Pakistan, the stones come from the gem pegmatites of Gilgit-Baltistan. Gemdat lists morganite from Shengus in Roundu district, from the Drot valley and Bulochi in Astore district, and from Raikot near Chilas in Diamer district. A Pala International overview of Pakistan's gemstones lists morganite among the minerals of the Shigar valley villages (Yuno, Childee, Kashmal, Hyderabad, Testun and Dassu) and of the Shengus and Stak Nala area along the Skardu road. GIA's survey of gem localities for 2000–2010 names the same valleys for beryl in general. Pakistani morganite is known mainly as crystal specimens on white albite feldspar, often with schorl tourmaline and muscovite mica.",
+  "colorNotes": "The color range runs from pale pink through rose and purplish pink to peach, salmon and orange-pink. Pure, saturated pink is the most valued color. IGS describes the most valuable stones as medium-light to medium pink and clean, and GIA calls top material a strong pink. Very light stones sit at the low end of the market.\n\nPeach and salmon are the natural colors of much morganite. Gentle heating removes the orange or yellow component and leaves pink. GIA notes that untreated material often has a strong orange tint. Some collectors now seek out untreated peach morganite, and IGS reports that they pay a premium for it.\n\nMadagascar is still the reference for color. GIA says its original deposit, now a minor producer, still sets the standard, with magenta-colored rough. In 2016 dealers told National Jeweler that the most saturated morganite had traditionally come from Madagascar and Nigeria, and that Brazilian material tends toward brownish pink.",
+  "aboutCite": "gia-morganite, gia-description, gia-lore, gia-4cs-blog, igs-info, gemdat-morganite, wikipedia-morganite, gia-helvine-2024, igc-stephan-2023, gaa-morganite, minerals-net, pala-pakistan-overview, gia-localities-2010, natjeweler-2016",
+  "properties": {
+    "formula": "Be3Al2Si6O18 (beryl), with manganese",
+    "crystalSystem": "Hexagonal; six-sided prisms, often flatter than aquamarine",
+    "hardness": "7.5–8",
+    "refractiveIndex": "1.572–1.600 (references differ; GIA gives 1.583–1.590)",
+    "birefringence": "0.005–0.009 (references differ; GIA gives 0.007–0.008)",
+    "specificGravity": "2.71–2.91 (GIA gives 2.80–2.91; IGS and Gemdat 2.71–2.90)",
+    "luster": "Vitreous",
+    "cleavage": "Indistinct",
+    "fracture": "Conchoidal to uneven",
+    "pleochroism": "Distinct: pale pink and deeper bluish pink",
+    "fluorescence": "Inert to weak pink or purplish under ultraviolet light; intense red under X-rays",
+    "phenomena": "Cat's-eye (very rare)",
+    "cite": "gia-morganite, igs-info, gemdat-morganite, gia-lore"
+  },
+  "types": [
+    {
+      "name": "Pink morganite",
+      "color": "#E3A3B4",
+      "description": "This is the color most buyers know: a light to medium pink, sometimes with a hint of purple. Most pink morganite sold today comes from the pegmatite mines of Minas Gerais, Brazil, and most of it has been gently heated to remove an orange or yellow tint. GIA notes that the treatment is hard to detect and that the color stays stable unless the stone is heated above about 400 °C.\n\nThe value of pink morganite follows its saturation. IGS describes clean, medium-light to medium pink stones as the most valuable. Because the color is never deep, small stones often look pale. Larger stones, and stones cut with a deep pavilion, hold more color.\n\nSome Madagascar morganite is a natural strong pink without heating. A 63 ct triangular Madagascar stone offered at Bonhams in 2005 was described as unenhanced, and GIA notes that the old Madagascar deposit still sets the color standard. Such stones are rare, and an untreated claim needs evidence.",
+      "colors": "Light pink to medium rose pink, sometimes slightly purplish",
+      "tellApart": "Look for an even pink face up in daylight. Brown or gray tints lower value.",
+      "rarity": "Common in pale tones; strong pink is uncommon",
+      "cite": "gia-4cs-blog, gia-description, igs-info, bonhams-2005, gia-morganite"
+    },
+    {
+      "name": "Peach and salmon morganite",
+      "color": "#EDB49A",
+      "description": "Much morganite comes out of the ground peach, salmon or orange-pink. The orange comes from a yellowish component, usually linked to iron, mixed with the manganese pink. Gentle heating removes it, which is why so much of this material is turned pink before it reaches the market.\n\nUntreated peach morganite has its own following. IGS reports that a growing group of collectors pays a premium for natural, unheated peach stones, and the Gemmological Association of Australia notes that purists prefer them. In 2016 dealers told National Jeweler that peach morganite had been plentiful for several years, while vivid pink was newer to the market.\n\nWe found no laboratory method that proves a peach stone is unheated. The absence of heating is assumed, not shown, so ask the seller what evidence lies behind an \"unheated\" claim.",
+      "colors": "Peach, salmon and orange-pink",
+      "tellApart": "By color alone. Ask whether the stone has been heated, and on what evidence.",
+      "rarity": "Common as rough; untreated cut stones less so",
+      "cite": "igs-info, gaa-morganite, natjeweler-2016, igc-stephan-2023, gia-morganite"
+    },
+    {
+      "name": "Crystal specimens",
+      "color": "#E9BFC0",
+      "description": "Morganite crystals are prized by mineral collectors, especially when still on their matrix. They are usually short, flat hexagonal crystals, often sitting on white albite feldspar with mica, quartz or tourmaline.\n\nThe best-known North American crystal, the \"Rose of Maine\", was found in 1989 at the Bennett Quarry in Buckfield, Maine. GIA describes it as a somewhat orangish crystal of just over 50 pounds; IGS notes that a 184 ct gem cut from it is in the Maine State Museum. Brazil has produced crystals of up to about 10 kg, and GIA shows an 11 cm crystal from the Urucum mine in Galiléia, Minas Gerais.\n\nGilgit-Baltistan produces morganite specimens from the same pegmatites as its aquamarine. One collector guide describes bicolored crystals from the Braldu valley, with a pink to peach body and blue aquamarine tips. That is a single source. The same guide warns that some pink stones labeled morganite in the Shigar valley proved to be apatite on testing.",
+      "colors": "Pale pink to peach, often on white albite",
+      "tellApart": "Look for natural, undamaged faces. Ask about repairs, and whether a crystal was re-attached to its matrix.",
+      "rarity": "Fine specimens on matrix are uncommon",
+      "cite": "gia-lore, igs-info, gia-description, earthwonders-shigar, pala-pakistan-overview"
+    }
+  ],
+  "localitiesIntro": "Morganite grows in granite pegmatites, often with tourmaline, kunzite and aquamarine. Madagascar was the first commercial source, and GIA says its original deposit still sets the standard for color, though it now produces little. Most morganite on the market today comes from Minas Gerais, Brazil. Afghanistan, Pakistan, Mozambique, Namibia and the United States are smaller and less consistent sources.\n\nGIA's survey of gem localities for 2000–2010 groups morganite with aquamarine and heliodor under one heading, so it cannot show which of those beryls each place produced. Rows below that rest on it are confirmed by a second, morganite-specific source. We found no published price premium for any origin of morganite.",
+  "localities": [
+    {
+      "origin": "minas-gerais",
+      "country": "Brazil",
+      "region": "Minas Gerais",
+      "locality": "Galiléia and Conselheiro Pena (Urucum mine), Governador Valadares, Coronel Murta",
+      "produces": "Most of today's supply: pink to brownish pink and peach stones, often in large sizes. Crystals of up to about 10 kg.",
+      "activity": "active",
+      "reputation": "Main source today",
+      "cite": "gia-description, gia-4cs-blog, igs-info, gemdat-morganite, gia-localities-2010"
+    },
+    {
+      "origin": "madagascar",
+      "country": "Madagascar",
+      "region": "Vakinankaratra and Amoron'i Mania",
+      "locality": "Anjanabonoina (Betafo), Sahatany valley and Ibity (Antsirabe), Mandrosonoro",
+      "produces": "The first morganite, found in 1910. Strong pink to magenta rough, some of it untreated.",
+      "activity": "sporadic",
+      "reputation": "Still the color standard, though now a minor producer",
+      "cite": "gia-description, gia-lore, gemdat-morganite, gia-localities-2010, igs-info"
+    },
+    {
+      "origin": "mozambique",
+      "country": "Mozambique",
+      "region": "Zambézia",
+      "locality": "Alto Molócuè (Namacotche)",
+      "produces": "Pink to purplish pink stones; one recent lot of more than 100 pieces over 20 ct each.",
+      "activity": "active",
+      "reputation": null,
+      "cite": "gemdat-morganite, gia-localities-2010, gia-bluestar-2024, bonhams-2010"
+    },
+    {
+      "origin": "afghanistan",
+      "country": "Afghanistan",
+      "region": "Nuristan and Kunar",
+      "locality": "Paprok, Mawi, Dara-e-Pech",
+      "produces": "Morganite crystals from the pegmatite fields of Nuristan and Kunar.",
+      "activity": "unknown",
+      "reputation": null,
+      "cite": "gemdat-morganite, gia-localities-2010, minerals-net, gia-description"
+    },
+    {
+      "origin": "shigar-valley",
+      "country": "Pakistan",
+      "region": "Gilgit-Baltistan",
+      "locality": "Shigar valley villages (Yuno, Childee, Kashmal, Hyderabad)",
+      "produces": "Morganite crystals from zoned pegmatites, with aquamarine, topaz and tourmaline.",
+      "activity": "unknown",
+      "reputation": null,
+      "cite": "pala-pakistan-overview, gia-localities-2010"
+    },
+    {
+      "origin": "braldu",
+      "country": "Pakistan",
+      "region": "Gilgit-Baltistan",
+      "locality": "Braldu valley, with Dassu, Testun and Baha",
+      "produces": "Morganite specimens from the same pegmatites as the valley's aquamarine.",
+      "activity": "unknown",
+      "reputation": null,
+      "cite": "pala-pakistan-overview, gia-localities-2010"
+    },
+    {
+      "origin": "haramosh",
+      "country": "Pakistan",
+      "region": "Gilgit-Baltistan",
+      "locality": "Shengus and Stak Nala (Roundu, Indus valley)",
+      "produces": "Morganite with aquamarine, topaz and tourmaline from pegmatites along the Indus.",
+      "activity": "unknown",
+      "reputation": null,
+      "cite": "gemdat-morganite, pala-pakistan-overview, gia-localities-2010"
+    },
+    {
+      "country": "Pakistan",
+      "region": "Gilgit-Baltistan",
+      "locality": "Drot valley and Bulochi (Astore); Raikot near Chilas (Diamer)",
+      "produces": "Listed as morganite localities. Detail is not well documented.",
+      "activity": "unknown",
+      "reputation": null,
+      "cite": "gemdat-morganite, gia-localities-2010"
+    },
+    {
+      "origin": "california",
+      "country": "United States",
+      "region": "California",
+      "locality": "Pala and Mesa Grande districts, San Diego County",
+      "produces": "Morganite from the tourmaline and kunzite pegmatites of Pala and Mesa Grande, including the Himalaya mine.",
+      "activity": "unknown",
+      "reputation": "Historic source",
+      "cite": "gemdat-morganite, gia-localities-2010, wikipedia-morganite, igs-info"
+    },
+    {
+      "origin": "united-states",
+      "country": "United States",
+      "region": "Maine",
+      "locality": "Bennett Quarry (Buckfield), Mount Mica (Paris)",
+      "produces": "Crystals, including the \"Rose of Maine\" of 1989.",
+      "activity": "unknown",
+      "reputation": null,
+      "cite": "gemdat-morganite, gia-localities-2010, gia-lore, igs-info"
+    },
+    {
+      "origin": "nigeria",
+      "country": "Nigeria",
+      "region": null,
+      "locality": null,
+      "produces": "Traditionally a source of well-saturated morganite, according to dealers in 2016.",
+      "activity": "unknown",
+      "reputation": null,
+      "cite": "natjeweler-2016, igc-stephan-2023, gia-localities-2010"
+    },
+    {
+      "origin": "namibia",
+      "country": "Namibia",
+      "region": "Erongo",
+      "locality": null,
+      "produces": "A minor, inconsistent source.",
+      "activity": "unknown",
+      "reputation": null,
+      "cite": "gia-description, igs-info, gia-localities-2010"
+    },
+    {
+      "country": "Myanmar",
+      "region": "Shan State",
+      "locality": "Momeik",
+      "produces": "Listed as a morganite source.",
+      "activity": "unknown",
+      "reputation": null,
+      "cite": "gemdat-morganite, igs-info"
+    }
+  ],
+  "priceFactors": "Color sets the price of morganite more than anything else. A clean, saturated pink costs more than a pale or brownish stone of the same size. Clarity comes next: most faceted morganite is eye-clean, so visible inclusions lower the price. Unusual or designer cuts can earn a premium.\n\nSize works differently than for many gems. Morganite crystals are often large, so price per carat does not climb steeply with weight. IGS notes that faceted stones over about 20 carats lose value per carat, because few jewelry designs can use them. Auction results for very large stones confirm this.\n\nMost morganite is heated, and the treatment usually cannot be detected, so it changes the price little. Some collectors pay more for untreated peach stones, but we found no figure for that premium. We found no public price data for Pakistani morganite.\n\nPrice data for morganite is thin. There is no free trade price list, and most published figures are retailers' guides or asking prices. The rows below are broad and of low confidence. Some figures are not in the table because only one source gives them. A retailer quotes a trade price guide (GemGuide) as giving fine morganite a wholesale value of $85 to $450 per carat. Wikipedia gives about $300 per carat without a source. Dealers told National Jeweler in 2016 that Brazilian prices had risen from $15–20 to $50–70 per carat in one year. Prices for rough are not well documented.",
+  "prices": [
+    {
+      "type": "Pink, commercial to good",
+      "origin": "Any",
+      "tier": "good",
+      "sizeBand": "any",
+      "treatment": "either",
+      "low": 45,
+      "high": 95,
+      "currency": "USD",
+      "unit": "carat",
+      "market": "wholesale",
+      "asOf": "2026-11-01T00:00:00.000Z",
+      "confidence": "low",
+      "note": "A dealer's average stock price in 2016; a retailer citing a trade guide puts fine quality from $85 at wholesale. Old and thin data.",
+      "cite": "natjeweler-2016, moregems"
+    },
+    {
+      "type": "Light to medium pink or peach-pink, good to fine",
+      "origin": "Any",
+      "tier": "good",
+      "sizeBand": "1-3",
+      "treatment": "either",
+      "low": 100,
+      "high": 400,
+      "currency": "USD",
+      "unit": "carat",
+      "market": "retail",
+      "asOf": "2026-11-01T00:00:00.000Z",
+      "confidence": "low",
+      "note": "Retailers' price guides and one store's sales range, not public sales. Weak signals that broadly agree.",
+      "cite": "naturalgemstones-chart, moregems, rockchasing"
+    },
+    {
+      "type": "Pink to salmon pink, large stones",
+      "origin": "Any",
+      "tier": "good",
+      "sizeBand": "10-plus",
+      "treatment": "either",
+      "low": 25,
+      "high": 100,
+      "currency": "USD",
+      "unit": "carat",
+      "market": "retail",
+      "asOf": "2026-11-01T00:00:00.000Z",
+      "confidence": "low",
+      "note": "Four auction results 2016–2021 for 17 to 210 ct, with buyer's premium. Price per carat falls in very large stones.",
+      "cite": "bonhams-2016, bonhams-2018, bonhams-2020, bonhams-2021, igs-expensive"
+    }
+  ],
+  "treatmentsIntro": "Most morganite on the market has been heated. Heating is gentle, the result is stable, and it usually cannot be detected, because the same change can happen in the ground. Some morganite is also irradiated to deepen its pink. How much is not clear: IGS calls it occasional, while one dealer told National Jeweler in 2016 that nearly all Brazilian material was irradiated. Irradiation is harder to judge: its color may be less stable, and neutron-irradiated stones have been found to be slightly radioactive. Gems & Gemology reported in 2024 that treaters have shifted from neutron to electron irradiation, which leaves far less radioactivity. BALTORO states the treatment of every stone: heated, irradiated, untreated, or not known.",
+  "treatments": [
+    {
+      "treatment": "Heating",
+      "prevalence": "common",
+      "stability": "Stable in normal wear; color can change above about 400 °C",
+      "detection": "Generally not detectable",
+      "valueEffect": "Accepted by the trade; untreated peach stones can earn a premium",
+      "care": "Avoid a jeweler's torch and other strong heat",
+      "cite": "gia-4cs-blog, igs-info, igs-expensive, gaa-morganite, gemdat-morganite, igc-stephan-2023"
+    },
+    {
+      "treatment": "Irradiation (electron or neutron)",
+      "prevalence": "unknown",
+      "stability": "Sources differ: IGS reports that irradiated color fades in light; GIA calls morganite color stable",
+      "detection": "Neutron-irradiated stones can show residual radioactivity; a laboratory can detect cesium-134 by gamma spectroscopy for some years",
+      "valueEffect": "Must be disclosed; not well documented",
+      "care": "Keep out of strong light and heat",
+      "cite": "igs-info, gemdat-morganite, gia-kitawaki-2012, igc-stephan-2023, gia-bluestar-2024, natjeweler-2016"
+    },
+    {
+      "treatment": "Fracture filling",
+      "prevalence": "rare",
+      "stability": "Not well documented for morganite",
+      "detection": "Not well documented for morganite",
+      "valueEffect": "Lowers value; must be disclosed",
+      "care": "Clean only with warm soapy water",
+      "cite": "gia-care, gia-4cs-blog"
+    }
+  ],
+  "imitations": [
+    {
+      "name": "Synthetic morganite (hydrothermal)",
+      "kind": "synthetic",
+      "howToTell": "Lab-grown pink beryl exists but is uncommon. Its refractive index overlaps the lower part of the natural range, so a laboratory looks instead for the hazy or angular growth features typical of hydrothermal growth, often best seen through the pavilion.",
+      "cite": "igs-info, igs-expensive, gaa-morganite, geology-com"
+    },
+    {
+      "name": "Pink topaz",
+      "kind": "lookalike",
+      "howToTell": "Often a deeper pink. Much heavier (specific gravity about 3.5 against about 2.7–2.9) and with a higher refractive index (about 1.62).",
+      "cite": "minerals-net, gia-topaz, gia-topaz-description"
+    },
+    {
+      "name": "Kunzite",
+      "kind": "lookalike",
+      "howToTell": "Pink spodumene, found in the same pegmatites. It is softer (6.5–7), heavier (about 3.18) and has a higher refractive index (about 1.66–1.68). It has two directions of perfect cleavage, and its color can fade in strong light.",
+      "cite": "minerals-net, gia-kunzite, gia-kunzite-care"
+    },
+    {
+      "name": "Pink and peach sapphire",
+      "kind": "lookalike",
+      "howToTell": "Much harder (9), much heavier (about 4.00) and with a far higher refractive index (about 1.76–1.77). Dealers reported in 2016 that demand for peach sapphire rose with the popularity of morganite.",
+      "cite": "gia-sapphire, natjeweler-2016"
+    },
+    {
+      "name": "Glass and glass-ceramic",
+      "kind": "simulant",
+      "howToTell": "Singly refractive, so it shows no change of color with direction. One glass-ceramic sold as imitation morganite is called Nanosital. A refractometer or a laboratory separates it.",
+      "cite": "geology-com"
+    }
+  ],
+  "quality": "## Color\n\nJudge color first, in daylight or a neutral white light, face up. Look for an even pink without brown or gray. Saturated pure pink is the most valued, but pale pink and peach have their own buyers and simply cost less. Morganite is never dark, so expect a soft color.\n\n## Clarity\n\nMost faceted morganite is eye-clean, in light and in strong colors alike. Visible inclusions lower the price. Liquid inclusions with small gas bubbles are typical of natural morganite.\n\n## Cut\n\nBecause the color is light, the cut matters. Pale stones are often cut deep to hold more color, and the cutter should orient the stone so its richer pink faces up. Morganite is popular for designer and fantasy cuts, which can carry a premium.\n\n## Size\n\nMorganite is available clean in large sizes. Color shows better in larger stones, but above about 20 carats the price per carat usually falls.\n\n## Questions to ask\n\n- Is the stone heated? Expect \"yes\" or \"probably\". An \"unheated\" claim needs evidence.\n- Has it been irradiated? If so, the seller should say so.\n- Is it natural beryl? A report from an independent laboratory settles questions of synthetics and look-alikes.\n- Is it called \"pink emerald\"? That name is misleading. The correct names are morganite or pink beryl.",
+  "qualityCite": "gia-morganite, igs-info, igs-expensive, gaa-morganite, gia-4cs-blog",
+  "care": "Morganite is 7.5 to 8 on the Mohs scale, so it resists everyday scratches, though it is less durable than diamond, ruby or sapphire. GIA suggests a bezel setting for the best protection in a ring worn every day. Take a ring off for gardening, cleaning or sports.\n\n- Warm soapy water and a soft brush are always safe.\n- Ultrasonic and steam cleaners are usually safe, but not for stones with fractures, liquid inclusions or fillings.\n- Keep it away from strong heat. Ask the jeweler to remove the stone before any repair with a torch.\n- Hydrofluoric acid, and some acids in household cleaners, can attack it.\n- GIA describes the color of morganite as stable to light. IGS warns that irradiated color can fade in light, so keep a stone of unknown treatment out of long, strong sunlight.",
+  "careCite": "gia-care, gia-4cs-blog, igs-info",
+  "folklore": "Morganite is a young gem name, given in 1910, and it carries little traditional lore. In recent years it has been promoted as a stone of love, and some modern crystal books link it to the heart. These are modern beliefs, not properties of the stone.\n\n## Famous stones\n\n- **The Rose of Maine.** A crystal of just over 50 pounds found on 7 October 1989 at the Bennett Quarry in Buckfield, Maine. It is described as the largest morganite crystal found in North America. A 184 ct gem cut from it is in the Maine State Museum.\n- **Museum stones.** GIA notes that the Smithsonian holds faceted morganites of 236 and 250 carats. IGS lists a 1,625 ct stone at the Royal Ontario Museum and a 598.7 ct stone at the British Museum.\n- **A 236 ct Madagascar pear.** In 2024 Gems & Gemology reported an untreated 236.27 ct pear shape cut from old Madagascar stock, in a deep warm pink.",
+  "folkloreCite": "gaa-morganite, gia-lore, igs-info, gia-description, gia-bluestar-2024, wikipedia-morganite",
+  "faq": [
+    {
+      "question": "Is morganite expensive?",
+      "answer": "Not compared with most pink gems. Pale and peach stones are affordable, and saturated pink costs more. Large stones cost less per carat than mid-sized ones. Public price data is thin, so treat any price list as a rough guide.",
+      "cite": "igs-expensive, natjeweler-2016, naturalgemstones-chart"
+    },
+    {
+      "question": "Is morganite heated?",
+      "answer": "Most is. Gentle heating removes orange or yellow and leaves a purer pink. The result is stable and accepted by the trade, and it usually cannot be detected, so an untreated claim needs evidence.",
+      "cite": "gia-4cs-blog, igs-expensive, gaa-morganite"
+    },
+    {
+      "question": "Will the color fade?",
+      "answer": "Heated morganite keeps its color in normal light, according to GIA. IGS warns that irradiated color can fade in light. Ask whether a stone has been irradiated.",
+      "cite": "gia-care, igs-info"
+    },
+    {
+      "question": "Why is some morganite peach and some pink?",
+      "answer": "Manganese gives the pink. A yellowish component, usually linked to iron, adds orange and makes peach or salmon. Heating removes that component. Some collectors prefer the natural peach color.",
+      "cite": "gia-morganite, igc-stephan-2023, igs-info"
+    },
+    {
+      "question": "Can I wear morganite every day?",
+      "answer": "Yes, with sensible care. At 7.5 to 8 it resists everyday scratches. A bezel or other protective setting helps in a ring.",
+      "cite": "gia-care, gia-4cs-blog"
+    },
+    {
+      "question": "Who was morganite named after?",
+      "answer": "The American financier J. P. Morgan. George F. Kunz of Tiffany & Co. proposed the name in December 1910, after a new deposit of pink beryl was found in Madagascar.",
+      "cite": "gia-lore, wikipedia-morganite"
+    },
+    {
+      "question": "Is morganite found in Pakistan?",
+      "answer": "Yes, as a minor source. It occurs in the gem pegmatites of Gilgit-Baltistan, including the Shigar and Braldu valleys and the Shengus area along the Indus, mostly as crystal specimens.",
+      "cite": "gia-4cs-blog, gemdat-morganite, pala-pakistan-overview"
+    },
+    {
+      "question": "Is \"pink emerald\" the same as morganite?",
+      "answer": "Both are beryl, but the name \"pink emerald\" is misleading. Emerald is green beryl. The correct names are morganite or pink beryl.",
+      "cite": "igs-info, gia-morganite"
+    }
+  ],
+  "sources": [
+    {
+      "key": "gia-morganite",
+      "title": "Morganite (Gem Encyclopedia)",
+      "publisher": "GIA",
+      "url": "https://www.gia.edu/morganite",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gia-description",
+      "title": "Morganite Description",
+      "publisher": "GIA",
+      "url": "https://www.gia.edu/morganite-description",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gia-lore",
+      "title": "Morganite History and Lore",
+      "publisher": "GIA",
+      "url": "https://www.gia.edu/morganite-history-lore",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gia-care",
+      "title": "Morganite Care and Cleaning Guide",
+      "publisher": "GIA",
+      "url": "https://www.gia.edu/morganite-care-cleaning",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gia-4cs-blog",
+      "title": "Morganite Engagement Rings Buying Guide",
+      "publisher": "GIA 4Cs",
+      "url": "https://4cs.gia.edu/en-us/blog/morganite-engagement-ring/",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gia-localities-2010",
+      "title": "Diamond and colored stone localities active 2000–2010 (data depository)",
+      "publisher": "GIA, Gems & Gemology",
+      "published": "Fall 2010",
+      "url": "https://www.gia.edu/doc/Fall-2010-Gems-Gemology-Diamond-Colored-Stone-Localities.pdf",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gia-kitawaki-2012",
+      "title": "Radioactive morganite (H. Kitawaki et al.)",
+      "publisher": "GIA, Gems & Gemology",
+      "published": "Spring 2012",
+      "url": "https://www.gia.edu/gems-gemology/radioactive-morganite-kitawaki",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gia-helvine-2024",
+      "title": "Helvine inclusions in morganite (E. Fritsch et al.)",
+      "publisher": "GIA, Gems & Gemology",
+      "published": "Fall 2024",
+      "url": "https://www.gia.edu/gems-gemology/fall-2024-gemnews-helvine-inclusions-in-morganite",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gia-bluestar-2024",
+      "title": "Morganite from Blue Star Gems (J. Stone-Sundberg)",
+      "publisher": "GIA, Gems & Gemology",
+      "published": "Spring 2024",
+      "url": "https://www.gia.edu/gems-gemology/spring-2024-gemnews-morganite",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gia-kunzite",
+      "title": "Kunzite (Gem Encyclopedia)",
+      "publisher": "GIA",
+      "url": "https://www.gia.edu/kunzite",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gia-kunzite-care",
+      "title": "Kunzite Care and Cleaning Guide",
+      "publisher": "GIA",
+      "url": "https://www.gia.edu/kunzite-care-cleaning",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gia-topaz",
+      "title": "Topaz (Gem Encyclopedia)",
+      "publisher": "GIA",
+      "url": "https://www.gia.edu/topaz",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gia-topaz-description",
+      "title": "Topaz Description",
+      "publisher": "GIA",
+      "url": "https://www.gia.edu/topaz-description",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gia-sapphire",
+      "title": "Sapphire (Gem Encyclopedia)",
+      "publisher": "GIA",
+      "url": "https://www.gia.edu/sapphire",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "igs-info",
+      "title": "Morganite Value, Price, and Jewelry Information",
+      "publisher": "International Gem Society",
+      "published": "Updated July 2025",
+      "url": "https://www.gemsociety.org/article/morganite-jewelry-and-gemstone-information/",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "igs-expensive",
+      "title": "Is Morganite Expensive? (E. Frontiere)",
+      "publisher": "International Gem Society",
+      "published": "Updated February 2026",
+      "url": "https://www.gemsociety.org/article/is-morganite-expensive/",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gemdat-morganite",
+      "title": "Morganite",
+      "publisher": "Gemdat.org",
+      "url": "https://www.gemdat.org/gem-2783.html",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "igc-stephan-2023",
+      "title": "Irradiation treatment and gamma-spectroscopy of morganite (T. Stephan et al.)",
+      "publisher": "International Gemmological Conference (IGC)",
+      "published": "2023",
+      "url": "https://www.igc-gemmology.org/igc-2023/irradiation-treatment-and-gamma-spectroscopy-of-morganite/",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gaa-morganite",
+      "title": "Morganite",
+      "publisher": "Gemmological Association of Australia",
+      "url": "https://www.gem.org.au/morganite/",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "geology-com",
+      "title": "Morganite (H. M. King)",
+      "publisher": "Geology.com",
+      "url": "https://geology.com/gemstones/morganite/",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "minerals-net",
+      "title": "Morganite gemstone",
+      "publisher": "Minerals.net",
+      "url": "https://www.minerals.net/gemstone/morganite",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "wikipedia-morganite",
+      "title": "Morganite (gem)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Morganite_(gem)",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "pala-pakistan-overview",
+      "title": "Pakistan's Gemstones: An Overview",
+      "publisher": "Pala International",
+      "url": "https://palagems.com/pakistanoverview",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "earthwonders-shigar",
+      "title": "Morganite from Shigar District, Pakistan (collector guide)",
+      "publisher": "EarthWonders",
+      "url": "https://earthwonders.com/wiki/morganite_from_shigar-district_pakistan_234600",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "natjeweler-2016",
+      "title": "Rocks On: Pink's popularity boosts morganite (B. Branstrator)",
+      "publisher": "National Jeweler",
+      "published": "April 2016",
+      "url": "https://nationaljeweler.com/articles/8780-rocks-on-pink-s-popularity-boosts-morganite",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "moregems",
+      "title": "Morganite guide (S. Moriarty)",
+      "publisher": "Moriarty's Gem Art (retailer)",
+      "url": "https://moregems.com/pages/morganite-guide",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "naturalgemstones-chart",
+      "title": "Pricing chart of Morganite",
+      "publisher": "The Natural Gemstone Company (retailer)",
+      "url": "https://naturalgemstones.com/education/pricing-chart-of-morganite/",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "rockchasing",
+      "title": "The Value of Morganite in 2026 by Color",
+      "publisher": "Rock Chasing (blog)",
+      "published": "Updated January 2026",
+      "url": "https://rockchasing.com/how-much-is-morganite-worth/",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "bonhams-2005",
+      "title": "Lot 8390, sale 13327 (63.24 ct Madagascar morganite)",
+      "publisher": "Bonhams",
+      "published": "December 2005",
+      "url": "https://www.bonhams.com/auction/13327/lot/8390/morganite",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "bonhams-2010",
+      "title": "Lot 1428, sale 18252 (23.23 ct Mozambique morganite)",
+      "publisher": "Bonhams",
+      "published": "May 2010",
+      "url": "https://www.bonhams.com/auction/18252/lot/1428/morganite",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "bonhams-2016",
+      "title": "Lot 42, sale 23475 (153.45 ct morganite)",
+      "publisher": "Bonhams",
+      "published": "December 2016",
+      "url": "https://www.bonhams.com/auction/23475/lot/42/exceptional-morganite-a-member-of-the-100-carats-club",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "bonhams-2018",
+      "title": "Lots 4080 and 4081, sale 24619 (Los Angeles)",
+      "publisher": "Bonhams",
+      "published": "May 2018",
+      "url": "https://www.bonhams.com/auction/24619/lot/4081/exceptional-morganite",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "bonhams-2020",
+      "title": "Lot 320, sale 26081 (210.08 ct morganite)",
+      "publisher": "Bonhams",
+      "published": "August 2020",
+      "url": "https://www.bonhams.com/auction/26081/lot/320/exceptionally-fine-morganite-a-member-of-the-100-carats-club",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "bonhams-2021",
+      "title": "Lot 4086, sale 27119 (pair, 17.66 ct)",
+      "publisher": "Bonhams",
+      "published": "July 2021",
+      "url": "https://www.bonhams.com/auction/27119/lot/4086/pair-of-morganites",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    }
+  ],
+  "origins": [
+    {
+      "slug": "united-states",
+      "name": "United States",
+      "kind": "country",
+      "lat": 40,
+      "lng": -100,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Geography_of_the_United_States"
+      ]
+    },
+    {
+      "slug": "california",
+      "name": "California",
+      "kind": "region",
+      "parent": "united-states",
+      "lat": 37,
+      "lng": -120,
+      "sources": [
+        "https://en.wikipedia.org/wiki/California"
+      ]
+    },
+    {
+      "slug": "namibia",
+      "name": "Namibia",
+      "kind": "country",
+      "lat": -22,
+      "lng": 17,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Geography_of_Namibia"
+      ]
+    }
+  ]
+}

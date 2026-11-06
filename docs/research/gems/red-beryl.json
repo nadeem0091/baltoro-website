@@ -1,0 +1,308 @@
+{
+  "gem": "red-beryl",
+  "title": "Red Beryl",
+  "summary": "Red beryl is beryl colored red by manganese, and one of the rarest gems in the trade. Facet-grade crystals have come in commercial amounts from one place: the Ruby Violet claims in Utah's Wah Wah Mountains. Most cut stones are well under a carat, and most are clarity-enhanced.",
+  "glance": {
+    "family": "Beryl",
+    "colorRange": "Purplish red to red and orangy red",
+    "hardness": "7.5–8",
+    "mainOrigins": "Utah, United States (Wah Wah Mountains); minor occurrences in Utah, New Mexico and Mexico",
+    "priceOverview": "High and hard to pin down. Quotes run from hundreds to tens of thousands of dollars per carat.",
+    "durability": "Hard enough to resist scratches, but usually included and fractured, so it chips more easily than other beryl. Best in protective settings.",
+    "pakistan": "no",
+    "pakistanNote": "Not known from Pakistan. All documented occurrences are in rhyolites of the western United States and Mexico.",
+    "cite": "gia-redberyl-2003, gema-redberyl, gemdat-redberyl, natjeweler-2020"
+  },
+  "about": "Red beryl is the red variety of beryl, the mineral of emerald and aquamarine. Its color comes from trivalent manganese (Mn3+) taking the place of aluminum in the crystal. Stones range from purplish red to a strawberry or orangy red.\n\nMost gem beryl grows in granite pegmatites. Red beryl does not. It formed in topaz rhyolite, a volcanic rock, crystallizing from hot gases and vapors along fractures as a lava flow cooled. This unusual setting is the main reason it is so rare, and why its crystals are small: nine in ten gem-quality crystals are under 1 cm long.\n\n## One commercial source\n\nMaynard Bixby first found red beryl in 1904 in Utah's Thomas Range. Those crystals were tiny. In 1958 Lamar Hodges, prospecting without success for uranium, found red beryl in the Wah Wah Mountains of Beaver County, Utah. GIA describes this deposit, the Ruby Violet (or Red Beryl) mine, as the only known commercial occurrence of gem-quality red beryl in the world.\n\nThe Hodges family worked the claims as a hobby. The Harris family bought the mining rights in 1976 and mined for part of each year. From 1994 to 2001 two companies, Kennecott Exploration and then Gemstone Mining Inc., explored and mined on a larger scale. GMI defaulted in 2001, the site was reclaimed, and ownership returned to the Harris family. GIA estimated production over the previous 25 years at more than 60,000 carats of crystals, of which only about 10% could be faceted. Later reports describe mining as costly and largely stopped, with stones sold from existing stock. Current production is not well documented.\n\n## How rare?\n\nThe average cut red beryl is small. GIA reported an average of about 0.20 ct in 2003; dealers quoted by GIA and National Jeweler put it nearer 0.08–0.10 ct. A 0.50 ct stone is considered large, and a stone over 1 ct is exceptional. Reports of the largest faceted stone differ: GIA gave 4.5 ct in 2003, and Gem-A gave 8.0 ct in 2019. An often-quoted estimate from the Utah Geological Survey says one red beryl crystal is found for every 150,000 gem diamonds.\n\n## The names \"bixbite\" and \"red emerald\"\n\nThe name \"bixbite\", given in 1912 to honor Bixby, is discouraged. It is too close to bixbyite, a black manganese-iron oxide mineral, also named for Bixby, which occurs in the same Utah rhyolites. CIBJO, the world jewelry confederation, has ruled the name out. The material has also been marketed as \"red emerald\". GIA notes that this violates accepted gemological naming: emerald is green beryl. BALTORO uses \"red beryl\".",
+  "colorNotes": "Red beryl's color runs from purplish red through red to orangy red. Many crystals are color zoned, with an orange-red core shaped like a cone or hourglass surrounded by purplish red. Red beryl is also dichroic, showing purplish red in one direction and orange-red in another. So the color of a cut stone depends on how it was cut from the crystal, and color matching for pairs and suites is difficult.\n\nA strong, pure red is the most valued. Because nearly all red beryl comes from one deposit, origin is rarely a question; size and clarity matter far more.",
+  "aboutCite": "gia-redberyl-2003, gia-redberyl-1984, gema-redberyl, gemdat-redberyl, gemdat-beryl, gia-redberyl-2014, natjeweler-2020, geology-redberyl, wikipedia-beryl, gia-localities-2010, gia-gem-project-beryl",
+  "properties": {
+    "formula": "Be3Al2Si6O18 (beryl), with manganese",
+    "crystalSystem": "Hexagonal; small prismatic crystals",
+    "hardness": "7.5–8",
+    "toughness": "Lower in practice than other beryl: usually included and fractured",
+    "refractiveIndex": "1.560–1.576",
+    "birefringence": "0.005–0.009",
+    "specificGravity": "2.63–2.72",
+    "luster": "Vitreous",
+    "cleavage": "Indistinct",
+    "fracture": "Conchoidal",
+    "pleochroism": "Moderate: purplish red and orange-red",
+    "fluorescence": "None",
+    "phenomena": null,
+    "cite": "gia-redberyl-2003, gemdat-redberyl, gema-redberyl, gia-redberyl-1984"
+  },
+  "types": [
+    {
+      "name": "Purplish red to red",
+      "color": "#A3203F",
+      "description": "The classic color of Utah red beryl is a strong red with a purplish tint, described by Gemdat as bright ruby or cherry red. It comes from the outer, purplish red zones of the crystals and from the stone's purplish red pleochroic direction. Nearly all cut stones are small: an average stone is well under a quarter carat, and most are clarity-enhanced to reduce the visibility of natural fractures.\n\nStones over half a carat are uncommon, and stones over one carat are exceptional. Matched suites are harder still, because color varies from crystal to crystal and even within one crystal.",
+      "colors": "Purplish red, cherry red, red",
+      "tellApart": "Low refractive index (about 1.56–1.58) separates it from ruby, garnet, spinel and red tourmaline. A laboratory report confirms natural origin and states any clarity enhancement.",
+      "rarity": "Very rare",
+      "cite": "gia-redberyl-2003, gia-redberyl-2014, gemdat-redberyl, natjeweler-2020"
+    },
+    {
+      "name": "Orangy red",
+      "color": "#C2412F",
+      "description": "Some red beryl is orangy red. Many crystals have an orange-red core, and stones cut from that part, or along the orange-red direction of pleochroism, face up warmer. GIA illustrated a 1.02 ct orangy red round brilliant showing hexagonal growth zoning. Orangy stones are sold alongside purplish ones, and the sources do not give a separate price for them.",
+      "colors": "Orangy red, strawberry red",
+      "tellApart": "Look for zoning: a central orange-red area or hourglass pattern is typical of natural Utah material.",
+      "rarity": "Very rare",
+      "cite": "gia-redberyl-2003, gemdat-redberyl"
+    },
+    {
+      "name": "Crystal specimens",
+      "color": "#8E1B33",
+      "description": "Much red beryl is sold as mineral specimens rather than cut stones: small, sharp hexagonal crystals on white or light gray rhyolite. Crystals from the Wah Wah Mountains reach more than 2 cm wide and 5 cm long, but most are under 1 cm. Crystals from the Thomas Range and New Mexico are usually only a few millimeters. Small loose crystals can be inexpensive; fine crystals on matrix are prized by collectors.",
+      "colors": "Red to purplish red, on light gray rhyolite",
+      "tellApart": "Ask whether the crystal is natural on its matrix or re-attached, and whether it has been filled or stabilized.",
+      "rarity": "Rare; fine crystals on matrix very rare",
+      "cite": "gia-redberyl-2003, geology-redberyl, natjeweler-2020"
+    }
+  ],
+  "localitiesIntro": "Red beryl is known only from topaz rhyolites in the western United States and Mexico. Only one deposit, the Ruby Violet claims in Utah's Wah Wah Mountains, has produced facet-grade material in commercial amounts. The other occurrences, in Utah's Thomas Range, New Mexico and Mexico, give mostly tiny crystals. Red beryl is not known from Pakistan.",
+  "localities": [
+    {
+      "origin": "utah",
+      "country": "United States",
+      "region": "Utah (Beaver County)",
+      "locality": "Wah Wah Mountains: Ruby Violet (Red Beryl) mine",
+      "produces": "Almost all facet-grade red beryl: small crystals in topaz rhyolite, mostly along clay-filled fractures. More than 60,000 ct of crystals in about 25 years, about 10% facetable.",
+      "activity": "sporadic",
+      "reputation": "The only known commercial source of gem-quality red beryl",
+      "cite": "gia-redberyl-2003, gia-redberyl-1984, gia-localities-2010, gemdat-redberyl, gema-redberyl"
+    },
+    {
+      "origin": "utah",
+      "country": "United States",
+      "region": "Utah (Juab County)",
+      "locality": "Thomas Range: Maynard's Claim (Pismire Knolls), Wildhorse Spring, Topaz Valley, Starvation Canyon",
+      "produces": "Where red beryl was first found, by Maynard Bixby in 1904. Crystals are small; no significant facet-grade production.",
+      "activity": "historic",
+      "reputation": "Discovery locality",
+      "cite": "gia-redberyl-2003, gemdat-redberyl, gema-redberyl, natjeweler-2020"
+    },
+    {
+      "country": "United States",
+      "region": "New Mexico",
+      "locality": "Black Range, Sierra County (Paramount Canyon); East Grants Ridge, Cibola County",
+      "produces": "Small crystals in rhyolite; gem-grade material rare.",
+      "activity": "unknown",
+      "reputation": null,
+      "cite": "gia-redberyl-2003, gemdat-redberyl, geology-redberyl"
+    },
+    {
+      "country": "Mexico",
+      "region": "San Luis Potosí",
+      "locality": null,
+      "produces": "Small crystals in rhyolite; no significant facet-grade production.",
+      "activity": "unknown",
+      "reputation": null,
+      "cite": "gia-redberyl-2003, geology-redberyl"
+    }
+  ],
+  "priceFactors": "Red beryl is expensive, but public price data is thin and the quotes vary widely. A dealer quoted by National Jeweler in 2020 gave a range of $500 to $30,000 per carat, depending on size, color and whether the stone is clarity-enhanced. Geology.com reports that color-matched small stones can sell for more than $1,000 per carat, and that fine stones over one carat cost several thousand dollars per carat. Another dealer described red beryl prices as roughly double those of emerald. We found no auction result that gives both the weight and the price of a cut red beryl, and the quotes above do not agree closely enough to make a range, so there is no price table. Prices are not well documented.\n\nSize drives price more than anything. Because most stones are under a quarter carat and a one-carat stone is exceptional, the price per carat climbs steeply with size. Color comes next: a strong, pure red is worth more than a pale, brownish or strongly orange stone. Clarity enhancement is the norm, so an untreated stone with good clarity is unusual, though no source quantifies its premium.\n\nSome seller websites quote far higher figures, up to $100,000 per carat, without sources; we did not use them.",
+  "prices": [],
+  "treatmentsIntro": "Red beryl is not heated or irradiated: its color is natural. But most crystals are naturally fractured, and most cut stones are clarity-enhanced, like emerald, by filling surface-reaching fractures with oil, wax or, today most often, epoxy resin. This is accepted when it is disclosed. BALTORO states the treatment of every stone: treated, untreated, or not known.",
+  "treatments": [
+    {
+      "treatment": "Clarity enhancement (fracture filling)",
+      "prevalence": "common",
+      "stability": "Not well documented for red beryl",
+      "detection": "Laboratories: flashes of color in fissures under magnification, and infrared spectra of the filler",
+      "valueEffect": "Accepted if disclosed; affects price",
+      "care": "Avoid heat and chemicals, which can alter or remove fillers",
+      "cite": "gia-redberyl-2003, natjeweler-2020, geology-redberyl, gia-redberyl-2022, gia-treatment"
+    }
+  ],
+  "imitations": [
+    {
+      "name": "Synthetic red beryl (hydrothermal)",
+      "kind": "synthetic",
+      "howToTell": "Grown in Russia from the mid-1990s. It sells for a small fraction of natural red beryl. Laboratories separate it by crystal shape, inclusions, chevron or zig-zag growth zoning, absorption spectra and chemistry; it lacks natural inclusions.",
+      "cite": "gia-redberyl-2003, gema-redberyl, geology-redberyl"
+    },
+    {
+      "name": "Ruby, red spinel, garnet, red tourmaline and red zircon",
+      "kind": "lookalike",
+      "howToTell": "All have higher refractive indices than red beryl (about 1.56–1.58), and other clear differences in their gemological properties.",
+      "cite": "gia-redberyl-2003, gemdat-redberyl"
+    },
+    {
+      "name": "Pezzottaite",
+      "kind": "lookalike",
+      "howToTell": "A similar-looking red mineral related to beryl. It is heavier (specific gravity 2.90–3.14 against 2.63–2.72) and has a higher refractive index (about 1.60–1.62). Rough crystals are trigonal, not hexagonal.",
+      "cite": "gema-redberyl, wikipedia-beryl, gema-beryl-family"
+    }
+  ],
+  "quality": "## Size\n\nSize matters more for red beryl than for almost any other gem. Most cut stones weigh well under a quarter carat. Half a carat is large, and over one carat is exceptional, so price per carat rises steeply with weight.\n\n## Color\n\nA strong, pure red is the most valued. Look at the stone face up in daylight: purplish and orangy reds are both natural, but brownish or pale stones are worth less. Color zoning is common and can show as uneven color.\n\n## Clarity\n\nRed beryl is usually included, with fingerprints and fractures. Eye-clean stones are uncommon, and most stones are clarity-enhanced. Ask how much filling the stone has.\n\n## Questions to ask\n\n- Is the stone clarity-enhanced, and with what? Expect \"yes\".\n- Is there a report from an independent laboratory confirming natural red beryl? Synthetic red beryl exists.\n- Is it called \"bixbite\" or \"red emerald\"? Both names are discouraged; the correct name is red beryl.",
+  "qualityCite": "gia-redberyl-2003, gia-redberyl-2014, natjeweler-2020, gema-redberyl",
+  "care": "Red beryl is 7.5 to 8 on the Mohs scale, so it resists scratching, but it is usually included and fractured and chips more easily than other beryl. Choose protective settings for rings, and avoid hard knocks.\n\n- Most stones are filled. GIA warns that heat, chemicals and changes in air pressure can alter or remove resin, oil or wax fillers, so clean gently with a soft brush and mild soapy, lukewarm water.\n- Avoid strong heat and chemicals.\n- Surface fissures can trap grease and dirt; have a jeweler check the setting from time to time.",
+  "careCite": "gema-redberyl, gema-beryl-family, natjeweler-2020, gia-redberyl-2003, gia-treatment",
+  "folklore": "Red beryl has no old legends: it was unknown until 1904. Its story is a modern one of prospectors. Maynard Bixby, a bookkeeper turned miner, found the first crystals in Utah's Thomas Range. Half a century later Lamar Hodges, searching without success for uranium, found the Wah Wah Mountains deposit that has supplied almost every red beryl gem since.\n\n## Notable stones\n\n- **The largest faceted stones.** GIA reported a 4.5 ct stone as the largest faceted red beryl in 2003; Gem-A reported 8.0 ct in 2019. The largest crystal Gem-A records weighed 54 ct.\n- **GIA's reference stones.** GIA's reference collection includes red beryls of 1.03 and 4.27 ct from the United States.",
+  "folkloreCite": "gema-redberyl, gia-redberyl-2003, gia-gem-project-beryl",
+  "faq": [
+    {
+      "question": "Why is red beryl so rare?",
+      "answer": "It formed in an unusual setting, from hot gases in volcanic rhyolite, and only one deposit in Utah has produced facet-grade crystals in commercial amounts. Most crystals are tiny, and only about a tenth can be faceted.",
+      "cite": "gia-redberyl-2003, gema-redberyl"
+    },
+    {
+      "question": "Is red beryl the same as bixbite or red emerald?",
+      "answer": "Yes, but both names are discouraged. \"Bixbite\" is easily confused with the mineral bixbyite, and \"emerald\" means green beryl. The correct name is red beryl.",
+      "cite": "gia-redberyl-2003, gema-redberyl"
+    },
+    {
+      "question": "Is red beryl treated?",
+      "answer": "Its color is natural: it is not heated or irradiated. But most stones are clarity-enhanced, with fractures filled by oil, wax or resin. This should always be disclosed.",
+      "cite": "gia-redberyl-2003, natjeweler-2020"
+    },
+    {
+      "question": "How much does red beryl cost?",
+      "answer": "Quotes vary widely, from about $500 to $30,000 per carat, depending mostly on size, color and clarity. Public prices are scarce, so treat any figure with care.",
+      "cite": "natjeweler-2020, geology-redberyl"
+    },
+    {
+      "question": "Is red beryl still mined?",
+      "answer": "Not on a commercial scale, as far as recent reports show. Large-scale mining stopped in 2001, and stones are mostly sold from existing stock. Current production is not well documented.",
+      "cite": "gia-redberyl-2003, gia-redberyl-2014, natjeweler-2020"
+    },
+    {
+      "question": "Is red beryl found in Pakistan?",
+      "answer": "No. All documented occurrences are in the western United States and Mexico.",
+      "cite": "gia-redberyl-2003, gemdat-redberyl"
+    }
+  ],
+  "sources": [
+    {
+      "key": "gia-redberyl-2003",
+      "title": "Red beryl from Utah: a review and update (J. E. Shigley, T. J. Thompson, J. D. Keith)",
+      "publisher": "GIA, Gems & Gemology",
+      "published": "Winter 2003",
+      "url": "https://www.gia.edu/gems-gemology/winter-2003-red-beryl-utah-shigley",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gia-redberyl-1984",
+      "title": "Gem-quality red beryl from the Wah Wah Mountains, Utah (J. E. Shigley and E. E. Foord)",
+      "publisher": "GIA, Gems & Gemology",
+      "published": "Winter 1984",
+      "url": "https://www.gia.edu/gems-gemology/winter-1984-beryl-utah-shigley",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gia-redberyl-2014",
+      "title": "Red beryl – Tucson 2014 (D. Pay)",
+      "publisher": "GIA, Gems & Gemology",
+      "published": "Spring 2014",
+      "url": "https://www.gia.edu/gems-gemology/spring-2014-gemnews-red-beryl",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gia-redberyl-2022",
+      "title": "Topaz in red beryl (Y. Gao, D. Ju, H. Zhao)",
+      "publisher": "GIA, Gems & Gemology",
+      "published": "Summer 2022",
+      "url": "https://www.gia.edu/gems-gemology/summer-2022-gemnews-topaz-in-red-beryl",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gia-localities-2010",
+      "title": "Diamond and colored stone localities active 2000–2010 (data depository)",
+      "publisher": "GIA, Gems & Gemology",
+      "published": "Fall 2010",
+      "url": "https://www.gia.edu/doc/Fall-2010-Gems-Gemology-Diamond-Colored-Stone-Localities.pdf",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gia-gem-project-beryl",
+      "title": "GIA's Gübelin Gem Project: Beryl",
+      "publisher": "GIA",
+      "url": "https://www.gia.edu/gia-gem-project-beryl",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gema-redberyl",
+      "title": "Understanding Red Beryl",
+      "publisher": "Gem-A",
+      "published": "August 2019",
+      "url": "https://gem-a.com/gem-hub/red-beryl-rare-gemstone/",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gema-beryl-family",
+      "title": "Buying Guide: Which Gemstones Are In The Beryl Family?",
+      "publisher": "Gem-A",
+      "published": "August 2019",
+      "url": "https://gem-a.com/gem-hub/gemstones-beryl-family-emerald-aquamarine/",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gemdat-redberyl",
+      "title": "Red Beryl",
+      "publisher": "Gemdat.org",
+      "url": "https://www.gemdat.org/gem-690.html",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gemdat-beryl",
+      "title": "Beryl",
+      "publisher": "Gemdat.org",
+      "url": "https://www.gemdat.org/gem-819.html",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "natjeweler-2020",
+      "title": "5 Things to Know About … Red Beryl (B. Branstrator)",
+      "publisher": "National Jeweler",
+      "published": "September 2020",
+      "url": "https://www.nationaljeweler.com/articles/1020-5-things-to-know-about-red-beryl",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "geology-redberyl",
+      "title": "Red Beryl (H. M. King)",
+      "publisher": "Geology.com",
+      "url": "https://geology.com/gemstones/red-beryl/",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gia-treatment",
+      "title": "Gemstone Treatments",
+      "publisher": "GIA",
+      "url": "https://www.gia.edu/gem-treatment",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "wikipedia-beryl",
+      "title": "Beryl",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Beryl",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    }
+  ],
+  "origins": [
+    {
+      "slug": "united-states",
+      "name": "United States",
+      "kind": "country",
+      "lat": 40,
+      "lng": -100,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Geography_of_the_United_States"
+      ]
+    },
+    {
+      "slug": "utah",
+      "name": "Utah",
+      "kind": "region",
+      "parent": "united-states",
+      "lat": 39,
+      "lng": -111,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Utah"
+      ]
+    }
+  ]
+}

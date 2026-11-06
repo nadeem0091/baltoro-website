@@ -1,0 +1,305 @@
+{
+  "gem": "heliodor",
+  "title": "Heliodor",
+  "summary": "Heliodor is yellow to greenish yellow beryl, colored by iron. The trade also calls it golden beryl, and the two names are often used for the same stones. It is usually clean, affordable, and found in pegmatites from Ukraine and Brazil to Namibia and Madagascar.",
+  "glance": {
+    "family": "Beryl",
+    "colorRange": "Greenish yellow to golden yellow and orangy yellow",
+    "hardness": "7.5–8",
+    "mainOrigins": "Ukraine, Brazil, Namibia, Madagascar, Russia, and pegmatite regions elsewhere",
+    "priceOverview": "Modest. Rich colors cost tens to a few hundred dollars per carat.",
+    "durability": "Good for daily wear with sensible care. Hard enough to resist everyday scratches, but brittle, so protect it from hard knocks.",
+    "pakistan": "unconfirmed",
+    "pakistanNote": "GIA lists yellow, blue and pink beryl together at many Gilgit-Baltistan sites, but we found no source that confirms heliodor itself.",
+    "cite": "gemdat-heliodor, igs-heliodor, gema-beryl-family, gia-localities-2010"
+  },
+  "about": "Heliodor is the yellow variety of beryl, the mineral of emerald, aquamarine and morganite. Its name comes from the Greek words for sun and gift. Stones range from a pale lemon or greenish yellow to a deep golden yellow, and some lean toward orange.\n\nLike aquamarine, heliodor grows in granite pegmatites: coarse granitic rocks that form large crystals in cavities. The crystals are six-sided prisms, and they are often clean. Gem-A notes that heliodor and golden beryl usually have few inclusions, which sets them apart from emerald.\n\n## Where the color comes from\n\nIron colors heliodor, as it colors aquamarine. In heliodor the important form is ferric iron (Fe3+). A GIA study of Ukrainian heliodor traced the yellow to a charge transfer between oxygen and ferric iron, and found that ferrous iron (Fe2+), which gives aquamarine its blue, plays no part in that color. This shared chemistry is why heating can push some yellow beryl toward blue, and why irradiation can turn pale beryl yellow.\n\n## Heliodor or golden beryl?\n\nThe two names overlap, and the trade has never fully agreed on a line between them. Many references use \"heliodor\" for greenish yellow stones and \"golden beryl\" for pure yellow to orangy yellow. Others treat the names as the same thing, and Gem-A and minerals.net both note that they are used interchangeably. One older author described heliodor simply as golden beryl of weaker color. No laboratory standard settles the question, so a seller's choice of name tells you little: judge the color itself.\n\nThe name began as a trade name. IGS reports that \"heliodor\" was first used for golden beryl from the Rössing area of Namibia, then a German colony. David Federman, writing in Modern Jeweler, tells how the German company that found the stones named and promoted them, including a heliodor jewelry set presented to Kaiser Wilhelm II in 1914. The fashion was brief, but the name stayed and now covers yellow beryl from any source. \"Yellow emerald\" is a misleading name for heliodor, because emerald is by definition green.\n\n## Heliodor from Ukraine\n\nThe Volyn pegmatite field near Khoroshiv (formerly Volodarsk-Volynskyi), in northwest Ukraine, is one of the best documented sources. GIA describes about 1,500 pegmatite bodies there, of which about 2% contain beryl. The field was mined for quartz from 1931, and gem beryl came out as a byproduct. Volyn heliodor reached Western Europe in 1980 and the Tucson shows in 1987. Its crystals are known for deep natural etch pits on their faces, which GIA authors consider diagnostic of the locality, and some reach well over a meter long. Mining continues, and large cut stones of more than 100 carats were shown at Tucson in 2024.\n\n## Heliodor and Pakistan\n\nGilgit-Baltistan's pegmatites are rich in beryl. GIA's survey of gem localities for 2000–2010 lists beryl of aquamarine, heliodor and morganite type in the Shigar, Braldu, Hunza, Basha and Indus valleys, but it groups the three colors together. We found no published source that names heliodor itself from Pakistan, so BALTORO treats Pakistani heliodor as not confirmed until it is documented.",
+  "colorNotes": "Heliodor runs from pale lemon and greenish yellow to a strong golden yellow, with some Brazilian stones a deep orangy yellow. Pleochroism is weak: turning the stone shows only a slight shift between golden and greenish or lemon yellow.\n\nA stronger, purer yellow is worth more. IGS notes that pale yellows and yellow-greens have little demand. Because heliodor is often clean, clarity also matters a great deal: a visible inclusion lowers value more than in many gems.\n\nThe line between yellow-green heliodor and green beryl is not sharp. Ukrainian crystals, for example, run in a continuous range from brownish green to light yellow-green, and green beryl is sometimes sold as heliodor.",
+  "aboutCite": "gemdat-heliodor, gema-beryl-family, igs-heliodor, gia-volyn-2023, gia-volyn-2024, gia-gem-project-beryl, minerals-heliodor, wikipedia-beryl, modernjeweler-heliodor, geology-heliodor, gia-localities-2010, igs-golden-beryl",
+  "properties": {
+    "formula": "Be3Al2Si6O18 (beryl), with iron",
+    "crystalSystem": "Hexagonal; six-sided prisms, often with etched faces",
+    "hardness": "7.5–8",
+    "toughness": "Brittle",
+    "refractiveIndex": "1.566–1.579",
+    "birefringence": "0.005–0.009",
+    "specificGravity": "2.68–2.72",
+    "luster": "Vitreous",
+    "cleavage": "Indistinct to imperfect",
+    "fracture": "Conchoidal to uneven",
+    "pleochroism": "Weak: golden or brownish yellow to lemon or greenish yellow",
+    "fluorescence": "Not well documented",
+    "phenomena": "Cat's-eye",
+    "cite": "gemdat-heliodor, igs-heliodor, gemdat-beryl, geology-heliodor"
+  },
+  "types": [
+    {
+      "name": "Greenish yellow (heliodor in the narrow sense)",
+      "color": "#C9C24E",
+      "description": "Many references keep the name heliodor for yellow beryl with a hint of green. This is a common color in pegmatite beryl, and much Ukrainian material falls here: GIA describes Volyn beryl as running from light yellow-green to saturated brownish green, with most gem crystals being heliodor of variable yellow intensity.\n\nPale yellow-green stones are the least valued. Where the green becomes dominant, the stone is better described as green beryl, and the boundary is a judgment call rather than a rule.",
+      "colors": "Pale to medium greenish yellow, lemon yellow",
+      "tellApart": "By color alone. Compare in daylight against a white background; there is no laboratory test that separates heliodor from golden beryl.",
+      "rarity": "Common",
+      "cite": "gema-beryl-family, gemdat-heliodor, gia-volyn-2023, igs-golden-beryl"
+    },
+    {
+      "name": "Golden to orangy yellow (\"golden beryl\")",
+      "color": "#D9A23A",
+      "description": "Saturated yellow, golden and orangy yellow beryl is often sold as golden beryl. Gem-A describes golden beryl as a saturated yellow to orangey yellow, against heliodor's hint of green. IGS notes that Brazil has produced material up to a fine deep orange.\n\nThese richer colors carry the higher prices in the heliodor family. Clean stones are available in large sizes: the Smithsonian holds a 2,054 ct Brazilian stone.",
+      "colors": "Strong yellow, golden yellow, orangy yellow",
+      "tellApart": "Look for a saturated yellow with no green or brown. Ask whether the color is natural or the result of irradiation; this is often hard to prove either way.",
+      "rarity": "Uncommon in strong, saturated colors",
+      "cite": "gema-beryl-family, igs-heliodor, igs-golden-beryl, wikipedia-beryl"
+    },
+    {
+      "name": "Cat's-eye heliodor",
+      "color": "#C7A54C",
+      "description": "Some heliodor contains fine, parallel growth tubes or needle-like crystals. Cut as a smooth dome, these give a single line of light: a cat's-eye. Madagascar and Afghanistan are among the sources of documented cat's-eye stones. The Smithsonian holds a 43.5 ct golden cat's-eye from Madagascar, and Bonhams sold a 17.19 ct Afghan cat's-eye cabochon in 2021.",
+      "colors": "Yellow to golden yellow",
+      "tellApart": "A sharp, centered line that moves as the stone turns. A refractive index reading confirms that it is beryl.",
+      "rarity": "Uncommon",
+      "cite": "igs-heliodor, gemdat-heliodor, geology-heliodor, bonhams-2021"
+    }
+  ],
+  "localitiesIntro": "Heliodor occurs in granite pegmatites on several continents, often in the same mines as aquamarine. Ukraine's Volyn field is the best documented modern source; Brazil, Namibia, Madagascar and Russia are long-standing ones. The name itself began with golden beryl from Namibia. We found no published price difference by origin, and no source that confirms heliodor from Pakistan.",
+  "localities": [
+    {
+      "origin": "ukraine",
+      "country": "Ukraine",
+      "region": "Zhytomyr Oblast",
+      "locality": "Volyn pegmatite field, Khoroshiv (Volodarsk-Volynskyi)",
+      "produces": "Yellow to yellow-green heliodor and green beryl, as large crystals with deep natural etch pits; cut stones over 100 ct.",
+      "activity": "active",
+      "reputation": "Best documented modern source; etch features considered diagnostic",
+      "cite": "gia-volyn-2023, gia-volyn-2024, gemdat-heliodor, gia-localities-2010"
+    },
+    {
+      "origin": "minas-gerais",
+      "country": "Brazil",
+      "region": "Minas Gerais",
+      "locality": "Caraí, Galiléia, Itinga, Pedra Azul and Medina",
+      "produces": "Greenish yellow to deep orangy yellow, much of it gemmy. Source of the Smithsonian's 2,054 ct stone.",
+      "activity": "unknown",
+      "reputation": null,
+      "cite": "gemdat-heliodor, igs-heliodor, gia-localities-2010, geology-heliodor"
+    },
+    {
+      "origin": "brazil",
+      "country": "Brazil",
+      "region": "Espírito Santo",
+      "locality": "Mimoso do Sul (Concórdia)",
+      "produces": "Heliodor from pegmatites.",
+      "activity": "unknown",
+      "reputation": null,
+      "cite": "gemdat-heliodor, gia-localities-2010"
+    },
+    {
+      "origin": "namibia",
+      "country": "Namibia",
+      "region": "Erongo",
+      "locality": "Rössing Mountains, Klein Spitzkoppe",
+      "produces": "Golden beryl from pegmatites.",
+      "activity": "unknown",
+      "reputation": "Where the name heliodor began, as a trade name",
+      "cite": "gemdat-heliodor, igs-heliodor, gia-localities-2010, modernjeweler-heliodor"
+    },
+    {
+      "origin": "madagascar",
+      "country": "Madagascar",
+      "region": null,
+      "locality": "Andriamena (Betsiboka), Fianarantsoa",
+      "produces": "Gemmy crystals; faceted and cat's-eye stones.",
+      "activity": "unknown",
+      "reputation": null,
+      "cite": "gemdat-heliodor, igs-heliodor, geology-heliodor"
+    },
+    {
+      "origin": "russia",
+      "country": "Russia",
+      "region": "Sverdlovsk Oblast (Urals)",
+      "locality": "Murzinka, Alabashka",
+      "produces": "Gemmy crystals from Ural pegmatites.",
+      "activity": "unknown",
+      "reputation": null,
+      "cite": "gemdat-heliodor, igs-heliodor, gia-localities-2010"
+    },
+    {
+      "origin": "afghanistan",
+      "country": "Afghanistan",
+      "region": "Kunar",
+      "locality": null,
+      "produces": "Faceted and cat's-eye heliodor; auction lots of 17 and 44 ct are labeled Afghan.",
+      "activity": "unknown",
+      "reputation": null,
+      "cite": "gemdat-heliodor, igs-heliodor, bonhams-2006"
+    },
+    {
+      "origin": "nigeria",
+      "country": "Nigeria",
+      "region": "Nasarawa",
+      "locality": "Nasarawa Egon",
+      "produces": "Heliodor from pegmatites.",
+      "activity": "unknown",
+      "reputation": null,
+      "cite": "gemdat-heliodor, geology-heliodor"
+    },
+    {
+      "country": "Zimbabwe",
+      "region": "Mashonaland West",
+      "locality": "Karoi District",
+      "produces": "Heliodor from pegmatites.",
+      "activity": "unknown",
+      "reputation": null,
+      "cite": "gemdat-heliodor, geology-heliodor, gia-gem-project-beryl"
+    },
+    {
+      "country": "Sri Lanka",
+      "region": "Sabaragamuwa",
+      "locality": "Ratnapura",
+      "produces": "Heliodor from the gem gravels.",
+      "activity": "unknown",
+      "reputation": null,
+      "cite": "gemdat-heliodor, geology-heliodor"
+    },
+    {
+      "country": "United States",
+      "region": "Connecticut, Maine, New Hampshire",
+      "locality": "East Hampton; Bennett Quarry (Buckfield); Palermo mines",
+      "produces": "Small but well-colored crystals, some gemmy.",
+      "activity": "unknown",
+      "reputation": null,
+      "cite": "gemdat-heliodor, igs-heliodor"
+    },
+    {
+      "country": "Tajikistan",
+      "region": null,
+      "locality": null,
+      "produces": "Golden beryl crystals are sold under this origin. IGS reports that some heliodor from Tajikistan is suspected to be treated aquamarine or colorless beryl.",
+      "activity": "unknown",
+      "reputation": null,
+      "cite": "igs-heliodor, bonhams-2020"
+    }
+  ],
+  "priceFactors": "Heliodor is one of the more affordable beryls. Color matters: strong, pure yellow and golden stones cost the most, while pale yellows and yellow-greens have little demand. Clarity matters even more than in many gems, because clean heliodor is the norm. Because large clean crystals are available, the price per carat does not rise much with size until about 10 carats.\n\nPublic price data is thin. IGS gives retail figures of up to $150 per carat for richer colors under 10 carats, and up to $265 per carat for stones of 10 carats and more. Auction results at Bonhams are lower: about $57 per carat for a 30.44 ct Brazilian stone in 2018, and about $35 per carat for a 44.17 ct Afghan stone in 2006, both including buyer's premium. A 17.19 ct cat's-eye cabochon sold for about $14 per carat in 2021. Only the 10 ct and larger band has two independent sources, so only that band is in the table.\n\nWholesale prices are not well documented. Treatment is hard to prove either way, so we found no reliable premium for unheated or unirradiated stones, and no price data for heliodor by origin.",
+  "prices": [
+    {
+      "type": "Rich yellow to golden",
+      "origin": "Any",
+      "tier": "good",
+      "sizeBand": "10-plus",
+      "treatment": "either",
+      "low": 35,
+      "high": 265,
+      "currency": "USD",
+      "unit": "carat",
+      "market": "retail",
+      "asOf": "2026-11-01T00:00:00.000Z",
+      "confidence": "low",
+      "note": "Two auction results (30.44 ct in 2018, 44.17 ct in 2006, with buyer's premium) at the low end; an IGS retail guide (2022) gives up to $265/ct. Few data points.",
+      "cite": "bonhams-2018, bonhams-2006, igs-golden-beryl"
+    }
+  ],
+  "treatmentsIntro": "Heliodor's color can be changed in both directions. Gentle heating can improve a yellow, and stronger heating can turn some yellow beryl blue, so it is sold as aquamarine. Irradiation can turn colorless or pale blue beryl yellow. How often each is done is not well documented, and laboratories can rarely prove either one, so the color origin of most heliodor is best treated as not known. BALTORO states the treatment of every stone: treated, untreated, or not known.",
+  "treatments": [
+    {
+      "treatment": "Irradiation",
+      "prevalence": "unknown",
+      "stability": "Not well documented for yellow beryl. GIA notes that irradiated color in beryl tends to fade in bright light.",
+      "detection": "Usually not detectable with standard tests",
+      "valueEffect": "Not well documented; must be disclosed",
+      "care": "Avoid long exposure to strong light and heat",
+      "cite": "gemdat-heliodor, igs-heliodor, geology-heliodor, gia-treatment"
+    },
+    {
+      "treatment": "Heating",
+      "prevalence": "unknown",
+      "stability": "Not well documented",
+      "detection": "Not well documented",
+      "valueEffect": "Not well documented",
+      "care": "Keep away from a jeweler's torch: strong heat can turn yellow beryl blue",
+      "cite": "gemdat-heliodor, geology-heliodor, igs-heliodor"
+    }
+  ],
+  "imitations": [
+    {
+      "name": "Green beryl",
+      "kind": "lookalike",
+      "howToTell": "The same mineral, so properties match. Green beryl is sometimes sold as heliodor; the difference is the color, judged face up in daylight. Where green dominates, the stone is green beryl.",
+      "cite": "igs-heliodor, gia-volyn-2023"
+    },
+    {
+      "name": "Synthetic yellow beryl",
+      "kind": "synthetic",
+      "howToTell": "IGS reports that yellow beryl has been grown by flux and hydrothermal methods (one source). Separating it needs a laboratory, which looks at growth features and inclusions.",
+      "cite": "igs-heliodor"
+    }
+  ],
+  "quality": "## Color\n\nJudge color first, in daylight or neutral white light. A saturated, pure yellow to golden color is worth the most. Pale yellows, yellow-greens and brownish tones are worth less. Whether you call the stone heliodor or golden beryl, the price follows the color.\n\n## Clarity\n\nClean heliodor is the norm, so expect an eye-clean stone. Visible inclusions lower the value sharply. Fine parallel tubes can give a cat's-eye when the stone is cut as a cabochon.\n\n## Cut and size\n\nLarge clean stones are available, so price per carat changes little with size up to about 10 carats. Some Ukrainian stones are cut to keep the crystal's natural etched surface on the back, with a faceted top.\n\n## Questions to ask\n\n- Is the color natural, heated or irradiated? Expect \"not known\" as an honest answer; laboratories can rarely tell.\n- Is \"golden beryl\" or \"heliodor\" a color description? There is no standard line between them.\n- Where is the stone from, and is there a report from an independent laboratory?",
+  "qualityCite": "igs-heliodor, igs-golden-beryl, gema-beryl-family, gia-volyn-2024",
+  "care": "Heliodor is 7.5 to 8 on the Mohs scale, so it resists everyday scratches. Like all beryl it is brittle and can chip if knocked, so a protective setting helps in a ring worn every day.\n\n- A soft brush, mild detergent and warm water are always safe.\n- Clean stones with no inclusions can go in mechanical cleaners, but have a jeweler or gemologist check the stone first.\n- Keep it away from strong heat: heating is the method used to change yellow beryl to blue.\n- Irradiated colors in beryl can fade in bright light, so store stones of unknown color origin away from strong sunlight.",
+  "careCite": "igs-heliodor, gemdat-heliodor, geology-heliodor, gia-treatment",
+  "folklore": "The name means \"gift of the sun\" in Greek, after the color. Unlike many gems, heliodor has no well-documented legends. Its story is a modern one: a German mining company named and promoted golden beryl from colonial Namibia in the years before the First World War, and a heliodor jewelry set was presented to Kaiser Wilhelm II in 1914.\n\n## Famous stones\n\n- **The Smithsonian's 2,054 ct stone.** A greenish yellow step cut from Brazil, often described as flawless, in the National Gem Collection in Washington.\n- **Ukrainian giants.** GIA reports Volyn crystals up to 140 cm long in the museum at Khoroshiv, and a 190 ct step-cut heliodor from the field.",
+  "folkloreCite": "gemdat-heliodor, igs-heliodor, modernjeweler-heliodor, wikipedia-beryl, gia-volyn-2023",
+  "faq": [
+    {
+      "question": "What is the difference between heliodor and golden beryl?",
+      "answer": "There is no fixed rule. Many references call greenish yellow beryl heliodor and pure yellow to orangy yellow beryl golden beryl, but the trade often uses the names for the same stones. Judge the color, not the name.",
+      "cite": "gema-beryl-family, gemdat-heliodor, minerals-heliodor"
+    },
+    {
+      "question": "Is heliodor treated?",
+      "answer": "Sometimes. Heating can improve a yellow, and irradiation can turn pale beryl yellow. Laboratories can rarely prove either, so the color origin of most heliodor is honestly \"not known\".",
+      "cite": "gemdat-heliodor, igs-heliodor, geology-heliodor"
+    },
+    {
+      "question": "Is heliodor expensive?",
+      "answer": "No. It is one of the more affordable beryls. Rich colors sell for tens to a few hundred dollars per carat at retail; pale stones cost less.",
+      "cite": "igs-golden-beryl, bonhams-2018"
+    },
+    {
+      "question": "Where does heliodor come from?",
+      "answer": "From granite pegmatites, often the same mines as aquamarine. Ukraine, Brazil, Namibia, Madagascar and Russia are well-documented sources.",
+      "cite": "gemdat-heliodor, igs-heliodor, gia-volyn-2023"
+    },
+    {
+      "question": "Is heliodor found in Pakistan?",
+      "answer": "Not confirmed. GIA lists yellow, blue and pink beryl together at many Gilgit-Baltistan sites, but we found no published source that names heliodor itself.",
+      "cite": "gia-localities-2010, gemdat-heliodor"
+    },
+    {
+      "question": "Can I wear heliodor every day?",
+      "answer": "Yes, with care. It is hard enough to resist scratches, but it can chip if knocked. Keep it away from strong heat.",
+      "cite": "igs-heliodor, gemdat-heliodor"
+    }
+  ],
+  "sources": [
+    { "key": "gema-beryl-family", "title": "Buying Guide: Which Gemstones Are In The Beryl Family?", "publisher": "Gem-A", "published": "August 2019", "url": "https://gem-a.com/gem-hub/gemstones-beryl-family-emerald-aquamarine/", "accessed": "2026-11-06T00:00:00.000Z" },
+    { "key": "gemdat-heliodor", "title": "Heliodor (Golden Beryl)", "publisher": "Gemdat.org", "url": "https://www.gemdat.org/gem-6727.html", "accessed": "2026-11-06T00:00:00.000Z" },
+    { "key": "gemdat-beryl", "title": "Beryl", "publisher": "Gemdat.org", "url": "https://www.gemdat.org/gem-819.html", "accessed": "2026-11-06T00:00:00.000Z" },
+    { "key": "igs-heliodor", "title": "Heliodor Value, Price, and Jewelry Information (J. E. Arem)", "publisher": "International Gem Society", "published": "Updated July 2025", "url": "https://www.gemsociety.org/article/heliodor-golden-beryl-jewelry-gemstone-information/", "accessed": "2026-11-06T00:00:00.000Z" },
+    { "key": "igs-golden-beryl", "title": "Is Golden Beryl a Good Gem Choice for Jewelry?", "publisher": "International Gem Society", "published": "Updated February 2022", "url": "https://www.gemsociety.org/article/is-golden-beryl-a-good-gem-choice-for-jewelry/", "accessed": "2026-11-06T00:00:00.000Z" },
+    { "key": "gia-volyn-2023", "title": "Etch pits in heliodor and green beryl from the Volyn pegmatites, northwest Ukraine: a diagnostic feature (G. Franz et al.)", "publisher": "GIA, Gems & Gemology", "published": "Fall 2023", "url": "https://www.gia.edu/gems-gemology/fall-2023-ukrainian-beryl", "accessed": "2026-11-06T00:00:00.000Z" },
+    { "key": "gia-volyn-2024", "title": "Ukrainian pegmatitic heliodor and topaz (J. Stone-Sundberg and W. Vertriest)", "publisher": "GIA, Gems & Gemology", "published": "Spring 2024", "url": "https://gia.edu/gems-gemology/spring-2024-gemnews-ukrainian-pegmatitic-heliodor-and-topaz", "accessed": "2026-11-06T00:00:00.000Z" },
+    { "key": "gia-localities-2010", "title": "Diamond and colored stone localities active 2000–2010 (data depository)", "publisher": "GIA, Gems & Gemology", "published": "Fall 2010", "url": "https://www.gia.edu/doc/Fall-2010-Gems-Gemology-Diamond-Colored-Stone-Localities.pdf", "accessed": "2026-11-06T00:00:00.000Z" },
+    { "key": "gia-gem-project-beryl", "title": "GIA's Gübelin Gem Project: Beryl", "publisher": "GIA", "url": "https://www.gia.edu/gia-gem-project-beryl", "accessed": "2026-11-06T00:00:00.000Z" },
+    { "key": "gia-treatment", "title": "Gemstone Treatments", "publisher": "GIA", "url": "https://www.gia.edu/gem-treatment", "accessed": "2026-11-06T00:00:00.000Z" },
+    { "key": "geology-heliodor", "title": "Heliodor (H. M. King)", "publisher": "Geology.com", "url": "https://geology.com/gemstones/heliodor/", "accessed": "2026-11-06T00:00:00.000Z" },
+    { "key": "minerals-heliodor", "title": "Heliodor", "publisher": "Minerals.net", "url": "https://www.minerals.net/gemstone/heliodor", "accessed": "2026-11-06T00:00:00.000Z" },
+    { "key": "modernjeweler-heliodor", "title": "Heliodor gem profile (D. Federman, from Gem Profiles/2, 1992)", "publisher": "Modern Jeweler", "published": "Posted December 2023", "url": "https://modernjeweler.com/?p=28133", "accessed": "2026-11-06T00:00:00.000Z" },
+    { "key": "wikipedia-beryl", "title": "Beryl", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Beryl", "accessed": "2026-11-06T00:00:00.000Z" },
+    { "key": "bonhams-2018", "title": "Lot 4082, Beryl var. Heliodor, 30.44 ct (sale 24619)", "publisher": "Bonhams", "published": "May 2018", "url": "https://www.bonhams.com/auction/24619/lot/4082/beryl-var-heliodor", "accessed": "2026-11-06T00:00:00.000Z" },
+    { "key": "bonhams-2006", "title": "Lot 8558, Heliodor, 44.17 ct (sale 14046)", "publisher": "Bonhams", "published": "December 2006", "url": "https://www.bonhams.com/auction/14046/lot/8558/heliodor", "accessed": "2026-11-06T00:00:00.000Z" },
+    { "key": "bonhams-2021", "title": "Lot 2011, Cat's Eye Heliodor (Golden Beryl), 17.19 ct (sale 27146)", "publisher": "Bonhams", "published": "June 2021", "url": "https://www.bonhams.com/auction/27146/lot/2011/cats-eye-heliodor-golden-beryl", "accessed": "2026-11-06T00:00:00.000Z" },
+    { "key": "bonhams-2020", "title": "Lot 107, Golden Beryl var. Heliodor crystal, Tajikistan (sale 26081)", "publisher": "Bonhams", "published": "August 2020", "url": "https://www.bonhams.com/auction/26081/lot/107/brilliant-golden-beryl-var-heliodor", "accessed": "2026-11-06T00:00:00.000Z" }
+  ],
+  "origins": [
+    { "slug": "ukraine", "name": "Ukraine", "kind": "country", "lat": 50.5, "lng": 30.5, "sources": ["https://en.wikipedia.org/wiki/Geography_of_Ukraine"] },
+    { "slug": "namibia", "name": "Namibia", "kind": "country", "lat": -22, "lng": 17, "sources": ["https://en.wikipedia.org/wiki/Geography_of_Namibia"] },
+    { "slug": "russia", "name": "Russia", "kind": "country", "lat": 60, "lng": 100, "sources": ["https://en.wikipedia.org/wiki/Geography_of_Russia"] },
+    { "slug": "brazil", "name": "Brazil", "kind": "country", "lat": -10, "lng": -55, "sources": ["https://en.wikipedia.org/wiki/Geography_of_Brazil"] },
+    { "slug": "minas-gerais", "name": "Minas Gerais", "kind": "region", "parent": "brazil", "lat": -19.8, "lng": -44, "sources": ["https://en.wikipedia.org/wiki/Minas_Gerais"] },
+    { "slug": "madagascar", "name": "Madagascar", "kind": "country", "lat": -20, "lng": 47, "sources": ["https://en.wikipedia.org/wiki/Geography_of_Madagascar"] },
+    { "slug": "nigeria", "name": "Nigeria", "kind": "country", "lat": 9.1, "lng": 8.7, "sources": ["https://en.wikipedia.org/wiki/Geography_of_Nigeria"] },
+    { "slug": "afghanistan", "name": "Afghanistan", "kind": "country", "lat": 33, "lng": 65, "sources": ["https://en.wikipedia.org/wiki/Geography_of_Afghanistan"] }
+  ]
+}

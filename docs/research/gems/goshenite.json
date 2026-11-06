@@ -1,0 +1,236 @@
+{
+  "gem": "goshenite",
+  "title": "Goshenite",
+  "summary": "Goshenite is colorless beryl, the same mineral as emerald and aquamarine without a coloring element. It is named after Goshen, Massachusetts. Clean and hard, it has been used for lenses and, backed with foil, as an imitation of diamond and emerald. It occurs in Gilgit-Baltistan, among many other beryl localities.",
+  "glance": {
+    "family": "Beryl",
+    "colorRange": "Colorless",
+    "hardness": "7.5–8",
+    "mainOrigins": "Pakistan, Brazil, the United States, Russia, Madagascar, Myanmar and many beryl localities",
+    "priceOverview": "Low. Reliable per-carat prices are not well documented.",
+    "durability": "Good for daily wear with sensible care. Hard enough to resist everyday scratches, but brittle, so protect it from hard knocks.",
+    "pakistan": "yes",
+    "pakistanNote": "Gilgit-Baltistan: reported from the Astore district (Drot Valley), near Dassu, and the Braldu area.",
+    "cite": "gemdat-goshenite, geology-goshenite, gema-beryl-family, galleries-goshenite"
+  },
+  "about": "Goshenite is the colorless variety of beryl, the mineral species of emerald, aquamarine, heliodor and morganite. Beryl is a beryllium aluminum silicate, and GIA notes that chemically pure beryl has no color: green, blue, yellow and pink all come from trace elements. Goshenite is beryl in which no coloring element is active. One reference points out that this is not always the same as \"pure\" beryl, because some trace elements can suppress color.\n\nThe name comes from Goshen, in Hampshire County, Massachusetts, where colorless beryl was first described. Goshen itself has produced few fine specimens. Today goshenite is found in granite pegmatites around the world, often in the same mines as aquamarine. It is also sold as \"white beryl\".\n\n## Lenses and imitations\n\nGoshenite's clarity and hardness made it useful long before it was a jewelry stone. Clear beryl was cut into early lenses, magnifiers and eyeglasses in Europe. It has also been used to imitate more valuable gems. With a silver foil behind it, in a closed setting, a faceted goshenite can pass for a diamond at a glance; with a green foil, for an emerald. Colorless beryl has also been made into doublets and triplets with colored cement. Up close, goshenite gives itself away: it has far less fire than diamond and is much softer.\n\n## Goshenite and Pakistan\n\nGilgit-Baltistan's pegmatites produce colorless beryl alongside aquamarine. Published references name several places: the Drot Valley in Astore district, the area around Dassu, and Baha in the Braldu area of Baltistan, as well as crystals from the Gilgit district. These sources name different sites, and none describes production in detail, so BALTORO records goshenite as found in Gilgit-Baltistan without ranking any single locality.\n\n## A collector's gem\n\nGoshenite has little color to sell and modest fire, so it is rarely used in mainstream jewelry, and its value is low. Most buyers are collectors who want every color of beryl, or people who like a clean, quiet colorless stone that is not a diamond.",
+  "colorNotes": "Goshenite should be colorless. Many stones show a faint tint of blue, green, yellow or pink when compared with a white card, and the line between goshenite and very pale aquamarine or morganite is loose. One reference notes that the name has at times covered pale beryls of several colors, and still often includes nearly colorless aquamarine.\n\nBecause there is no color to grade, clarity and cut decide the look. Only clean, transparent material is cut; cloudy white beryl is not faceted.",
+  "aboutCite": "gia-gem-project-beryl, gema-beryl-family, galleries-goshenite, minerals-goshenite, gemdat-goshenite, geology-goshenite, ganoksin-goshenite, wikipedia-beryl, wikipedia-goshenite",
+  "properties": {
+    "formula": "Be3Al2Si6O18 (beryl)",
+    "crystalSystem": "Hexagonal; prismatic crystals",
+    "hardness": "7.5–8",
+    "toughness": "Brittle",
+    "refractiveIndex": "About 1.57–1.60 (references differ)",
+    "birefringence": "0.003–0.010 (references differ)",
+    "specificGravity": "2.60–2.90",
+    "luster": "Vitreous",
+    "cleavage": "Indistinct to poor, basal",
+    "fracture": "Conchoidal",
+    "pleochroism": "None visible",
+    "fluorescence": "Not well documented",
+    "phenomena": null,
+    "cite": "gemdat-goshenite, galleries-goshenite, minerals-goshenite, geology-goshenite, gemdat-beryl"
+  },
+  "types": [
+    {
+      "name": "Faceted colorless goshenite",
+      "color": "#E8E6E0",
+      "description": "Clean, transparent crystals are faceted as colorless gems. Because beryl often grows as large, clean crystals, buyers can expect eye-clean stones, and inclusions are seldom accepted. Its dispersion (about 0.014) is low, so a faceted goshenite shows bright reflections but little fire. It is cut mostly for collectors, though it can be set in jewelry like any beryl.",
+      "colors": "Colorless, sometimes with a faint tint",
+      "tellApart": "Look at the stone against a white card in daylight. A visible tint of blue or pink suggests very pale aquamarine or morganite.",
+      "rarity": "Common as a material; fine cut stones are uncommon in the market",
+      "cite": "gemdat-goshenite, ganoksin-goshenite, minerals-goshenite, geology-goshenite"
+    },
+    {
+      "name": "Crystal specimens",
+      "color": "#D5DCDD",
+      "description": "Colorless beryl crystals are collected uncut, often from the same pegmatites as aquamarine. Gilgit-Baltistan is one documented source of such crystals, and Mogok in Myanmar and the pegmatites of southern California are others.",
+      "colors": "Colorless to white, on matrix or loose",
+      "tellApart": "Look for natural, undamaged faces and ask about repairs.",
+      "rarity": "Not well documented",
+      "cite": "gemdat-goshenite, minerals-goshenite, galleries-goshenite"
+    }
+  ],
+  "localitiesIntro": "Goshenite occurs in many beryl and aquamarine localities, in granite pegmatites and in gem gravels. The name comes from Goshen, Massachusetts, which has given few fine specimens. Today's references name Pakistan, Brazil, the United States, Russia, Madagascar, Myanmar and Sri Lanka among its sources. We found no published price difference by origin.",
+  "localities": [
+    {
+      "origin": "gilgit-baltistan",
+      "country": "Pakistan",
+      "region": "Gilgit-Baltistan",
+      "locality": "Drot Valley (Astore), near Dassu, Baha (Braldu area)",
+      "produces": "Colorless beryl crystals from pegmatites, alongside aquamarine. The references name different sites; detail on each is not well documented.",
+      "activity": "unknown",
+      "reputation": null,
+      "cite": "gemdat-goshenite, geology-goshenite, galleries-goshenite, minerals-goshenite"
+    },
+    {
+      "origin": "united-states",
+      "country": "United States",
+      "region": "Massachusetts",
+      "locality": "Goshen, Hampshire County",
+      "produces": "Where goshenite was first described and named. Few specimens of interest.",
+      "activity": "historic",
+      "reputation": "Type locality",
+      "cite": "minerals-goshenite, gemdat-goshenite, ganoksin-goshenite, gema-beryl-family"
+    },
+    {
+      "country": "United States",
+      "region": "California",
+      "locality": "San Diego County pegmatites (Pala, Mesa Grande, Ramona)",
+      "produces": "Colorless beryl from tourmaline-bearing pegmatites.",
+      "activity": "unknown",
+      "reputation": null,
+      "cite": "gemdat-goshenite, galleries-goshenite, geology-goshenite"
+    },
+    {
+      "country": "United States",
+      "region": "New England",
+      "locality": "Maine, New Hampshire, Connecticut",
+      "produces": "Colorless beryl from granite pegmatites.",
+      "activity": "unknown",
+      "reputation": null,
+      "cite": "geology-goshenite, ganoksin-goshenite, wikipedia-goshenite"
+    },
+    {
+      "origin": "minas-gerais",
+      "country": "Brazil",
+      "region": "Minas Gerais",
+      "locality": "Resplendor and others",
+      "produces": "Colorless beryl from pegmatites.",
+      "activity": "unknown",
+      "reputation": null,
+      "cite": "geology-goshenite, galleries-goshenite, minerals-goshenite"
+    },
+    {
+      "origin": "russia",
+      "country": "Russia",
+      "region": "Urals",
+      "locality": null,
+      "produces": "Colorless beryl from pegmatites.",
+      "activity": "unknown",
+      "reputation": null,
+      "cite": "geology-goshenite, minerals-goshenite, ganoksin-goshenite"
+    },
+    {
+      "origin": "madagascar",
+      "country": "Madagascar",
+      "region": null,
+      "locality": "Near Ampangabe",
+      "produces": "Colorless beryl.",
+      "activity": "unknown",
+      "reputation": null,
+      "cite": "geology-goshenite, wikipedia-goshenite"
+    },
+    {
+      "country": "Myanmar",
+      "region": "Mandalay",
+      "locality": "Mogok area",
+      "produces": "Colorless beryl from many Mogok workings.",
+      "activity": "unknown",
+      "reputation": null,
+      "cite": "gemdat-goshenite, minerals-goshenite"
+    },
+    {
+      "country": "Sri Lanka",
+      "region": "Sabaragamuwa",
+      "locality": "Ratnapura",
+      "produces": "Colorless beryl from the gem gravels; GIA's reference collection holds a 31.46 ct stone from Sri Lanka.",
+      "activity": "unknown",
+      "reputation": null,
+      "cite": "gemdat-goshenite, gia-gem-project-beryl"
+    },
+    {
+      "country": "China",
+      "region": "Sichuan",
+      "locality": null,
+      "produces": "Colorless beryl.",
+      "activity": "unknown",
+      "reputation": null,
+      "cite": "galleries-goshenite, minerals-goshenite"
+    }
+  ],
+  "priceFactors": "Goshenite is one of the least expensive beryls. References agree that its gem value is low: it is plentiful, it has no color to sell, and it shows little fire compared with other colorless gems. Clarity, cut and size matter most, and only clean, transparent material is faceted.\n\nReliable prices are not well documented. We found no trade report or auction result that gives a price per carat for loose goshenite. The few figures we saw came from online price guides we could not verify, and auction lots set goshenite with diamonds or other gems, so they say nothing about the stone alone. For that reason this guide shows no price table.",
+  "prices": [],
+  "treatmentsIntro": "Goshenite sold as goshenite is usually untreated: it is plentiful and inexpensive, so there is little reason to treat it. Colorless beryl can be irradiated to yellow, green, pink or blue, but then it is no longer sold as goshenite. Some yellow beryl on the market is suspected to be irradiated colorless beryl. BALTORO states the treatment of every stone: treated, untreated, or not known.",
+  "treatments": [
+    {
+      "treatment": "Irradiation (to yellow, green, pink or blue)",
+      "prevalence": "unknown",
+      "stability": "GIA notes that irradiated color in beryl tends to fade in bright light",
+      "detection": "Not well documented",
+      "valueEffect": "Changes the stone into another color variety; must be disclosed",
+      "care": "Keep irradiated stones away from strong light and heat",
+      "cite": "gemdat-goshenite, wikipedia-goshenite, igs-heliodor, gia-treatment"
+    }
+  ],
+  "imitations": [
+    {
+      "name": "Diamond",
+      "kind": "lookalike",
+      "howToTell": "Goshenite has far less fire and is much softer. Foil-backed goshenite in a closed setting has been used to imitate diamond, so a closed back on an old \"diamond\" deserves a closer look.",
+      "cite": "minerals-goshenite, gema-beryl-family, ganoksin-goshenite"
+    },
+    {
+      "name": "Colorless topaz",
+      "kind": "lookalike",
+      "howToTell": "Plentiful and similar in look. Topaz is much heavier (specific gravity about 3.5 against about 2.7) and has a higher refractive index (about 1.62 against about 1.57).",
+      "cite": "gia-topaz, geology-goshenite, gemdat-goshenite"
+    }
+  ],
+  "quality": "## Clarity\n\nClarity is everything in a colorless stone. Beryl often grows as large, clean crystals, so expect an eye-clean goshenite. Any visible inclusion or cloudiness lowers the value.\n\n## Color\n\nLook for true colorlessness against a white card. A faint tint is common and is not a flaw, but a clear blue or pink means the stone is closer to aquamarine or morganite.\n\n## Cut\n\nGoshenite has modest brilliance and little fire, so a well-proportioned cut matters. A poorly cut stone looks glassy.\n\n## Questions to ask\n\n- Is it beryl? A refractive index or specific gravity reading separates it from topaz and other colorless stones.\n- Is it untreated? Goshenite usually is.\n- Is the setting open at the back? A closed setting can hide a foil backing.",
+  "qualityCite": "ganoksin-goshenite, minerals-goshenite, geology-goshenite, gemdat-goshenite",
+  "care": "Goshenite is 7.5 to 8 on the Mohs scale, so it resists everyday scratches. Like all beryl it is brittle and can chip if knocked.\n\n- A soft brush, mild detergent and warm water are safe.\n- Avoid sudden changes of temperature.\n- Ask the jeweler to remove the stone before any repair with a torch.",
+  "careCite": "gemdat-goshenite, ganoksin-goshenite, igs-heliodor",
+  "folklore": "Goshenite's history is practical rather than legendary. Clear beryl was among the first materials used for lenses in Europe, cut into hand magnifiers and early eyeglasses. Geology.com notes that the German word for spectacles, Brille, may come from Beryll, the German name for beryl; this is a suggestion, not settled fact.\n\nColorless beryl has also long been used as a stand-in for other gems, foil-backed to imitate diamond or emerald. One reference traces its use as a substitute for colorless gems back to the first century AD.",
+  "folkloreCite": "geology-goshenite, gema-beryl-family, wikipedia-beryl, ganoksin-goshenite, gemdat-goshenite",
+  "faq": [
+    {
+      "question": "What is goshenite?",
+      "answer": "Colorless beryl: the same mineral as emerald and aquamarine, without a coloring element. It is named after Goshen, Massachusetts.",
+      "cite": "gema-beryl-family, gemdat-goshenite"
+    },
+    {
+      "question": "Is goshenite a diamond substitute?",
+      "answer": "It has been used as one, often with a foil backing in a closed setting. It has much less fire than diamond and is softer, so it is easy to tell apart with a little practice.",
+      "cite": "minerals-goshenite, gema-beryl-family, ganoksin-goshenite"
+    },
+    {
+      "question": "Is goshenite valuable?",
+      "answer": "Its value is low. It is plentiful and has no color to sell. Reliable per-carat prices are not well documented.",
+      "cite": "gemdat-goshenite, geology-goshenite"
+    },
+    {
+      "question": "Is goshenite treated?",
+      "answer": "Usually not. Colorless beryl can be irradiated to other colors, but it is then sold as another variety, not as goshenite.",
+      "cite": "minerals-goshenite, gemdat-goshenite"
+    },
+    {
+      "question": "Is goshenite found in Pakistan?",
+      "answer": "Yes. References name several places in Gilgit-Baltistan, including the Drot Valley in Astore district, the area near Dassu, and the Braldu area.",
+      "cite": "gemdat-goshenite, geology-goshenite, galleries-goshenite"
+    }
+  ],
+  "sources": [
+    { "key": "gema-beryl-family", "title": "Buying Guide: Which Gemstones Are In The Beryl Family?", "publisher": "Gem-A", "published": "August 2019", "url": "https://gem-a.com/gem-hub/gemstones-beryl-family-emerald-aquamarine/", "accessed": "2026-11-06T00:00:00.000Z" },
+    { "key": "gemdat-goshenite", "title": "Goshenite", "publisher": "Gemdat.org", "url": "https://www.gemdat.org/gem-7555.html", "accessed": "2026-11-06T00:00:00.000Z" },
+    { "key": "gemdat-beryl", "title": "Beryl", "publisher": "Gemdat.org", "url": "https://www.gemdat.org/gem-819.html", "accessed": "2026-11-06T00:00:00.000Z" },
+    { "key": "geology-goshenite", "title": "Goshenite (H. M. King)", "publisher": "Geology.com", "url": "https://geology.com/gemstones/goshenite/", "accessed": "2026-11-06T00:00:00.000Z" },
+    { "key": "minerals-goshenite", "title": "Goshenite", "publisher": "Minerals.net", "url": "https://www.minerals.net/gemstone/goshenite", "accessed": "2026-11-06T00:00:00.000Z" },
+    { "key": "galleries-goshenite", "title": "Goshenite, the colorless variety of beryl", "publisher": "Amethyst Galleries", "url": "https://galleries.com/minerals/gemstone/goshenit/goshenit.htm", "accessed": "2026-11-06T00:00:00.000Z" },
+    { "key": "ganoksin-goshenite", "title": "Goshenite – Transparent, Colorless Beryl (E. B. Anthony)", "publisher": "Ganoksin", "published": "Updated December 2016", "url": "https://www.ganoksin.com/article/goshenite-transparent-colorless-beryl", "accessed": "2026-11-06T00:00:00.000Z" },
+    { "key": "wikipedia-goshenite", "title": "Goshenite (gem)", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Goshenite_(gem)", "accessed": "2026-11-06T00:00:00.000Z" },
+    { "key": "wikipedia-beryl", "title": "Beryl", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Beryl", "accessed": "2026-11-06T00:00:00.000Z" },
+    { "key": "gia-gem-project-beryl", "title": "GIA's Gübelin Gem Project: Beryl", "publisher": "GIA", "url": "https://www.gia.edu/gia-gem-project-beryl", "accessed": "2026-11-06T00:00:00.000Z" },
+    { "key": "gia-treatment", "title": "Gemstone Treatments", "publisher": "GIA", "url": "https://www.gia.edu/gem-treatment", "accessed": "2026-11-06T00:00:00.000Z" },
+    { "key": "gia-topaz", "title": "Topaz (Gem Encyclopedia)", "publisher": "GIA", "url": "https://www.gia.edu/topaz", "accessed": "2026-11-06T00:00:00.000Z" },
+    { "key": "igs-heliodor", "title": "Heliodor Value, Price, and Jewelry Information (J. E. Arem)", "publisher": "International Gem Society", "published": "Updated July 2025", "url": "https://www.gemsociety.org/article/heliodor-golden-beryl-jewelry-gemstone-information/", "accessed": "2026-11-06T00:00:00.000Z" }
+  ],
+  "origins": [
+    { "slug": "united-states", "name": "United States", "kind": "country", "lat": 40, "lng": -100, "sources": ["https://en.wikipedia.org/wiki/Geography_of_the_United_States"] },
+    { "slug": "russia", "name": "Russia", "kind": "country", "lat": 60, "lng": 100, "sources": ["https://en.wikipedia.org/wiki/Geography_of_Russia"] },
+    { "slug": "brazil", "name": "Brazil", "kind": "country", "lat": -10, "lng": -55, "sources": ["https://en.wikipedia.org/wiki/Geography_of_Brazil"] },
+    { "slug": "minas-gerais", "name": "Minas Gerais", "kind": "region", "parent": "brazil", "lat": -19.8, "lng": -44, "sources": ["https://en.wikipedia.org/wiki/Minas_Gerais"] },
+    { "slug": "madagascar", "name": "Madagascar", "kind": "country", "lat": -20, "lng": 47, "sources": ["https://en.wikipedia.org/wiki/Geography_of_Madagascar"] }
+  ]
+}
