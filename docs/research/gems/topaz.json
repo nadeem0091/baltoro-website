@@ -1,0 +1,828 @@
+{
+  "gem": "topaz",
+  "title": "Topaz",
+  "summary": "Topaz is an aluminum fluorosilicate that grows in many colors, from colorless and yellow to orange, pink, red and blue. Nearly all strong blue topaz is colorless topaz that has been irradiated and heated, and it costs little. Natural pink, red and fine reddish orange stones are rare. Pakistan has two kinds of source: chromium-pink topaz from Katlang in Mardan district, and topaz crystals from the pegmatites of Gilgit-Baltistan.",
+  "glance": {
+    "family": "Topaz (its own mineral species)",
+    "colorRange": "Colorless, yellow, brown, orange, pink to red, purple, light blue and light green. Strong blue is almost always treated.",
+    "hardness": "8",
+    "birthstone": "November (with citrine). GIA's topaz page also names blue topaz for December; its December birthstone page does not.",
+    "anniversary": "4th (blue topaz); 23rd (Imperial topaz)",
+    "mainOrigins": "Brazil (Minas Gerais), Russia, Sri Lanka, Nigeria, Pakistan, the United States, Mexico and others",
+    "priceOverview": "Treated blue and colorless stones cost little. Fine Imperial and saturated pink stones cost hundreds to thousands of dollars per carat.",
+    "durability": "Hard enough to resist scratches, but it splits easily in one direction (perfect cleavage). Protect it from hard knocks, sudden heat and ultrasonic cleaners.",
+    "pakistan": "yes",
+    "pakistanNote": "Pink topaz from Ghundao Hill near Katlang, Mardan (Khyber Pakhtunkhwa), and topaz crystals from the Braldu, Shigar and Haramosh pegmatites of Gilgit-Baltistan.",
+    "cite": "gia-topaz, gia-november, gia-gubelin-1986, gemdat-topaz, gia-localities-2010, pgjdc, gia-care"
+  },
+  "about": "Topaz is a silicate of aluminum with fluorine and hydroxyl (OH) in its structure. It is a mineral species of its own, not a variety of another mineral. Its crystals are orthorhombic: long prisms, often grooved along their length, which is why many cut stones are long ovals and pears. Topaz is hard, at 8 on the Mohs scale, and takes a high, slightly slippery polish.\n\nThe name \"topaz\" has been used loosely for centuries. Yellow and brown quartz were once sold as topaz, and citrine was even called \"topaz quartz\". Some writers still say \"smoky topaz\" for brown quartz. Real topaz is heavier than quartz and has a higher refractive index, so a gemologist separates them easily.\n\n## Where the color comes from\n\nPure topaz is colorless, and colorless is the most common natural color. Every other color comes from something added. Chromium gives natural pink, red and violet to purple. Tiny defects in the crystal structure, called color centers, give yellow, brown and blue. Many orange stones from Brazil, including Imperial topaz, owe their color to both: a yellow color center together with chromium.\n\nBecause color centers can be created and destroyed, topaz responds strongly to treatment. Irradiation followed by heating turns colorless topaz blue. Heating some yellow or orange Brazilian stones removes the yellow and leaves the chromium pink. Some brown and sherry colors, natural or induced, can fade in strong light.\n\n## Cleavage: the one weakness\n\nTopaz has perfect cleavage in one direction, across the length of the crystal. A sharp blow along that plane can split a stone cleanly, and sudden temperature changes or strong pressure can crack it. GIA rates its toughness as poor for that reason. Cutters set the table about 15 degrees off the cleavage plane, and valuable stones are best set where they are protected.\n\n## How topaz forms\n\nMost gem topaz grows in granite pegmatites, the very coarse-grained rocks that also hold aquamarine and tourmaline. Some forms in fluorine-rich volcanic rhyolite, as in Utah and Mexico. The Imperial topaz of Ouro Preto, Brazil, comes from weathered veins of kaolinite clay. The pink topaz of Katlang, in Pakistan, is unusual: it grows in narrow calcite veins in recrystallized limestone.\n\n## Topaz and Pakistan\n\nPakistan has two quite different topaz sources. In Mardan district of Khyber Pakhtunkhwa, a small hill north of Katlang, called Ghundao Hill, produces pink topaz colored by chromium. GIA described it in 1986, when more than 70,000 carats of gem-quality pink material had been reported, along with larger amounts of reddish brown, tan and colorless crystals. GIA's birthstone guide names this area for its pink topaz.\n\nIn Gilgit-Baltistan, topaz grows in the pegmatites of the Braldu and Shigar valleys, around Dassu, and in the Haramosh range and the Indus valley. GIA's survey of gem localities active in 2000–2010 lists more than twenty named workings there. The government's Pakistan Gems and Jewellery Development Company lists golden and white topaz from these areas. In 2018 GIA described light brown topaz crystals from the Shigar Valley with tiny orange microlite crystals inside, a sign of a lithium-rich pegmatite.",
+  "colorNotes": "Color drives the value of topaz more than anything else. The rarest and most valuable colors are red, pink and fine reddish orange. GIA reports that red makes up less than half of one percent of facet-grade material found. Below them come orange and yellow. Brown and colorless topaz are worth little.\n\nBlue is a special case. Natural strong blue is very rare, but treated blue is everywhere, so blue topaz is one of the least expensive colored gems. The trade sells it in three main shades: Sky Blue (light aqua), Swiss Blue (medium bright blue) and London Blue (dark, slightly grayish blue). The names describe treated color, not where the stone came from.\n\n\"Imperial\" and \"precious\" are trade names, and there is no official standard for either. GIA describes Imperial topaz as medium reddish orange to orange-red and says many dealers use the name only when the stone shows a reddish color in one direction. The Ouro Preto trade, by contrast, sells all its yellow, orange, pink and red colors as Imperial. \"Precious topaz\" was coined to set yellow and sherry topaz apart from cheaper citrine and smoky quartz. When the name matters to the price, ask the seller to describe the color, and ask whether it has been treated.",
+  "aboutCite": "gia-topaz, gia-description, gia-quality, gia-buyers-guide, gemdat-topaz, igs-info, gia-care, gia-gubelin-1986, jan-1979, gia-november, gia-localities-2010, pgjdc, gia-shigar-2018, gia-sauer-1996, gia-keller-1983, gia-nassau-1985, webmineral-topaz, natjeweler-2015, harvard-mgmh-slp, wikipedia-topaz-mountain",
+  "properties": {
+    "formula": "Al2SiO4(F,OH)2",
+    "crystalSystem": "Orthorhombic; long prisms, often grooved along their length",
+    "hardness": "8",
+    "toughness": "Poor, because of the perfect cleavage (GIA)",
+    "refractiveIndex": "1.606–1.649 (references differ; GIA gives 1.619–1.627; Ouro Preto stones about 1.63–1.64)",
+    "birefringence": "0.008–0.011",
+    "specificGravity": "3.49–3.57 (GIA gives 3.53; pink and Ouro Preto stones lower, colorless and blue higher)",
+    "luster": "Vitreous",
+    "cleavage": "Perfect, basal, in one direction",
+    "fracture": "Conchoidal to uneven",
+    "pleochroism": "Distinct in pink, red, orange and violet stones; weak in yellow, blue and green",
+    "fluorescence": "Usually weak: blue and colorless inert to weak yellowish green; sherry, golden and pink often orange-yellow under long-wave UV",
+    "phenomena": "Not well documented",
+    "cite": "gia-topaz, gemdat-topaz, igs-info, webmineral-topaz, gia-care, gia-keller-1983, gia-sauer-1996"
+  },
+  "types": [
+    {
+      "name": "Imperial topaz",
+      "gemType": "imperial-topaz",
+      "description": "Imperial topaz is the most famous and most debated name in topaz. GIA describes it as a medium reddish orange to orange-red, and notes that many dealers use the name only when the stone shows a reddish color in one direction. GIA's buying guide states plainly that there is no official standard: some dealers apply the name to orange through red to purple, others only to certain saturated shades. The Ouro Preto trade itself sells every color from its mines as \"Imperial\", from light yellow and orange to pink and \"sherry\" red.\n\nThe classic source is a small district just west of the colonial city of Ouro Preto, in Minas Gerais, Brazil. The Portuguese royal court celebrated the discovery of topaz there in 1768. Its main mines have been Capão (once Capão do Lana) and Vermelhão. Unlike most topaz, which grows in pegmatites, the Ouro Preto crystals lie in kaolinite clay veins in deeply weathered rock. GIA reported in 1996 that only 1–2% of the topaz recovered at Capão was of faceting quality. In 2016 GIA quoted dealers who said there was no large-scale mining in the area at that time.\n\nThe color comes from a yellow color center combined with chromium. Heating removes the yellow, so some orange Ouro Preto stones turn pink when heated. The most sought-after colors, \"sherry\" red and saturated pink, are also the rarest. Price per carat rises steeply with size.\n\nWhere the name itself comes from is uncertain. GIA gives two accounts: a nineteenth-century Russian story in which the finest Ural Mountains topaz was reserved for the czar's family, and an 1881 gift of topaz to Brazil's Emperor Pedro II.",
+      "colors": "Orange, reddish orange, orange-red, sherry red; sometimes pink",
+      "tellApart": "Look for orange with a red tone, and check for a reddish color when the stone is turned. A laboratory report can confirm that the stone is topaz and state any detectable treatment. Ask whether the seller uses \"Imperial\" for any orange topaz or only for reddish stones.",
+      "rarity": "Rare; red is under half a percent of facet-grade material",
+      "cite": "gia-description, gia-quality, gia-buyers-guide, gia-sauer-1996, gia-keller-1983, gia-imperial-flame-2016, gemdat-topaz, gia-november, gia-lore"
+    },
+    {
+      "name": "Golden and sherry topaz",
+      "gemType": "sherry-topaz",
+      "description": "Sherry topaz is named after sherry wine. GIA describes it as yellowish brown or brownish yellow to orange. Stones in this range are often called \"precious topaz\", a name meant to set them apart from citrine and smoky quartz, which look similar and cost less. Golden and yellow topaz without the red tones of Imperial topaz is more plentiful and less valuable.\n\nThese colors come from color centers, so some of them are not stable. GIA warns that long exposure to heat or sunlight can fade yellow-to-brown, reddish brown and dark brown topaz. The sherry crystals of the Thomas Range in Utah, which grow in volcanic rhyolite, are known for losing their color in sunlight. Mexican topaz from the rhyolites of San Luis Potosí ranges from golden yellow through orange and brown. Brown color can also be produced by irradiation, and that color may fade.\n\nIn Pakistan, the government's gem company lists golden topaz from Dassu, Testun, Goyungo and other Shigar-area sites in Baltistan. A 2023 report quoting the Geological Survey of Pakistan describes Pakistani topaz as ranging from colorless to slightly yellow and deep sherry.",
+      "colors": "Yellow, golden, yellowish brown to orange",
+      "tellApart": "Separate it from citrine and smoky quartz, which are lighter and have a lower refractive index; a gemologist can test this quickly. Ask whether the color has been tested for stability to light.",
+      "rarity": "Fairly common in yellow and brown; fine saturated sherry uncommon",
+      "cite": "gia-description, gia-quality, gia-care, igs-info, wikipedia-topaz-mountain, harvard-mgmh-slp, gemdat-topaz, pgjdc, inp-2023, gia-citrine"
+    },
+    {
+      "name": "Pink topaz",
+      "gemType": "pink-topaz",
+      "description": "Natural pink topaz is colored by chromium. It is one of the rarest topaz colors, and GIA says the finest pinks and purples can rival fancy sapphires. GIA's buying guide names a vivid purplish pink as the rarest color of all.\n\nPakistan is one of the few natural sources. A small hill of recrystallized limestone north of Katlang, in Mardan district, Khyber Pakhtunkhwa, produces pink crystals in narrow calcite veins. GIA's 1986 study (Gübelin, Graziani and Kazmi) found crystals up to 3 cm long and reported more than 70,000 carats of gem-quality pink material to that date, with chromium as the main coloring element. A 1979 note by M. Qasim Jan of the University of Peshawar had already described colorless, purple and pink topaz in calcite veins near Katlang, with most crystals broken. The locality is known as Ghundao Hill. IGS notes that Pakistani pink stones over 5 carats are rare. Russia's Sanarka River in the Urals is another historic source of pink topaz.\n\nMuch pink topaz on the market is heated. Some orange and brownish yellow Brazilian topaz turns pink when heated, because heat removes the yellow color center and leaves the chromium pink. The pink is stable, and heated and natural pink are generally hard to tell apart. GIA's 1996 tests found that heated pink stones fluoresced more strongly under short-wave ultraviolet light, but called this result preliminary. Pink colors can also be produced by irradiation, and those may fade.",
+      "colors": "Light pink to saturated pink and purplish pink",
+      "tellApart": "Ask whether the stone is heated, and expect \"not known\" unless a laboratory has examined it. Colored coatings exist on colorless topaz: look for wear at facet edges, or ask for a laboratory report.",
+      "rarity": "Rare in fine, saturated colors; large stones especially",
+      "cite": "gia-gubelin-1986, jan-1979, gemdat-topaz, gia-localities-2010, gia-november, igs-info, gia-sauer-1996, gia-keller-1983, gia-description, gia-buyers-guide, pala-hughes"
+    },
+    {
+      "name": "Blue topaz",
+      "gemType": "blue-topaz",
+      "description": "Blue topaz is the most familiar topaz today, and nearly all of it is treated. Natural strong blue is very rare. Colorless topaz is irradiated, which usually turns it yellow to brown, and then heated to a stable blue. This treated blue became a mass-market gem in the 1970s. The result is permanent and stable to light, and routine gemological tests cannot prove whether a blue is natural or treated.\n\nThe main trade shades are Sky Blue, Swiss Blue and London Blue. They differ by the radiation used. Electron beams from linear accelerators give lighter blues and need heating afterward. Neutrons in a nuclear reactor give the most intense colors, including the dark London Blue, but can leave the stone slightly radioactive for a time. Gamma rays leave no residual radioactivity but give weaker color.\n\nFor that reason the United States regulates the first distribution of reactor- and accelerator-treated stones. The first U.S. distributor needs a Nuclear Regulatory Commission license, holds the stones until their activity decays (often a couple of months, sometimes much longer), and tests them against federal limits. Jewelers and buyers who receive stones from a licensed distributor need no license. The NRC says it has no reason to believe that wearing irradiated gems is harmful. A GIA study of neutron-treated topaz found most samples safe 95 days after treatment, but some needed several years.\n\nNatural light blue topaz does occur, in pegmatites in Nigeria, Sri Lanka, Russia and Texas. Texas made blue topaz from Mason County its state gem in 1969. Treated blue topaz is cheap because treatment is easy and supply is large.",
+      "colors": "Sky Blue (light aqua), Swiss Blue (medium bright blue), London Blue (dark, grayish blue)",
+      "tellApart": "Assume a strong blue is treated. It is heavier than aquamarine (specific gravity about 3.5 against 2.7), which a gemologist can test. Buy from sellers who state the treatment.",
+      "rarity": "Treated blue very common; natural strong blue very rare",
+      "cite": "gia-quality, gia-description, gia-topaz, gia-nassau-1985, jck-2007, nrc-backgrounder, nrc-gl-88-04, gia-zhang-2011, natjeweler-2015, wikipedia-irradiation, igs-info, gia-texas-2023, gia-aquamarine"
+    },
+    {
+      "name": "Colorless topaz",
+      "gemType": "colorless-topaz",
+      "description": "Colorless topaz, often sold as \"white topaz\", is the most common natural color. It is bright and clean, and it is used as an affordable white gem in jewelry. It is also the starting material for almost all blue topaz and for coated \"mystic\" topaz, so demand from treaters affects its supply. A 2015 trade report said white topaz rough had become harder to find and much more expensive after mines closed during the recession, though cut colorless topaz is still among the cheapest colored gems.\n\nMost topaz from Texas is colorless; a GIA study of Mason County stones found almost half the samples colorless. In Pakistan, the government's gem company lists white topaz from the Gilgit, Hunza and Shigar areas.\n\nLike any topaz, it has a perfect cleavage, so protective settings suit rings worn every day.",
+      "colors": "Colorless",
+      "tellApart": "Colorless topaz is often confused with quartz and other white gems. A refractometer or a laboratory separates them.",
+      "rarity": "Common",
+      "cite": "gia-description, gia-quality, natjeweler-2015, gia-texas-2023, pgjdc, igs-info, gia-care"
+    }
+  ],
+  "localitiesIntro": "Topaz is found on every inhabited continent. Most gem topaz grows in granite pegmatites; some forms in volcanic rhyolite, and the Imperial topaz of Brazil comes from weathered clay veins. GIA's survey of gem localities active in 2000–2010 lists topaz in more than twenty countries. Brazil, especially Minas Gerais, is the most important source of fine topaz. Russia's Ural Mountains were the leading source in the nineteenth century.\n\nPakistan has both a rare pink source, at Katlang in Mardan district, and many pegmatite workings in Gilgit-Baltistan. Origin matters less to the price of topaz than color does: GIA notes that color, not country, decides value.",
+  "localities": [
+    {
+      "origin": "khyber-pakhtunkhwa",
+      "country": "Pakistan",
+      "region": "Khyber Pakhtunkhwa",
+      "locality": "Ghundao Hill, Katlang, Mardan district",
+      "produces": "Pink topaz colored by chromium, in narrow calcite veins in recrystallized limestone; crystals up to about 3 cm. Also colorless, purple, tan and reddish brown topaz. More than 70,000 carats of gem-quality pink had been reported by 1986.",
+      "activity": "unknown",
+      "reputation": "Named by GIA as Pakistan's pink topaz source",
+      "cite": "gia-gubelin-1986, jan-1979, gemdat-topaz, gia-localities-2010, gia-november, igs-info, pgjdc"
+    },
+    {
+      "origin": "braldu",
+      "country": "Pakistan",
+      "region": "Gilgit-Baltistan",
+      "locality": "Braldu Valley, with Dassu",
+      "produces": "Topaz from pegmatites at many named workings, including Apo Ali Gun, Baha, Chhappu, Dassu, Foljo, Goyungo and Nyet. Golden topaz is listed from Dassu, Testun and Goyungo.",
+      "activity": "unknown",
+      "reputation": null,
+      "cite": "gia-localities-2010, gemdat-topaz, pgjdc, inp-2023"
+    },
+    {
+      "origin": "shigar-valley",
+      "country": "Pakistan",
+      "region": "Gilgit-Baltistan",
+      "locality": "Shigar Valley (Haiderabad, Mungo, Yuno)",
+      "produces": "Topaz crystals from pegmatites; light brown crystals up to about 2 cm with orange microlite inclusions were described in 2018.",
+      "activity": "unknown",
+      "reputation": null,
+      "cite": "gia-localities-2010, gemdat-topaz, gia-shigar-2018, pgjdc"
+    },
+    {
+      "origin": "haramosh",
+      "country": "Pakistan",
+      "region": "Gilgit-Baltistan",
+      "locality": "Haramosh range (Shengus, Sabsar, Chamachhu)",
+      "produces": "Topaz from the pegmatites of the Haramosh range, along the Skardu road.",
+      "activity": "unknown",
+      "reputation": null,
+      "cite": "gia-localities-2010, gemdat-topaz, pgjdc, inp-2023"
+    },
+    {
+      "origin": "hunza",
+      "country": "Pakistan",
+      "region": "Gilgit-Baltistan",
+      "locality": "Hunza Valley (Hassanabad)",
+      "produces": "Golden and white topaz are listed from the Hunza area.",
+      "activity": "unknown",
+      "reputation": null,
+      "cite": "gia-localities-2010, pgjdc"
+    },
+    {
+      "origin": "gilgit-baltistan",
+      "country": "Pakistan",
+      "region": "Gilgit-Baltistan",
+      "locality": "Indus valley and Astore sites (Drot, Bulochi, Sassi, Ishkapal)",
+      "produces": "Topaz from pegmatites at several other Gilgit-Baltistan workings. Detail on color and quality is not well documented.",
+      "activity": "unknown",
+      "reputation": null,
+      "cite": "gia-localities-2010, gemdat-topaz"
+    },
+    {
+      "origin": "minas-gerais",
+      "country": "Brazil",
+      "region": "Minas Gerais",
+      "locality": "Ouro Preto district (Capão, Vermelhão, Antônio Pereira, Boa Vista)",
+      "produces": "Imperial topaz: orangy yellow, orange, pink, reddish orange and \"sherry\" red, from kaolinite veins in weathered rock. Only 1–2% of the topaz recovered at Capão in the 1990s was facet grade.",
+      "activity": "unknown",
+      "reputation": "The classic source of Imperial topaz, known since 1768",
+      "cite": "gia-description, gia-sauer-1996, gia-keller-1983, gia-imperial-flame-2016, gia-localities-2010, gemdat-topaz"
+    },
+    {
+      "origin": "brazil",
+      "country": "Brazil",
+      "region": "Minas Gerais pegmatites; Rondônia",
+      "locality": "Marambaia, Pedra Azul, Medina, Virgem da Lapa; Massangana",
+      "produces": "Colorless, pale yellow and pale blue topaz from pegmatites, including very large crystals. GIA notes a transparent Minas Gerais crystal of about 271 kg.",
+      "activity": "unknown",
+      "reputation": "Brazil is the main source of gem topaz",
+      "cite": "gia-localities-2010, gemdat-topaz, igs-info, gia-topaz, gia-november"
+    },
+    {
+      "origin": "russia",
+      "country": "Russia",
+      "region": "Urals and Transbaikalia",
+      "locality": "Murzinka, Alabashka, Sanarka and Kamenka rivers; Sherlova Gora",
+      "produces": "Blue topaz, some green and magenta, and pink from the Sanarka area. The Urals were the leading source in the nineteenth century.",
+      "activity": "historic",
+      "reputation": "Historic source of fine topaz",
+      "cite": "gia-localities-2010, gemdat-topaz, igs-info, gia-lore, gia-november"
+    },
+    {
+      "origin": "sri-lanka",
+      "country": "Sri Lanka",
+      "region": "Sabaragamuwa and Central",
+      "locality": "Ratnapura, Balangoda, Rattota, Elahera",
+      "produces": "Colorless, yellow and light blue topaz from the gem gravels.",
+      "activity": "unknown",
+      "reputation": null,
+      "cite": "gia-localities-2010, gemdat-topaz, igs-info"
+    },
+    {
+      "origin": "nigeria",
+      "country": "Nigeria",
+      "region": "Plateau, Bauchi, Nassarawa",
+      "locality": "Jos area and others",
+      "produces": "Blue and colorless topaz crystals.",
+      "activity": "unknown",
+      "reputation": null,
+      "cite": "gia-localities-2010, igs-info, gia-november"
+    },
+    {
+      "origin": "united-states",
+      "country": "United States",
+      "region": "Texas",
+      "locality": "Mason County (Llano Uplift)",
+      "produces": "Mostly colorless and light blue topaz from granite-related pegmatites, mined from stream gravels; blue Texas topaz has been the state gem since 1969.",
+      "activity": "unknown",
+      "reputation": "Source of natural light blue topaz",
+      "cite": "gia-texas-2023, gia-topaz"
+    },
+    {
+      "country": "United States",
+      "region": "Utah",
+      "locality": "Thomas Range (Topaz Mountain), Juab County",
+      "produces": "Sherry-colored crystals in cavities in rhyolite. The color fades in sunlight.",
+      "activity": "unknown",
+      "reputation": null,
+      "cite": "igs-info, gemdat-topaz, wikipedia-topaz-mountain"
+    },
+    {
+      "country": "United States",
+      "region": "California and Colorado",
+      "locality": "Little Three mine, Ramona; Topaz Mountain, Park County",
+      "produces": "Topaz from pegmatites.",
+      "activity": "unknown",
+      "reputation": null,
+      "cite": "gia-localities-2010, gemdat-topaz"
+    },
+    {
+      "origin": "mexico",
+      "country": "Mexico",
+      "region": "San Luis Potosí",
+      "locality": "Cerro El Gato, Cerro Silva, Cerro El Lobo",
+      "produces": "Golden yellow, orange, sherry and brown crystals, and some colorless, from fluorine-rich rhyolite.",
+      "activity": "unknown",
+      "reputation": null,
+      "cite": "igs-info, harvard-mgmh-slp, gia-november"
+    },
+    {
+      "origin": "madagascar",
+      "country": "Madagascar",
+      "region": "Antananarivo, Antsiranana, Fianarantsoa",
+      "locality": "Faratsiho, Andapa, Ilakaka",
+      "produces": "Topaz from several districts.",
+      "activity": "unknown",
+      "reputation": null,
+      "cite": "gia-localities-2010, gia-november"
+    },
+    {
+      "country": "Namibia",
+      "region": "Erongo",
+      "locality": "Klein Spitzkoppe",
+      "produces": "Topaz crystals from the Erongo region.",
+      "activity": "unknown",
+      "reputation": null,
+      "cite": "gia-localities-2010, gia-november"
+    },
+    {
+      "country": "Myanmar",
+      "region": "Mandalay and Shan",
+      "locality": "Mogok, Kume",
+      "produces": "Topaz from the Mogok area and Shan State.",
+      "activity": "unknown",
+      "reputation": null,
+      "cite": "gia-localities-2010, gia-november"
+    }
+  ],
+  "priceFactors": "Color sets the price of topaz. Red, pink and fine reddish orange are the rare, costly colors. Orange and yellow come next. Brown, colorless and treated blue are the least expensive.\n\nSize works differently for different colors. GIA notes that the price per carat of Imperial topaz rises sharply as size increases, while that of blue topaz rises very little. Fine pink and red stones over 5 carats are scarce, and so are fine orange stones over 20 carats. Small topaz of any common color is inexpensive.\n\nTreatment matters a great deal. Treated blue topaz first sold for $20 to $40 per carat, but GIA reports that oversupply pushed wholesale prices down to a few dollars or less per carat. Among the blues, Sky Blue costs less than Swiss and London Blue, which take longer to treat. Heated pink usually cannot be told from natural pink, so a premium for natural color needs a laboratory's support.\n\nSeveral figures are not in the table because they come from only one source or are old. An older Pala International buying guide (undated) gave rich orange topaz over 10 carats at more than $1,000 per carat, rich pink or red at up to $3,500 per carat at retail, and colorless topaz at under $8 per carat. One Bonhams sale in 2021 sold a 12.8 ct Brazilian \"reddish sherry\" topaz for about $48 per carat and a 1.39 ct pink \"Imperial\" for about $92 per carat. Prices for rough are not well documented. We found no public price data for Pakistani topaz, including Katlang pink.",
+  "prices": [
+    {
+      "type": "Treated blue (Sky, Swiss, London)",
+      "origin": "Any",
+      "tier": "commercial",
+      "sizeBand": "any",
+      "treatment": "treated",
+      "low": 6,
+      "high": 50,
+      "currency": "USD",
+      "unit": "carat",
+      "market": "retail",
+      "asOf": "2026-11-01T00:00:00.000Z",
+      "confidence": "low",
+      "note": "A dealer's retail guide; a 144 ct Swiss blue sold at auction in 2020 for about $18/ct; a guide first published in 1984 gives about $25/ct. GIA reports wholesale at a few dollars or less.",
+      "cite": "gemselect-prices, bonhams-2020-blue, pala-hughes, gia-quality"
+    },
+    {
+      "type": "Imperial (orange to reddish orange)",
+      "origin": "Brazil",
+      "tier": "fine",
+      "sizeBand": "any",
+      "treatment": "either",
+      "low": 200,
+      "high": 1800,
+      "currency": "USD",
+      "unit": "carat",
+      "market": "retail",
+      "asOf": "2026-11-01T00:00:00.000Z",
+      "confidence": "low",
+      "note": "Asking-price guides and a trade article, not sales; two of the guides give the same figures. Two mixed auction lots (2010 and 2022) fit inside the range. Price climbs steeply with size and red color.",
+      "cite": "katerinaperez-2023, gemselect-prices, rockchasing-prices, pala-hughes, bonhams-2010, bonhams-2022, gia-buyers-guide"
+    },
+    {
+      "type": "Saturated pink",
+      "origin": "Brazil",
+      "tier": "fine",
+      "sizeBand": "5-10",
+      "treatment": "unknown",
+      "low": 1250,
+      "high": 1900,
+      "currency": "USD",
+      "unit": "carat",
+      "market": "retail",
+      "asOf": "2026-11-01T00:00:00.000Z",
+      "confidence": "low",
+      "note": "Two auction results, with buyer's premium: a 2015 pair of 11.70 ct (about $1,280/ct) and a 2016 stone of 8.61 ct (about $1,890/ct). Treatment not stated. A guide first published in 1984 gives up to $3,500/ct for rich pink.",
+      "cite": "bonhams-2015, bonhams-2016, pala-hughes"
+    }
+  ],
+  "treatmentsIntro": "Topaz is one of the most treated gems. Almost all strong blue topaz is colorless topaz that was irradiated and then heated. Many pink stones are heated orange or yellow topaz. Coatings add pink, rainbow and other colors to colorless stones. Some of these treatments are permanent and some are not, and the permanent ones usually cannot be detected with routine tests. BALTORO states the treatment of every stone: treated, untreated, or not known.",
+  "treatments": [
+    {
+      "treatment": "Irradiation and heating (blue)",
+      "prevalence": "common",
+      "stability": "Permanent and stable to light",
+      "detection": "Not by routine gemological tests; assume strong blue is treated",
+      "valueEffect": "Made blue topaz a low-priced mass-market gem",
+      "care": "Normal topaz care; reactor-treated stones are tested for residual radioactivity before first sale in the United States",
+      "cite": "gia-nassau-1985, gia-quality, igs-info, gemdat-topaz, jck-2007, nrc-backgrounder"
+    },
+    {
+      "treatment": "Heating (pink from orange or yellow)",
+      "prevalence": "common",
+      "stability": "Stable to light and further heat",
+      "detection": "Generally not detectable; short-wave fluorescence may help (preliminary)",
+      "valueEffect": "Natural pink needs a laboratory's support to earn a premium",
+      "care": "Heating can crack stones with liquid inclusions; normal care after that",
+      "cite": "gia-sauer-1996, gia-keller-1983, igs-info"
+    },
+    {
+      "treatment": "Irradiation alone (yellow, brown, orange)",
+      "prevalence": "unknown",
+      "stability": "Often unstable: can fade in daylight or mild heat",
+      "detection": "Fading tests; dealers in Rio expose samples to light",
+      "valueEffect": "Unstable color lowers value; it should not be sold as Imperial",
+      "care": "Keep out of strong sunlight and heat",
+      "cite": "gia-keller-1983, gemdat-topaz, gia-care"
+    },
+    {
+      "treatment": "Surface coating and diffusion (\"mystic\" and other colors)",
+      "prevalence": "occasional",
+      "stability": "Coatings scratch and wear off with abrasion",
+      "detection": "Usually visible with magnification or immersion",
+      "valueEffect": "Low; priced as treated colorless topaz",
+      "care": "Mild soap and water only; no abrasive cleaners or buffing wheels",
+      "cite": "gia-coating-2008, igs-info, igs-vapor, gia-care, gia-november, gemdat-topaz"
+    }
+  ],
+  "imitations": [
+    {
+      "name": "Citrine and smoky quartz",
+      "kind": "lookalike",
+      "howToTell": "The classic confusion: yellow and brown quartz were long sold as \"topaz\", and names like \"smoky topaz\" and \"topaz quartz\" still appear. Quartz is lighter (specific gravity about 2.66 against about 3.53) and has a lower refractive index (about 1.54–1.55 against about 1.62). A gemologist separates them quickly.",
+      "cite": "gia-description, gia-buyers-guide, gia-citrine, gia-topaz"
+    },
+    {
+      "name": "Aquamarine",
+      "kind": "lookalike",
+      "howToTell": "Light blue aquamarine and treated blue topaz look alike. Topaz is much heavier (about 3.5 against 2.7) and has a higher refractive index. Fine aquamarine sells for far more than treated blue topaz of the same look.",
+      "cite": "gia-aquamarine, gia-aquamarine-facts, gia-topaz"
+    },
+    {
+      "name": "Coated colorless topaz",
+      "kind": "simulant",
+      "howToTell": "Colorless topaz with a thin colored or rainbow film can imitate other colors. Look for scratches and worn color along facet edges; immersion or a laboratory confirms it.",
+      "cite": "igs-info, gia-coating-2008, gia-november"
+    }
+  ],
+  "quality": "## Color\n\nJudge color first, face up, in daylight or neutral white light. For warm colors, look for red: the more a stone moves from yellow toward reddish orange, pink and red, the rarer it is. Brown tones lower the value. For blue, the shade is a matter of taste; London Blue, Swiss Blue and Sky Blue are all treated colors.\n\n## Clarity\n\nMost faceted topaz, especially blue, colorless and yellow, is free of visible inclusions, so you can expect a clean stone in those colors. Imperial and pink stones show inclusions more often and can still be valuable.\n\n## Cut\n\nTopaz crystals are long, so long ovals and pears are common and save weight. Emerald cuts suit strongly colored rough. The stone should be cut so that the color spreads evenly across the face.\n\n## Size\n\nLarge clean topaz is easy to find in blue and colorless, and its price per carat hardly rises with size. Fine pink and red over 5 carats, and fine orange over 20 carats, are scarce, and their price per carat climbs steeply.\n\n## Questions to ask\n\n- Is the color natural, heated, irradiated or coated? Expect \"treated\" for strong blue.\n- If it is sold as \"Imperial\" or \"precious\", which color does the seller mean by that name?\n- For pink, is there a laboratory report? Heated and natural pink usually look the same.\n- Is a brown or sherry color stable in light?\n- For a ring, is the setting protective? Ask where the cleavage lies.",
+  "qualityCite": "gia-quality, gia-buyers-guide, gia-description, pala-hughes, igs-info, gia-sauer-1996, gia-care",
+  "care": "Topaz is 8 on the Mohs scale, harder than quartz, so it resists everyday scratches. Its weakness is cleavage: a hard blow in the wrong direction can split it, and sudden temperature changes or strong pressure can crack it. Choose protective settings for rings worn every day, or wear valuable stones in pendants, earrings and pins.\n\n- Clean with warm soapy water and a soft brush.\n- Do not use ultrasonic or steam cleaners. Vibration and heat can split the stone along its cleavage.\n- Keep it away from high heat and sudden temperature changes. Ask the jeweler to remove the stone before repairs with a torch.\n- Topaz is affected only very slightly by chemicals.\n- Yellow, brown and sherry topaz can fade with long exposure to heat or sunlight. Treated blue is stable to light.\n- Coated (\"mystic\") topaz: mild soap only. Abrasive cleaners and buffing wheels remove the coating.",
+  "careCite": "gia-care, gia-november, igs-info, gia-nassau-1985, gia-citrine",
+  "folklore": "Most authorities trace the name to Topazios, the old Greek name for a small Red Sea island now called Zabargad. The island never produced topaz. It was a source of peridot, which was confused with topaz before modern mineralogy. Some scholars link the name instead to a Sanskrit word for fire.\n\nIn legend, the ancient Greeks believed topaz gave them strength. In Renaissance Europe it was said to break magic spells and calm anger. In India, many believed that topaz worn above the heart brought long life, beauty and intelligence. These are stories from history, not properties of the stone.\n\n## History\n\nThe Portuguese royal court in Lisbon celebrated the official discovery of topaz near Ouro Preto, Brazil, in 1768. Earlier records, from 1751, mention \"Brazilian rubies\" from the same area. In the nineteenth century, Russia's Ural Mountains were the leading source of topaz. GIA records two stories for the name \"Imperial\": that the finest Russian topaz was reserved for the czar's family, or that it honors an 1881 gift to Brazil's Emperor Pedro II.\n\n## Famous stones\n\n- **The Blaze.** A 97.45 ct Imperial topaz in the Field Museum of Natural History, Chicago.\n- **Museum Imperials.** GIA noted in 1983 a 129 ct Imperial topaz at the Smithsonian Institution and a 71 ct red Imperial at the American Museum of Natural History.\n- **The Imperial Flame.** A 332.24 ct freeform Imperial topaz carved in Germany from a 615 ct Ouro Preto crystal, shown in Tucson in 2016.\n- **A giant crystal.** GIA records a transparent topaz crystal from Minas Gerais of about 271 kg (596 lb).\n- **The Texas crystal.** A 925 ct crystal sat on the Texas governor's desk in 1969, when blue topaz became the state gem. It is now at the University of Texas at Austin.",
+  "folkloreCite": "gia-lore, gia-keller-1983, gia-sauer-1996, gia-imperial-flame-2016, gia-topaz, gia-november",
+  "faq": [
+    {
+      "question": "Is blue topaz natural?",
+      "answer": "Almost never. Nearly all strong blue topaz is colorless topaz that was irradiated and then heated. The color is permanent and stable to light. Natural light blue topaz exists, but strong natural blue is very rare.",
+      "cite": "gia-description, gia-quality, gia-nassau-1985"
+    },
+    {
+      "question": "Is topaz expensive?",
+      "answer": "It depends on the color. Treated blue and colorless topaz cost little. Fine Imperial and saturated pink topaz cost hundreds of dollars per carat, and the best large pink stones have sold at auction for well over a thousand dollars per carat. Brown and sherry stones usually cost far less.",
+      "cite": "gia-quality, bonhams-2015, bonhams-2016, bonhams-2021, katerinaperez-2023"
+    },
+    {
+      "question": "Is irradiated blue topaz safe to wear?",
+      "answer": "Yes. In the United States, the first distributor must hold a Nuclear Regulatory Commission license, hold the stones until any radioactivity decays, and test them against federal limits before they are sold. The NRC says it has no reason to believe that wearing irradiated gems is harmful.",
+      "cite": "nrc-backgrounder, nrc-gl-88-04, gia-zhang-2011"
+    },
+    {
+      "question": "What is Imperial topaz?",
+      "answer": "A trade name for the rare reddish orange to orange-red topaz from Ouro Preto, Brazil. There is no official standard: some dealers use it only for stones that show red, while the Ouro Preto trade uses it for all its warm colors. Ask the seller what color the name describes.",
+      "cite": "gia-description, gia-buyers-guide, gia-sauer-1996"
+    },
+    {
+      "question": "Is topaz found in Pakistan?",
+      "answer": "Yes. Pink topaz colored by chromium comes from Ghundao Hill near Katlang, in Mardan district, Khyber Pakhtunkhwa. Topaz crystals also come from the pegmatites of the Braldu, Shigar and Haramosh areas of Gilgit-Baltistan.",
+      "cite": "gia-gubelin-1986, gia-november, gia-localities-2010, gemdat-topaz, pgjdc"
+    },
+    {
+      "question": "Why is topaz fragile if it is so hard?",
+      "answer": "Hardness measures scratch resistance. Topaz is hard (8), but it has a perfect cleavage, so a sharp knock can split it along one plane. Protective settings and gentle cleaning prevent most damage.",
+      "cite": "gia-care, igs-info"
+    },
+    {
+      "question": "Can I clean topaz in an ultrasonic cleaner?",
+      "answer": "No. Vibration and heat can split topaz along its cleavage. Use warm soapy water and a soft brush. Coated topaz needs mild soap only.",
+      "cite": "gia-care, igs-info"
+    },
+    {
+      "question": "Will my topaz fade?",
+      "answer": "Treated blue topaz is stable to light. Some yellow, brown and sherry topaz can fade with long exposure to heat or sunlight, and colors produced by irradiation alone may fade quickly. Store brown and sherry stones away from strong sun.",
+      "cite": "gia-care, gia-nassau-1985, gia-keller-1983"
+    },
+    {
+      "question": "Is \"smoky topaz\" real topaz?",
+      "answer": "No. \"Smoky topaz\" is an old name for brown quartz, and citrine was once called \"topaz quartz\". Real topaz is heavier and has a higher refractive index, so a gemologist can tell them apart.",
+      "cite": "gia-buyers-guide, gia-description, gia-citrine"
+    },
+    {
+      "question": "Which birthstone and anniversary is topaz?",
+      "answer": "Topaz shares November with citrine. GIA's topaz page also lists blue topaz for December, though GIA's December birthstone page does not. Blue topaz is the gem of the 4th wedding anniversary and Imperial topaz of the 23rd.",
+      "cite": "gia-topaz, gia-november, gia-december"
+    }
+  ],
+  "sources": [
+    {
+      "key": "gia-topaz",
+      "title": "Topaz (Gem Encyclopedia)",
+      "publisher": "GIA",
+      "url": "https://www.gia.edu/topaz",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gia-description",
+      "title": "Topaz Description",
+      "publisher": "GIA",
+      "url": "https://www.gia.edu/topaz-description",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gia-quality",
+      "title": "Topaz Quality Factors",
+      "publisher": "GIA",
+      "url": "https://www.gia.edu/topaz-quality-factor",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gia-lore",
+      "title": "Topaz History and Lore",
+      "publisher": "GIA",
+      "url": "https://www.gia.edu/topaz-history-lore",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gia-care",
+      "title": "Topaz Care and Cleaning Guide",
+      "publisher": "GIA",
+      "url": "https://www.gia.edu/topaz-care-cleaning",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gia-buyers-guide",
+      "title": "Topaz Buyer's Guide",
+      "publisher": "GIA",
+      "url": "https://gia.edu/topaz/buyers-guide",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gia-november",
+      "title": "November Birthstones",
+      "publisher": "GIA",
+      "url": "https://www.gia.edu/birthstones/november-birthstones",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gia-december",
+      "title": "December Birthstones",
+      "publisher": "GIA",
+      "url": "https://www.gia.edu/birthstones/december-birthstones",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gia-aquamarine",
+      "title": "Aquamarine Quality Factors",
+      "publisher": "GIA",
+      "url": "https://www.gia.edu/aquamarine-quality-factor",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gia-aquamarine-facts",
+      "title": "Aquamarine (Gem Encyclopedia)",
+      "publisher": "GIA",
+      "url": "https://www.gia.edu/aquamarine",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gia-citrine",
+      "title": "Citrine (Gem Encyclopedia)",
+      "publisher": "GIA",
+      "url": "https://www.gia.edu/citrine",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gia-gubelin-1986",
+      "title": "Pink topaz from Pakistan (E. Gübelin, G. Graziani and A. H. Kazmi)",
+      "publisher": "GIA, Gems & Gemology",
+      "published": "Fall 1986",
+      "url": "https://www.gia.edu/gems-gemology/fall-1986-pink-topaz-gubelin",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "jan-1979",
+      "title": "Topaz occurrence in Mardan, north-west Pakistan (M. Qasim Jan)",
+      "publisher": "Mineralogical Magazine (Cambridge Core)",
+      "published": "March 1979",
+      "url": "https://www.cambridge.org/core/journals/mineralogical-magazine/article/topaz-occurrence-in-mardan-northwest-pakistan/2F9AD556201E885BD91F063EE3E6331D",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gia-keller-1983",
+      "title": "The Capão topaz deposit, Ouro Preto, Minas Gerais, Brazil (P. C. Keller)",
+      "publisher": "GIA, Gems & Gemology",
+      "published": "Spring 1983",
+      "url": "https://cms.gia.edu/dam/jcr:27ea72a5-0b0f-4630-b1f4-e3fd0ad21daa/The-Capao-Topaz-Deposit-Ouro-Preto-Minas-Gerais-Brazil.pdf",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gia-sauer-1996",
+      "title": "An update on Imperial topaz from the Capão mine, Minas Gerais, Brazil (D. A. Sauer, A. S. Keller and S. F. McClure)",
+      "publisher": "GIA, Gems & Gemology",
+      "published": "Winter 1996",
+      "url": "https://www.gia.edu/doc/An-Update-on-Imperial-Topaz-from-the-Capao-Mine-Minas-Gerais-Brazil.pdf",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gia-imperial-flame-2016",
+      "title": "\"Imperial Flame\" topaz sculpture",
+      "publisher": "GIA, Gems & Gemology",
+      "published": "Spring 2016",
+      "url": "https://www.gia.edu/gems-gemology/spring-2016-gemnews-imperial-flame-topaz-sculpture",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gia-nassau-1985",
+      "title": "Altering the color of topaz (K. Nassau)",
+      "publisher": "GIA, Gems & Gemology",
+      "published": "Spring 1985",
+      "url": "https://www.gia.edu/articles/spring-1985-topaz-color-nassau",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gia-zhang-2011",
+      "title": "The radioactive decay pattern of blue topaz treated by neutron irradiation (J. Zhang, T. Lu, H. Chen and others)",
+      "publisher": "GIA, Gems & Gemology",
+      "published": "Winter 2011",
+      "url": "https://www.gia.edu/gems-gemology/winter-2011-topaz-radioactive-zhang",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gia-coating-2008",
+      "title": "Coloring of topaz by coating and diffusion processes: an X-ray photoemission study",
+      "publisher": "GIA, Gems & Gemology",
+      "published": "Summer 2008",
+      "url": "https://www.gia.edu/articles/summer-2008-coloring-topaz-coating-diffusion-gabasch",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gia-texas-2023",
+      "title": "Topaz from Mason County, Texas (R. Bassoo and others)",
+      "publisher": "GIA, Gems & Gemology",
+      "published": "Winter 2023",
+      "url": "https://www.gia.edu/gems-gemology/winter-2023-texas-topaz",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gia-shigar-2018",
+      "title": "Microlite crystals in topaz from Pakistan (J. Hyršl)",
+      "publisher": "GIA, Gems & Gemology",
+      "published": "Summer 2018",
+      "url": "https://www.gia.edu/gems-gemology/summer-2018-microworld-microlite-crystals-in-topaz-from-pakistan",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gia-localities-2010",
+      "title": "Diamond and colored stone localities active 2000–2010 (data depository)",
+      "publisher": "GIA, Gems & Gemology",
+      "published": "Fall 2010",
+      "url": "https://www.gia.edu/doc/Fall-2010-Gems-Gemology-Diamond-Colored-Stone-Localities.pdf",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gemdat-topaz",
+      "title": "Topaz",
+      "publisher": "Gemdat.org",
+      "url": "https://www.gemdat.org/gem-3996.html",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "webmineral-topaz",
+      "title": "Topaz Mineral Data",
+      "publisher": "Webmineral",
+      "url": "http://webmineral.com/data/Topaz.shtml",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "igs-info",
+      "title": "Topaz Gem, Price, and Jewelry Information",
+      "publisher": "International Gem Society",
+      "published": "Updated June 2024",
+      "url": "https://www.gemsociety.org/article/topaz-jewelry-and-gemstone-information/",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "igs-vapor",
+      "title": "How Does Vapor Deposition Create Mystic Topaz and Aqua Aura Quartz?",
+      "publisher": "International Gem Society",
+      "published": "Updated December 2023",
+      "url": "https://www.gemsociety.org/article/how-does-vapor-deposition-create-mystic-topaz-and-aqua-aura-quartz/",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "pgjdc",
+      "title": "Gemstones of Pakistan",
+      "publisher": "Pakistan Gems and Jewellery Development Company (Ministry of Industries and Production)",
+      "url": "https://pgjdc.org/gnjdata.php?cId=61",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "inp-2023",
+      "title": "Unique topaz of Pakistan awaits a business strategy (F. Tehseen)",
+      "publisher": "INP-WealthPK",
+      "published": "June 2023",
+      "url": "https://inp.net.pk/news-detail/inp-wealthpk/unique-topaz-of-pakistan-awaits-a-business-strategy",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "nrc-backgrounder",
+      "title": "Backgrounder on Irradiated Gemstones",
+      "publisher": "U.S. Nuclear Regulatory Commission",
+      "published": "March 2024 (page reviewed August 2026)",
+      "url": "https://www.nrc.gov/regulations-legislation/fact-sheets-brochures/backgrounder-on-irradiated-gemstones",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "nrc-gl-88-04",
+      "title": "Generic Letter 88-04: Distribution of gems irradiated in research reactors",
+      "publisher": "U.S. Nuclear Regulatory Commission",
+      "published": "February 1988",
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/gen-comm/gen-letters/1988/gl88004.html",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "jck-2007",
+      "title": "GIA presents paper on blue topaz issue (R. Weldon)",
+      "publisher": "JCK",
+      "published": "August 2007",
+      "url": "https://www.jckonline.com/editorial-article/gia-presents-paper-on-blue-topaz-issue/",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "natjeweler-2015",
+      "title": "Rocks On: With blue hues hot, topaz stays popular (B. Branstrator)",
+      "publisher": "National Jeweler",
+      "published": "May 2015",
+      "url": "https://www.nationaljeweler.com/articles/8782-rocks-on-with-blue-hues-hot-topaz-stays-popular",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "wikipedia-irradiation",
+      "title": "Gemstone irradiation",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Gemstone_irradiation",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "wikipedia-topaz-mountain",
+      "title": "Topaz Mountain",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Topaz_Mountain",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "harvard-mgmh-slp",
+      "title": "The Topazes of San Luis Potosí",
+      "publisher": "Mineralogical and Geological Museum, Harvard University (Google Arts & Culture)",
+      "url": "https://artsandculture.google.com/story/TAWBfni-c5c6JQ",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "pala-hughes",
+      "title": "Imperial Topaz from Brazil, with a buying guide by R. W. Hughes",
+      "publisher": "Pala International",
+      "published": "Reprinted from a 1984 book; prices undated",
+      "url": "https://palagems.com/topaz-buyers-guide",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "katerinaperez-2023",
+      "title": "Collectible Gemstones: Imperial Topaz (L. Primo Lack)",
+      "publisher": "Katerina Perez",
+      "published": "November 2023",
+      "url": "https://www.katerinaperez.com/articles/imperial-topaz",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gemselect-prices",
+      "title": "How Much Is Topaz Worth Today?",
+      "publisher": "GemSelect (dealer)",
+      "url": "https://www.gemselect.com/other-info/how-much-is-topaz-worth-today.php",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "rockchasing-prices",
+      "title": "The Value of Topaz in 2026 by Color",
+      "publisher": "Rock Chasing (blog)",
+      "published": "Updated January 2026",
+      "url": "https://rockchasing.com/how-much-is-topaz-worth/",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "bonhams-2010",
+      "title": "Lot 1209, Imperial topaz rough and cut, sale 18252 (New York)",
+      "publisher": "Bonhams",
+      "published": "May 2010",
+      "url": "https://www.bonhams.com/auction/18252/lot/1209/imperial-topaz-rough-and-cut",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "bonhams-2015",
+      "title": "Lot 1047, Pair of precious pink topaz, sale 22730 (Los Angeles)",
+      "publisher": "Bonhams",
+      "published": "May 2015",
+      "url": "https://www.bonhams.com/auction/22730/lot/1047/pair-of-precious-pink-topaz/",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "bonhams-2016",
+      "title": "Lot 1224, Precious pink topaz, sale 23397 (Los Angeles)",
+      "publisher": "Bonhams",
+      "published": "May 2016",
+      "url": "https://www.bonhams.com/auction/23397/lot/1224/precious-pink-topaz/",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "bonhams-2020-blue",
+      "title": "Lot 2185, Blue topaz (143.99 ct), sale 26151",
+      "publisher": "Bonhams",
+      "published": "November 2020",
+      "url": "https://www.bonhams.com/auction/26151/lot/2185/blue-topaz-a-member-of-the-100-carats-club/",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "bonhams-2021",
+      "title": "Lots 156 (sale 26735) and 1204 (sale 26879), Gemstones Online",
+      "publisher": "Bonhams",
+      "published": "March and September 2021",
+      "url": "https://www.bonhams.com/auction/26735/lot/156/sherry-topaz/",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "bonhams-2022",
+      "title": "Lot 64, Imperial topaz ring, London Jewels, sale 27689",
+      "publisher": "Bonhams",
+      "published": "September 2022",
+      "url": "https://www.bonhams.com/auction/27689/lot/64/imperial-topaz-ring-first-half-of-the-20th-century/",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    }
+  ],
+  "origins": [
+    {
+      "slug": "khyber-pakhtunkhwa",
+      "name": "Khyber Pakhtunkhwa",
+      "kind": "region",
+      "parent": "pakistan",
+      "lat": 34,
+      "lng": 71.3,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Khyber_Pakhtunkhwa"
+      ]
+    },
+    {
+      "slug": "russia",
+      "name": "Russia",
+      "kind": "country",
+      "lat": 60,
+      "lng": 100,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Geography_of_Russia"
+      ]
+    },
+    {
+      "slug": "sri-lanka",
+      "name": "Sri Lanka",
+      "kind": "country",
+      "lat": 7,
+      "lng": 81,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Geography_of_Sri_Lanka"
+      ]
+    },
+    {
+      "slug": "united-states",
+      "name": "United States",
+      "kind": "country",
+      "lat": 40,
+      "lng": -100,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Geography_of_the_United_States"
+      ]
+    },
+    {
+      "slug": "mexico",
+      "name": "Mexico",
+      "kind": "country",
+      "lat": 23,
+      "lng": -102,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Geography_of_Mexico"
+      ]
+    }
+  ]
+}

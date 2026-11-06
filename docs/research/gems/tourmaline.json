@@ -1,0 +1,582 @@
+{
+  "gem": "tourmaline",
+  "title": "Tourmaline",
+  "summary": "Tourmaline is a group of related borosilicate minerals, not a single species, and it comes in more colors than almost any other gem. Copper-bearing Paraíba tourmaline sits at the top of the price range, far above the reds, greens and blues. The pegmatites of Gilgit-Baltistan, in northern Pakistan, are among its listed sources.",
+  "glance": {
+    "family": "Tourmaline group (mostly elbaite)",
+    "colorRange": "Every color, including colorless and black. Many crystals hold two or more colors.",
+    "hardness": "7–7.5",
+    "birthstone": "October (with opal)",
+    "anniversary": "8th",
+    "mainOrigins": "Brazil, Mozambique, Nigeria, Madagascar, Afghanistan, the United States, Namibia, Pakistan and other pegmatite regions",
+    "priceOverview": "Most colors cost tens to hundreds of dollars per carat. Fine copper-bearing Paraíba costs thousands to tens of thousands.",
+    "durability": "Fair for daily wear. Hard enough for rings, but it can crack from knocks or sudden heat. Never use an ultrasonic or steam cleaner.",
+    "pakistan": "yes",
+    "pakistanNote": "Pegmatites of Gilgit-Baltistan, including Stak Nala and Shengus in the Haramosh and Indus area, the Braldu valley and the Astore valley.",
+    "cite": "gia-tourmaline, gia-description, gia-care, gia-localities-2010, gemdat-tourmaline, gia-quality"
+  },
+  "about": "Tourmaline is the name of a mineral group. Its members share one crystal structure, but their chemistry varies widely. They are borosilicates: compounds of boron and silicon with aluminum, plus varying amounts of sodium, calcium, lithium, magnesium, iron, manganese and other elements. GIA's 2024 tourmaline chart says more than 40 species are now recognized. Most are mineralogical rarities. A handful matter in jewelry.\n\nElbaite, rich in sodium, lithium and aluminum, is the most common gem species and has the widest color range. Liddicoatite, rich in calcium and lithium, is known for complex color zoning. Dravite and uvite are magnesium tourmalines that form in marble and other metamorphic rocks. Schorl, the iron tourmaline, is the most common species of all, and almost always black. Because color does not follow species, a green stone may be elbaite, dravite, uvite or another species. Only laboratory chemistry can say which.\n\nTourmaline crystals are long prisms, often with a rounded triangular cross section and fine lengthwise grooves. GIA notes that no other common mineral forms three-sided prisms. Most gem tourmaline grows in granite pegmatites: coarse-grained igneous rocks where boron and lithium become concentrated. Different pockets in one pegmatite can hold different colors, and one crystal can change color along its length or from core to rim.\n\n## Where the colors come from\n\nThe color range follows the chemistry. GIA attributes green and blue mainly to iron, possibly with titanium. Manganese gives pinks and reds, and possibly some yellows. Vanadium and chromium give the rich green of \"chrome\" tourmaline. Copper gives the neon blues and greens of Paraíba tourmaline: the only tourmaline in which copper is a coloring agent. Some pink and yellow color comes from color centers caused by radiation, which can be natural or applied in a laboratory.\n\n## Two colors in one direction, another in the other\n\nTourmaline is strongly pleochroic: it shows a different color or depth of color when viewed down the length of the crystal than across it. Along the length, the color is usually darker. Cutters use this. They can set the table across the crystal to darken pale rough, or along it to lighten dark rough. GIA notes that stones with attractive colors in two directions, such as green and blue, are especially valued.\n\n## A crystal that carries a charge\n\nTourmaline is pyroelectric and piezoelectric. When it is warmed, cooled or squeezed, its two ends take on opposite electric charges, and a charged stone attracts dust. This is a measurable physical property, not folklore.\n\n## Tourmaline and Pakistan\n\nGIA's survey of gem localities active from 2000 to 2010 lists tourmaline from many pegmatite sites in Gilgit-Baltistan: the Astore valley, the Braldu valley (Dassu, Hoh Nala, Tosho), Nagar in the Hunza area, and Indus valley sites including Shengus and Stak Nala. It also lists the Neelum valley in Azad Kashmir. Gemdat records tourmaline from Stak Nala in the Haramosh mountains, Hoh Nala in the Braldu valley, Baralooma and other sites. A 1985 Gems & Gemology report already noted important finds of tourmaline in the Gilgit area. Peshawar's gem market also handles much of the tourmaline mined across the border in Afghanistan. We found no published production figures for Pakistani tourmaline.",
+  "colorNotes": "No other gem group offers so many colors, and the trade has a name for many of them. Some names describe a color, some a species, and one, Paraíba, a chemistry. They are not used the same way by everyone.\n\n- **Rubellite:** pink to red, purplish red, orangy red or brownish red. GIA notes that some in the trade dispute the name for pink stones.\n- **Indicolite:** dark violetish blue, blue or greenish blue. IGS restricts the name to blue tourmaline whose color does not come from copper.\n- **Verdelite:** green tourmaline, the most common gem color.\n- **Chrome tourmaline:** intense green colored mostly by vanadium, sometimes chromium. Usually dravite or uvite.\n- **Paraíba tourmaline:** vivid blue, greenish blue or green colored by copper and manganese, from Brazil, Nigeria or Mozambique.\n- **Watermelon, bicolor and parti-colored:** two or more colors in one crystal or stone.\n- **Achroite:** colorless, and rare.\n\nValue depends on hue, saturation and evenness. GIA ranks pure, vivid hues highest. Strong blue beats grayish blue, and bright bluish green beats the dark \"olive\" greens that dealers sell at a fraction of the price. The best rubellite can approach ruby and pink sapphire in color. Paraíba stands apart: its neon blues and greens set the highest prices of any tourmaline, and Brazilian material usually costs more than African.",
+  "aboutCite": "gia-tourmaline, gia-description, gia-quality, gia-inclusions-2024, gia-sun-2019, gemdat-tourmaline, igs-info, gia-localities-2010, gemdat-indicolite, gia-bowersox-1985, gia-namak-mandi-2021, gia-origin-2019",
+  "properties": {
+    "formula": "A complex borosilicate. Elbaite: Na(Li1.5Al1.5)Al6Si6O18(BO3)3(OH)4",
+    "crystalSystem": "Trigonal; long prisms with a triangular cross section",
+    "hardness": "7–7.5",
+    "toughness": "Fair",
+    "refractiveIndex": "1.614–1.666 for gem tourmaline (GIA gives 1.624–1.644; rarer species reach higher)",
+    "birefringence": "0.014–0.040, usually about 0.020",
+    "specificGravity": "2.85–3.35 (GIA gives 3.06; rarer species reach higher)",
+    "luster": "Vitreous",
+    "cleavage": "None to very poor",
+    "fracture": "Conchoidal to uneven",
+    "pleochroism": "Moderate to strong; usually darker along the crystal's length",
+    "fluorescence": "Usually inert to weak",
+    "phenomena": "Cat's-eye; color zoning; pyroelectric and piezoelectric",
+    "cite": "gia-tourmaline, gemdat-tourmaline, igs-info, gia-care, webmineral-elbaite"
+  },
+  "types": [
+    {
+      "name": "Rubellite",
+      "gemType": "rubellite",
+      "description": "Rubellite is the trade name for pink to red tourmaline. GIA's definition takes in pink, red, purplish red, orangy red and brownish red, though some in the trade object to calling pink stones rubellite. IGS describes it as saturated dark pink to red, from raspberry to ruby-like. Most rubellite is elbaite, colored by manganese. Gemdat notes that ruby-colored stones are the most valuable.\n\nRubellite is one of the most available fine colors. GIA says top stones can approach ruby and pink sapphire in hue and depth. Red tourmaline is more included than green or blue, and GIA notes that buyers usually accept some eye-visible inclusions in a stone with strong color. Whitish inclusions are never wanted.\n\nMuch rubellite is irradiated to deepen its color. IGS and Gemdat both say this cannot be detected, and Gemdat warns that both natural and irradiated color can fade. Important sources include Brazil's Minas Gerais (the Cruzeiro mine among them), Nigeria, Madagascar, Mozambique, Afghanistan and the San Diego County mines of California. Dealers reported in 2026 that a shortage of good rough had lifted rubellite prices since 2022.",
+      "colors": "Pink, red, purplish red, orangy red",
+      "tellApart": "Strong pleochroism and doubling of facet edges, seen with a loupe, separate it from ruby, pink sapphire, spinel and garnet. A laboratory confirms species and treatment, though irradiation is not detectable.",
+      "rarity": "Common in pink; uncommon in fine red",
+      "cite": "gia-description, gia-quality, igs-info, gemdat-rubellite, jna-2026"
+    },
+    {
+      "name": "Indicolite",
+      "gemType": "indicolite",
+      "description": "Indicolite is blue tourmaline: dark violetish blue, blue or greenish blue in GIA's definition. Gemdat attributes the blue to ferrous iron. IGS adds a useful limit: the name is for blue tourmaline that is not colored by copper. Copper-colored blue stones are Paraíba tourmaline, a separate and much more expensive category.\n\nBlue tourmaline is often too dark, especially when seen down the length of the crystal, where its color is deepest. Gemdat and IGS both say blue stones are routinely heated to lighten them, and GIA's 2024 chart says many blue and green stones are heated at low temperatures. The result is stable and usually cannot be detected. GIA prizes strong, vivid blues over grayish ones, and notes that a green modifier is common.\n\nGemdat lists indicolite from Afghanistan (Kunar and Nuristan), Brazil (Minas Gerais), Mozambique, Namibia, Sri Lanka, the United States and Pakistan, where it names Stak Nala in the Haramosh mountains.",
+      "colors": "Blue, greenish blue, violetish blue",
+      "tellApart": "Ask whether the blue is from copper. Only a laboratory can say whether a blue tourmaline is indicolite or Paraíba.",
+      "rarity": "Uncommon in pure, bright blue",
+      "cite": "gia-description, gia-quality, gemdat-indicolite, igs-info, gia-inclusions-2024"
+    },
+    {
+      "name": "Paraíba tourmaline",
+      "gemType": "paraiba-tourmaline",
+      "description": "Paraíba tourmaline is tourmaline colored by copper. Its electric blues, greenish blues and greens look lit from within, and they are the most valuable colors in the group.\n\nThe first stones came from the Mina da Batalha near São José da Batalha in Paraíba State, Brazil. According to Gems & Gemology, tourmaline was found on the hill in 1981 and mining began in 1982, but the neon colors only reached the trade in 1989. At the 1990 Tucson show prices rose from a few hundred to over $2,000 per carat in four days. Small amounts later came from pegmatites in neighboring Rio Grande do Norte. Copper-bearing tourmaline was then found near Ilorin in Nigeria, around 2000, and near Mavuco in Mozambique, where stones were first dug in 2001 and their copper recognized in 2003.\n\nThe major laboratories agree on the name through the LMHC (Laboratory Manual Harmonisation Committee). Its information sheet defines Paraíba tourmaline as blue, bluish green to greenish blue, green or yellowish green tourmaline of medium-light to high saturation and tone, colored mainly by copper and manganese, \"of whatever geographical origin\". Stones with only traces of copper and weak color do not qualify. A report may add an origin: Brazil, Nigeria, Mozambique, other, or undetermined. GIA accepts this definition. Some in the trade, including GemGuide, still keep \"Paraíba\" for Brazilian stones only and call the rest cuprian tourmaline.\n\nMost Paraíba tourmaline is heated. Heating changes trivalent manganese, which adds purple and pink, to a form that does not absorb, leaving purer blue and green. The LMHC notes that heating is common and sometimes cannot be determined. Some stones are also fracture filled. Most are elbaite, but copper-bearing liddicoatite is known too.",
+      "colors": "Neon blue, violetish blue, greenish blue, green",
+      "tellApart": "Only chemistry proves copper. Ask for a report from a major laboratory, and read whether it states an origin and treatment.",
+      "rarity": "Rare; GIA says fine stones are seldom over one carat",
+      "cite": "lmhc-paraiba, gia-shigley-2001, gia-laurs-2008, gia-origin-2019, gia-quality, igs-paraiba, gemguide-2019, gemguide-2026, gia-cuprian-liddicoatite-2017"
+    },
+    {
+      "name": "Verdelite (green tourmaline)",
+      "gemType": "verdelite",
+      "description": "Verdelite is the old name for green tourmaline, and green is the most common gem color in the group. Gemdat calls it one of the most used gems on the market. IGS uses the name only for green tourmaline that does not owe its color to chromium or vanadium, which separates it from chrome tourmaline. Most verdelite is elbaite, colored by iron and possibly titanium.\n\nGIA's best greens are transparent, bright and clean, often with a bluish tone. Clean stones are expected: GIA says green tourmaline should have no eye-visible inclusions. Many green crystals are too dark down their length. Dark \"olive\" or \"oily\" greens are common and sell for much less. Heating is routinely used to lighten them, and the result is stable.\n\nGemdat lists verdelite from Brazil, Afghanistan, Mozambique, Sri Lanka, Tajikistan, Maine and California. At the 2025 Tucson shows, GemGuide's Brecken Branstrator said designers were turning to bright green tourmaline for a neon look at a lower price than Paraíba. Pastel \"mint\" and \"seafoam\" greens have also grown popular, and GemGuide noted in 2019 that they could sell at rubellite prices.",
+      "colors": "Yellowish green to bluish green; mint to deep green",
+      "tellApart": "Strong pleochroism, often green one way and darker green or olive the other. A laboratory can test for chromium or vanadium (chrome tourmaline) and copper (Paraíba).",
+      "rarity": "Common",
+      "cite": "gemdat-verdelite, igs-info, gia-quality, gia-description, natjeweler-2025, jna-2026, gemguide-2019"
+    },
+    {
+      "name": "Chrome tourmaline",
+      "gemType": "chrome-tourmaline",
+      "description": "Chrome tourmaline is an intense, saturated green tourmaline. Despite the name, GIA says the color comes mostly from vanadium, the same element that colors many Brazilian and African emeralds. Gemdat credits chromium and vanadium. These stones are usually not elbaite. They are mostly mixtures of dravite and uvite, the magnesium tourmalines that form in metamorphic rock, though a green stone can also be chromium-dravite or another species.\n\nGIA notes that chrome tourmaline is more saturated than most green tourmaline and can be a lower-priced alternative to tsavorite garnet or emerald. Gemdat names Tanzania (Landanai, in the Manyara region) and Kenya as the main sources, and GIA shows an 11.47 ct example from Tanzania. A 45.84 ct chrome tourmaline from Tanzania sold at Bonhams in 2017 for about $600 per carat, but one result is not a market price.",
+      "colors": "Intense green, slightly bluish to slightly yellowish",
+      "tellApart": "Gemdat notes it can look reddish through a Chelsea filter. Its strong doubling and pleochroism separate it from emerald and tsavorite.",
+      "rarity": "Uncommon",
+      "cite": "gia-description, gia-quality, gemdat-chrome, gia-sun-2019, bonhams-chrome-2017"
+    },
+    {
+      "name": "Watermelon tourmaline",
+      "gemType": "watermelon-tourmaline",
+      "description": "Watermelon tourmaline has a pink or red core and a green rim, the colors of a cut watermelon. IGS notes there is sometimes a thin colorless band between them. The pattern forms as the fluid feeding a growing crystal changes in chemistry.\n\nBecause the zones run around the crystal's length, the effect shows best in slices cut across the crystal. GIA says watermelon is typically sliced and sometimes set as thin slices instead of being faceted. Value rises when both colors are intense and the line between them is clean.\n\nWatermelon tourmaline is usually elbaite from lithium-rich pegmatites. In Madagascar, similar zoning is also seen in liddicoatite.",
+      "colors": "Pink or red core, green rim",
+      "tellApart": "Look for a natural, slightly uneven boundary between colors. Ask whether a slice has been backed, filled or dyed.",
+      "rarity": "Uncommon in fine, cleanly zoned slices",
+      "cite": "gia-description, gia-quality, gemdat-tourmaline, igs-info, gia-inclusions-2024, gia-dirlam-2002"
+    },
+    {
+      "name": "Bicolor and parti-colored tourmaline",
+      "gemType": "bi-color-tourmaline",
+      "description": "Many tourmaline crystals change color along their length. Cut so the color change runs across the face, they give bicolor or tricolor stones. GIA calls these parti-colored; IGS uses both names. Green and pink is the most common pair, but other combinations occur.\n\nGIA says these stones can be prized when the colors are intense and the junction between them is crisp. Bicolor tourmaline is often cut in long rectangles or step cuts that show the color zones clearly. Maine's Mt. Mica has produced bicolor and tricolor stones, and Gems & Gemology shows bicolor elbaites from the Himalaya mine in California. A 47.91 ct bicolor from the Democratic Republic of the Congo, bluish green to orangy pink, was offered at Bonhams in 2021.\n\nThe GIA Gem News report on fracture filling (2016) noted that one filling service had mostly received Paraíba, rubellite and bicolor tourmaline. Valuable bicolors with fractures may therefore be filled.",
+      "colors": "Two or more colors, most often green and pink",
+      "tellApart": "The boundary should be natural. Ask whether the stone has been filled.",
+      "rarity": "Common in pale colors; uncommon with two strong colors",
+      "cite": "gia-description, gia-quality, igs-info, gia-simmons-2005, gia-sun-2019, bonhams-bicolor-2021, gia-filling-2016"
+    },
+    {
+      "name": "Cat's-eye tourmaline",
+      "gemType": "cats-eye-tourmaline",
+      "description": "Some tourmaline holds many fine, parallel growth tubes. Cut as a cabochon, the tubes reflect a band of light across the dome: a cat's-eye. GIA explains that tourmaline's eye is softer and more diffused than the sharp eye of chrysoberyl. Cat's-eye tourmaline is most often green, blue or pink. Gemdat says it occurs only in green and pink stones, so the sources differ slightly on blue.\n\nThe tubes form when crystal growth is briefly blocked, leaving hollow or fluid-filled channels behind. GIA's 2024 chart explains this. IGS notes that acid is sometimes used to lighten dark material in the tubes of cat's-eyes, and that plastic or epoxy can fill the tubes. Both treatments are occasional. IGS mentions a 258.08 ct green cat's-eye tourmaline in a private collection.",
+      "colors": "Mostly green, pink and blue",
+      "tellApart": "The eye is soft and wide. A refractive index reading on the base, or a laboratory, confirms tourmaline. A hot point or a microscope can reveal filled tubes.",
+      "rarity": "Uncommon",
+      "cite": "gia-description, gemdat-tourmaline, gia-inclusions-2024, igs-info"
+    },
+    {
+      "name": "Savannah tourmaline",
+      "gemType": "savannah-tourmaline",
+      "description": "\"Savannah\" is a dealer term, and it is not well documented. The one authoritative description we found is GIA's: bright yellow tourmalines that some dealers call savannah are mixtures of dravite and uvite colored by iron. Dealer and retailer pages tie the name to yellow to golden tourmaline from East Africa, but they disagree about the species, and we could not confirm their claims.\n\nBecause the name has no agreed definition, it says little about a stone. Treat it as a color description. If species or origin matters to you, ask for a laboratory report.",
+      "colors": "Bright yellow to golden",
+      "tellApart": "Only a laboratory can say whether a yellow tourmaline is dravite, uvite or elbaite.",
+      "rarity": "Not well documented",
+      "cite": "gia-description"
+    },
+    {
+      "name": "Elbaite",
+      "gemType": "elbaite",
+      "description": "Elbaite is the sodium-lithium-aluminum tourmaline and the most common gem species. Most rubellite, indicolite, verdelite, watermelon and Paraíba tourmaline is elbaite, and it has the widest color range of any species. It forms in granite pegmatites rich in lithium and boron. The name comes from the island of Elba, Italy. Gemdat notes that elbaite forms continuous series with schorl, dravite and liddicoatite, so stones between species are common.",
+      "colors": "Every color except black",
+      "tellApart": "Properties overlap with other species; only quantitative chemistry identifies elbaite.",
+      "rarity": "Common",
+      "cite": "gia-description, gia-sun-2019, gemdat-elbaite, webmineral-elbaite"
+    },
+    {
+      "name": "Liddicoatite",
+      "gemType": "liddicoatite",
+      "description": "Liddicoatite is the calcium-lithium tourmaline, recognized in 1977 and named for Richard T. Liddicoat, a former president of GIA. Most known material comes from the Anjanabonoina pegmatites of central Madagascar. Crystals there show complex color zoning, with triangles and three-rayed stars visible in slices cut across the crystal, so the material is often sold as polished slices or carvings.\n\nIts properties overlap those of elbaite, and both can occur in one crystal, so only quantitative chemistry separates them. Under the 2011 tourmaline nomenclature of the International Mineralogical Association, the type specimen is classed as fluor-liddicoatite, and plain \"liddicoatite\" is not currently an approved mineral name. GIA's 2019 species study notes this. The gem trade still says \"liddicoatite\".",
+      "colors": "Multicolored; red, pink, green, blue, brown",
+      "tellApart": "Zoning in triangles and three-rayed stars in cross-sections suggests it; chemistry confirms it.",
+      "rarity": "Uncommon",
+      "cite": "gia-dirlam-2002, gia-description, gia-sun-2019, wikipedia-liddicoatite, gemdat-liddicoatite"
+    },
+    {
+      "name": "Schorl",
+      "gemType": "schorl",
+      "description": "Schorl is the sodium-iron tourmaline and the most common tourmaline of all. It is black, sometimes brownish or bluish black, and nearly opaque. Its name comes from an old mining word that Gemdat translates as \"false ore\". GIA notes that schorl forms in many rock types and is rarely faceted, though it was used in mourning jewelry. Webmineral illustrates schorl crystals from Shengus, near Gilgit in Pakistan.",
+      "colors": "Black, brownish black, bluish black",
+      "tellApart": "Black, glassy, striated prisms with a rounded triangular outline.",
+      "rarity": "Common",
+      "cite": "gia-description, gemdat-schorl, igs-info, webmineral-schorl"
+    },
+    {
+      "name": "Dravite",
+      "gemType": "dravite",
+      "description": "Dravite is the sodium-magnesium tourmaline, named for the Drava River area of Austria. GIA says it forms in marble, limestone altered by heat and pressure. Gemdat describes gem dravite as yellow-brown to orangy, colored by iron and titanium. It also notes that dealers sometimes use the name for yellow and brown stones of other species. Many green \"chrome\" and yellow tourmalines are mixtures of dravite and uvite. Gemdat says pale stones may be irradiated to improve their color, and that this cannot be detected.",
+      "colors": "Yellow, brown, orange, green, black",
+      "tellApart": "Only chemistry confirms the species.",
+      "rarity": "Common as a mineral; uncommon as a cut gem",
+      "cite": "gia-description, gemdat-dravite, igs-info, webmineral-dravite"
+    },
+    {
+      "name": "Achroite",
+      "gemType": "achroite",
+      "description": "Achroite is colorless tourmaline. The name comes from the Greek for \"without color\". Gemdat calls it quite rare and notes that most, but not all, achroite is elbaite. Because tourmaline crystals so often change color along their length, colorless sections are common, but clean colorless stones of size are not. Gemdat lists achroite from Afghanistan, Sri Lanka, California and Maine, and Gems & Gemology described colorless crystals from Nuristan in 1985.",
+      "colors": "Colorless to near colorless",
+      "tellApart": "Strong doubling of facet edges and a refractive index reading identify it as tourmaline.",
+      "rarity": "Rare",
+      "cite": "gemdat-achroite, igs-info, gia-bowersox-1985"
+    },
+    {
+      "name": "Chromium-dravite",
+      "gemType": "chromium-dravite",
+      "description": "Chromium-dravite is a mineral species in which chromium takes the place of most of the aluminum in dravite. It is dark green to almost black and was approved by the International Mineralogical Association in 1983, from material found in Karelia, Russia. It is far darker and denser than ordinary gem tourmaline, with a refractive index above 1.72. GIA lists it among the green species that can reach gem quality, but chemistry is the only way to tell it from other green tourmaline. Most \"chrome tourmaline\" in jewelry is not this species.",
+      "colors": "Dark green to greenish black",
+      "tellApart": "Laboratory chemistry only.",
+      "rarity": "Rare",
+      "cite": "webmineral-chromdravite, gia-sun-2019, igs-info, gia-tourmaline"
+    }
+  ],
+  "localitiesIntro": "Tourmaline is found on every continent, in granite pegmatites and in metamorphic rocks. GIA's survey of gem localities active between 2000 and 2010 lists it in about twenty countries. Brazil has yielded large deposits since the early 1900s and produced the first Paraíba tourmaline. Since the 1950s important finds have come from Madagascar, Afghanistan and Africa, and the copper-bearing deposits of Nigeria and Mozambique have supplied much of today's Paraíba-type material. In the United States, Maine and San Diego County, California, have produced gem tourmaline since the 1800s.\n\nNorthern Pakistan lies in the same mountain region as the pegmatites of Afghanistan's Nuristan. GIA and Gemdat list tourmaline from several valleys of Gilgit-Baltistan. We found no published production figures or price data for Pakistani tourmaline.\n\nFor most tourmaline, price follows color, not origin. Paraíba is the exception: Brazilian stones usually sell for more than African ones, and laboratories use trace-element chemistry to report origin.",
+  "localities": [
+    {
+      "origin": "haramosh",
+      "country": "Pakistan",
+      "region": "Gilgit-Baltistan",
+      "locality": "Stak Nala, Shengus and other Indus valley sites near the Haramosh range",
+      "produces": "Gem tourmaline from granite pegmatites. Gemdat lists blue tourmaline (indicolite) from Stak Nala (one source).",
+      "activity": "unknown",
+      "reputation": null,
+      "cite": "gia-localities-2010, gemdat-tourmaline, gemdat-indicolite, gia-bowersox-1985"
+    },
+    {
+      "origin": "braldu",
+      "country": "Pakistan",
+      "region": "Gilgit-Baltistan",
+      "locality": "Braldu valley: Dassu, Hoh Nala, Tosho",
+      "produces": "Tourmaline from the pegmatites that also yield aquamarine and topaz.",
+      "activity": "unknown",
+      "reputation": null,
+      "cite": "gia-localities-2010, gemdat-tourmaline"
+    },
+    {
+      "origin": "gilgit-baltistan",
+      "country": "Pakistan",
+      "region": "Gilgit-Baltistan",
+      "locality": "Astore and Drot valleys, including Bulochi (Baluchi) and Baralooma",
+      "produces": "Tourmaline from pegmatites. The two sources place some of these sites in different valleys.",
+      "activity": "unknown",
+      "reputation": null,
+      "cite": "gia-localities-2010, gemdat-tourmaline"
+    },
+    {
+      "country": "Pakistan",
+      "region": "Azad Jammu and Kashmir",
+      "locality": "Neelum valley (Dongar Nar)",
+      "produces": "Tourmaline from pegmatites.",
+      "activity": "unknown",
+      "reputation": null,
+      "cite": "gia-localities-2010, gemdat-tourmaline"
+    },
+    {
+      "origin": "minas-gerais",
+      "country": "Brazil",
+      "region": "Minas Gerais",
+      "locality": "Araçuaí–Itinga, Coronel Murta, Conselheiro Pena, Governador Valadares, São José da Safira (Cruzeiro mine) and others",
+      "produces": "Every color of elbaite, including fine rubellite, indicolite and green, from many pegmatites.",
+      "activity": "unknown",
+      "reputation": "Large deposits since the early 1900s; dealers often prefer Cruzeiro mine rubellite",
+      "cite": "gia-localities-2010, gemdat-tourmaline, gemdat-rubellite, gia-lore, jna-2026"
+    },
+    {
+      "origin": "paraiba",
+      "country": "Brazil",
+      "region": "Paraíba and Rio Grande do Norte",
+      "locality": "Mina da Batalha (São José da Batalha); Mulungu and Alto dos Quintos (Parelhas)",
+      "produces": "The original copper-bearing Paraíba tourmaline: neon blue, greenish blue, green and violet.",
+      "activity": "sporadic",
+      "reputation": "Origin of the Paraíba name; Brazilian stones usually command the highest prices",
+      "cite": "gia-shigley-2001, gia-localities-2010, gemdat-paraiba, gia-origin-2019, gemguide-2026"
+    },
+    {
+      "origin": "mozambique",
+      "country": "Mozambique",
+      "region": "Nampula and Zambézia",
+      "locality": "Mavuco (Alto Ligonha district); Muiâne and Naipa",
+      "produces": "Copper-bearing (Paraíba-type) tourmaline from alluvial deposits at Mavuco, often heated to blue and green, sometimes in large sizes; other elbaite from the Zambézia pegmatites.",
+      "activity": "active",
+      "reputation": "Main source of today's Paraíba-type tourmaline",
+      "cite": "gia-laurs-2008, gia-localities-2010, gemdat-tourmaline, jna-2026, gemguide-2026, bonhams-paraiba-2025, bonhams-paraiba-2026"
+    },
+    {
+      "origin": "nigeria",
+      "country": "Nigeria",
+      "region": "Oyo, Kwara and other states",
+      "locality": "Edeko near Ilorin; Komu; many pegmatites",
+      "produces": "Copper-bearing tourmaline (found around 2000), usually less vivid than Brazilian; also rubellite and other colors.",
+      "activity": "active",
+      "reputation": "Rubellite gaining ground in the trade",
+      "cite": "gia-localities-2010, gemdat-tourmaline, gia-shigley-2001, igs-paraiba, jna-2026"
+    },
+    {
+      "origin": "madagascar",
+      "country": "Madagascar",
+      "region": "Vakinankaratra and other regions",
+      "locality": "Anjanabonoina, Antsongombato, Mount Bity and many others",
+      "produces": "Liddicoatite with complex color zoning, sold as slices; fine rubellite; many other colors.",
+      "activity": "unknown",
+      "reputation": "Main source of liddicoatite",
+      "cite": "gia-dirlam-2002, gia-localities-2010, gemdat-tourmaline, igs-info"
+    },
+    {
+      "origin": "afghanistan",
+      "country": "Afghanistan",
+      "region": "Nuristan and Kunar",
+      "locality": "Paprok, Mawi, Kantiwa and the Nilaw-Kolum pegmatites; Dara-e-Pech",
+      "produces": "Large amounts of green, blue and pink elbaite and some colorless, from pegmatite pockets; much is traded through Peshawar.",
+      "activity": "unknown",
+      "reputation": "Known for fine red and blue stones",
+      "cite": "gia-bowersox-1985, gia-localities-2010, gemdat-tourmaline, gia-lore, gia-namak-mandi-2021"
+    },
+    {
+      "origin": "maine",
+      "country": "United States",
+      "region": "Maine",
+      "locality": "Mt. Mica (Paris), Newry, Mount Apatite",
+      "produces": "Yellowish green to greenish blue, pink, and bicolor and tricolor stones. Mined since the 1820s.",
+      "activity": "sporadic",
+      "reputation": "Tourmaline is Maine's official mineral (1971)",
+      "cite": "gia-simmons-2005, gia-localities-2010, gemdat-tourmaline, maine-statute"
+    },
+    {
+      "origin": "california",
+      "country": "United States",
+      "region": "California (San Diego County)",
+      "locality": "Pala (Stewart, Tourmaline Queen, Pala Chief), Mesa Grande (Himalaya), Warner Springs (Cryo-Genie)",
+      "produces": "Pink, red, green and bicolor elbaite. Much late-1800s pink and red went to China for carving.",
+      "activity": "sporadic",
+      "reputation": "Historic source of pink tourmaline",
+      "cite": "gia-lore, gia-localities-2010, gemdat-tourmaline"
+    },
+    {
+      "origin": "namibia",
+      "country": "Namibia",
+      "region": "Erongo",
+      "locality": "Usakos, Otjua, Neu Schwaben, Uis",
+      "produces": "Blue, pink and other colors of elbaite from pegmatites.",
+      "activity": "unknown",
+      "reputation": null,
+      "cite": "gia-localities-2010, gemdat-tourmaline, gemdat-indicolite, gemdat-rubellite"
+    },
+    {
+      "country": "Tanzania",
+      "region": "Manyara and Arusha",
+      "locality": "Landanai",
+      "produces": "Chrome tourmaline: intense green dravite-uvite colored mainly by vanadium.",
+      "activity": "unknown",
+      "reputation": "Main source of chrome tourmaline",
+      "cite": "gia-description, gemdat-chrome, gia-localities-2010"
+    },
+    {
+      "country": "Sri Lanka",
+      "region": "Sabaragamuwa and Central",
+      "locality": "Ratnapura and other gem gravels",
+      "produces": "Water-worn tourmaline of many colors from the gem gravels; the source of the name.",
+      "activity": "unknown",
+      "reputation": null,
+      "cite": "gia-localities-2010, gemdat-tourmaline, gia-lore"
+    }
+  ],
+  "priceFactors": "Tourmaline prices span a wider range than almost any other gem. Most colors are affordable: IGS says stones under 5 carats are easy to find at modest cost, and that prices pass a few hundred dollars per carat only for large sizes or rare colors. Copper-bearing Paraíba tourmaline is in another class, at thousands to tens of thousands of dollars per carat.\n\nColor matters most. Pure, vivid blue, red and green cost more than dark, grayish or brownish stones. Clarity matters most in green and blue, which buyers expect to be clean, and less in red, where some inclusions are accepted. Size raises the price per carat. GIA says it generally rises past about 5 carats, though Paraíba is valued for color over size and fine stones are seldom over one carat.\n\nFor Paraíba, origin matters too. GIA and GemGuide report that Brazilian stones usually sell for more than Mozambican and Nigerian stones of similar color, sometimes several times more. Auction results show the range: a 30.61 ct Mozambican stone sold at Bonhams in June 2026 for $1,452,000 (about $47,400 per carat), while a 181.61 ct unheated Mozambican stone sold in Hong Kong in 2025 for HK$3,814,000 (about HK$21,000 per carat), and a 65.08 ct Mozambican stone brought about $270 per carat in 2018. A Christie's Paraíba necklace set an auction record of $4.2 million, as reported by GemGuide in 2026.\n\nSome figures are not in the table because only one source gives them. One dealer said in 2026 that Paraíba ranges from about $1,000 to over $100,000 per carat, and that exceptional Brazilian stones can reach $150,000 to $200,000. Another said that rubellite selling for $200–250 per carat four years earlier now fetched $600–800, and finer stones about $2,000. A 2025 report noted wholesale asking prices above $70,000 per carat for the most saturated Brazilian blue, without knowing what was paid. Prices for green tourmaline, chrome tourmaline and Pakistani material are not well documented.",
+  "prices": [
+    {
+      "type": "Paraíba (copper-bearing), Brazil",
+      "origin": "Brazil",
+      "tier": "fine",
+      "sizeBand": "1-3",
+      "treatment": "either",
+      "low": 7000,
+      "high": 18000,
+      "currency": "USD",
+      "unit": "carat",
+      "market": "retail",
+      "asOf": "2026-11-01T00:00:00.000Z",
+      "confidence": "low",
+      "note": "Two auction results with buyer's premium: 2.43 ct (2015, about $7,200/ct) and 2.07 ct heated (2020, about $18,150/ct). GemGuide: thousands of dollars per carat.",
+      "cite": "bonhams-paraiba-2015, bonhams-paraiba-2020, gemguide-2019"
+    },
+    {
+      "type": "Paraíba (copper-bearing), top color",
+      "origin": "Any",
+      "tier": "exceptional",
+      "sizeBand": "3-5",
+      "treatment": "either",
+      "low": 10000,
+      "high": 20000,
+      "currency": "USD",
+      "unit": "carat",
+      "market": "wholesale",
+      "asOf": "2026-11-01T00:00:00.000Z",
+      "confidence": "low",
+      "note": "GIA: top 3–5 ct stones rose above $10,000/ct. A 2025 dealer quote of about $20,000/ct for better Mozambican stones. GIA does not say retail or wholesale.",
+      "cite": "gia-quality, jna-2025, gia-shigley-2001"
+    },
+    {
+      "type": "Rubellite",
+      "origin": "Any",
+      "tier": "fine",
+      "sizeBand": "10-plus",
+      "treatment": "either",
+      "low": 340,
+      "high": 360,
+      "currency": "USD",
+      "unit": "carat",
+      "market": "retail",
+      "asOf": "2026-11-01T00:00:00.000Z",
+      "confidence": "low",
+      "note": "Two auction results with buyer's premium: 103.45 ct (2017) and 28.16 ct unheated (2023). Dealers report rises since 2022, so current prices may be higher.",
+      "cite": "bonhams-rubellite-2017, bonhams-rubellite-2023, igs-info, jna-2026"
+    }
+  ],
+  "treatmentsIntro": "Many tourmalines are heated or irradiated to improve their color, and both treatments are usually impossible to detect. IGS and GemGuide describe them as common in the trade. GIA's 2024 chart calls tourmaline treatments rare overall but confirms that many blue and green stones are heated and that pink stones can be irradiated. Copper-bearing Paraíba tourmaline is commonly heated. Fractured stones, especially the valuable Paraíba, rubellite and bicolor, may be filled with oil or resin, often without disclosure. BALTORO states the treatment of every stone: treated, untreated, or not known.",
+  "treatments": [
+    {
+      "treatment": "Heating (blue and green tourmaline)",
+      "prevalence": "common",
+      "stability": "Stable",
+      "detection": "Usually not detectable",
+      "valueEffect": "Accepted by the trade when disclosed",
+      "care": "Avoid strong heat and sudden temperature changes",
+      "cite": "gia-inclusions-2024, igs-info, gemdat-indicolite, gemdat-verdelite, gia-care"
+    },
+    {
+      "treatment": "Heating (Paraíba and copper-bearing tourmaline)",
+      "prevalence": "common",
+      "stability": "Stable",
+      "detection": "Sometimes not determinable, even by laboratories",
+      "valueEffect": "Accepted; unheated stones with a report sell for more",
+      "care": "Avoid strong heat",
+      "cite": "lmhc-paraiba, gia-shigley-2001, gia-origin-2019, gia-laurs-2008, jna-2025"
+    },
+    {
+      "treatment": "Irradiation (pink and red tourmaline)",
+      "prevalence": "common",
+      "stability": "May fade with heat or long exposure to bright light",
+      "detection": "Not detectable",
+      "valueEffect": "Common in rubellite; should be disclosed",
+      "care": "Keep out of strong heat and long, bright light",
+      "cite": "igs-info, gemdat-rubellite, gia-inclusions-2024, gemguide-2019, gia-care"
+    },
+    {
+      "treatment": "Fracture filling (oil or resin)",
+      "prevalence": "occasional",
+      "stability": "IGS calls fillers stable, but heat, pressure changes and chemicals can alter or remove them",
+      "detection": "Usually visible to a gemologist with magnification or a hot point",
+      "valueEffect": "Lowers value; often undisclosed in the past",
+      "care": "Warm soapy water only; no ultrasonic, steam or solvents",
+      "cite": "gia-filling-2016, gia-inclusions-2024, gia-shigley-2001, igs-info, igs-paraiba, gemguide-2026, gia-treatment"
+    },
+    {
+      "treatment": "Coating",
+      "prevalence": "rare",
+      "stability": "Shallow and easily damaged",
+      "detection": "Visible with magnification and reflected light; confirmed by chemistry",
+      "valueEffect": "Not accepted as natural color",
+      "care": "Avoid abrasion and harsh cleaning",
+      "cite": "gemdat-tourmaline, gia-coating-2017, igs-info"
+    }
+  ],
+  "imitations": [
+    {
+      "name": "Synthetic tourmaline",
+      "kind": "synthetic",
+      "howToTell": "Not on the market. GIA says no synthetic gem tourmaline exists, and IGS says none is sold commercially. Stones sold as \"synthetic tourmaline\" are usually something else, most often synthetic spinel or glass.",
+      "cite": "gia-inclusions-2024, igs-info, gemdat-tourmaline"
+    },
+    {
+      "name": "Glass",
+      "kind": "simulant",
+      "howToTell": "Singly refractive, so it shows no doubling of facet edges and no change of color with direction. A refractometer or a laboratory separates it.",
+      "cite": "igs-info, gemdat-tourmaline"
+    },
+    {
+      "name": "Synthetic spinel",
+      "kind": "simulant",
+      "howToTell": "Gemdat says stones sold as \"synthetic tourmaline\" are most often synthetic spinel. Spinel is singly refractive, so it shows no doubling and no pleochroism.",
+      "cite": "gemdat-tourmaline, igs-info"
+    },
+    {
+      "name": "Paraíba look-alikes: synthetic beryl, apatite, assembled stones",
+      "kind": "simulant",
+      "howToTell": "Gemdat lists hydrothermal synthetic beryl, apatite and assembled stones as Paraíba imitations. Refractive index, specific gravity and a laboratory test for copper separate them.",
+      "cite": "gemdat-paraiba, lmhc-paraiba"
+    },
+    {
+      "name": "Ruby, pink sapphire and spinel (for rubellite)",
+      "kind": "lookalike",
+      "howToTell": "Fine rubellite can approach their color. Tourmaline shows strong doubling of facet edges and changes color with direction; a refractive index reading or a laboratory confirms it.",
+      "cite": "gia-quality, gemdat-rubellite"
+    },
+    {
+      "name": "Emerald and tsavorite (for chrome tourmaline)",
+      "kind": "lookalike",
+      "howToTell": "Chrome tourmaline can match their green. Its much stronger double refraction and pleochroism separate it.",
+      "cite": "gia-description, gia-quality, gemdat-chrome"
+    }
+  ],
+  "quality": "## Color\n\nJudge color first, in daylight and face up. Look for a pure, vivid hue without gray or brown. In green tourmaline, avoid stones that look dark and olive from the top. In blue, prefer strong blue over grayish blue. In pink and red, look for depth of color without a brown tint. Tilt the stone: tourmaline changes color with direction, and a well-cut stone shows its best color face up.\n\n## Clarity\n\nExpectations depend on color. Green and blue tourmaline should look clean to the eye. Red and pink tourmaline usually has more inclusions, and GIA notes that buyers accept some in a strongly colored stone. Whitish inclusions and surface-reaching fractures lower value in any color. Fine growth tubes are normal, and in the right stone they give a cat's-eye.\n\n## Cut\n\nTourmaline crystals are long, so many stones are cut as long rectangles or other narrow shapes. These can be harder to set; standard sizes cost more. Good cutters orient the stone to show the lighter or darker direction as the rough requires. Paraíba is almost always custom cut, usually as ovals and pears.\n\n## Size\n\nLarge clean stones are available in most colors, and price per carat usually rises above about 5 carats. Fine Paraíba is the exception: it is rarely over one carat, and buyers choose color over size.\n\n## Questions to ask\n\n- Has the color been heated or irradiated? Expect \"probably\" for many blues, greens, reds and Paraíba.\n- Has the stone been fracture filled? Ask in writing, especially for Paraíba, rubellite and bicolor.\n- If it is sold as Paraíba, does a laboratory report confirm copper? Does it state an origin?\n- Names like rubellite, savannah or chrome describe color more than species. If species matters, ask for a report.",
+  "qualityCite": "gia-quality, igs-info, gia-filling-2016, lmhc-paraiba, gia-description",
+  "care": "Tourmaline is 7 to 7.5 on the Mohs scale, hard enough to resist everyday scratches, but GIA rates its toughness only fair. It can crack from a hard knock or a sudden change in temperature, and stones with many fluid inclusions are the most at risk.\n\n- Warm soapy water and a soft brush are the safe way to clean it.\n- Do not use ultrasonic or steam cleaners. Vibration and heat can expand fluid inclusions and crack the stone.\n- Filled stones need extra care: heat, changes in air pressure and chemicals can alter or remove the filler.\n- Keep it away from strong heat. Ask the jeweler to remove the stone before any repair with a torch.\n- Natural color is generally stable to light. Irradiated color can fade with heat or long exposure to bright light.\n- Tourmaline picks up an electric charge when warmed or rubbed, so it attracts dust and may need cleaning more often.",
+  "careCite": "gia-care, igs-info, gia-inclusions-2024, gia-treatment",
+  "folklore": "The name comes from the Sinhalese word toramalli, which GIA translates as \"mixed gems\". Dutch merchants used it for the many-colored, water-worn pebbles from the gem gravels of Ceylon, now Sri Lanka, and Gemdat records that Dutch traders brought tourmaline to Europe in 1703. Long before that, tourmaline was confused with other gems. GIA says a 16th-century Spanish expedition in Brazil took green tourmaline for emerald, and that red, blue and green tourmaline was often called ruby, sapphire or emerald until mineralogists recognized it as a separate mineral in the 1800s.\n\n## History\n\n- **Maine.** The Mt. Mica area of southwestern Maine has been mined for tourmaline since the 1820s. Tourmaline became Maine's official mineral in 1971.\n- **California and China.** In the late 1800s Tiffany gemologist George F. Kunz promoted the tourmaline of Maine and California. Much of the pink and red from San Diego County went to China, where the Dowager Empress Cixi was especially fond of it, and craftsmen carved it into snuff bottles and jewelry. When the Chinese imperial government fell in 1912, the American tourmaline trade collapsed with it.\n- **Brazil and beyond.** Large Brazilian deposits followed in the early 1900s. Madagascar and Afghanistan became important after the 1950s, and Paraíba's neon stones arrived in 1989.\n\nWe found no well-sourced legends about tourmaline. Claims about its powers that circulate online are not facts about the stone.",
+  "folkloreCite": "gia-lore, gia-tourmaline, gemdat-tourmaline, gia-simmons-2005, maine-statute, gia-shigley-2001",
+  "faq": [
+    {
+      "question": "Is tourmaline one mineral?",
+      "answer": "No. It is a group of related minerals with the same crystal structure and different chemistry. Most gem tourmaline is the species elbaite. Color does not tell you the species; only laboratory chemistry does.",
+      "cite": "gia-description, gia-sun-2019, gia-inclusions-2024"
+    },
+    {
+      "question": "Does Paraíba tourmaline have to come from Brazil?",
+      "answer": "Not under the laboratory definition. The LMHC, whose members include GIA, SSEF and Gübelin, uses \"Paraíba\" for copper- and manganese-colored tourmaline of the right color from any origin, and a report may state Brazil, Nigeria or Mozambique as origin. Some dealers still keep the name for Brazilian stones only. Brazilian stones usually cost more.",
+      "cite": "lmhc-paraiba, gia-origin-2019, gemguide-2026"
+    },
+    {
+      "question": "Is tourmaline treated?",
+      "answer": "Often. Many blue and green stones are heated to lighten them, many pink and red stones are irradiated, and most Paraíba is heated. These treatments are usually undetectable. Some fractured stones are filled with oil or resin. Ask what was done, and expect \"probably\" as an honest answer.",
+      "cite": "igs-info, gia-inclusions-2024, lmhc-paraiba, gia-filling-2016"
+    },
+    {
+      "question": "Can I clean tourmaline in an ultrasonic cleaner?",
+      "answer": "No. GIA advises against ultrasonic and steam cleaners for tourmaline. Vibration and heat can crack stones with fluid inclusions, and heat and chemicals can damage fillings. Use warm soapy water and a soft brush.",
+      "cite": "gia-care, igs-info, gia-treatment"
+    },
+    {
+      "question": "How much does Paraíba tourmaline cost?",
+      "answer": "It depends on color, size and origin. Small fine Brazilian stones have sold at auction for roughly $7,000 to $18,000 per carat. Mozambican stones span a much wider range: a 65 ct stone sold in 2018 for about $270 per carat, while an exceptional 30.61 ct stone sold in June 2026 for about $47,400 per carat.",
+      "cite": "bonhams-paraiba-2015, bonhams-paraiba-2020, bonhams-paraiba-2018, bonhams-paraiba-2026"
+    },
+    {
+      "question": "Is rubellite expensive?",
+      "answer": "Less than Paraíba, but prices have risen. Large fine rubellites have sold at auction for about $340 to $360 per carat, and an included 7.32 ct stone for about $73 per carat in 2024. Dealers reported in 2026 that a shortage of good rough had pushed prices up since 2022.",
+      "cite": "bonhams-rubellite-2017, bonhams-rubellite-2023, bonhams-rubellite-2024, jna-2026"
+    },
+    {
+      "question": "Why does my tourmaline look darker from the side?",
+      "answer": "Tourmaline is strongly pleochroic: its color changes with viewing direction, and it is usually darkest along the length of the crystal. Cutters orient the stone to show the best color face up.",
+      "cite": "gia-quality, gemdat-tourmaline"
+    },
+    {
+      "question": "Will the color fade?",
+      "answer": "Natural and heated color is generally stable to light. Irradiated color, common in pink and red stones, can fade with heat or long exposure to bright light.",
+      "cite": "gia-care, igs-info, gemdat-rubellite"
+    },
+    {
+      "question": "Is tourmaline found in Pakistan?",
+      "answer": "Yes. GIA and Gemdat list tourmaline from pegmatites in Gilgit-Baltistan, including Stak Nala and Shengus in the Haramosh and Indus area, the Braldu valley and the Astore valley, and from the Neelum valley in Azad Kashmir.",
+      "cite": "gia-localities-2010, gemdat-tourmaline"
+    },
+    {
+      "question": "Which birthstone and anniversary is tourmaline?",
+      "answer": "It shares the October birthstone with opal, and GIA lists it as the gem for the 8th wedding anniversary.",
+      "cite": "gia-tourmaline, gia-lore"
+    }
+  ],
+  "sources": [
+    { "key": "gia-tourmaline", "title": "Tourmaline (Gem Encyclopedia)", "publisher": "GIA", "url": "https://www.gia.edu/tourmaline", "accessed": "2026-11-06T00:00:00.000Z" },
+    { "key": "gia-description", "title": "Tourmaline Description", "publisher": "GIA", "url": "https://www.gia.edu/tourmaline-description", "accessed": "2026-11-06T00:00:00.000Z" },
+    { "key": "gia-quality", "title": "Tourmaline Quality Factors", "publisher": "GIA", "url": "https://www.gia.edu/tourmaline-quality-factor", "accessed": "2026-11-06T00:00:00.000Z" },
+    { "key": "gia-lore", "title": "Tourmaline History and Lore", "publisher": "GIA", "url": "https://www.gia.edu/tourmaline-history-lore", "accessed": "2026-11-06T00:00:00.000Z" },
+    { "key": "gia-care", "title": "Tourmaline Care and Cleaning Guide", "publisher": "GIA", "url": "https://www.gia.edu/tourmaline-care-cleaning", "accessed": "2026-11-06T00:00:00.000Z" },
+    { "key": "gia-treatment", "title": "Gemstone Treatments", "publisher": "GIA", "url": "https://www.gia.edu/gem-treatment", "accessed": "2026-11-06T00:00:00.000Z" },
+    { "key": "gia-localities-2010", "title": "Diamond and colored stone localities active 2000–2010 (data depository)", "publisher": "GIA, Gems & Gemology", "published": "Fall 2010", "url": "https://www.gia.edu/doc/Fall-2010-Gems-Gemology-Diamond-Colored-Stone-Localities.pdf", "accessed": "2026-11-06T00:00:00.000Z" },
+    { "key": "gia-inclusions-2024", "title": "Micro-features of tourmaline (N. Renfro et al.)", "publisher": "GIA, Gems & Gemology", "published": "Summer 2024", "url": "https://www.gia.edu/dam/migrated-assets/docs/doc1/summer-2024-micro-features-tourmaline.pdf", "accessed": "2026-11-06T00:00:00.000Z" },
+    { "key": "gia-filling-2016", "title": "Afghan emerald, Tajik ruby, and clarity-enhanced tourmaline (T. Hsu and A. Lucas)", "publisher": "GIA, Gems & Gemology", "published": "Spring 2016", "url": "https://www.gia.edu/gems-gemology/spring-2016-gemnews-afghan-emerald-tajik-ruby-clarity-enhanced-tourmaline", "accessed": "2026-11-06T00:00:00.000Z" },
+    { "key": "gia-shigley-2001", "title": "An update on \"Paraíba\" tourmaline from Brazil (J. E. Shigley et al.)", "publisher": "GIA, Gems & Gemology", "published": "Winter 2001", "url": "https://www.gia.edu/doc/An-Update-on-Paraiba-Tourmaline-from-Brazil.pdf", "accessed": "2026-11-06T00:00:00.000Z" },
+    { "key": "gia-laurs-2008", "title": "Copper-bearing (Paraíba-type) tourmaline from Mozambique (B. M. Laurs et al.)", "publisher": "GIA, Gems & Gemology", "published": "Spring 2008", "url": "https://www.gia.edu/gems-gemology/spring-2008-copper-bearing-tourmaline-mozambique-laurs", "accessed": "2026-11-06T00:00:00.000Z" },
+    { "key": "gia-origin-2019", "title": "Geographic origin determination of Paraíba tourmaline (Y. Katsurada et al.)", "publisher": "GIA, Gems & Gemology", "published": "Winter 2019", "url": "https://www.gia.edu/gems-gemology/winter-2019-paraiba-tourmaline-geographic-origin-determination", "accessed": "2026-11-06T00:00:00.000Z" },
+    { "key": "gia-cuprian-liddicoatite-2017", "title": "Cuprian liddicoatite tourmaline (Y. Katsurada and Z. Sun)", "publisher": "GIA, Gems & Gemology", "published": "Spring 2017", "url": "https://www.gia.edu/gems-gemology/spring-2017-cuprian-liddicoatite-tourmaline", "accessed": "2026-11-06T00:00:00.000Z" },
+    { "key": "gia-sun-2019", "title": "A new method for determining gem tourmaline species by LA-ICP-MS (Z. Sun et al.)", "publisher": "GIA, Gems & Gemology", "published": "Spring 2019", "url": "https://www.gia.edu/dam/migrated-assets/docs/doc1/GG-SP19-Sun.pdf", "accessed": "2026-11-06T00:00:00.000Z" },
+    { "key": "gia-dirlam-2002", "title": "Liddicoatite tourmaline from Anjanabonoina, Madagascar (D. M. Dirlam et al.)", "publisher": "GIA, Gems & Gemology", "published": "Spring 2002", "url": "https://www.gia.edu/gems-gemology/spring-2002-liddicoatite-tourmaline-madagascar", "accessed": "2026-11-06T00:00:00.000Z" },
+    { "key": "gia-simmons-2005", "title": "Mt. Mica: a renaissance in Maine's gem tourmaline production (W. B. Simmons et al.)", "publisher": "GIA, Gems & Gemology", "published": "Summer 2005", "url": "https://www.gia.edu/gems-gemology/summer-2005-maine-tourmaline-production-simmons", "accessed": "2026-11-06T00:00:00.000Z" },
+    { "key": "gia-bowersox-1985", "title": "A status report on gemstones from Afghanistan (G. W. Bowersox)", "publisher": "GIA, Gems & Gemology", "published": "Winter 1985", "url": "https://www.gia.edu/doc/A-Status-Report-on-Gemstones-from-Afghanistan.pdf", "accessed": "2026-11-06T00:00:00.000Z" },
+    { "key": "gia-namak-mandi-2021", "title": "Namak Mandi: a pioneering gemstone market in Pakistan (H. U. Rehman et al.)", "publisher": "GIA, Gems & Gemology", "published": "Summer 2021", "url": "https://www.gia.edu/gems-gemology/summer-2021-namak-mandi-a-pioneering-gemstone-market-in-pakistan", "accessed": "2026-11-06T00:00:00.000Z" },
+    { "key": "gia-coating-2017", "title": "Paraíba tourmaline with unusual coating (K. Saruwatari and P. G. York)", "publisher": "GIA, Gems & Gemology", "published": "Spring 2017", "url": "https://www.gia.edu/gems-gemology/spring-2017-labnotes-paraiba-tourmaline-unusual-coating", "accessed": "2026-11-06T00:00:00.000Z" },
+    { "key": "lmhc-paraiba", "title": "Information Sheet #6: Paraíba tourmaline (version 8)", "publisher": "Laboratory Manual Harmonisation Committee (LMHC)", "published": "February 2023", "url": "https://www.lmhc-gemmology.org/wp-content/uploads/2023/06/LMHC-Information-Sheet_6_V8_2023.pdf", "accessed": "2026-11-06T00:00:00.000Z" },
+    { "key": "igs-info", "title": "Tourmaline Gem, Price, and Jewelry Information", "publisher": "International Gem Society", "published": "Updated July 2025", "url": "https://www.gemsociety.org/article/tourmaline-jewelry-and-gemstone-information/", "accessed": "2026-11-06T00:00:00.000Z" },
+    { "key": "igs-paraiba", "title": "Paraíba Tourmaline", "publisher": "International Gem Society", "published": "Updated January 2024", "url": "https://www.gemsociety.org/article/paraiba-tourmaline/", "accessed": "2026-11-06T00:00:00.000Z" },
+    { "key": "gemdat-tourmaline", "title": "Tourmaline", "publisher": "Gemdat.org", "url": "https://www.gemdat.org/gem-4003.html", "accessed": "2026-11-06T00:00:00.000Z" },
+    { "key": "gemdat-elbaite", "title": "Elbaite", "publisher": "Gemdat.org", "url": "https://www.gemdat.org/gem-1364.html", "accessed": "2026-11-06T00:00:00.000Z" },
+    { "key": "gemdat-rubellite", "title": "Rubellite", "publisher": "Gemdat.org", "url": "https://www.gemdat.org/gem-3472.html", "accessed": "2026-11-06T00:00:00.000Z" },
+    { "key": "gemdat-indicolite", "title": "Indicolite", "publisher": "Gemdat.org", "url": "https://www.gemdat.org/gem-2027.html", "accessed": "2026-11-06T00:00:00.000Z" },
+    { "key": "gemdat-verdelite", "title": "Verdelite", "publisher": "Gemdat.org", "url": "https://www.gemdat.org/gem-4169.html", "accessed": "2026-11-06T00:00:00.000Z" },
+    { "key": "gemdat-achroite", "title": "Achroite", "publisher": "Gemdat.org", "url": "https://www.gemdat.org/gem-454.html", "accessed": "2026-11-06T00:00:00.000Z" },
+    { "key": "gemdat-chrome", "title": "Chrome-Tourmaline", "publisher": "Gemdat.org", "url": "https://www.gemdat.org/gem-9904.html", "accessed": "2026-11-06T00:00:00.000Z" },
+    { "key": "gemdat-paraiba", "title": "Paraíba Tourmaline", "publisher": "Gemdat.org", "url": "https://www.gemdat.org/gem-29238.html", "accessed": "2026-11-06T00:00:00.000Z" },
+    { "key": "gemdat-dravite", "title": "Dravite", "publisher": "Gemdat.org", "url": "https://www.gemdat.org/gem-1318.html", "accessed": "2026-11-06T00:00:00.000Z" },
+    { "key": "gemdat-schorl", "title": "Schorl", "publisher": "Gemdat.org", "url": "https://www.gemdat.org/gem-3578.html", "accessed": "2026-11-06T00:00:00.000Z" },
+    { "key": "gemdat-liddicoatite", "title": "Liddicoatite", "publisher": "Gemdat.org", "url": "https://www.gemdat.org/gem-2395.html", "accessed": "2026-11-06T00:00:00.000Z" },
+    { "key": "webmineral-elbaite", "title": "Elbaite Mineral Data", "publisher": "Webmineral", "url": "http://webmineral.com/data/Elbaite.shtml", "accessed": "2026-11-06T00:00:00.000Z" },
+    { "key": "webmineral-schorl", "title": "Schorl Mineral Data", "publisher": "Webmineral", "url": "http://webmineral.com/data/Schorl.shtml", "accessed": "2026-11-06T00:00:00.000Z" },
+    { "key": "webmineral-dravite", "title": "Dravite Mineral Data", "publisher": "Webmineral", "url": "http://webmineral.com/data/Dravite.shtml", "accessed": "2026-11-06T00:00:00.000Z" },
+    { "key": "webmineral-chromdravite", "title": "Chromdravite Mineral Data", "publisher": "Webmineral", "url": "http://webmineral.com/data/Chromdravite.shtml", "accessed": "2026-11-06T00:00:00.000Z" },
+    { "key": "wikipedia-liddicoatite", "title": "Liddicoatite", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Liddicoatite", "accessed": "2026-11-06T00:00:00.000Z" },
+    { "key": "maine-statute", "title": "Maine Revised Statutes, Title 1, §213: Official mineral", "publisher": "Maine Legislature", "published": "PL 1971, c. 50", "url": "https://legislature.maine.gov/statutes/1/title1sec213.html", "accessed": "2026-11-06T00:00:00.000Z" },
+    { "key": "gemguide-2019", "title": "Gem Focus October 2019: Tourmaline", "publisher": "Gemworld International (GemGuide)", "published": "October 2019", "url": "https://www.gemguide.com/gem-focus-october-2019/", "accessed": "2026-11-06T00:00:00.000Z" },
+    { "key": "gemguide-2026", "title": "Gem Focus June 2026: Paraíba Tourmaline", "publisher": "Gemworld International (GemGuide)", "published": "June 2026", "url": "https://www.gemguide.com/gem-focus-june-2026-paraiba-tourmaline/", "accessed": "2026-11-06T00:00:00.000Z" },
+    { "key": "natjeweler-2025", "title": "Colored Stone Market Update: Tracking Industry Trends in Tucson (L. McLemore)", "publisher": "National Jeweler", "published": "February 2025", "url": "https://nationaljeweler.com/articles/13676-colored-stone-market-update-tracking-industry-trends-in-tucson", "accessed": "2026-11-06T00:00:00.000Z" },
+    { "key": "jna-2026", "title": "Tourmaline's tour de force (O. Quiniquini; first published in GemsWorld 2026)", "publisher": "JNA (Jewellery News Asia)", "published": "February 2026", "url": "https://news.jewellerynet.com/tk/jnanews/features/26935/022326-", "accessed": "2026-11-06T00:00:00.000Z" },
+    { "key": "jna-2025", "title": "JNA May/June 2025, Focus section, p. 20", "publisher": "JNA (Jewellery News Asia)", "published": "May 2025", "url": "https://news.jewellerynet.com/uploads/ebook/jna/2025/May-2025/20", "accessed": "2026-11-06T00:00:00.000Z" },
+    { "key": "bonhams-paraiba-2015", "title": "Lot 1139, sale 22730: Rare Paraíba tourmaline from the original type locality (2.43 ct)", "publisher": "Bonhams", "published": "May 2015", "url": "https://www.bonhams.com/auctions/22730/lot/1139/", "accessed": "2026-11-06T00:00:00.000Z" },
+    { "key": "bonhams-paraiba-2020", "title": "Lot 1350, sale 26150: Paraíba tourmaline (2.07 ct)", "publisher": "Bonhams", "published": "October 2020", "url": "https://www.bonhams.com/auction/26150/lot/1350/paraiba-tourmaline/", "accessed": "2026-11-06T00:00:00.000Z" },
+    { "key": "bonhams-paraiba-2018", "title": "Lot 4348, sale 24619: Large Paraíba-type tourmaline (65.08 ct)", "publisher": "Bonhams", "published": "May 2018", "url": "https://www.bonhams.com/auction/24619/lot/4348/large-paraiba-type-tourmaline/", "accessed": "2026-11-06T00:00:00.000Z" },
+    { "key": "bonhams-paraiba-2025", "title": "Lot 620, sale 31144: The Kat Florence Lumina, Paraíba-type tourmaline (181.61 ct)", "publisher": "Bonhams", "published": "May 2025", "url": "https://www.bonhams.com/auction/31144/lot/620/the-kat-florence-lumina-an-impressive-paraiba-type-tourmaline/", "accessed": "2026-11-06T00:00:00.000Z" },
+    { "key": "bonhams-paraiba-2026", "title": "Exceptional Jewels, New York: 30.61 ct Paraíba-type tourmaline sells for US$1.4M (press release)", "publisher": "Bonhams", "published": "June 2026", "url": "https://www.bonhams.com/press_release/41437/", "accessed": "2026-11-06T00:00:00.000Z" },
+    { "key": "bonhams-rubellite-2017", "title": "Lot 2377, sale 24039: Very fine rubellite tourmaline (103.45 ct)", "publisher": "Bonhams", "published": "May 2017", "url": "https://www.bonhams.com/auction/24039/lot/2377/very-fine-rubellite-tourmaline-a-member-of-the-100-carats-club/", "accessed": "2026-11-06T00:00:00.000Z" },
+    { "key": "bonhams-rubellite-2023", "title": "Lot 100, sale 28233: Hot pink rubellite tourmaline (28.16 ct)", "publisher": "Bonhams", "published": "May 2023", "url": "https://www.bonhams.com/auction/28233/lot/100/hot-pink-rubellite-tourmaline/", "accessed": "2026-11-06T00:00:00.000Z" },
+    { "key": "bonhams-rubellite-2024", "title": "Lot 13, sale 30494: A loose rubellite tourmaline (7.32 ct)", "publisher": "Bonhams", "published": "July 2024", "url": "https://www.bonhams.com/auction/30494/lot/13/a-loose-rubellite-tourmaline/", "accessed": "2026-11-06T00:00:00.000Z" },
+    { "key": "bonhams-chrome-2017", "title": "Lot 2369, sale 24039: Very fine chrome tourmaline (45.84 ct)", "publisher": "Bonhams", "published": "May 2017", "url": "https://www.bonhams.com/auction/24039/lot/2369/very-fine-chrome-tourmaline/", "accessed": "2026-11-06T00:00:00.000Z" },
+    { "key": "bonhams-bicolor-2021", "title": "Lot 3078, sale 26600: Very fine bi-color tourmaline (47.91 ct)", "publisher": "Bonhams", "published": "June 2021", "url": "https://www.bonhams.com/auction/26600/lot/3078/very-fine-bi-color-tourmaline/", "accessed": "2026-11-06T00:00:00.000Z" }
+  ],
+  "origins": [
+    { "slug": "paraiba", "name": "Paraíba", "kind": "region", "parent": "brazil", "lat": -7.2, "lng": -36.8, "sources": ["https://en.wikipedia.org/wiki/Para%C3%ADba"] },
+    { "slug": "namibia", "name": "Namibia", "kind": "country", "lat": -22, "lng": 17, "sources": ["https://en.wikipedia.org/wiki/Geography_of_Namibia"] },
+    { "slug": "united-states", "name": "United States", "kind": "country", "lat": 40, "lng": -100, "sources": ["https://en.wikipedia.org/wiki/Geography_of_the_United_States"] },
+    { "slug": "maine", "name": "Maine", "kind": "region", "parent": "united-states", "lat": 45, "lng": -69, "sources": ["https://en.wikipedia.org/wiki/Maine"] },
+    { "slug": "california", "name": "California", "kind": "region", "parent": "united-states", "lat": 37, "lng": -120, "sources": ["https://en.wikipedia.org/wiki/California"] }
+  ]
+}

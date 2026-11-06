@@ -1,0 +1,732 @@
+{
+  "gem": "emerald",
+  "title": "Emerald",
+  "summary": "Emerald is the green to bluish green variety of beryl, colored by chromium, vanadium or both. Almost every emerald has fine fractures, and most are filled with oil or resin to make them look clearer. Pakistan's emeralds were first found in the late 1950s, in the Swat Valley; there are smaller sources in Mohmand, Bajaur, Chitral and Khaltaro in Gilgit-Baltistan.",
+  "glance": {
+    "family": "Beryl",
+    "colorRange": "Green to bluish green. The most valued stones are a vivid, pure to slightly bluish green that is not too dark.",
+    "hardness": "7.5–8",
+    "birthstone": "May",
+    "anniversary": "20th and 35th",
+    "mainOrigins": "Colombia, Zambia, Brazil, Afghanistan, Pakistan, Ethiopia, Madagascar, Russia, Zimbabwe",
+    "priceOverview": "Commercial stones cost a few hundred dollars per carat. Fine stones cost thousands, and rare untreated stones far more.",
+    "durability": "Needs care. Hard enough to resist scratches, but most stones contain fractures, so knocks, heat and harsh cleaning can damage them.",
+    "pakistan": "yes",
+    "pakistanNote": "Mainly the Swat Valley of Khyber Pakhtunkhwa (Mingora, Gujar Killi and nearby mines); also Mohmand, Bajaur, Chitral and Khaltaro in the Haramosh range of Gilgit-Baltistan.",
+    "cite": "gia-emerald, gia-lore, gia-quality, gia-swat-2020, gia-localities-2010, igs-info"
+  },
+  "about": "Emerald is beryl, the same mineral as aquamarine and morganite. GIA defines it as the green to bluish green variety. The green comes from small amounts of chromium, vanadium, or both, and iron also plays a part in some deposits. The name goes back through Latin to the Greek word for green.\n\nBeryl is a beryllium aluminum silicate. Emerald needs beryllium and chromium or vanadium in the same place. In the Swat Valley, for example, fluids carrying beryllium from continental rocks entered chromium-rich oceanic rocks caught between two colliding plates. Each deposit forms in its own way, so each has its own look and its own typical inclusions, which laboratories use to suggest origin.\n\n## Emerald or green beryl?\n\nNot every green beryl is an emerald. The trade and the laboratories agree that a stone must be green enough, and saturated enough, to earn the name. They do not agree exactly where the line falls. GIA compares each stone with laboratory-graded reference stones to decide whether it is dark and saturated enough. Some people call any chromium-colored green beryl emerald. Others, including some gemologists, accept only chromium and call vanadium-colored stones green beryl. A pale stone may be sold as emerald by one seller and as green beryl by another, so a laboratory report is the safest guide.\n\n## A gem that is almost always included\n\nEmerald grows with many fine fractures and fluid inclusions. The trade calls this internal landscape the jardin, French for garden. Eye-visible inclusions are normal and accepted. A truly clean emerald is very rare, and a stone that looks perfectly clean deserves a laboratory check. Because fractures reach the surface, most emeralds are filled with oil or resin to reduce their visibility. GIA cites estimates that 90 percent or more of emeralds have filled fractures.\n\n## Emerald and Pakistan\n\nPakistan's modern emerald story began in 1958, when green crystals were found on a hill north of Mingora in the Swat Valley. The Swat mines lie in a narrow belt of altered oceanic rocks along the Indus suture zone, where the Indian and Asian plates met. The stones grow in talc and carbonate rocks, and they are known for small sizes with saturated color, and for unusually high refractive index and density. Swat stones reached the world market in 1981 at the Tucson show.\n\nOther Pakistani deposits are Gandao in Mohmand, Barang in Bajaur, a deposit in Chitral District found in 2021, and Khaltaro in the Haramosh mountains of Gilgit-Baltistan. Khaltaro, found in 1985, was the first Pakistani find outside the Swat emerald belt; there the emerald grows in pegmatites and hydrothermal veins that cut amphibolite. One isotope study, cited by later researchers, matched an emerald in a Gallo-Roman earring to the Swat Valley, which suggests the region was mined in antiquity.",
+  "colorNotes": "Emerald's color runs from yellowish green through pure green to bluish green. GIA names bluish green to pure green, with vivid saturation and a tone that is not too dark, as the most desirable. The color should be even, with no zoning visible to the eye, and the stone should be transparent. Too yellow or too blue, or too light, and the stone moves toward other beryl varieties and loses value.\n\nOrigin and color overlap, but there are tendencies. GIA notes that Colombian emeralds are often described as warmer and more intense, and Zambian emeralds as cooler and more bluish. Iron in Zambian stones can add a blue or grayish tone. Swat stones are often a dark, slightly bluish green, and some are so strongly colored that cutters keep small stones shallow to avoid a blackish look.\n\nTrade names can mislead. A vivid, slightly bluish green of medium to medium-dark tone is often called \"Colombian\" whatever its origin, and grayish stones are sometimes called \"Zambian\". If origin matters to you, ask whether the word describes the color or the country, and ask for a laboratory report.",
+  "aboutCite": "gia-description, gia-emerald, gia-quality, gia-care, gia-lore, igs-info, gemdat-emerald, gema-beryl, gia-gubelin-1982, gia-swat-2020, gia-bowersox-1989, gia-localities-2010, hanser-2023, usgs-laurs-1996, gemdat-mingora, gemdat-khaltaro",
+  "properties": {
+    "formula": "Be3Al2Si6O18 (beryl), with chromium and/or vanadium",
+    "crystalSystem": "Hexagonal; six-sided prisms",
+    "hardness": "7.5–8",
+    "toughness": "Fair to good; brittle, and weakened by fractures",
+    "refractiveIndex": "1.565–1.602 (varies by origin; GIA gives 1.577–1.583; Swat stones are high, about 1.58–1.60)",
+    "birefringence": "0.004–0.010 (varies by origin)",
+    "specificGravity": "2.67–2.78 (GIA gives 2.72; Swat stones about 2.70–2.82)",
+    "luster": "Vitreous",
+    "cleavage": "Indistinct",
+    "fracture": "Conchoidal to uneven",
+    "pleochroism": "Distinct: bluish green and yellowish green",
+    "fluorescence": "Usually inert; sometimes weak red. Oil in fractures can glow yellowish green under long-wave UV",
+    "phenomena": "Trapiche pattern; cat's-eye and star (rare)",
+    "cite": "gia-emerald, igs-info, gemdat-emerald, gia-care, gia-swat-2020, gia-bowersox-1989"
+  },
+  "types": [
+    {
+      "name": "Fine green",
+      "color": "#0F7A4F",
+      "description": "The emeralds that set the price of the whole market are a vivid, pure to slightly bluish green of medium to medium-dark tone, with even color and good transparency. GIA names this range as the most desirable. Stones like this come from several countries. Colombia is the historic benchmark, and its mines at Muzo, Chivor and Coscuez remain famous. Zambia, Brazil and Ethiopia also produce fine stones, and the colors of different origins overlap.\n\nEven fine emeralds usually show some inclusions. What matters is that they do not cut the transparency. Most fine stones have been clarity enhanced with oil or resin, and laboratory reports grade how much: minor, moderate or significant. A fine stone with no filler at all is rare, and trade price guides adjust strongly for the presence or absence of treatment.\n\nThe trade often calls this color \"Colombian\", whatever the actual source. Ask whether a name describes color or origin, and whether a laboratory has confirmed origin and the degree of enhancement.",
+      "colors": "Vivid pure green to slightly bluish green, medium to medium-dark",
+      "tellApart": "By color and transparency in daylight or neutral light. A laboratory report gives origin, when it can be determined, and the degree of clarity enhancement.",
+      "rarity": "Uncommon; fine untreated stones are rare",
+      "cite": "gia-quality, igs-info, gia-localities-2010, gia-ethiopia-2017, lmhc-is5, jck-zambia-2026, bonhams-2026"
+    },
+    {
+      "name": "Light and commercial green",
+      "color": "#6FAE8C",
+      "description": "Most emerald produced is commercial grade: lighter in color, sometimes grayish or yellowish, and moderately to heavily included. GIA's study of the new Ethiopian deposit, for example, found that most of its output is commercial, and Gemfields sells its Zambian rough in separate higher-quality and commercial-quality auctions; in 2026 the commercial rough averaged under $10 per carat.\n\nThere is a lower limit. A stone that is too light may be called green beryl rather than emerald, and laboratories differ on where that line sits. Where a stone's look depends on a large amount of filler, a report will grade the enhancement as moderate or significant, and the stone needs gentle care.",
+      "colors": "Light green, sometimes grayish or yellowish",
+      "tellApart": "Compare against a known fine stone in neutral light. Ask how the seller and the laboratory separate emerald from green beryl.",
+      "rarity": "Common",
+      "cite": "gia-ethiopia-2017, gemfields-hq-2026, gemfields-cq-2026, gia-description, igs-info, lmhc-is5"
+    },
+    {
+      "name": "Trapiche emerald",
+      "color": "#1F4E37",
+      "description": "A trapiche emerald shows six dark arms radiating from a center, like the spokes of a wheel. The arms are inclusions that outline the hexagonal structure of the crystal. Trapiche stones are cut as cabochons or flat slices so the pattern shows; GIA illustrates a 10.03 ct trapiche cabochon.\n\nColombia is the classic source. In Colombian trapiche emerald the dark arms are mainly carbonaceous material and albite. Trapiche-type emeralds have also been found in the Swat Valley of Pakistan, at the Fizzaghat mine near Mingora. GIA's study of Swat material found a colorless core, a light green zone and a green rim, with arms of hematite and graphite; another study described the arms as magnetite.",
+      "colors": "Green sectors divided by six black arms, sometimes around a colorless core",
+      "tellApart": "The six-rayed pattern is fixed: it does not move as the stone turns, unlike a star.",
+      "rarity": "Rare",
+      "cite": "igs-info, gia-quality, gia-swat-2020"
+    },
+    {
+      "name": "Cat's-eye and star emerald",
+      "color": "#3E8A63",
+      "description": "A few emeralds contain dense sets of fine parallel tubes. Cut as a dome, they reflect a single line of light that moves across the stone: a cat's-eye. GIA notes that cat's-eye emeralds come from several places, most notably Brazil and Colombia. Star emeralds, with six moving rays, are rarer still; most come from Brazil and Madagascar, and the effect usually comes from tiny thin films.\n\nIn 2023 GIA examined a cat's-eye emerald of 11.31 ct and a star emerald of 4.99 ct from Chitral, Pakistan, the first phenomenal emeralds it knew of from that deposit.",
+      "colors": "Usually medium to light green, translucent",
+      "tellApart": "A sharp, centered line or star that moves as the stone turns. A laboratory confirms that the stone is emerald.",
+      "rarity": "Cat's-eye rare; star very rare",
+      "cite": "gia-chitral-2024, igs-info"
+    }
+  ],
+  "localitiesIntro": "Emerald forms only where beryllium meets chromium or vanadium, so its deposits are few. In Colombia, emerald grows in calcite veins and cracks in dark shales and schists. In Zambia, Brazil, Ethiopia, Madagascar, Russia and Zimbabwe it is found mostly in mica and biotite schists, and in Pakistan in talc and carbonate rocks or, at Khaltaro, in veins and pegmatites. GIA's survey of localities active from 2000 to 2010 lists emerald in eighteen countries.\n\nOrigin can carry a price premium, especially for Colombia, and an advanced laboratory can often suggest origin from inclusions and trace elements. Pakistan's deposits lie in the Swat Valley and nearby districts of Khyber Pakhtunkhwa, and at Khaltaro in Gilgit-Baltistan.",
+  "localities": [
+    {
+      "origin": "khyber-pakhtunkhwa",
+      "country": "Pakistan",
+      "region": "Khyber Pakhtunkhwa",
+      "locality": "Swat Valley: Mingora, Gujar Killi, Charbagh, Makhad, Shamozai",
+      "produces": "Small stones, rarely over one carat cut, with saturated, often dark bluish green color. High refractive index and density. Grows in talc and carbonate rocks of the Indus suture zone. Trapiche-type crystals from the Fizzaghat mine near Mingora.",
+      "activity": "active",
+      "reputation": "Pakistan's main emerald source; Mingora found in 1958",
+      "cite": "gia-swat-2020, gia-gubelin-1982, gia-localities-2010, gemdat-mingora, gemdat-pakistan, igs-info"
+    },
+    {
+      "origin": "khyber-pakhtunkhwa",
+      "country": "Pakistan",
+      "region": "Khyber Pakhtunkhwa (Swat and Shangla)",
+      "locality": "Gujar Killi",
+      "produces": "Medium to dark bluish green crystals with high chromium and iron, usually 1 to 10 ct rough. Well suited to small cut stones. Open-cast workings in talc schist; snowbound in winter.",
+      "activity": "active",
+      "reputation": "Described by GIA in 2020 as the most important Swat source of high-quality stones",
+      "cite": "gia-bowersox-1989, gia-swat-2020, gemdat-gujar"
+    },
+    {
+      "country": "Pakistan",
+      "region": "Khyber Pakhtunkhwa (Mohmand; formerly a tribal agency)",
+      "locality": "Gandao",
+      "produces": "Emerald from the same belt of altered oceanic rocks as Swat. Gem detail is not well documented.",
+      "activity": "unknown",
+      "reputation": null,
+      "cite": "gia-localities-2010, gia-swat-2020, hanser-2023"
+    },
+    {
+      "country": "Pakistan",
+      "region": "Khyber Pakhtunkhwa (Bajaur; formerly a tribal agency)",
+      "locality": "Barang",
+      "produces": "Emerald. A 2020 GIA study names Barang, with Gujar Killi and Mingora, among the main present producers of Pakistani emerald.",
+      "activity": "active",
+      "reputation": null,
+      "cite": "gia-swat-2020, gia-bowersox-1989, gia-localities-2010, pala-overview"
+    },
+    {
+      "origin": "khyber-pakhtunkhwa",
+      "country": "Pakistan",
+      "region": "Khyber Pakhtunkhwa",
+      "locality": "Chitral District",
+      "produces": "Emerald in quartz- and mica-rich veins, found in 2021. Light to more deeply colored stones. They lack three-phase inclusions, which helps laboratories separate them from other Pakistani and Afghan emeralds. GIA reported the first cat's-eye and star emeralds from this deposit in 2024.",
+      "activity": "active",
+      "reputation": "A new deposit",
+      "cite": "hanser-2023, gia-chitral-2024"
+    },
+    {
+      "origin": "haramosh",
+      "country": "Pakistan",
+      "region": "Gilgit-Baltistan",
+      "locality": "Khaltaro, Haramosh mountains",
+      "produces": "Emerald in thin hydrothermal veins and pegmatites cutting amphibolite, with quartz, albite, tourmaline and muscovite. Found in 1985. Current mining activity is not well documented.",
+      "activity": "unknown",
+      "reputation": "The first Pakistani emerald find outside the Swat emerald belt",
+      "cite": "usgs-laurs-1996, hanser-2023, gemdat-khaltaro, gia-swat-2020, gia-bowersox-1989"
+    },
+    {
+      "origin": "colombia",
+      "country": "Colombia",
+      "region": "Boyacá and Cundinamarca",
+      "locality": "Muzo, Chivor, Coscuez, La Pita, Peñas Blancas, Gachalá",
+      "produces": "Emerald in calcite veins in dark shale (Muzo) and cracks in dark schist (Chivor), with typical three-phase inclusions. One reference describes Muzo stones as yellowish green and Chivor stones as bluish green. Also the classic source of trapiche emerald.",
+      "activity": "active",
+      "reputation": "The historic benchmark; carries the largest origin premium",
+      "cite": "gia-localities-2010, igs-info, gia-description, gema-beryl, jck-zambia-2026"
+    },
+    {
+      "origin": "zambia",
+      "country": "Zambia",
+      "region": "Copperbelt",
+      "locality": "Kafubu area: Kagem, Grizzly, Chantete, Pirala",
+      "produces": "Schist-hosted emerald, often cooler and more bluish than Colombian, with iron and dark mica inclusions. Large industrial production sold by tender.",
+      "activity": "active",
+      "reputation": "A major source of fine and commercial emerald",
+      "cite": "gia-localities-2010, igs-info, gia-quality, jck-zambia-2026, gemfields-hq-2026"
+    },
+    {
+      "origin": "brazil",
+      "country": "Brazil",
+      "region": "Bahia, Goiás and Minas Gerais",
+      "locality": "Carnaíba and Socotó (Bahia), Santa Terezinha (Goiás), Itabira and Nova Era (Minas Gerais)",
+      "produces": "Schist-hosted emerald in a wide range of qualities. Brazil is also a main source of cat's-eye and star emerald.",
+      "activity": "active",
+      "reputation": null,
+      "cite": "gia-localities-2010, igs-info, gemsworld-2026, gia-chitral-2024"
+    },
+    {
+      "origin": "afghanistan",
+      "country": "Afghanistan",
+      "region": "Panjshir",
+      "locality": "Panjshir Valley",
+      "produces": "Saturated green emerald. A 2023 study found its samples quite fractured; a Dubai dealer describes the best as deep green with good clarity.",
+      "activity": "active",
+      "reputation": null,
+      "cite": "gia-localities-2010, igs-info, hanser-2023, jna-2025-panjshir"
+    },
+    {
+      "country": "Ethiopia",
+      "region": "Seba Boru district",
+      "locality": "Kenticha and Dermi, near Shakiso",
+      "produces": "Schist-hosted emerald similar to Zambian and Brazilian stones. Mostly commercial, but some fine crystals give stones that need no clarity enhancement.",
+      "activity": "active",
+      "reputation": "Found in 2016",
+      "cite": "gia-ethiopia-2017, igs-info, natjeweler-ethiopia-2017"
+    },
+    {
+      "origin": "madagascar",
+      "country": "Madagascar",
+      "region": "Fianarantsoa",
+      "locality": "Mananjary area",
+      "produces": "Schist-hosted emerald; one of the main sources of star emerald.",
+      "activity": "unknown",
+      "reputation": null,
+      "cite": "gia-localities-2010, igs-info, gia-chitral-2024"
+    },
+    {
+      "origin": "russia",
+      "country": "Russia",
+      "region": "Middle Urals",
+      "locality": "Marinskiy (Asbest), Malyshevsk and others",
+      "produces": "Emerald in biotite schist, often with actinolite inclusions.",
+      "activity": "unknown",
+      "reputation": null,
+      "cite": "gia-localities-2010, igs-info, gemdat-emerald"
+    },
+    {
+      "origin": "zimbabwe",
+      "country": "Zimbabwe",
+      "region": "Midlands",
+      "locality": "Sandawana",
+      "produces": "Very small but vividly colored stones, usually about 0.05 to 0.25 ct and rarely over 1.5 ct, with tremolite needles.",
+      "activity": "unknown",
+      "reputation": "Known for tiny, intensely colored stones",
+      "cite": "gia-localities-2010, gia-quality, gemdat-emerald"
+    },
+    {
+      "country": "Egypt",
+      "region": null,
+      "locality": "Ancient mines",
+      "produces": "The first known emerald mines, worked in antiquity.",
+      "activity": "historic",
+      "reputation": "Linked in legend with Cleopatra",
+      "cite": "gia-lore, gia-emerald"
+    }
+  ],
+  "priceFactors": "Color comes first. A vivid, pure to slightly bluish green with good transparency sets the top of the market, and the price falls quickly as color gets lighter, grayer or more yellow. Clarity is judged differently from most gems: visible inclusions are expected, but anything that reduces transparency or threatens durability lowers the price. Size raises the price per carat sharply for fine stones.\n\nTreatment matters a great deal. Laboratory reports grade the filler as none, minor, moderate or significant, and less filler means a higher price. Stones with no filler are rare and command a large premium, but we found no published figure for that premium that two sources agree on, so it is not well documented. Origin also counts. A 2026 JCK report, quoting the GemGuide trade price guide, put the premium for upper-fine Colombian over comparable Zambian emerald at about 14% at half a carat and close to 70% at 15 carats. The same report quoted GemGuide at $5,500–7,000 per carat for upper-fine Colombian stones of 2–3 carats and $4,500–6,300 for comparable Zambian stones.\n\nSome figures are not in the table because only one source gives them:\n\n- A New York dealer showed fine Zambian stones at $4,000, $9,000 and $15,000 per carat, and another priced a moderately oiled 15.7 ct Zambian stone at $1,100 per carat (JCK, 2026).\n- An untreated 2.95 ct Colombian emerald sold at Bonhams in March 2026 for $83,050 with buyer's premium, about $28,150 per carat.\n- A Dubai dealer in Afghan emerald quoted $1,000 to $60,000 per carat across its range (JNA, 2025).\n- Gemfields' Zambian rough averaged $146 per carat at its higher-quality auction in May 2026 and $9.72 per carat at its commercial-quality auction in September 2026. These are mine-gate rough prices across many grades.\n\nThe records sit far above all of this. The 18.04 ct Rockefeller Emerald sold at Christie's New York in 2017 for $5.5 million, about $305,000 per carat, a per-carat auction record for emerald. GIA reports that Elizabeth Taylor's emerald pendant sold in 2011 for $280,000 per carat.\n\nWe found no public price data specific to Pakistani emerald.",
+  "prices": [
+    {
+      "type": "Commercial to good green, clarity enhanced",
+      "origin": "Any",
+      "tier": "good",
+      "sizeBand": "any",
+      "treatment": "either",
+      "low": 350,
+      "high": 550,
+      "currency": "USD",
+      "unit": "carat",
+      "market": "retail",
+      "asOf": "2026-11-01T00:00:00.000Z",
+      "confidence": "low",
+      "note": "Auction results with buyer's premium: a 9.04 ct Colombian stone with moderate (F2) enhancement in 2015, a 5.30 ct Colombian stone and a 1.86 ct Zambian pair in 2021. All from one auction house; few public results.",
+      "cite": "bonhams-2015, bonhams-2021"
+    },
+    {
+      "type": "Fine green",
+      "origin": "Any",
+      "tier": "fine",
+      "sizeBand": "1-3",
+      "treatment": "either",
+      "low": 4000,
+      "high": 7000,
+      "currency": "USD",
+      "unit": "carat",
+      "market": "wholesale",
+      "asOf": "2026-11-01T00:00:00.000Z",
+      "confidence": "low",
+      "note": "Stones of about 2–3 ct. A 2026 trade guide figure for upper-fine Zambian ($4,500–6,300) and Colombian ($5,500–7,000) stones, and a dealer's 2017 price for Ethiopian stones ($4,000–5,000). Origin and treatment move the price within and beyond this range.",
+      "cite": "jck-zambia-2026, natjeweler-ethiopia-2017"
+    }
+  ],
+  "treatmentsIntro": "Most emeralds are clarity enhanced. Fine fractures that reach the surface are filled with oil, wax or resin, which makes them harder to see. The practice is old, accepted by the trade, and must be disclosed. It is not permanent: fillers can dry out, seep, cloud or be removed, and a stone can be cleaned and refilled. Laboratories describe the amount of filler on a shared scale: none or insignificant, minor (F1), moderate (F2) and significant (F3). GIA has also offered to name the type of filler since late 2024. BALTORO states the enhancement of every emerald: none, minor, moderate, significant, or not known.",
+  "treatments": [
+    {
+      "treatment": "Oil filling (clarity enhancement)",
+      "prevalence": "common",
+      "stability": "Not permanent: oil can dry out or seep, and the stone can be re-oiled",
+      "detection": "Laboratories: microscope, UV fluorescence and infrared spectra; graded minor, moderate or significant",
+      "valueEffect": "Accepted when disclosed; less oil means higher value",
+      "care": "No ultrasonic, steam or hot water; avoid heat and solvents",
+      "cite": "gia-care, gia-treatment, igs-info, gemdat-emerald, gia-swat-2020, lmhc-is5"
+    },
+    {
+      "treatment": "Artificial resin filling",
+      "prevalence": "unknown",
+      "stability": "Varies with the resin; can cloud or break down with heat, light or chemicals",
+      "detection": "Laboratories: infrared or Raman spectra; GIA reports can name the filler type",
+      "valueEffect": "Accepted when disclosed; buyers increasingly ask which filler was used",
+      "care": "As for oil: gentle cleaning only; remove from the setting before repairs",
+      "cite": "gia-treatment, gia-care, igr-filler-2025, gemsworld-2026, gia-swat-2020"
+    },
+    {
+      "treatment": "Colored (green) filler",
+      "prevalence": "unknown",
+      "stability": "Not well documented",
+      "detection": "Laboratories report it separately from colorless filling, as colored fissure filling",
+      "valueEffect": "A non-standard treatment that changes color as well as clarity; lowers value",
+      "care": "Gentle cleaning only",
+      "cite": "igs-info, lmhc-is5"
+    }
+  ],
+  "imitations": [
+    {
+      "name": "Flux-grown synthetic emerald",
+      "kind": "synthetic",
+      "howToTell": "Grown from a melt by makers such as Chatham and Gilson. Lower refractive index and density than most natural emerald (specific gravity about 2.65). Often glows red under ultraviolet light. Under magnification: wispy flux veils and feathers, platinum flakes and phenakite crystals. Infrared spectra show none of the water found in natural stones.",
+      "cite": "igs-info, gemdat-emerald"
+    },
+    {
+      "name": "Hydrothermal synthetic emerald",
+      "kind": "synthetic",
+      "howToTell": "Grown from hot water solutions, for example the Biron emerald from Western Australia. Properties overlap with natural emerald, so a laboratory looks for chevron or swirl-like growth patterns, phenakite \"nails\" and, in Biron material, gold particles. Chlorine in the chemistry points to hydrothermal growth.",
+      "cite": "gia-biron-1985, igs-info, gemdat-emerald"
+    },
+    {
+      "name": "Synthetic emerald overgrowth on beryl",
+      "kind": "synthetic",
+      "howToTell": "A thin layer of synthetic emerald grown over pale natural beryl. Shows a network of fine cracks in the surface layer and uneven color between facets.",
+      "cite": "igs-info, gemdat-emerald"
+    },
+    {
+      "name": "Green beryl",
+      "kind": "lookalike",
+      "howToTell": "The same mineral, but too light, or colored differently, to be called emerald. Laboratories judge the boundary against reference stones, and they do not all draw it in the same place.",
+      "cite": "gia-description, igs-info"
+    },
+    {
+      "name": "Glass",
+      "kind": "simulant",
+      "howToTell": "Singly refractive, so no change of color with direction. Gas bubbles, sometimes in groups that imitate fingerprints.",
+      "cite": "igs-info, gemdat-emerald"
+    },
+    {
+      "name": "Assembled stones and resin composites",
+      "kind": "simulant",
+      "howToTell": "Assembled triplets made with beryl, and emerald bound with resin. Magnification usually shows the join or the binder. Laboratories describe emerald with resin as a manufactured product, not as emerald.",
+      "cite": "igs-info, lmhc-is5"
+    },
+    {
+      "name": "YAG, green cubic zirconia and synthetic spinel",
+      "kind": "simulant",
+      "howToTell": "Their optical and physical properties differ clearly from emerald's, so a refractometer or a laboratory separates them.",
+      "cite": "igs-info"
+    }
+  ],
+  "quality": "## Color\n\nJudge color first, face up, in daylight or neutral white light. Look for a vivid green, pure or slightly bluish, that is not too dark. The color should spread evenly across the stone. Yellowish, grayish or very light stones cost much less, and the lightest may not qualify as emerald at all.\n\n## Clarity and transparency\n\nExpect inclusions. Inclusions visible to the eye are normal and accepted by the trade. What lowers value is anything that clouds the stone or sits in the center of the face. Large fractures near corners or the girdle are a durability risk. A perfectly clean emerald is very rare: treat one with caution until a laboratory has seen it.\n\n## Treatment\n\nAsk how much filler the stone has. Laboratory reports describe it as none, minor, moderate or significant, and some also name the filler. Minor means the filler barely changes the look; significant means the stone would look very different without it. A report is dated: the filler can change later.\n\n## Cut\n\nEmerald is brittle and usually fractured, so the step-cut \"emerald cut\" with its cut corners became the classic shape. It protects the corners and shows the color. A good cutter orients the stone so the better color faces up and keeps fractures away from vulnerable points.\n\n## Size\n\nFine emerald becomes much rarer, and much more expensive per carat, as size increases. Stones of 1 to 5 carats are popular centers. Some sources, such as Swat and Sandawana, rarely give large clean stones at all.\n\n## Questions to ask\n\n- What is the degree of clarity enhancement, and with what filler? Ask for a current laboratory report.\n- Is the origin stated by a laboratory, or is \"Colombian\" a color description?\n- Is the stone natural emerald rather than synthetic emerald or green beryl?",
+  "qualityCite": "gia-quality, igs-info, gia-faq-f1, lmhc-is5, gia-mcclure-1999, gema-beryl, igr-filler-2025",
+  "care": "Emerald is 7.5 to 8 on the Mohs scale, so it resists scratches from dust. But its toughness is only fair to good, and nearly every stone has fractures. A hard knock can chip or crack it, and the wrong cleaning can strip the filler that makes it look clear. In a ring worn every day, choose a protective setting.\n\n- Clean only with warm, soapy water and a soft brush.\n- Never use ultrasonic or steam cleaners. Vibration can weaken fractured stones, and heat can push oil or uncured resin out.\n- Keep emerald away from heat, solvents and harsh chemicals. GIA also warns against hot dishwater and changes in air pressure for filled stones.\n- Ask a jeweler to remove the stone before any repair with a torch.\n- If a stone looks duller over time, the filler may have dried or seeped out. A gem professional can clean and refill it; a new laboratory report will record the new degree of enhancement.",
+  "careCite": "gia-care, gia-treatment, igs-info, lmhc-is5, gia-mcclure-1999",
+  "folklore": "The name comes through Latin smaragdus from a Greek word for green. In the first century AD, Pliny the Elder wrote that nothing is greener, and that gem cutters rested their eyes by looking at emerald. Egypt held the first known emerald mines, and the queen Cleopatra was famous for her love of the stone. In the sixteenth century Spanish conquerors took emeralds from what is now Colombia, where they had long been used in jewelry and ceremony, and traded them on to the courts of Europe and Asia.\n\nIn legend, emerald under the tongue let a person see the future, revealed whether a lover's promise was true, made its wearer eloquent, and protected against spells. These are stories from history, not properties of the stone.\n\n## Famous stones\n\n- **The Hooker Emerald.** A 75.47 ct Colombian emerald worn by Abdul Hamid II, the last Ottoman sultan.\n- **The Mogul Emerald.** A Colombian emerald of 217.80 ct.\n- **The Gachalá Emerald.** An 858 ct crystal from the Vega de San Juan mine in Colombia, in the Smithsonian Institution.\n- **The Rockefeller Emerald.** An 18.04 ct step-cut stone that sold at Christie's New York in 2017 for about $305,000 per carat, an auction record for emerald.",
+  "folkloreCite": "gia-lore, gia-emerald, gemdat-emerald, igs-info, natjeweler-rockefeller-2017, jck-rockefeller-2017",
+  "faq": [
+    {
+      "question": "Are all emeralds oiled?",
+      "answer": "Most are. GIA cites estimates that 90 percent or more of emeralds have filled fractures. Filling with oil or resin is an accepted, disclosed trade practice. Stones with no filler exist but are rare, and they cost much more.",
+      "cite": "gia-care, igs-info"
+    },
+    {
+      "question": "What do minor, moderate and significant mean on a report?",
+      "answer": "They describe how much filler is in the fractures and how much it changes the stone's look. Minor (F1) has only a slight effect on the face-up appearance; significant (F3) has an obvious one. Many laboratories use the same scale.",
+      "cite": "gia-faq-f1, lmhc-is5"
+    },
+    {
+      "question": "Is a Colombian emerald better than a Zambian one?",
+      "answer": "Not by definition. Colors overlap, and both countries produce fine stones. Colombian emeralds tend to be warmer and Zambian ones cooler and more bluish. Colombian origin carries a price premium, small in small sizes and large in big stones.",
+      "cite": "gia-quality, jck-zambia-2026"
+    },
+    {
+      "question": "Can I wear an emerald every day?",
+      "answer": "Yes, with care. It resists scratches, but most stones have fractures and can chip if knocked. Choose a protective setting for rings, and never use ultrasonic or steam cleaners.",
+      "cite": "gia-care, igs-info"
+    },
+    {
+      "question": "Why does my emerald look duller than before?",
+      "answer": "The filler in its fractures may have dried, clouded or seeped out, often after heat or harsh cleaning. A gem professional can clean and refill the stone.",
+      "cite": "gia-care, gemdat-emerald, lmhc-is5"
+    },
+    {
+      "question": "What is the difference between emerald and green beryl?",
+      "answer": "Both are beryl. Emerald must be green and saturated enough to earn the name. Laboratories decide this against reference stones, and they do not all draw the line in the same place.",
+      "cite": "gia-description, igs-info"
+    },
+    {
+      "question": "Is emerald found in Pakistan?",
+      "answer": "Yes. Most Pakistani emerald comes from the Swat Valley in Khyber Pakhtunkhwa, mined since the late 1950s. There are smaller deposits in Mohmand, Bajaur and Chitral, and at Khaltaro in the Haramosh mountains of Gilgit-Baltistan.",
+      "cite": "gia-swat-2020, gia-gubelin-1982, hanser-2023, usgs-laurs-1996"
+    },
+    {
+      "question": "How can I tell a synthetic emerald?",
+      "answer": "Usually you cannot by eye. Synthetic emeralds are grown by flux and hydrothermal methods and can look very natural. A laboratory separates them by inclusions, growth patterns, fluorescence and chemistry.",
+      "cite": "igs-info, gia-biron-1985"
+    },
+    {
+      "question": "Which birthstone and anniversary is emerald?",
+      "answer": "Emerald is the birthstone for May and the traditional gem for the 20th and 35th wedding anniversaries.",
+      "cite": "gia-emerald, gia-lore"
+    }
+  ],
+  "sources": [
+    {
+      "key": "gia-emerald",
+      "title": "Emerald (Gem Encyclopedia)",
+      "publisher": "GIA",
+      "url": "https://www.gia.edu/emerald",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gia-description",
+      "title": "Emerald Description",
+      "publisher": "GIA",
+      "url": "https://www.gia.edu/emerald-description",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gia-quality",
+      "title": "Emerald Quality Factors",
+      "publisher": "GIA",
+      "url": "https://www.gia.edu/emerald-quality-factor",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gia-lore",
+      "title": "Emerald History and Lore",
+      "publisher": "GIA",
+      "url": "https://www.gia.edu/emerald-history-lore",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gia-care",
+      "title": "Emerald Care and Cleaning Guide",
+      "publisher": "GIA",
+      "url": "https://www.gia.edu/emerald-care-cleaning",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gia-treatment",
+      "title": "Gemstone Treatments",
+      "publisher": "GIA",
+      "url": "https://www.gia.edu/gem-treatment",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gia-faq-f1",
+      "title": "On a laboratory report for a treated emerald, what do F1, F2 and F3 mean?",
+      "publisher": "GIA",
+      "url": "https://www.gia.edu/FAQ/gia-faq-analysis-grading-treated-emerald-f1-f2-f3",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gia-mcclure-1999",
+      "title": "Classifying emerald clarity enhancement at the GIA Gem Trade Laboratory (McClure et al.)",
+      "publisher": "GIA, Gems & Gemology",
+      "published": "Winter 1999",
+      "url": "https://www.gia.edu/gems-gemology/winter-1999-classifying-emerald-clarity-mcclure",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gia-swat-2020",
+      "title": "Inclusion and trace element characteristics of emeralds from Swat Valley, Pakistan",
+      "publisher": "GIA, Gems & Gemology",
+      "published": "Fall 2020",
+      "url": "https://www.gia.edu/gems-gemology/fall-2020-trace-element-characteristics-emeralds",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gia-gubelin-1982",
+      "title": "Gemstones of Pakistan: emerald, ruby, and spinel (E. J. Gübelin)",
+      "publisher": "GIA, Gems & Gemology",
+      "published": "Fall 1982",
+      "url": "https://www.gia.edu/doc/Fall-1982-Gems-Gemology-Pakistan-Emerald-Ruby-Spinel.pdf",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gia-bowersox-1989",
+      "title": "The Gujar Killi emerald deposit, Northwest Frontier Province, Pakistan (G. W. Bowersox and J. Anwar)",
+      "publisher": "GIA, Gems & Gemology",
+      "published": "Spring 1989",
+      "url": "https://cms.gia.edu/dam/jcr:b676f440-9e7c-4e84-bd5e-a44696806602/the-gujar-kill-emerald-deposit-northwest-frontier-province-pakistan.pdf",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gia-localities-2010",
+      "title": "Diamond and colored stone localities active 2000–2010 (data depository)",
+      "publisher": "GIA, Gems & Gemology",
+      "published": "Fall 2010",
+      "url": "https://www.gia.edu/doc/Fall-2010-Gems-Gemology-Diamond-Colored-Stone-Localities.pdf",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gia-chitral-2024",
+      "title": "Phenomenal emeralds from Chitral, Pakistan",
+      "publisher": "GIA, Gems & Gemology",
+      "published": "Spring 2024",
+      "url": "https://www.gia.edu/gems-gemology/spring-2024-gemnews-phenomenal-emeralds-from-pakistan",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gia-ethiopia-2017",
+      "title": "A new discovery of emeralds from Ethiopia",
+      "publisher": "GIA, Gems & Gemology",
+      "published": "Spring 2017",
+      "url": "https://www.gia.edu/gems-gemology/spring-2017-gemnews-new-discovery-emeralds-ethiopia",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gia-biron-1985",
+      "title": "The Biron hydrothermal synthetic emerald (R. E. Kane and R. T. Liddicoat)",
+      "publisher": "GIA, Gems & Gemology",
+      "published": "Fall 1985",
+      "url": "https://www.gia.edu/gems-gemology/fall-1985-synthetic-emerald-australia-kane",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "igs-info",
+      "title": "Emerald Value, Price, and Jewelry Information",
+      "publisher": "International Gem Society",
+      "published": "Updated November 2022",
+      "url": "https://www.gemsociety.org/article/emerald-jewelry-and-gemstone-information/",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gemdat-emerald",
+      "title": "Emerald",
+      "publisher": "Gemdat.org",
+      "url": "https://www.gemdat.org/gem-1375.html",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gemdat-pakistan",
+      "title": "Pakistan (locality page)",
+      "publisher": "Gemdat.org",
+      "url": "https://gemdat.org/loc-14323.html",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gemdat-mingora",
+      "title": "Mingora emerald deposit, Swat District, Khyber Pakhtunkhwa",
+      "publisher": "Gemdat.org",
+      "url": "https://www.gemdat.org/loc-13756.html",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gemdat-gujar",
+      "title": "Gujar Killi emerald deposit, Shangla District, Khyber Pakhtunkhwa",
+      "publisher": "Gemdat.org",
+      "url": "https://gemdat.org/loc-11563.html",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gemdat-khaltaro",
+      "title": "Khaltaro, Gilgit District, Gilgit-Baltistan",
+      "publisher": "Gemdat.org",
+      "url": "https://www.gemdat.org/loc-109648.html",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gema-beryl",
+      "title": "Buying Guide: Which Gemstones Are In The Beryl Family?",
+      "publisher": "Gem-A",
+      "published": "August 2019",
+      "url": "https://gem-a.com/gem-hub/gemstones-beryl-family-emerald-aquamarine/",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "lmhc-is5",
+      "title": "LMHC Information Sheet 5: Emerald (standardised report wording), version 4",
+      "publisher": "Laboratory Manual Harmonisation Committee (hosted by CISGEM)",
+      "published": "December 2012",
+      "url": "https://www.cisgem.com/download/IS5_20121209.pdf",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "igr-filler-2025",
+      "title": "GIA introduces advanced filler identification for emeralds",
+      "publisher": "Italian Gemological Review",
+      "published": "May 2025",
+      "url": "https://www.rivistaitalianadigemmologia.com/en/2025/05/16/gia-introduces-advanced-filler-identification-for-emeralds/",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gemsworld-2026",
+      "title": "GemsWorld 2026 (Belmont Emeralds; GIA laboratory services)",
+      "publisher": "JNA (Jewellery News Asia)",
+      "published": "2026",
+      "url": "https://news.jewellerynet.com/uploads/ebook/Supplement/GEMSWORLDS-2026/25",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "jna-2025-panjshir",
+      "title": "JNA November/December 2025 (Panjshir Gems)",
+      "publisher": "JNA (Jewellery News Asia)",
+      "published": "November 2025",
+      "url": "https://news.jewellerynet.com/uploads/ebook/jna/2025/November2025/26",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "hanser-2023",
+      "title": "Comparison of emeralds from the Chitral District, Pakistan, with other Pakistani and Afghan emeralds (Hanser et al.)",
+      "publisher": "The Journal of Gemmology (Gem-A), via the German Gemmological Association",
+      "published": "2023",
+      "url": "https://blog.dgemg.com/images/Publications/2024_03_15_Emerald-Pakistan/Hanser-et-al_Emerald-Chitral.pdf",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "usgs-laurs-1996",
+      "title": "Emerald mineralization and metasomatism of amphibolite, Khaltaro granitic pegmatite–hydrothermal vein system, Haramosh Mountains, northern Pakistan (Laurs, Dilles and Snee, Canadian Mineralogist)",
+      "publisher": "USGS Publications Warehouse",
+      "published": "1996",
+      "url": "https://pubs.usgs.gov/publication/70018270",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "pala-overview",
+      "title": "Pakistan's Gemstones: An Overview",
+      "publisher": "Pala International",
+      "url": "https://palagems.com/pakistanoverview",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "jck-zambia-2026",
+      "title": "As Colombia Stumbles, Zambia Steadies the Emerald Trade (S. Cooley)",
+      "publisher": "JCK",
+      "published": "August 2026",
+      "url": "https://www.jckonline.com/editorial-article/zambian-emerald-trade/",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "natjeweler-ethiopia-2017",
+      "title": "5 things to know about Ethiopian emeralds",
+      "publisher": "National Jeweler",
+      "published": "2017",
+      "url": "https://nationaljeweler.com/articles/838-5-things-to-know-about-ethiopian-emeralds",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "natjeweler-rockefeller-2017",
+      "title": "Harry Winston pays $5.5M for the Rockefeller Emerald",
+      "publisher": "National Jeweler",
+      "published": "June 2017",
+      "url": "https://www.nationaljeweler.com/fashion/jewelry-auctions/5566-harry-winston-pays-5-5m-for-the-rockefeller-emerald",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "jck-rockefeller-2017",
+      "title": "Rockefeller Emerald sets auction record",
+      "publisher": "JCK",
+      "published": "June 2017",
+      "url": "https://www.jckonline.com/editorial-article/rockefeller-emerald-sets-auction-record/",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gemfields-hq-2026",
+      "title": "Auction results: higher-quality emeralds (RNS)",
+      "publisher": "Gemfields Group",
+      "published": "May 2026",
+      "url": "https://www.ticker.app/lse/GEM/rns/2026-05-22/Auction-Results-Higher-Quality-Emeralds/3540F",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gemfields-cq-2026",
+      "title": "Auction results: commercial-quality emeralds (RNS)",
+      "publisher": "Gemfields Group",
+      "published": "September 2026",
+      "url": "https://www.investegate.co.uk/announcement/rns/gemfields-group-limited--gem/auction-results-commercial-quality-emeralds/9766633",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "bonhams-2015",
+      "title": "Lot 1038, sale 22730 (Los Angeles)",
+      "publisher": "Bonhams",
+      "published": "May 2015",
+      "url": "https://www.bonhams.com/auction/22730/lot/1038/emerald/",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "bonhams-2021",
+      "title": "Lots 4036 and 4037, sale 27119 (Los Angeles)",
+      "publisher": "Bonhams",
+      "published": "July 2021",
+      "url": "https://www.bonhams.com/auction/27119/lot/4037/emerald",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "bonhams-2026",
+      "title": "Lot 90, sale 31904 (Fine Jewelry California)",
+      "publisher": "Bonhams",
+      "published": "March 2026",
+      "url": "https://www.bonhams.com/auction/31904/lot/90/an-unmounted-emerald/",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    }
+  ],
+  "origins": [
+    {
+      "slug": "khyber-pakhtunkhwa",
+      "name": "Khyber Pakhtunkhwa",
+      "kind": "region",
+      "parent": "pakistan",
+      "lat": 34,
+      "lng": 71.3,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Khyber_Pakhtunkhwa"
+      ]
+    },
+    {
+      "slug": "colombia",
+      "name": "Colombia",
+      "kind": "country",
+      "lat": 4,
+      "lng": -72,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Geography_of_Colombia"
+      ]
+    },
+    {
+      "slug": "zambia",
+      "name": "Zambia",
+      "kind": "country",
+      "lat": -15,
+      "lng": 30,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Geography_of_Zambia"
+      ]
+    },
+    {
+      "slug": "zimbabwe",
+      "name": "Zimbabwe",
+      "kind": "country",
+      "lat": -20,
+      "lng": 30,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Geography_of_Zimbabwe"
+      ]
+    },
+    {
+      "slug": "russia",
+      "name": "Russia",
+      "kind": "country",
+      "lat": 60,
+      "lng": 100,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Geography_of_Russia"
+      ]
+    }
+  ]
+}
