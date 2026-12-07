@@ -1,0 +1,1078 @@
+{
+  "gem": "quartz",
+  "title": "Quartz",
+  "summary": "Quartz is one mineral, silicon dioxide, with more gem types than almost any other. Clear crystals give rock crystal, smoky quartz, rose quartz and ametrine. Fine-grained quartz gives chalcedony, agate, carnelian, onyx, chrysoprase and bloodstone. Most of it is affordable, and much of it is treated, so disclosure matters more than rarity.",
+  "glance": {
+    "family": "Quartz (silica): crystalline quartz and fine-grained chalcedony",
+    "colorRange": "Colorless, gray to brown to black, pink, violet, yellow to orange, green and bicolor. Chalcedony comes in almost any color, plain or banded.",
+    "hardness": "7 (chalcedony 6.5–7)",
+    "birthstone": "February (amethyst); November (citrine, with topaz)",
+    "anniversary": "5th (rose quartz), 6th and 17th (amethyst), 13th (citrine)",
+    "mainOrigins": "Brazil, Uruguay, Bolivia, Madagascar, the United States, the Alps, India, Australia and many other countries",
+    "priceOverview": "Most quartz costs a few dollars to a few tens of dollars per carat. Public price data are thin, and cutting and size often matter more than rarity.",
+    "durability": "Good for daily wear. Hardness 7 and no cleavage. Some colors fade with strong light or heat, and porous chalcedony can take up dyes and chemicals.",
+    "pakistan": "yes",
+    "pakistanNote": "Collector crystals, not cutting rough: faden quartz from Waziristan, and quartz crystals from the Shigar Valley near Skardu. GIA's 2010 locality table lists no gem quartz from Pakistan.",
+    "cite": "gemdat-quartz, igs-quartz, igs-chalcedony, gia-amethyst, gia-citrine, gia-rose-quartz, gia-gubelin-1982, thompson-2006, qp-growth, pala-pakistan, gia-localities-2010"
+  },
+  "about": "Quartz is silicon dioxide (SiO2). Gemdat calls it the most common mineral at the earth's surface. It forms in many rocks and in many conditions, which is why it comes in so many types.\n\nThe trade splits quartz into two groups. **Crystalline (macrocrystalline) quartz** grows as crystals you can see: rock crystal, smoky quartz, amethyst, citrine, rose quartz and their relatives. Many of these are transparent and are faceted. **Chalcedony (cryptocrystalline or microcrystalline quartz)** is a mass of crystals too small to see without strong magnification. It is mostly quartz with some moganite, a related silica mineral, and it holds a little water. Chalcedony is translucent to opaque, has a waxy luster and is cut as cabochons, beads and carvings. Agate, onyx, carnelian, chrysoprase and bloodstone all belong here.\n\nA third set of names describes how a crystal grew or what it holds inside, not its color. Faden, gwindel, scepter and phantom quartz are growth forms. Rutilated, tourmalinated, chlorite and actinolite quartz are named for the needles or flakes trapped inside. These are mostly collector specimens, with some cut as cabochons or freeforms.\n\nAmethyst and citrine have their own guides. This guide covers the rest of the family and gives each of them a short section.",
+  "colorNotes": "Each color has its own cause, and several involve radiation.\n\n- **Smoky quartz:** aluminum replaces some silicon in the crystal. Natural radiation from the surrounding rock turns these sites into color centers that absorb light. The same color can be made in a laboratory by irradiating colorless quartz.\n- **Amethyst:** iron in the crystal plus irradiation. Heating to about 300–500 °C removes the color.\n- **Citrine:** iron. GIA says most citrine on the market is heated amethyst. Wikipedia notes there is no scientific agreement on the cause of color in natural citrine.\n- **Ametrine:** amethyst and citrine zones in one crystal. The Anahí study in Gems & Gemology found the color natural, but the exact cause of the zoning is still unexplained.\n- **Prasiolite:** iron (Fe2+). Most is made by heating amethyst from certain mines.\n- **Rose quartz:** tiny pink fibers of a mineral related to dumortierite, colored by an iron–titanium charge transfer (Goreva, Ma and Rossman, 2001). These fibers also make it cloudy. Rare transparent pink quartz crystals have a different, light-sensitive cause.\n- **Chalcedony:** traces of metals and mineral inclusions. Iron oxides make carnelian red to orange. Nickel minerals make chrysoprase green.",
+  "aboutCite": "gemdat-quartz, igs-quartz, igs-chalcedony, wp-chalcedony, wp-quartz, webexhibits-color, qp-smoky, gemdat-smoky, wp-smoky, wp-amethyst, gia-citrine, gia-anahi-1994, wp-prasiolite, gemdat-prasiolite, goreva-2001, qp-rose, wp-rose-quartz, gemdat-carnelian, gemdat-chrysoprase",
+  "properties": {
+    "formula": "SiO2",
+    "crystalSystem": "Trigonal. Chalcedony is a fine-grained aggregate of quartz with some monoclinic moganite.",
+    "hardness": "7 (chalcedony 6.5–7)",
+    "toughness": "Not given in the sources opened. IGS rates quartz wearability very good.",
+    "refractiveIndex": "1.544–1.553 (chalcedony 1.530–1.543)",
+    "birefringence": "0.009 (chalcedony 0.003–0.009)",
+    "specificGravity": "2.65 (chalcedony 2.55–2.70; IGS gives up to 2.91)",
+    "luster": "Vitreous; waxy to dull in chalcedony",
+    "cleavage": "None",
+    "fracture": "Conchoidal; uneven to splintery in chalcedony",
+    "pleochroism": "Weak in most colored quartz; definite in dark smoky quartz",
+    "fluorescence": "Usually inert to weak",
+    "phenomena": "Asterism (rose quartz), iridescence (iris agate), chatoyancy (tiger's eye); quartz is piezoelectric",
+    "cite": "gemdat-quartz, gemdat-chalcedony, igs-quartz, igs-chalcedony, gemdat-smoky, gemdat-rose, wp-chalcedony"
+  },
+  "types": [
+    {
+      "name": "Amethyst",
+      "gemType": "amethyst",
+      "description": "Amethyst is violet to purple quartz, and it has its own BALTORO guide. Its color comes from iron in the crystal together with irradiation, and heat removes it. GIA notes that amethyst cost as much as ruby and emerald until Brazil's large deposits were found in the 19th century. Today it is the February birthstone. Most amethyst comes from Brazil, Uruguay and Zambia, often from hollow, crystal-lined geodes.\n\nAmethyst matters to the rest of this family because heat turns much of it into other types. Heated amethyst becomes yellow to orange \"citrine\" or, from a few mines, green prasiolite. Ametrine holds amethyst and citrine zones in one crystal. Synthetic amethyst is common. See the Amethyst guide for quality, treatments, origins and prices.",
+      "colors": "Light lilac to deep purple",
+      "tellApart": "See the Amethyst guide. Separating natural from synthetic amethyst needs a laboratory.",
+      "rarity": "Common",
+      "cite": "gia-amethyst, wp-amethyst, webexhibits-color, gemdat-quartz, igs-quartz"
+    },
+    {
+      "name": "Citrine",
+      "gemType": "citrine",
+      "description": "Citrine is yellow to orange quartz, and it has its own BALTORO guide. GIA says natural citrine is rare and that most citrine on the market is heated amethyst. Wikipedia adds that some is heated smoky quartz. GIA gives iron as the cause of color. Citrine is the November birthstone, shared with topaz.\n\nBecause heated amethyst and heated smoky quartz are sold under the same name, a seller should always say whether a citrine is natural or heated. The heated stones are stable in normal wear, and the treatment usually cannot be proven by standard tests. See the Citrine guide for color grades, origins and prices.",
+      "colors": "Pale yellow to deep orange and brownish orange",
+      "tellApart": "See the Citrine guide. Heated and natural citrine usually cannot be told apart by standard tests.",
+      "rarity": "Common (heated); rare (natural color)",
+      "cite": "gia-citrine, wp-quartz, wp-smoky, igs-quartz"
+    },
+    {
+      "name": "Rock crystal",
+      "gemType": "rock-crystal",
+      "description": "Rock crystal is the old name for colorless, transparent quartz. Gemdat notes that the word \"crystal\" comes from the Greek for ice, from the ancient belief that rock crystal was ice frozen for good. Large clear crystals weighing many tons have been found, but Gemdat says cuttable material is rare. Rock crystal is used for beads, carvings, bowls and spheres, for faceted stones, and as an imitation of diamond.\n\nWell-known sources include the Ouachita Mountains of Arkansas, the Swiss Alps, Minas Gerais in Brazil and Madagascar. In Arkansas, quartz crystals are mined for their own sake around Mount Ida, and the state has quartz as its official mineral. Alpine-type fissures in Switzerland yield rock crystal together with smoky quartz.\n\nRock crystal is the starting point for several treatments. Irradiation turns some colorless quartz smoky, and coatings give it a rainbow or metallic sheen. Synthetic colorless quartz is grown in huge amounts for electronics, but Gemdat says it is used only for industrial purposes.",
+      "colors": "Colorless",
+      "tellApart": "Doubly refractive, with RI 1.544–1.553. This separates it from glass and from diamond, which it is sometimes used to imitate.",
+      "rarity": "Common",
+      "cite": "gemdat-rock-crystal, igs-quartz, wp-quartz, qp-arkansas, wp-ouachita, qp-gwindel"
+    },
+    {
+      "name": "Smoky quartz",
+      "gemType": "smoky-quartz",
+      "description": "Smoky quartz runs from light gray-brown to black. Very dark stones are called morion. Cairngorm is a traditional name for smoky quartz from the Cairngorm Mountains of Scotland, used in Scottish jewelry.\n\nThe color comes from aluminum in the crystal and natural radiation, which together create color centers. Gemdat notes the color can come from natural or artificial gamma rays. IGS says irradiation of smoky quartz is common and cannot be detected. Heating removes the color: dark stones can be lightened, and some heated smoky quartz turns pale yellow and is sold as citrine.\n\nSmoky quartz grows in granite pegmatites and Alpine-type fissures. IGS lists Minas Gerais in Brazil, Scotland, Madagascar, Switzerland and California. The gwindels of the Alps are almost always smoky. In Pakistan, smoky quartz crystals come from the Shigar Valley near Skardu.\n\nIt is one of the most affordable faceted gems. Large clean stones are easy to find, so price per carat stays low even for big sizes.",
+      "colors": "Light gray-brown, brown, dark brown to black",
+      "tellApart": "Refractive index 1.544–1.553 identifies quartz. Natural and irradiated color cannot be told apart.",
+      "rarity": "Common",
+      "cite": "gemdat-smoky, wp-smoky, qp-smoky, webexhibits-color, igs-quartz, hyperphysics-gwindel, qp-growth, pala-pakistan"
+    },
+    {
+      "name": "Rose quartz",
+      "gemType": "rose-quartz",
+      "description": "Rose quartz is pale to medium pink, translucent quartz. GIA notes that it usually occurs in masses, so well-formed crystals are prized, and that the deepest color shows in larger pieces. Small stones with good color are rare.\n\nThe pink comes from microscopic fibers of a mineral related to dumortierite, colored by an iron–titanium charge transfer. Goreva, Ma and Rossman (American Mineralogist, 2001) extracted these fibers from rose quartz from 29 localities worldwide. The same fibers make the stone cloudy. When they line up along three directions, a sphere or cabochon can show a six-rayed star. Gemdat attributes the star to rutile needles; the Quartz Page and Goreva's work point to the same fibers that cause the color.\n\nA separate, rare type, transparent pink quartz crystals, owes its color to aluminum and phosphorus color centers and can fade in light. IGS lists occasional irradiation of rose quartz.\n\nRose quartz is mostly cut as cabochons, beads, spheres and carvings. GIA lists Madagascar and Brazil among the sources (Minas Gerais and the Antsirabe area of Madagascar in its 2010 table); IGS adds Maine, South Dakota and Namibia. It is the gem for the fifth wedding anniversary.",
+      "colors": "Very pale pink to medium-dark pink",
+      "tellApart": "Translucent pink quartz with RI 1.544–1.553. Dyed quartz and glass imitations exist; dye collects in cracks under magnification.",
+      "rarity": "Common",
+      "cite": "gia-rose-quartz, goreva-2001, qp-rose, wp-rose-quartz, gemdat-rose, igs-quartz, gia-localities-2010"
+    },
+    {
+      "name": "Ametrine",
+      "gemType": "ametrine",
+      "description": "Ametrine holds violet amethyst and yellow to orange citrine zones in a single crystal. Fine stones show a clear contrast between the two colors. GIA says the Anahí mine in southeastern Bolivia, near the Brazilian border, is the only commercial source.\n\nVasconcelos, Wenk and Rossman studied the mine for Gems & Gemology (1994). They concluded the bicolor is natural and not made in a laboratory, and that it probably comes from unusual conditions when the crystals grew. The crystal chemistry behind the color zoning is still not explained. Wikipedia attributes both colors to iron in different oxidation states.\n\nTwo things need checking. Partial heating or irradiation of amethyst can produce a bicolor stone, and synthetic ametrine has been grown commercially in Russia since 1994. Balitsky and others (G&G 1999) found that most synthetics can be identified by twinning, color zoning and infrared spectra, which means a laboratory. Gemdat notes the color boundary in synthetics may be bent or run parallel to the optic axis.\n\nAmetrine is cut in step cuts and fancy shapes to show both colors, and large pieces go to carvers.",
+      "colors": "Violet and yellow to orange, in sharp zones",
+      "tellApart": "Natural, heated and synthetic bicolor quartz can look alike. A laboratory separates them.",
+      "rarity": "Uncommon: one commercial source",
+      "cite": "gia-ametrine, gia-anahi-1994, gia-anahi-gni, gia-balitsky-1999, gemdat-ametrine, wp-ametrine"
+    },
+    {
+      "name": "Prasiolite",
+      "gemType": "prasiolite",
+      "description": "Prasiolite is transparent green quartz, colored by iron (Fe2+). Natural prasiolite is rare. Nearly all on the market is made by heating certain amethyst, or by irradiating yellowish quartz.\n\nWikipedia dates significant production to the mid-1950s, when amethyst from the Montezuma mine in Minas Gerais, Brazil, was found to turn green when heated. The Quartz Page confirms that most prasiolite comes from heated Montezuma amethyst. Natural prasiolite was first described from Lower Silesia in Poland; Wikipedia also lists Thunder Bay in Canada.\n\nGemdat warns that the color commonly fades in sunlight. It is also sold as \"green amethyst\". Wikipedia notes that the US Federal Trade Commission does not accept that name, and BALTORO uses prasiolite.",
+      "colors": "Light yellowish green to green",
+      "tellApart": "Refractive index 1.544–1.553 identifies quartz. Heated and natural prasiolite usually cannot be told apart.",
+      "rarity": "Common (treated); rare (natural)",
+      "cite": "wp-prasiolite, qp-prasiolite, gemdat-prasiolite, wp-quartz"
+    },
+    {
+      "name": "Rutilated quartz",
+      "gemType": "rutilated-quartz",
+      "description": "Rutilated quartz is clear or smoky quartz shot through with needles of rutile, a titanium oxide. The needles are usually golden, but can be silvery, reddish or black. They may be sparse, gathered in bundles, or arranged in star-like sprays. This is one of the few cases where inclusions add value: buyers pay for the look of the needles.\n\nRutile forms at higher temperatures than the quartz around it, so its needles often run through the whole crystal. The trade name \"Venus hair stone\" is still used.\n\nIt is cut as cabochons, freeforms, beads and faceted stones. Similar-looking needles in quartz can also be tourmaline, actinolite or other minerals.",
+      "colors": "Colorless or smoky quartz with golden, silvery, reddish or black needles",
+      "tellApart": "Rutile needles are usually golden to reddish and metallic. Black needles may be tourmaline. A gemologist can separate them with magnification.",
+      "rarity": "Common",
+      "cite": "gemdat-rutilated, wp-rutilated, qp-inclusions"
+    },
+    {
+      "name": "Tourmalinated quartz",
+      "gemType": "tourmalinated-quartz",
+      "description": "Tourmalinated quartz is quartz with needles or rods of tourmaline inside, usually black schorl. The Quartz Page shows smoky quartz growing with schorl needles in granite pockets. Gemdat notes that tourmaline inclusions can also give quartz a blue color.\n\nThe opened sources say little more about this type, so details on origins and market are not well documented here. It is cut as cabochons, beads and freeforms. Black needles in quartz are not always tourmaline, and a gemologist can confirm what they are.",
+      "colors": "Colorless quartz with black or dark green needles",
+      "tellApart": "Thicker, black, often striated needles suggest tourmaline; golden needles suggest rutile.",
+      "rarity": "Common",
+      "cite": "qp-inclusions, gemdat-quartz"
+    },
+    {
+      "name": "Phantom quartz",
+      "gemType": "phantom-quartz",
+      "description": "A phantom is the outline of an earlier, smaller crystal seen inside a larger one. It forms when growth pauses and a thin film of another mineral settles on the crystal, or when the growth conditions change for a while. Later quartz then grows over it.\n\nChlorite often draws the phantom in green; milky or smoky layers also occur. Several phantoms can stack inside one crystal. Phantoms are found in many quartz types and are prized by collectors.",
+      "colors": "Any, with green, white, smoky or violet inner outlines",
+      "tellApart": "A clear inner outline parallel to the outer crystal faces.",
+      "rarity": "Common in specimens",
+      "cite": "qp-growth, wp-phantom"
+    },
+    {
+      "name": "Chlorite quartz",
+      "gemType": "chlorite-quartz",
+      "description": "Chlorite quartz holds green flakes, worm-like clusters or a green coating of chlorite, a group of soft, mica-like minerals. Chlorite forms at low to moderate temperatures. In Alpine-type fissures it often settles on quartz late in growth, making phantoms or a dull green \"icing\" on the faces.\n\nGemdat notes that chlorite inclusions are one cause of green in the type called prase. Chlorite quartz is sold mostly as collector specimens, with some cut as cabochons.",
+      "colors": "Colorless or smoky quartz with green inclusions",
+      "tellApart": "Soft green flakes or masses inside clear quartz. Not to be confused with green prasiolite, which is evenly colored.",
+      "rarity": "Common in specimens",
+      "cite": "qp-inclusions, qp-growth, gemdat-prase"
+    },
+    {
+      "name": "Faden quartz",
+      "gemType": "faden-quartz",
+      "description": "Faden is German for thread. A faden quartz has a white thread running through it, usually across a flat, tabular crystal. Thompson (New Mexico Mineral Symposium, 2006) explains that the crystal formed in a rock crack that kept slowly opening. Each time it opened, the crystal broke and healed, and the healing left a line of tiny inclusions of water and gas that looks like a white thread.\n\nWaziristan in Pakistan is one of the best-known sources. Thompson lists Waziristan, Saline County in Arkansas, Graubünden in Switzerland and Quebec in Canada. The Quartz Page says many faden quartz specimens come from Waziristan, and Pala International lists faden quartz from North and South Waziristan and from Chaman in Balochistan. These are collector specimens, not cutting material.",
+      "colors": "Colorless with a white thread",
+      "tellApart": "A white line through a flat crystal, usually crossing it from one side to the other.",
+      "rarity": "Uncommon",
+      "cite": "thompson-2006, qp-growth, pala-pakistan"
+    },
+    {
+      "name": "Gwindel quartz",
+      "gemType": "gwindel-quartz",
+      "description": "A gwindel is a twisted quartz crystal. The name comes from the German gewunden, twisted. It grows flat, like a stack of small crystals whose axes turn slowly around a common axis, so the faces look bent and the surface often sparkles. How gwindels form is still not fully understood.\n\nThe Quartz Page says the best gwindels come from the central Alps (the Aar massif) in Switzerland and the Mont Blanc massif, with others from Austria's Hohe Tauern, the Polar Urals, Nepal, Namibia and Brazil. Hyperphysics notes they are almost always smoky. They are prized collector specimens. No Pakistan source was found in the sources opened.",
+      "colors": "Smoky to colorless",
+      "tellApart": "A flat crystal with a visible twist; the faces look slightly curved.",
+      "rarity": "Rare",
+      "cite": "qp-gwindel, hyperphysics-gwindel"
+    },
+    {
+      "name": "Scepter quartz",
+      "gemType": "scepter-quartz",
+      "description": "A scepter quartz has a second crystal tip sitting on top of an earlier crystal, usually wider than the stem below, like a royal scepter. The cap grows in the same orientation as the crystal underneath. Reverse scepters, where the cap is narrower, also occur.\n\nThe Quartz Page warns that some specimens sold as scepters have been shaped by hand: on one Brazilian piece, smaller crystals on the stem had been removed. Scepters are collector specimens.",
+      "colors": "Colorless, smoky or amethyst",
+      "tellApart": "A wider crystal head on a narrower stem, with both in line.",
+      "rarity": "Uncommon",
+      "cite": "qp-growth, wp-quartz"
+    },
+    {
+      "name": "Actinolite quartz",
+      "gemType": "actinolite-quartz",
+      "description": "Actinolite quartz holds fine green fibers of actinolite, an amphibole mineral. The Quartz Page shows gray-green actinolite fibers in rock crystal from Nepal, and notes that the green color of prase quartz from skarn rocks, such as at Dalnegorsk in Russia, comes from actinolite fibers. Gemdat lists hornblende needles as one cause of green in bloodstone.\n\nIt is mainly a collector and cabochon material. Trade names for it vary, and the opened sources give no market data.",
+      "colors": "Colorless to green, with green fibers",
+      "tellApart": "Fine green fibers; rutile needles are golden and tourmaline needles are usually black.",
+      "rarity": "Uncommon",
+      "cite": "qp-inclusions, qp-prase, gemdat-bloodstone"
+    },
+    {
+      "name": "Chalcedony",
+      "gemType": "chalcedony",
+      "description": "Chalcedony is quartz in crystals too small to see. It is mostly quartz, with some moganite, and holds a little water. It has a waxy luster and is translucent to opaque. In the trade, \"chalcedony\" usually means plain translucent material, often grayish blue or white; patterned and colored types are sold under their own names below.\n\nIGS lists blue chalcedony from California, Nevada, Oregon and Namibia; Holly Blue from Oregon is the most valued. Color in chalcedony comes from traces of iron, nickel, copper and other metals.\n\nChalcedony is porous, which is why it takes dye so well. Wikipedia notes that the color of chalcedony sold commercially is often enhanced by dyeing or heating. IGS says dyeing is ancient, common and usually stable, and should be disclosed. Value rests on strong color, high translucency and good cutting.",
+      "colors": "White, gray, grayish blue, blue and most other colors",
+      "tellApart": "RI about 1.53–1.54 and a waxy luster. IGS notes that dyed blue and green chalcedony shows pink under a Chelsea filter.",
+      "rarity": "Common",
+      "cite": "wp-chalcedony, igs-chalcedony, gemdat-chalcedony, igs-quartz"
+    },
+    {
+      "name": "Agate",
+      "gemType": "agate",
+      "description": "Agate is banded chalcedony. It usually forms as nodules in cavities of volcanic rock, with bands in curving \"fortification\" patterns or flat layers. Gemdat says the name comes from the Achates river in Sicily.\n\nMuch agate on the market is dyed. Wikipedia notes that Brazilian agate from Rio Grande do Sul is commonly pale gray or colorless and is usually sold dyed. Classic dyeing methods were developed in Idar-Oberstein, Germany, in the early 19th century, using inorganic dyes and sugar-and-acid treatments; Idar-Oberstein later imported large amounts of Brazilian agate. Colors from the classic methods are usually permanent, but organic aniline dyes can fade with light or heat. Bright blue, green, pink and purple agate is usually dyed.\n\nAgate is cut into cabochons, beads, slices and cameos. Fine natural colors and unusual patterns, such as iris and moss agate, are valued; ordinary agate is inexpensive.",
+      "colors": "Bands of white, gray, blue, red, brown, yellow and black; vivid colors are usually dyed",
+      "tellApart": "Banding separates it from plain chalcedony. Dye collects along bands and cracks under magnification.",
+      "rarity": "Common",
+      "cite": "gemdat-agate, wp-agate, igs-chalcedony, igs-quartz"
+    },
+    {
+      "name": "Carnelian",
+      "gemType": "carnelian",
+      "description": "Carnelian is translucent orange to red chalcedony, colored by tiny inclusions of iron oxides. Sard is the darker, browner form; the two names are often used for the same material.\n\nCarnelian is one of the oldest gems in use. Wikipedia reports carnelian beads from Neolithic Bulgaria and etched beads made by the Indus Valley Civilization in the 3rd millennium BCE. The Romans carved it into signet rings because hot wax does not stick to it.\n\nHeating is common. Gemdat says many dull yellow stones turn a fine carnelian color when heated, and IGS says almost any chalcedony can be turned red by heating because its iron compounds oxidize. Dyed material also exists. IGS lists Brazil, Egypt, India and Uruguay as sources.",
+      "colors": "Orange, orangy red, red, brownish red",
+      "tellApart": "Translucent orange to red with a waxy luster. Natural color often shows soft clouds; dyed stones can show color concentrated along cracks.",
+      "rarity": "Common",
+      "cite": "gemdat-carnelian, wp-carnelian, igs-chalcedony, wp-quartz"
+    },
+    {
+      "name": "Onyx",
+      "gemType": "onyx",
+      "description": "True onyx is chalcedony with straight, parallel bands, classically black and white. Sardonyx has red to brown bands with white or black. The name comes from the Greek for fingernail. The layers make onyx a traditional material for cameos and intaglios.\n\nMost \"black onyx\" sold today is dyed. Wikipedia and IGS both say so. The old method, described by Pliny in Roman times, soaks chalcedony in sugar solution and then treats it with acid to turn the sugar black; it is still used, along with other dyes. The resulting color is usually stable.\n\nThe word onyx is also misused for banded calcite and marble, sometimes sold as \"Mexican onyx\". That material is much softer and is not chalcedony.",
+      "colors": "Black and white; red to brown with white (sardonyx); evenly black when dyed",
+      "tellApart": "Chalcedony onyx is hardness 6.5–7. Calcite \"onyx\" is much softer.",
+      "rarity": "Common (dyed); uncommon (natural black)",
+      "cite": "gemdat-onyx, wp-onyx, igs-chalcedony"
+    },
+    {
+      "name": "Chrysoprase",
+      "gemType": "chrysoprase",
+      "description": "Chrysoprase is apple-green chalcedony colored by nickel. Gemdat attributes the color to tiny inclusions of nickel-bearing silicates. It forms where nickel-rich rocks weather deeply. IGS and Wikipedia say fine stones can look like jade, and Gemdat calls it one of the most prized forms of chalcedony.\n\nIGS lists Western Australia, Brazil, California and Russia as sources; Wikipedia adds Queensland, Tanzania, Poland and others. Australia is the best-known modern source.\n\nGemdat warns that the color can fade in sunlight and with heat, and may recover if the stone is stored damp. Green-dyed chalcedony is sold as an imitation.",
+      "colors": "Light to deep apple green",
+      "tellApart": "Even, translucent apple green. IGS notes that dyed green chalcedony shows pink under a Chelsea filter.",
+      "rarity": "Uncommon in fine color",
+      "cite": "gemdat-chrysoprase, wp-chrysoprase, igs-chalcedony"
+    },
+    {
+      "name": "Bloodstone",
+      "gemType": "bloodstone",
+      "description": "Bloodstone, also called heliotrope, is dark green chalcedony or jasper with red spots of iron oxide. Gemdat attributes the green to chlorite particles or hornblende needles. The name heliotrope, from the Greek for \"sun turner\", goes back to Pliny.\n\nWikipedia says the classic source is the Deccan Traps of India; IGS lists India, Australia, Brazil and the United States. It is opaque to translucent and is cut as cabochons, beads, seals and carvings. Gemdat notes its traditional use for seals in men's rings.\n\nOther red-and-green stones are sometimes sold as bloodstone. Wikipedia names \"African bloodstone\" (red jasper, gray chalcedony and pyrite) and \"Dragon's Blood\" (red jasper with green epidote).",
+      "colors": "Dark green with red spots",
+      "tellApart": "Opaque dark green with red flecks. Look-alikes with epidote or pyrite have different mineral grains under magnification.",
+      "rarity": "Common",
+      "cite": "gemdat-bloodstone, wp-bloodstone, igs-chalcedony"
+    }
+  ],
+  "localitiesIntro": "Quartz is found on every continent, in pegmatites, hydrothermal veins, Alpine-type fissures and the cavities of volcanic rock. The rows below cover the sources named most often for gem and specimen quartz, plus what is documented from Pakistan. Amethyst and citrine sources are covered in their own guides.",
+  "localities": [
+    {
+      "origin": "waziristan",
+      "country": "Pakistan",
+      "region": "Khyber Pakhtunkhwa",
+      "locality": "North and South Waziristan",
+      "produces": "Faden quartz specimens. Pala International also lists phantom and chlorite-included quartz here (one source).",
+      "activity": "unknown",
+      "reputation": "A classic source of faden quartz",
+      "cite": "thompson-2006, qp-growth, pala-pakistan"
+    },
+    {
+      "origin": "shigar-valley",
+      "country": "Pakistan",
+      "region": "Gilgit-Baltistan",
+      "locality": "Shigar Valley, near Skardu",
+      "produces": "Quartz crystals from pegmatite pockets; one source (The Quartz Page) describes clear smoky quartz. Collector specimens; no gem rough documented.",
+      "activity": "unknown",
+      "reputation": null,
+      "cite": "qp-growth, pala-pakistan"
+    },
+    {
+      "origin": "minas-gerais",
+      "country": "Brazil",
+      "region": "Minas Gerais",
+      "locality": "Several districts, including the Montezuma and Sapucaia areas",
+      "produces": "Rock crystal, smoky quartz, rose quartz, citrine, and prasiolite made by heating Montezuma amethyst",
+      "activity": "active",
+      "reputation": null,
+      "cite": "igs-quartz, gia-localities-2010, wp-prasiolite, qp-prasiolite"
+    },
+    {
+      "origin": "rio-grande-do-sul",
+      "country": "Brazil",
+      "region": "Rio Grande do Sul",
+      "locality": null,
+      "produces": "Agate in large nodules, mostly pale and sold dyed; amethyst geodes",
+      "activity": "active",
+      "reputation": "The main source of dyed agate on the market",
+      "cite": "wp-agate, gemdat-quartz, wp-amethyst"
+    },
+    {
+      "origin": "uruguay",
+      "country": "Uruguay",
+      "region": "Artigas",
+      "locality": null,
+      "produces": "Amethyst geodes, agate and carnelian",
+      "activity": "active",
+      "reputation": null,
+      "cite": "igs-quartz, igs-chalcedony, gia-localities-2010, wp-amethyst"
+    },
+    {
+      "origin": "bolivia",
+      "country": "Bolivia",
+      "region": "Santa Cruz",
+      "locality": "Anahí mine",
+      "produces": "Ametrine, amethyst and citrine",
+      "activity": "active",
+      "reputation": "The only commercial source of ametrine",
+      "cite": "gia-ametrine, gia-anahi-1994, gia-anahi-gni, gia-localities-2010, gemdat-ametrine"
+    },
+    {
+      "origin": "madagascar",
+      "country": "Madagascar",
+      "region": null,
+      "locality": "Antsirabe area and many others",
+      "produces": "Rose quartz (including star rose quartz), rock crystal, smoky quartz and citrine",
+      "activity": "active",
+      "reputation": null,
+      "cite": "gia-localities-2010, igs-quartz, qp-rose"
+    },
+    {
+      "origin": "arkansas",
+      "country": "United States",
+      "region": "Arkansas",
+      "locality": "Ouachita Mountains, around Mount Ida",
+      "produces": "Rock crystal, from mines worked only for quartz crystals",
+      "activity": "active",
+      "reputation": "Known for some of the world's finest quartz crystals",
+      "cite": "qp-arkansas, wp-ouachita, igs-quartz"
+    },
+    {
+      "origin": "switzerland",
+      "country": "Switzerland",
+      "region": "Central Alps",
+      "locality": "Aar massif (Grimsel, Furka) and Graubünden",
+      "produces": "Smoky quartz, rock crystal and gwindels from Alpine-type fissures",
+      "activity": "unknown",
+      "reputation": "The classic source of gwindels",
+      "cite": "qp-gwindel, hyperphysics-gwindel, igs-quartz"
+    },
+    {
+      "origin": "australia",
+      "country": "Australia",
+      "region": "Western Australia and Queensland",
+      "locality": null,
+      "produces": "Chrysoprase",
+      "activity": "unknown",
+      "reputation": null,
+      "cite": "igs-chalcedony, wp-chrysoprase"
+    },
+    {
+      "origin": "india",
+      "country": "India",
+      "region": "Deccan Traps",
+      "locality": null,
+      "produces": "Bloodstone, carnelian and agate",
+      "activity": "unknown",
+      "reputation": null,
+      "cite": "wp-bloodstone, igs-chalcedony"
+    }
+  ],
+  "priceFactors": "Quartz is plentiful, so price per carat stays low, and it often drops as stones get larger. What moves the price is color, clarity, cutting and size, plus whether the color is natural. Strongly colored rose quartz, ametrine with sharp color contrast, and chrysoprase with even apple-green color sit at the top. For agate, carnelian and other chalcedony, IGS says value depends more on the quality of the cutting.\n\nPublic price data are thin. The rows below come from dealers' asking prices and price guides, not from recorded sales, so treat them as rough. No reliable figures were found for rose quartz, rock crystal, prasiolite, the included and specimen types, or chalcedony. Specimens such as gwindels and faden quartz are priced by the piece, by size and perfection, not by the carat.",
+  "prices": [
+    {
+      "type": "Smoky quartz, faceted",
+      "origin": "Any (mostly Brazil)",
+      "tier": "commercial",
+      "sizeBand": "any",
+      "treatment": "either",
+      "low": 2,
+      "high": 7,
+      "currency": "USD",
+      "unit": "carat",
+      "market": "retail",
+      "asOf": "2026-12-01T00:00:00.000Z",
+      "confidence": "low",
+      "note": "Dealer asking prices for loose stones, not sales. One dealer: about $1.75–3.95/ct for 100–378 ct stones. Another: about $1.60–7.00/ct for 0.87–17 ct stones (shown in PKR, converted at 276 PKR per USD).",
+      "cite": "mineralminers-smoky, gemselect-smoky, xrates-2026"
+    },
+    {
+      "type": "Ametrine",
+      "origin": "Any (mostly Bolivia)",
+      "tier": "good",
+      "sizeBand": "any",
+      "treatment": "either",
+      "low": 5,
+      "high": 30,
+      "currency": "USD",
+      "unit": "carat",
+      "market": "retail",
+      "asOf": "2026-12-01T00:00:00.000Z",
+      "confidence": "low",
+      "note": "Two dealer price guides, not sales. One gives $5–15/ct (light color, under 5 ct) and $15–30/ct (good separation, 5–10 ct), with fine large stones to $60–100/ct. The other gives $5–10/ct.",
+      "cite": "naturalgemstones-ametrine, rockchasing-amethyst"
+    }
+  ],
+  "treatmentsIntro": "Quartz is one of the most treated gem families. Heat, irradiation and dye are all common, and most of these treatments cannot be proven with standard tests. That is why BALTORO asks every seller to state treatment, and why \"natural color\" claims on citrine, prasiolite or black onyx deserve questions.",
+  "treatments": [
+    {
+      "treatment": "Heating amethyst to yellow or orange (sold as citrine)",
+      "prevalence": "common",
+      "stability": "Stable",
+      "detection": "Usually not detectable by standard tests",
+      "valueEffect": "Most citrine on the market is heated amethyst; natural-color citrine is rare",
+      "care": "Avoid strong heat",
+      "cite": "gia-citrine, igs-quartz, wp-quartz, wp-amethyst"
+    },
+    {
+      "treatment": "Heating or irradiation to make green prasiolite",
+      "prevalence": "common",
+      "stability": "Color can fade in sunlight",
+      "detection": "Usually not detectable",
+      "valueEffect": "Nearly all prasiolite is treated",
+      "care": "Keep out of long, strong sunlight",
+      "cite": "wp-prasiolite, gemdat-prasiolite, qp-prasiolite"
+    },
+    {
+      "treatment": "Irradiation of colorless quartz to smoky (IGS also lists occasional irradiation of rose quartz)",
+      "prevalence": "common",
+      "stability": "Stable to light; lost with heat (about 300–500 °C)",
+      "detection": "Not detectable",
+      "valueEffect": "Accepted when disclosed",
+      "care": "Avoid strong heat",
+      "cite": "igs-quartz, webexhibits-color, gemdat-smoky, wp-smoky"
+    },
+    {
+      "treatment": "Dyeing of agate, onyx and other chalcedony (including the sugar-and-acid method for black onyx)",
+      "prevalence": "common",
+      "stability": "Usually stable; organic dyes can fade with light or heat",
+      "detection": "Dye shows along bands and cracks under magnification; dyed blue and green chalcedony shows pink under a Chelsea filter",
+      "valueEffect": "Lowers value; should always be disclosed",
+      "care": "Avoid chemicals, solvents and strong light",
+      "cite": "igs-chalcedony, wp-agate, wp-onyx, igs-quartz"
+    },
+    {
+      "treatment": "Heating chalcedony to red or orange (carnelian)",
+      "prevalence": "common",
+      "stability": "Stable",
+      "detection": "Usually not detectable",
+      "valueEffect": "Long accepted in the trade",
+      "care": "No special care",
+      "cite": "igs-chalcedony, gemdat-carnelian, wp-quartz"
+    },
+    {
+      "treatment": "Quench crackling (with or without dye), foil backing and surface coatings",
+      "prevalence": "occasional",
+      "stability": "Crackling weakens the stone; coatings can scratch off",
+      "detection": "Coatings and foils are visible on the surface; crackling itself is hard to prove",
+      "valueEffect": "Lowers value",
+      "care": "Avoid knocks, heat and abrasive cleaning",
+      "cite": "igs-quartz, wp-quartz"
+    }
+  ],
+  "imitations": [
+    {
+      "name": "Synthetic quartz (amethyst, citrine, ametrine and others)",
+      "kind": "synthetic",
+      "howToTell": "Grown hydrothermally on a large scale since the mid-20th century. Some synthetics show seed plates, \"breadcrumb\" inclusions or no natural inclusions. IGS notes that cobalt blue, greenish yellow and grayish green colors do not occur in nature. Twinning tests are no longer reliable, so a laboratory is needed.",
+      "cite": "igs-quartz, gemdat-quartz, gia-balitsky-1999, wp-quartz, wp-amethyst"
+    },
+    {
+      "name": "Heated or irradiated bicolor quartz sold as ametrine",
+      "kind": "lookalike",
+      "howToTell": "Partial heating or irradiation of amethyst can make a bicolor stone. Only a laboratory can separate it from natural ametrine.",
+      "cite": "wp-ametrine, wp-quartz"
+    },
+    {
+      "name": "Dyed chalcedony sold as chrysoprase or other colors",
+      "kind": "simulant",
+      "howToTell": "Dye concentrates in cracks and bands. Dyed green and blue chalcedony shows pink to red under a Chelsea filter.",
+      "cite": "igs-chalcedony, wp-agate"
+    },
+    {
+      "name": "Banded calcite or marble sold as onyx (\"Mexican onyx\")",
+      "kind": "lookalike",
+      "howToTell": "Much softer than chalcedony; a steel point scratches it. True onyx is chalcedony.",
+      "cite": "wp-onyx, gemdat-onyx"
+    },
+    {
+      "name": "Other red-and-green stones sold as bloodstone",
+      "kind": "lookalike",
+      "howToTell": "\"African bloodstone\" holds pyrite and gray chalcedony; \"Dragon's Blood\" holds green epidote. Magnification shows the different minerals.",
+      "cite": "wp-bloodstone, gemdat-bloodstone"
+    }
+  ],
+  "quality": "## Color\n\nColor comes first for transparent quartz. Look for even color without strong zoning, unless the zoning is the point, as in ametrine. GIA says rose quartz shows its best color in larger pieces, and that fine ametrine shows a clear contrast between violet and orange. Very dark smoky quartz can look black in a setting; medium tones show more life.\n\n## Clarity\n\nFaceted quartz is usually eye-clean, because clean rough is plentiful. Rose quartz is naturally cloudy and is judged on color instead. In rutilated, tourmalinated and other included quartz, the inclusions are the feature: judge how attractive and well placed the needles are.\n\n## Cut\n\nCutting matters more in quartz than in rare gems, because the material itself is affordable. IGS notes that for agate and carnelian, value depends more on cutting than on the stone. Look for a good polish, even proportions and no windows.\n\n## Chalcedony\n\nFor chalcedony, judge color saturation, translucency and pattern. Bright blues, greens, pinks and purples in agate are usually dyed. Ask whether color is natural.\n\n## Specimens\n\nFor faden, gwindel, scepter and phantom crystals, collectors judge clarity, sharp faces, damage and how clearly the feature shows. Ask about repairs and whether any part was shaped by hand.",
+  "qualityCite": "gia-rose-quartz, gia-ametrine, igs-chalcedony, igs-quartz, wp-agate, qp-growth",
+  "care": "Quartz is 7 on the Mohs scale and has no cleavage, so it resists everyday wear well. IGS lists no special care for quartz or chalcedony.\n\n- Clean with warm water, mild soap and a soft brush.\n- Keep away from strong heat. Heat removes the color of amethyst and smoky quartz and can change other colors.\n- Prasiolite and chrysoprase can fade in long, strong sunlight. Transparent pink quartz crystals are also light-sensitive.\n- Dyed agate and chalcedony can lose color with solvents, strong light or heat. Avoid harsh chemicals.\n- Quench-crackled and coated stones are weaker or have fragile surfaces. Clean them gently.",
+  "careCite": "igs-quartz, igs-chalcedony, webexhibits-color, gemdat-prasiolite, gemdat-chrysoprase, wp-rose-quartz, wp-agate",
+  "folklore": "*Traditions and beliefs, recorded here as history, not as claims.*\n\n- Pliny the Elder believed rock crystal was ice frozen so long it could not melt, because he saw it near Alpine glaciers. The idea lasted until at least the 17th century, and the word crystal comes from the Greek for ice.\n- The name onyx comes from the Greek for fingernail.\n- Romans cut signet rings from carnelian because hot sealing wax does not stick to it.\n- Bloodstone carried many legends. A Christian tradition said its red spots were drops of Christ's blood, and Roman soldiers were said to wear it to slow bleeding.\n- Chrysoprase takes its name from the Greek for gold and green.\n- A legend says ametrine reached Europe as a gift to the Spanish queen, from a conquistador who received a Bolivian mine as a dowry. It is a legend, not documented history.",
+  "folkloreCite": "wp-quartz, gemdat-rock-crystal, wp-onyx, gemdat-onyx, wp-carnelian, wp-bloodstone, wp-chrysoprase, wp-ametrine",
+  "faq": [
+    {
+      "question": "Is chalcedony a kind of quartz?",
+      "answer": "Yes. Chalcedony is quartz made of crystals too small to see, with some moganite. Agate, onyx, carnelian, chrysoprase and bloodstone are all chalcedony.",
+      "cite": "wp-chalcedony, igs-chalcedony, gemdat-chalcedony"
+    },
+    {
+      "question": "Is most citrine heated amethyst?",
+      "answer": "Yes. GIA says most citrine on the market is heated amethyst, and natural citrine is rare. Some is heated smoky quartz.",
+      "cite": "gia-citrine, wp-quartz"
+    },
+    {
+      "question": "Is my black onyx dyed?",
+      "answer": "Very likely. Most black onyx on the market is chalcedony dyed black, often by the old sugar-and-acid method. The color is usually stable.",
+      "cite": "igs-chalcedony, wp-onyx"
+    },
+    {
+      "question": "Where does ametrine come from?",
+      "answer": "GIA says the Anahí mine in Bolivia is the only commercial source. Synthetic ametrine and heated bicolor quartz also exist, so ask for a laboratory report on important stones.",
+      "cite": "gia-ametrine, gia-anahi-1994, gia-balitsky-1999"
+    },
+    {
+      "question": "Is synthetic quartz common?",
+      "answer": "Yes. Nearly all quartz used in electronics is synthetic, and synthetic amethyst, citrine and ametrine are sold as gems. Separating them from natural stones usually needs a laboratory.",
+      "cite": "wp-quartz, igs-quartz, gia-balitsky-1999"
+    },
+    {
+      "question": "Why is rose quartz cloudy?",
+      "answer": "Its pink color comes from microscopic fibers of a mineral related to dumortierite. The same fibers scatter light and make it cloudy, and they can produce a star in spheres and cabochons.",
+      "cite": "goreva-2001, gia-rose-quartz, qp-rose"
+    },
+    {
+      "question": "Does Pakistan produce quartz?",
+      "answer": "Yes, as collector crystals. Waziristan is a well-known source of faden quartz, and the Shigar Valley near Skardu yields quartz crystals, including smoky quartz. No gem-quality cutting rough from Pakistan is documented in the sources we checked.",
+      "cite": "thompson-2006, qp-growth, pala-pakistan, gia-gubelin-1982, gia-localities-2010"
+    },
+    {
+      "question": "Can quartz fade?",
+      "answer": "Some can. Prasiolite and chrysoprase can fade in strong sunlight, organic dyes in agate can fade, and heat removes the color of amethyst and smoky quartz.",
+      "cite": "gemdat-prasiolite, gemdat-chrysoprase, wp-agate, webexhibits-color"
+    }
+  ],
+  "sources": [
+    {
+      "key": "gemdat-quartz",
+      "title": "Quartz",
+      "publisher": "Gemdat.org",
+      "url": "https://www.gemdat.org/gem-3337.html",
+      "accessed": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "key": "gemdat-chalcedony",
+      "title": "Chalcedony",
+      "publisher": "Gemdat.org",
+      "url": "https://www.gemdat.org/gem-960.html",
+      "accessed": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "key": "gemdat-agate",
+      "title": "Agate",
+      "publisher": "Gemdat.org",
+      "url": "https://www.gemdat.org/gem-51.html",
+      "accessed": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "key": "gemdat-onyx",
+      "title": "Onyx",
+      "publisher": "Gemdat.org",
+      "url": "https://www.gemdat.org/gem-2999.html",
+      "accessed": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "key": "gemdat-carnelian",
+      "title": "Carnelian",
+      "publisher": "Gemdat.org",
+      "url": "https://www.gemdat.org/gem-9333.html",
+      "accessed": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "key": "gemdat-chrysoprase",
+      "title": "Chrysoprase",
+      "publisher": "Gemdat.org",
+      "url": "https://www.gemdat.org/gem-952.html",
+      "accessed": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "key": "gemdat-bloodstone",
+      "title": "Bloodstone",
+      "publisher": "Gemdat.org",
+      "url": "https://www.gemdat.org/gem-7616.html",
+      "accessed": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "key": "gemdat-smoky",
+      "title": "Smoky Quartz",
+      "publisher": "Gemdat.org",
+      "url": "https://www.gemdat.org/gem-3689.html",
+      "accessed": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "key": "gemdat-rose",
+      "title": "Rose Quartz",
+      "publisher": "Gemdat.org",
+      "url": "https://www.gemdat.org/gem-3456.html",
+      "accessed": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "key": "gemdat-rock-crystal",
+      "title": "Rock Crystal",
+      "publisher": "Gemdat.org",
+      "url": "https://www.gemdat.org/gem-6128.html",
+      "accessed": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "key": "gemdat-prasiolite",
+      "title": "Prasiolite",
+      "publisher": "Gemdat.org",
+      "url": "https://www.gemdat.org/gem-40112.html",
+      "accessed": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "key": "gemdat-ametrine",
+      "title": "Ametrine",
+      "publisher": "Gemdat.org",
+      "url": "https://www.gemdat.org/gem-7606.html",
+      "accessed": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "key": "gemdat-rutilated",
+      "title": "Rutilated Quartz",
+      "publisher": "Gemdat.org",
+      "url": "https://www.gemdat.org/gem-3485.html",
+      "accessed": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "key": "gemdat-prase",
+      "title": "Prase",
+      "publisher": "Gemdat.org",
+      "url": "https://www.gemdat.org/gem-6703.html",
+      "accessed": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "key": "igs-quartz",
+      "title": "Quartz Value, Price, and Jewelry Information (J. E. Arem, D. Clark, B. Smigel)",
+      "publisher": "International Gem Society",
+      "url": "https://www.gemsociety.org/article/quartz-jewelry-and-gemstone-information/",
+      "accessed": "2026-12-07T00:00:00.000Z",
+      "published": "Updated July 10, 2025"
+    },
+    {
+      "key": "igs-chalcedony",
+      "title": "Chalcedony Value, Price, and Jewelry Information (J. E. Arem, D. Clark, B. Smigel)",
+      "publisher": "International Gem Society",
+      "url": "https://www.gemsociety.org/article/Chalcedony/",
+      "accessed": "2026-12-07T00:00:00.000Z",
+      "published": "Updated July 10, 2025"
+    },
+    {
+      "key": "gia-rose-quartz",
+      "title": "Rose Quartz (Gem Encyclopedia)",
+      "publisher": "GIA",
+      "url": "https://www.gia.edu/rose-quartz",
+      "accessed": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "key": "gia-ametrine",
+      "title": "Ametrine (Gem Encyclopedia)",
+      "publisher": "GIA",
+      "url": "https://www.gia.edu/ametrine",
+      "accessed": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "key": "gia-amethyst",
+      "title": "Amethyst (Gem Encyclopedia)",
+      "publisher": "GIA",
+      "url": "https://www.gia.edu/amethyst",
+      "accessed": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "key": "gia-citrine",
+      "title": "Citrine (Gem Encyclopedia)",
+      "publisher": "GIA",
+      "url": "https://www.gia.edu/citrine",
+      "accessed": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "key": "gia-anahi-1994",
+      "title": "The Anahí ametrine mine, Bolivia (P. M. Vasconcelos, H.-R. Wenk, G. R. Rossman)",
+      "publisher": "GIA, Gems & Gemology",
+      "url": "https://www.gia.edu/gems-gemology/spring-1994-amethyst-citrine-bolivia-vasconcelos",
+      "accessed": "2026-12-07T00:00:00.000Z",
+      "published": "Spring 1994, Vol. 30, No. 1"
+    },
+    {
+      "key": "gia-anahi-gni",
+      "title": "Anahí ametrine mine (Gem News International)",
+      "publisher": "GIA, Gems & Gemology",
+      "url": "https://www.gia.edu/gems-gemology/spring-2009-anahi-ametrine-mine",
+      "accessed": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "key": "gia-balitsky-1999",
+      "title": "Russian synthetic ametrine (V. S. Balitsky et al.)",
+      "publisher": "GIA, Gems & Gemology",
+      "url": "https://www.gia.edu/gems-gemology/summer-1999-russian-synthetic-ametrine-balitsky",
+      "accessed": "2026-12-07T00:00:00.000Z",
+      "published": "Summer 1999, Vol. 35, No. 2"
+    },
+    {
+      "key": "gia-localities-2010",
+      "title": "Diamond and colored stone localities active 2000–2010 (data depository)",
+      "publisher": "GIA, Gems & Gemology",
+      "url": "https://www.gia.edu/doc/Fall-2010-Gems-Gemology-Diamond-Colored-Stone-Localities.pdf",
+      "accessed": "2026-12-07T00:00:00.000Z",
+      "published": "Fall 2010"
+    },
+    {
+      "key": "gia-gubelin-1982",
+      "title": "Gemstones of Pakistan: emerald, ruby, and spinel (E. Gübelin)",
+      "publisher": "GIA, Gems & Gemology",
+      "url": "https://www.gia.edu/doc/Fall-1982-Gems-Gemology-Pakistan-Emerald-Ruby-Spinel.pdf",
+      "accessed": "2026-12-07T00:00:00.000Z",
+      "published": "Fall 1982"
+    },
+    {
+      "key": "goreva-2001",
+      "title": "Fibrous nanoinclusions in massive rose quartz: the origin of rose coloration (J. S. Goreva, C. Ma, G. R. Rossman), American Mineralogist 86, 466–472",
+      "publisher": "Caltech Authors",
+      "url": "https://authors.library.caltech.edu/37902",
+      "accessed": "2026-12-07T00:00:00.000Z",
+      "published": "2001"
+    },
+    {
+      "key": "webexhibits-color",
+      "title": "Causes of Color: color centers",
+      "publisher": "WebExhibits",
+      "url": "https://www.webexhibits.org/causesofcolor/12.html",
+      "accessed": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "key": "wp-quartz",
+      "title": "Quartz",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Quartz",
+      "accessed": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "key": "wp-amethyst",
+      "title": "Amethyst",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Amethyst",
+      "accessed": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "key": "wp-smoky",
+      "title": "Smoky quartz",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Smoky_quartz",
+      "accessed": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "key": "wp-prasiolite",
+      "title": "Prasiolite",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Prasiolite",
+      "accessed": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "key": "wp-ametrine",
+      "title": "Ametrine",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Ametrine",
+      "accessed": "2026-12-07T00:00:00.000Z",
+      "published": "Last edited 16 August 2026"
+    },
+    {
+      "key": "wp-chalcedony",
+      "title": "Chalcedony",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Chalcedony",
+      "accessed": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "key": "wp-agate",
+      "title": "Agate",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Agate",
+      "accessed": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "key": "wp-onyx",
+      "title": "Onyx",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Onyx",
+      "accessed": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "key": "wp-carnelian",
+      "title": "Carnelian",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Carnelian",
+      "accessed": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "key": "wp-chrysoprase",
+      "title": "Chrysoprase",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Chrysoprase",
+      "accessed": "2026-12-07T00:00:00.000Z",
+      "published": "Last edited 13 March 2026"
+    },
+    {
+      "key": "wp-bloodstone",
+      "title": "Heliotrope (bloodstone)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Heliotrope_(bloodstone)",
+      "accessed": "2026-12-07T00:00:00.000Z",
+      "published": "Last edited 9 November 2026"
+    },
+    {
+      "key": "wp-rose-quartz",
+      "title": "Rose quartz",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Rose_quartz",
+      "accessed": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "key": "wp-rutilated",
+      "title": "Rutilated quartz",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Rutilated_quartz",
+      "accessed": "2026-12-07T00:00:00.000Z",
+      "published": "Last edited 16 November 2026"
+    },
+    {
+      "key": "wp-phantom",
+      "title": "Phantom quartz",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Phantom_quartz",
+      "accessed": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "key": "wp-ouachita",
+      "title": "Ouachita Mountains",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Ouachita_Mountains",
+      "accessed": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "key": "qp-growth",
+      "title": "Growth Forms (A. C. Akhavan)",
+      "publisher": "The Quartz Page",
+      "url": "http://www.quartzpage.de/gro_text.html",
+      "accessed": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "key": "qp-gwindel",
+      "title": "Gwindel (A. C. Akhavan)",
+      "publisher": "The Quartz Page",
+      "url": "http://www.quartzpage.de/gwindel.html",
+      "accessed": "2026-12-07T00:00:00.000Z",
+      "published": "Last modified 3 October 2013"
+    },
+    {
+      "key": "qp-arkansas",
+      "title": "Ouachita Mountains, Arkansas (A. C. Akhavan)",
+      "publisher": "The Quartz Page",
+      "url": "http://www.quartzpage.de/ark.html",
+      "accessed": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "key": "qp-smoky",
+      "title": "Smoky Quartz (A. C. Akhavan)",
+      "publisher": "The Quartz Page",
+      "url": "http://www.quartzpage.de/smoky.html",
+      "accessed": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "key": "qp-rose",
+      "title": "Rose Quartz (A. C. Akhavan)",
+      "publisher": "The Quartz Page",
+      "url": "http://www.quartzpage.de/rose.html",
+      "accessed": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "key": "qp-prasiolite",
+      "title": "Prasiolite (A. C. Akhavan)",
+      "publisher": "The Quartz Page",
+      "url": "http://www.quartzpage.de/prasiolite.html",
+      "accessed": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "key": "qp-prase",
+      "title": "Prase (A. C. Akhavan)",
+      "publisher": "The Quartz Page",
+      "url": "http://www.quartzpage.de/prase.html",
+      "accessed": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "key": "qp-inclusions",
+      "title": "Inclusions (A. C. Akhavan)",
+      "publisher": "The Quartz Page",
+      "url": "http://www.quartzpage.de/inc_text.html",
+      "accessed": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "key": "hyperphysics-gwindel",
+      "title": "Gwendel Quartz",
+      "publisher": "HyperPhysics, Georgia State University",
+      "url": "https://hyperphysics.gsu.edu/hbase/minerals/Gwendel.html",
+      "accessed": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "key": "thompson-2006",
+      "title": "Unusual quartz crystal growth habits (J. Thompson), 27th New Mexico Mineral Symposium, p. 20",
+      "publisher": "New Mexico Bureau of Geology and Mineral Resources",
+      "url": "https://geoinfo.nmt.edu/museum/nmms/abstracts/view.cfm?aid=307",
+      "accessed": "2026-12-07T00:00:00.000Z",
+      "published": "2006"
+    },
+    {
+      "key": "pala-pakistan",
+      "title": "Pakistan's Gemstones: An Overview",
+      "publisher": "Pala International",
+      "url": "https://palagems.com/pakistanoverview",
+      "accessed": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "key": "mineralminers-smoky",
+      "title": "Smoky Quartz Gemstones (loose faceted stones)",
+      "publisher": "Mineral Miners",
+      "url": "https://mineralminers.com/html/smqgems.stm",
+      "accessed": "2026-12-07T00:00:00.000Z",
+      "published": "Updated November 18, 2026"
+    },
+    {
+      "key": "gemselect-smoky",
+      "title": "Smoky Quartz Gemstones (loose stones)",
+      "publisher": "GemSelect",
+      "url": "https://www.gemselect.com/smoky-quartz/smoky-quartz.php",
+      "accessed": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "key": "xrates-2026",
+      "title": "US Dollar to Pakistani Rupee calculator",
+      "publisher": "X-Rates",
+      "url": "https://www.x-rates.com/calculator/?from=USD&to=PKR&amount=1",
+      "accessed": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "key": "naturalgemstones-ametrine",
+      "title": "Pricing chart of Ametrine",
+      "publisher": "NaturalGemstones.com",
+      "url": "https://naturalgemstones.com/education/pricing-chart-of-ametrine/",
+      "accessed": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "key": "rockchasing-amethyst",
+      "title": "The Value of Amethyst in 2026 by Color (ametrine and prasiolite figures)",
+      "publisher": "Rockchasing",
+      "url": "https://rockchasing.com/how-much-is-amethyst-worth/",
+      "accessed": "2026-12-07T00:00:00.000Z",
+      "published": "Updated January 18, 2026"
+    }
+  ],
+  "origins": [
+    {
+      "slug": "khyber-pakhtunkhwa",
+      "name": "Khyber Pakhtunkhwa",
+      "kind": "region",
+      "parent": "pakistan",
+      "lat": 34,
+      "lng": 71.3,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Khyber_Pakhtunkhwa"
+      ]
+    },
+    {
+      "slug": "waziristan",
+      "name": "Waziristan",
+      "kind": "locality",
+      "parent": "khyber-pakhtunkhwa",
+      "lat": 32.3,
+      "lng": 69.6,
+      "aliases": [
+        "North Waziristan",
+        "South Waziristan",
+        "Wana"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Wana,_Pakistan"
+      ]
+    },
+    {
+      "slug": "brazil",
+      "name": "Brazil",
+      "kind": "country",
+      "lat": -10,
+      "lng": -55,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Geography_of_Brazil"
+      ]
+    },
+    {
+      "slug": "minas-gerais",
+      "name": "Minas Gerais",
+      "kind": "region",
+      "parent": "brazil",
+      "lat": -19.8,
+      "lng": -44,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Minas_Gerais"
+      ]
+    },
+    {
+      "slug": "rio-grande-do-sul",
+      "name": "Rio Grande do Sul",
+      "kind": "region",
+      "parent": "brazil",
+      "lat": -30,
+      "lng": -53,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Rio_Grande_do_Sul"
+      ]
+    },
+    {
+      "slug": "uruguay",
+      "name": "Uruguay",
+      "kind": "country",
+      "lat": -33,
+      "lng": -57,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Uruguay"
+      ]
+    },
+    {
+      "slug": "bolivia",
+      "name": "Bolivia",
+      "kind": "country",
+      "lat": -16.7,
+      "lng": -64.7,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bolivia"
+      ]
+    },
+    {
+      "slug": "madagascar",
+      "name": "Madagascar",
+      "kind": "country",
+      "lat": -20,
+      "lng": 47,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Geography_of_Madagascar"
+      ]
+    },
+    {
+      "slug": "united-states",
+      "name": "United States",
+      "kind": "country",
+      "lat": 40,
+      "lng": -100,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Geography_of_the_United_States"
+      ]
+    },
+    {
+      "slug": "arkansas",
+      "name": "Arkansas",
+      "kind": "region",
+      "parent": "united-states",
+      "lat": 35,
+      "lng": -92,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Arkansas"
+      ]
+    },
+    {
+      "slug": "switzerland",
+      "name": "Switzerland",
+      "kind": "country",
+      "lat": 46.8,
+      "lng": 8.3,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Switzerland"
+      ]
+    },
+    {
+      "slug": "australia",
+      "name": "Australia",
+      "kind": "country",
+      "lat": -23.6,
+      "lng": 133.4,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Geography_of_Australia"
+      ]
+    },
+    {
+      "slug": "india",
+      "name": "India",
+      "kind": "country",
+      "lat": 21,
+      "lng": 78,
+      "sources": [
+        "https://en.wikipedia.org/wiki/India"
+      ]
+    }
+  ]
+}
