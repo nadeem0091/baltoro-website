@@ -1,0 +1,922 @@
+{
+  "gem": "ruby",
+  "title": "Ruby",
+  "summary": "Ruby is the red variety of corundum, the mineral of sapphire, colored by chromium. Fine ruby over one carat is rare, and most stones sold today are heated. Ruby grows in marble in the Hunza and Nagar valleys of Gilgit-Baltistan and in the Neelum Valley of Azad Jammu and Kashmir.",
+  "glance": {
+    "family": "Corundum",
+    "colorRange": "Orangy red to purplish red. The most valued stones are a pure, vivid red to slightly purplish red.",
+    "hardness": "9",
+    "birthstone": "July",
+    "anniversary": "15th and 40th",
+    "mainOrigins": "Mozambique, Myanmar, Madagascar, Tanzania, Afghanistan, Vietnam, Thailand and Cambodia, Sri Lanka, Pakistan",
+    "priceOverview": "Fine unheated Burmese stones of 1–3 ct have sold loose at auction for about $5,000 to $75,000 per carat. Records pass a million per carat.",
+    "durability": "Excellent for daily wear: very hard, tough and without cleavage. Glass-filled stones are the exception and need gentle care.",
+    "pakistan": "yes",
+    "pakistanNote": "Marble-hosted ruby in the Hunza and Nagar valleys, Gilgit-Baltistan, and at Nangimali in the Neelum Valley, Azad Jammu and Kashmir.",
+    "cite": "gia-ruby, igs-ruby, gia-care, gia-gubelin-1982, gia-localities-2010, garnier-2004"
+  },
+  "about": "Ruby is corundum, an aluminum oxide, colored red by chromium. Sapphire is the same mineral in every other color. Pure corundum is colorless, and a trace of chromium in the crystal gives the red: the more chromium, the stronger the red. Ruby ranges from orangy red to purplish red.\n\nRuby is hard (9 on the Mohs scale), tough and has no cleavage, so it wears well. It often shows two colors in two directions: purplish red one way and orangy red the other. Its crystals are most often flat, six-sided plates, which is one reason ovals and cushions are the usual cut shapes.\n\n## Where the glow comes from\n\nChromium does two things. It absorbs light to give the red color, and it makes ruby fluoresce red under ultraviolet light, including the ultraviolet in daylight. Fine ruby can look brighter in sunlight for this reason. Iron weakens the glow. Rubies that grow in marble are low in iron, so they are often an intense red and fluoresce strongly. Rubies from basalt-related deposits carry more iron, can be darker, and glow less. The first laser, built in 1960, used ruby's red fluorescence.\n\n## Ruby or pink sapphire?\n\nThere is no fixed line between the two. GIA's reference stones follow one principle: red must be the dominant hue. A stone that is too light may be called pink sapphire instead, and pink sapphire sells for less. Traditions differ: in Sri Lanka pink stones were long called ruby, while many buying countries call them pink sapphire. A laboratory report settles the name for a given stone.\n\n## Ruby and Pakistan\n\nIn the Karakoram above the Hunza River, ruby and spinel grow in layers of white marble between schists and gneisses. Eduard Gübelin described the deposit for GIA in 1982. The workings lay around Aliabad and Karimabad, below the Shispar glacier. He found ruby more common there than blue or violet corundum. Most crystals were fractured and held patches of calcite, so many were cut as cabochons or kept in their marble as specimens. He also wrote that many Hunza rubies compared favorably with fine Burmese stones.\n\nSources file these mines differently. Older papers and GIA's 2010 locality table place them in the Hunza Valley; GIA's table names sites such as Ganesh (Ganish) and Hassanabad. Gemdat lists the Aliabad marbles under Nagar District. We give both names.\n\nA second deposit lies at Nangimali in the Neelum Valley, Azad Jammu and Kashmir. Ruby was first found there in stream gravels in 1979, and the source in marble was found in 1994.",
+  "colorNotes": "Color sets the value of ruby more than anything else. GIA describes the finest color as a pure, vibrant red to slightly purplish red. Orange or purple overtones lower the value, and so does a tone that is too dark to be bright or too light to be called ruby. For better stones, small differences in color change the price a great deal.\n\n## \"Pigeon's blood\"\n\nThe Burmese trade long called the finest ruby color \"pigeon's blood\". Today several laboratories print the term on reports, but they do not agree on what it means, and SSEF states that no international standard exists. The LMHC, the group through which the major labs agree report wording, has no information sheet for it.\n\n- SSEF and Gübelin agreed common criteria in November 2015. Both require a saturated, even red, strong fluorescence from high chromium and low iron, fine clarity, and no treatment of any kind, including heating.\n- GRS accepts heated or unheated stones, but not stones with residues from heating. It applies the grade regardless of origin.\n- GIT requires a natural, faceted stone of at least 0.20 ct and allows \"conventional\" heating.\n\nSo a \"pigeon's blood\" report from one laboratory does not mean the same as one from another. When we use the term, we name the laboratory that issued it.\n\nOther lab terms exist. Gübelin uses \"crimson red\" for rubies of the same ideal color but with little or no fluorescence. Lotus Gemology issues a \"Royal Red\" distinction.",
+  "aboutCite": "gia-ruby, gia-description, gia-quality, gemdat-ruby, gia-hughes-2022, gia-gubelin-1982, gsp-hunza-ruby, gia-localities-2010, gemdat-aliabad, garnier-2004, ssef-colour-terms, ssef-pigeon-2017, gubelin-colour-terms, grs-pigeon-2015, git-pigeon-2023, lmhc-sheets, bonhams-2022-hk-575",
+  "properties": {
+    "formula": "Al2O3 (corundum), with chromium",
+    "crystalSystem": "Trigonal; often flat, six-sided tabular crystals",
+    "hardness": "9",
+    "toughness": "Excellent",
+    "refractiveIndex": "1.757–1.779 (references differ; GIA gives 1.762–1.770)",
+    "birefringence": "0.008–0.010",
+    "specificGravity": "3.97–4.10 (GIA gives 4.00 ± 0.05)",
+    "luster": "Vitreous to subadamantine",
+    "cleavage": "None; parting may occur along twin planes",
+    "fracture": "Conchoidal, sometimes splintery",
+    "pleochroism": "Strong: purplish red and orangy red",
+    "fluorescence": "Red, often strong under long-wave UV; weak or none in iron-rich stones",
+    "phenomena": "Star (asterism)",
+    "cite": "gia-ruby, gemdat-ruby, igs-ruby, gia-care, gia-gubelin-1982, gia-description"
+  },
+  "types": [
+    {
+      "name": "Star ruby",
+      "gemType": "star-ruby",
+      "description": "Some rubies contain fine needles, often of rutile, lying in three directions within the crystal. Cut as a smooth dome (cabochon), these needles reflect light as a six-rayed star that glides across the stone as it moves. GIA notes that star rubies are rarer than star sapphires.\n\nGIA names the qualities that count most: saturated color, high transparency and a sharp, centered star. GIA notes that heating can remove these needles, or make them grow again and strengthen a star, so treatment questions apply here too.\n\nSources differ by origin. IGS credits Mogok with the finest star rubies and notes that stars are common in Sri Lankan ruby, while Thai and Cambodian rubies do not show stars. The Rosser Reeves star ruby, 138.7 carats, is in the Smithsonian's National Museum of Natural History.\n\nLab-grown star rubies are not rare. GIA reports that they are on the rise and differ greatly in value from natural stones. Laboratories identify them by growth features such as curved bands of gas bubbles. One very large example examined by GIA also showed possible signs of diffusion at its surface.",
+      "colors": "Red to purplish red body with a white or silvery six-rayed star",
+      "tellApart": "Look for a sharp star centered on the dome and a saturated red body. Natural or lab-grown can only be settled by a laboratory report.",
+      "rarity": "Rare in fine quality",
+      "cite": "gia-phenomenal, gia-quality, gia-treatment, igs-ruby, wikipedia-rosser-reeves, gia-star-synthetic-2019"
+    },
+    {
+      "name": "\"Pigeon's blood\" (laboratory color term)",
+      "color": "#A50F2B",
+      "description": "\"Pigeon's blood\" is a color grade that some laboratories add to a ruby report. It describes a vivid, saturated red with little or no purple, an even color, and usually a strong red glow under ultraviolet light. The glow comes from high chromium and low iron, which is why the term is linked historically to Mogok in Myanmar. Rubies from Mong Hsu, Mozambique and other sources can qualify today.\n\nThe laboratories do not share one standard:\n\n- SSEF and Gübelin accept only stones with no treatment at all. Their criteria have been harmonized since November 2015.\n- GRS accepts heated stones, as long as there are no residues from the heating, and grades independently of origin.\n- GIT requires a faceted natural stone of at least 0.20 ct and allows conventional heating.\n\nSSEF states that no international standard has been established for the term. A \"pigeon's blood\" stone from one laboratory may therefore be heated, while the same words from another mean unheated. SSEF notes that the term affects value, which is why buyers should read the full report, not just the color line.",
+      "colors": "Vivid, saturated red with at most a slight purplish tint",
+      "tellApart": "Only a laboratory report can grant the term. Check which laboratory issued it, and read the treatment line separately: it may say heated.",
+      "rarity": "Rare; a small share of fine rubies",
+      "cite": "ssef-colour-terms, ssef-pigeon-2017, gubelin-colour-terms, grs-pigeon-2015, git-pigeon-2023, gia-quality"
+    },
+    {
+      "name": "Ruby crystals in marble",
+      "color": "#9B1B30",
+      "description": "Rubies that grow in marble often sit as red six-sided crystals in white calcite. Many are too fractured or included to cut well, but collectors prize them uncut, still in their rock.\n\nThe Hunza and Nagar valleys in Gilgit-Baltistan are known for this material. Gübelin described the mining in 1982: the marble was broken with hammers, picks, drills and dynamite, the gem crystals were taken out, and crystals unfit for cutting were left in matrix and sold as mineral specimens. Smaller crystals tend to be sharper and have more faces; larger ones are usually less well formed. Red spinel, phlogopite mica and pyrite can share the same pieces. The Geological Survey of Pakistan reports that most Hunza rough was small: in its figures from 1972 to 1994, about 95% of the rough weighed up to one carat.",
+      "colors": "Red to pinkish red crystals in white to grayish marble",
+      "tellApart": "Look for natural, undamaged crystal faces. Ask whether any crystal was glued back onto the matrix, and whether the red was enhanced with dye.",
+      "rarity": "Common as small crystals; fine, sharp specimens are uncommon",
+      "cite": "gia-gubelin-1982, gsp-hunza-ruby, gia-treatment"
+    }
+  ],
+  "localitiesIntro": "Ruby forms in different rocks, and the rock shows in the stone. Marble deposits, such as those of Myanmar, the Himalayan and Karakoram ranges and northern Vietnam, give low-iron rubies that are often intensely red and strongly fluorescent. GIA links basalt-hosted ruby to higher iron, a darker tone and a weaker glow. Thai and Cambodian rubies are known for high iron, and rubies from Winza in Tanzania and part of Mozambique's production are also relatively iron-rich.\n\nFor centuries most ruby came from Myanmar and Sri Lanka. Mong Hsu in Myanmar was the largest source by volume from the early 1990s. Since rubies were found near Montepuez in 2009, GIA describes Mozambique as the world's most productive source of gem ruby.\n\nOrigin can only be suggested by an advanced laboratory, from inclusions and trace elements. A country name in a sales listing is not evidence.",
+  "localities": [
+    {
+      "origin": "hunza",
+      "country": "Pakistan",
+      "region": "Gilgit-Baltistan",
+      "locality": "Hunza Valley marbles (around Aliabad and Karimabad; Ganesh, Hassanabad and others)",
+      "produces": "Small red crystals in white marble, many fractured and cut as cabochons or sold as specimens; some of fine color.",
+      "activity": "unknown",
+      "reputation": "Known for ruby crystals in marble",
+      "cite": "gia-gubelin-1982, gia-localities-2010, gemdat-ruby"
+    },
+    {
+      "origin": "nagar",
+      "country": "Pakistan",
+      "region": "Gilgit-Baltistan",
+      "locality": "Aliabad marbles (filed under Nagar District by Gemdat)",
+      "produces": "Ruby from the lower zone of corundum mineralization; pink, violet and near-colorless sapphire less often. Gemdat says the best gem-quality crystals came from this deposit.",
+      "activity": "unknown",
+      "reputation": null,
+      "cite": "gemdat-aliabad, gsp-hunza-ruby"
+    },
+    {
+      "origin": "azad-kashmir",
+      "country": "Pakistan",
+      "region": "Azad Jammu and Kashmir",
+      "locality": "Nangimali, Neelum Valley",
+      "produces": "Ruby in yellow to gray marble. First found in stream gravels in 1979; the deposit in rock was found in 1994. Mined with hand tools and explosives.",
+      "activity": "unknown",
+      "reputation": null,
+      "cite": "garnier-2004, gia-localities-2010, gemdat-nangimali"
+    },
+    {
+      "origin": "mogok",
+      "country": "Myanmar",
+      "region": "Mandalay Region",
+      "locality": "Mogok",
+      "produces": "Low-iron, strongly fluorescent marble-hosted ruby, often with fine rutile silk; color in patches and swirls; also fine star rubies.",
+      "activity": "unknown",
+      "reputation": "The most important source by value",
+      "cite": "gia-ruby, gia-hughes-2022, igs-ruby, gia-localities-2010"
+    },
+    {
+      "origin": "myanmar",
+      "country": "Myanmar",
+      "region": "Shan State",
+      "locality": "Mong Hsu",
+      "produces": "Marble-hosted ruby with dark violet to nearly black cores and red rims. Heating turns the cores red, and much of the material has been heated. On the market since 1992.",
+      "activity": "unknown",
+      "reputation": "Largest source by volume from the early 1990s until Mozambique",
+      "cite": "gia-monghsu-1995, igs-ruby, gia-mozambique-2019, gia-localities-2010"
+    },
+    {
+      "origin": "cabo-delgado",
+      "country": "Mozambique",
+      "region": "Cabo Delgado",
+      "locality": "Montepuez",
+      "produces": "Purplish red to red ruby in many sizes, from fine untreated stones to low-grade material for heating, flux healing or glass filling. Some stones are higher in iron and glow less.",
+      "activity": "active",
+      "reputation": "The world's most productive source of gem ruby (GIA)",
+      "cite": "gia-mozambique-2019, gia-localities-2010, igs-ruby, gemfields-2025"
+    },
+    {
+      "origin": "mozambique",
+      "country": "Mozambique",
+      "region": "Niassa",
+      "locality": "M'sawize",
+      "produces": "Gem ruby confirmed in 2008, inside the Niassa National Reserve.",
+      "activity": "unknown",
+      "reputation": null,
+      "cite": "gia-mozambique-2019, gia-localities-2010"
+    },
+    {
+      "origin": "madagascar",
+      "country": "Madagascar",
+      "region": "Toamasina and other regions",
+      "locality": "Vatomandry, Andilamena and others",
+      "produces": "Vatomandry gives brighter, lighter stones; Andilamena darker, less clean ones. Most are heated.",
+      "activity": "unknown",
+      "reputation": null,
+      "cite": "gia-localities-2010, igs-ruby"
+    },
+    {
+      "origin": "tanzania",
+      "country": "Tanzania",
+      "region": "Dodoma",
+      "locality": "Winza; also Longido and other areas",
+      "produces": "Winza: hand-mined since late 2007; medium red to dark orangy red stones with fine tube-like inclusions and relatively high iron. IGS calls Tanzania the main source of ruby in zoisite (anyolite).",
+      "activity": "unknown",
+      "reputation": null,
+      "cite": "gia-winza-2008, gia-localities-2010, igs-ruby"
+    },
+    {
+      "origin": "afghanistan",
+      "country": "Afghanistan",
+      "region": "Kabul",
+      "locality": "Jegdalek",
+      "produces": "Strongly fluorescent ruby, often with blue areas; facet-grade material scarce.",
+      "activity": "unknown",
+      "reputation": "Fine stones compared to Mogok (IGS)",
+      "cite": "gia-localities-2010, igs-ruby"
+    },
+    {
+      "origin": "thailand",
+      "country": "Thailand",
+      "region": "East",
+      "locality": "Bo Rai, Khao Saming and others",
+      "produces": "Iron-rich ruby, clean but from flat crystals, often a darker, garnet-like red with weak fluorescence; no star stones. IGS calls production now negligible.",
+      "activity": "unknown",
+      "reputation": null,
+      "cite": "gia-localities-2010, igs-ruby"
+    },
+    {
+      "origin": "cambodia",
+      "country": "Cambodia",
+      "region": null,
+      "locality": "Pailin",
+      "produces": "Ruby similar to Thai material: iron-rich and darker in tone.",
+      "activity": "unknown",
+      "reputation": null,
+      "cite": "gia-localities-2010, igs-ruby"
+    },
+    {
+      "origin": "sri-lanka",
+      "country": "Sri Lanka",
+      "region": null,
+      "locality": null,
+      "produces": "Rubies that often lean pink or purple, with strong orange-red fluorescence; stars are common. Pink stones were traditionally called ruby here.",
+      "activity": "unknown",
+      "reputation": "A main historic source, with Myanmar",
+      "cite": "igs-ruby, gia-mozambique-2019, gia-quality"
+    },
+    {
+      "country": "Vietnam",
+      "region": "Yen Bai and Nghe An",
+      "locality": "Luc Yen, Qui Chau",
+      "produces": "Marble-hosted ruby; the finest color compares with Myanmar, but clarity is generally lower and much material is pink.",
+      "activity": "unknown",
+      "reputation": null,
+      "cite": "gia-localities-2010, igs-ruby, gia-description"
+    },
+    {
+      "country": "Kenya",
+      "region": "Coast and Rift Valley",
+      "locality": "Kuranze, Baringo, West Pokot",
+      "produces": "Ruby often strongly fluorescent; facet-grade stones rare.",
+      "activity": "unknown",
+      "reputation": null,
+      "cite": "gia-localities-2010, igs-ruby"
+    }
+  ],
+  "priceFactors": "Color comes first, then clarity, then size. A pure, vivid red costs the most, and small changes in color move the price a great deal. Inclusion-free ruby practically does not exist, but eye-visible inclusions lower the price sharply. Fine ruby over one carat is very rare, and the price per carat rises steeply with size.\n\nTreatment matters more for ruby than for many gems. GIA advises buyers to assume a ruby is heated. A laboratory report showing no evidence of heating earns a premium, because such stones are rare. No laboratory publishes the size of that premium, and the dealer estimates we found disagree too widely to use. Diffused and glass-filled rubies are worth less than heated ones. A report from a major laboratory, and any color term it grants, can also change the price of a fine stone.\n\n## How the table was built\n\nThe table uses only loose (unmounted) stones sold at public auction, with our own arithmetic for the price per carat. A ring or necklace price includes diamonds, metal and the maker's name, so it cannot give a per-carat price for the ruby. Each row needs results from at least two auction houses. Only one row meets that rule: unheated Burmese ruby of 1 to 3 carats. Even within that row, prices vary fifteenfold, because color, clarity and the laboratory's color term differ from stone to stone.\n\nWe found no public auction results for loose heated rubies, loose Mozambican rubies, glass-filled rubies or Pakistani rubies, so there are no rows for them. They are not well documented in public data.\n\n## Context: rings (price includes the mount)\n\nThese results are for rubies set in jewelry. They show the order of prices, not a per-carat value for the ruby.\n\n- Unheated Burmese: a 1.21 ct ring for HK$151,200 (Phillips Hong Kong); a 3.85 ct ring for CHF38,100 (Phillips Geneva); a 3.61 ct \"pigeon's blood\" ring for HK$1,220,000 (Bonhams Hong Kong, 2013).\n- Unheated Mozambican: a 3.00 ct ring for HK$114,750 (Bonhams Hong Kong, 2022); a 3.02 ct ring for CHF30,480 (Phillips Geneva); a 7.08 ct ring for HK$378,000 (Phillips Hong Kong).\n- Heated: a 6.15 ct Thai ruby ring for HK$179,200 (Bonhams Hong Kong, 2025); a 5.20 ct Burmese ruby ring for HK$252,000 (Phillips Hong Kong).\n\n## Context: record sales (not a market range)\n\nThe Sunrise Ruby, 25.59 ct, unheated and Burmese, sold for US$30.3 million in 2015; GIA gives about $1.27 million per carat. A 24.70 ct unheated Burmese ring sold for HK$86 million in 2018. The Estrela de Fura, 55.22 ct from Montepuez, sold for US$34.8 million in 2023, or $630,288 per carat, the highest price for a colored gemstone at auction.\n\n## Rough\n\nOne mining company, Gemfields, reports average prices of about US$39 to US$461 per carat for its mixed rough auctions in 2025. Those are one company's averages for very mixed lots, not a guide to any single stone.",
+  "prices": [
+    {
+      "type": "Unheated ruby with laboratory report (loose)",
+      "origin": "Burma (Myanmar)",
+      "tier": "fine",
+      "sizeBand": "1-3",
+      "treatment": "untreated",
+      "low": 5000,
+      "high": 75000,
+      "currency": "USD",
+      "unit": "carat",
+      "market": "retail",
+      "asOf": "2026-11-01T00:00:00.000Z",
+      "confidence": "medium",
+      "note": "Eight loose stones of 1.09–2.72 ct sold 2022–2023. Seven at Phillips New York: about $5,300–25,300/ct (SSEF \"pigeon blood red\" stones $16,300–25,300/ct). One 2.22 ct at Bonhams New York: about $74,600/ct.",
+      "cite": "phillips-ny-2022, phillips-ny-2023, bonhams-2023-ny-260"
+    }
+  ],
+  "treatmentsIntro": "Most rubies on the market have been heated, and many low-grade rubies carry other treatments as well. The major laboratories (GIA, SSEF, Gübelin, GIT and others) use shared report wording through the Laboratory Manual Harmonisation Committee (LMHC). A report reads either \"no indications of heating\" or \"indications of heating\", and further lines describe any residues, glass or diffusion. BALTORO states the treatment of every stone: untreated with a report, heated, other treatment named, or not known.",
+  "treatments": [
+    {
+      "treatment": "Heating",
+      "prevalence": "common",
+      "stability": "Permanent under normal wear",
+      "detection": "Usually by laboratories, from inclusions and infrared spectra; low-temperature heating is harder to detect",
+      "valueEffect": "Accepted when disclosed; unheated stones with a report command a premium",
+      "care": "No special care; very strong heat can make points and edges slightly more brittle",
+      "cite": "gia-faq-heat, gia-treatment, igs-ruby, lmhc-is7, gia-hughes-2022, gia-mozambique-2019"
+    },
+    {
+      "treatment": "Heating with flux: healed fissures with residues",
+      "prevalence": "unknown",
+      "stability": "Not well documented; the healed fissures hold glassy residue from the process",
+      "detection": "Laboratories: reported as \"indications of heating\" with residue graded minor (FAH 1), moderate (FAH 2) or significant (FAH 3)",
+      "valueEffect": "Reported separately from simple heating, with the amount of residue",
+      "care": "Treat as a heated stone; ask about the residue grade",
+      "cite": "lmhc-is1, gia-mozambique-2019, gia-ruby"
+    },
+    {
+      "treatment": "Lead-glass filling of fissures and cavities",
+      "prevalence": "common",
+      "stability": "Unstable to chemicals, even lemon juice; the LMHC also warns about high temperatures",
+      "detection": "A gemologist with a microscope: flashes of blue and orange, flattened gas bubbles, low-relief fractures",
+      "valueEffect": "Worth less than heated ruby; usually applied to low-quality stones; must be disclosed",
+      "care": "Clean only with a damp cloth. Remove the stone before any jewelry repair.",
+      "cite": "lmhc-is3, gia-mcclure-2006, gia-glass-lab-2021, gia-treatment, gia-care, gia-faq-heat"
+    },
+    {
+      "treatment": "Ruby with glass (manufactured product, \"composite ruby\")",
+      "prevalence": "unknown",
+      "stability": "Fragile: if the glass is damaged, the stone may fall into pieces",
+      "detection": "Laboratories: reported as \"manufactured product\" or \"ruby with/and glass\"",
+      "valueEffect": "Named a manufactured product, not simply ruby, on LMHC-member reports; worth less than heated ruby",
+      "care": "Avoid acids, solvents, heat and ultrasonic cleaners",
+      "cite": "lmhc-is3, igs-lead-glass, gia-faq-heat, gia-care"
+    },
+    {
+      "treatment": "Lattice diffusion (for example beryllium)",
+      "prevalence": "unknown",
+      "stability": "Permanent, but shallow color can be removed by recutting or surface damage",
+      "detection": "Often only by an advanced laboratory",
+      "valueEffect": "Worth less than heated ruby; not accepted as a standard treatment",
+      "care": "Do not recut without testing",
+      "cite": "lmhc-is2, gia-treatment, gia-care, gia-faq-heat, igs-ruby, gemdat-ruby"
+    },
+    {
+      "treatment": "Dyeing",
+      "prevalence": "unknown",
+      "stability": "Dye can leak or fade",
+      "detection": "Usually by a gemologist",
+      "valueEffect": "Must be disclosed; effect on value not well documented",
+      "care": "Clean only with a damp cloth; avoid solvents",
+      "cite": "gia-treatment, gemdat-ruby, gia-care"
+    }
+  ],
+  "imitations": [
+    {
+      "name": "Flame-fusion (Verneuil) synthetic ruby",
+      "kind": "synthetic",
+      "howToTell": "The oldest and cheapest method, in use since about 1900. The same mineral as natural ruby, so hardness, refractive index and density match. Laboratories look for curved growth lines, among other features. Some are deliberately cracked and then flux-healed to look more natural.",
+      "cite": "igs-synthetic-corundum, igs-ruby, gia-synthetic-2014, gemdat-ruby"
+    },
+    {
+      "name": "Flux-grown synthetic ruby",
+      "kind": "synthetic",
+      "howToTell": "Grown from a molten flux; Chatham is one producer. Can contain fingerprint-like flux residues and curved growth lines. Separation from natural ruby can be difficult and needs a laboratory.",
+      "cite": "igs-synthetic-corundum, gia-synthetic-2014, jeweller-2015"
+    },
+    {
+      "name": "Hydrothermal and pulled synthetic ruby",
+      "kind": "synthetic",
+      "howToTell": "Grown from a hot solution under pressure, or pulled from a melt (Czochralski). Pulling can produce very large crystals, and GIA has examined large lab-grown star rubies probably made this way. A laboratory identifies them from growth features.",
+      "cite": "igs-synthetic-corundum, gemdat-ruby, gia-star-synthetic-2019"
+    },
+    {
+      "name": "Red spinel",
+      "kind": "lookalike",
+      "howToTell": "Singly refractive, so it shows one color from every direction, and its refractive index (about 1.72) is lower than ruby's (about 1.76–1.77). Many famous historic \"rubies\", including the Black Prince's Ruby in the British Imperial Crown, are red spinel.",
+      "cite": "gia-spinel, jeweller-2015, gia-ruby"
+    },
+    {
+      "name": "Red garnet",
+      "kind": "lookalike",
+      "howToTell": "Singly refractive, with no change of color with direction. Almandine, pyrope and rhodolite are the usual look-alikes. Garnet's refractive index range (about 1.71–1.89) overlaps ruby's, so a gemologist uses double refraction and other tests, not a single reading.",
+      "cite": "gia-garnet, jeweller-2015"
+    },
+    {
+      "name": "Rubellite (red tourmaline)",
+      "kind": "lookalike",
+      "howToTell": "Lower refractive index (about 1.62–1.64) and strong double refraction: the back facets look doubled through a loupe. Lighter in weight.",
+      "cite": "gia-tourmaline, jeweller-2015"
+    },
+    {
+      "name": "Doublets and red glass",
+      "kind": "simulant",
+      "howToTell": "A garnet-topped doublet has a thin garnet top fused to a red glass base; a ruby doublet has a corundum top on glass or synthetic ruby. Look for a joining line around the girdle. When in doubt, a gemologist can separate them.",
+      "cite": "jeweller-2015"
+    }
+  ],
+  "quality": "## Color\n\nJudge color first, face up, in daylight or a neutral white light. Look for red as the dominant hue, with little orange or purple. The color should be bright: not so dark that it loses brightness, and not so light that the stone reads as pink.\n\n## Clarity\n\nExpect some inclusions: a ruby with none practically does not exist. Fine needles of rutile (silk) can soften the color pleasantly, and intact silk is one sign a stone was not heated at high temperature. Inclusions you can see without a loupe, or that dull the stone, lower the price sharply. Large fractures that reach the surface can also weaken it.\n\n## Cut\n\nOvals and cushions are the usual shapes, because ruby crystals are often flat. Rounds, emerald cuts, pears and marquises are rare in larger fine sizes. A stone cut too shallow to save weight shows a \"window\", a pale see-through area in the center. Cutters orient the stone so the best red faces up.\n\n## Size\n\nFine ruby over one carat is very rare, and the price per carat rises steeply with size. Dealers report strong demand for stones under 3 carats with good color and a certificate.\n\n## Questions to ask\n\n- Is there a report from an independent laboratory, and what does its treatment line say? \"No indications of heating\" and \"indications of heating\" are the standard wordings.\n- Does the report mention residues, glass or diffusion? Each one changes the value.\n- If the stone is sold as \"pigeon's blood\", which laboratory granted the term, and is the stone heated?\n- Is the origin stated on the report, or only in the listing?",
+  "qualityCite": "gia-quality, gia-ruby, lmhc-is7, lmhc-is1, lmhc-is3, gemsworld-2026",
+  "care": "Ruby is 9 on the Mohs scale, tough, and without cleavage, so untreated and heated rubies are excellent for daily wear, including rings.\n\n- Warm soapy water and a soft brush are always safe.\n- Ultrasonic and steam cleaners are usually safe for untreated, heated and diffusion-treated rubies.\n- Glass-filled, cavity-filled and dyed rubies need gentle care: clean them only with a damp cloth. Mild acids, even lemon juice, can damage the glass.\n- Ask the jeweler to remove a glass-filled ruby before any repair.\n- Boric acid powder can etch even untreated stones.\n- A diffusion-treated stone with shallow color should not be recut without testing.",
+  "careCite": "gia-care, lmhc-is3, gia-mcclure-2006, gia-treatment",
+  "folklore": "The name comes from the Latin \"ruber\", red. In Sanskrit ruby is \"ratnaraj\", king of precious stones. In legend, those who offered fine rubies to Krishna would be reborn as emperors, and Hindu tradition divided rubies into castes, the finest bringing perfect safety. Burmese warriors were said to be made invincible by rubies set into their flesh. Ruby's glow was thought to be an inner flame that could shine through clothing and even boil water, and in medieval Europe rubies were believed to bring health, wealth, wisdom and success in love. These are stories from history, not properties of the stone.\n\nGIA notes that Burma has been a source of ruby since at least 600 AD.\n\n## Famous stones\n\n- **The Sunrise Ruby.** A 25.59 ct unheated Burmese ruby in a Cartier ring, sold at Sotheby's Geneva in 2015 for US$30.3 million.\n- **The Estrela de Fura.** A 55.22 ct ruby cut from a 101 ct crystal found at Montepuez, Mozambique, in 2022. It sold at Sotheby's New York in June 2023 for US$34.8 million, an auction record for a colored gemstone.\n- **The Rosser Reeves star ruby.** A 138.7 ct star ruby in the Smithsonian's National Museum of Natural History.\n- **The Black Prince's Ruby.** The large red stone in the British Imperial Crown, known since the 14th century, is a red spinel, not a ruby.",
+  "folkloreCite": "gia-lore, gia-ruby, sothebys-burmese-2026, natjeweler-estrela-2023, rapaport-estrela-2023, igs-ruby, wikipedia-rosser-reeves, gia-spinel",
+  "faq": [
+    {
+      "question": "Are most rubies heated?",
+      "answer": "Yes. GIA advises buyers to assume a ruby is heated unless a laboratory report says otherwise. Heating is permanent and accepted when disclosed. Unheated rubies with a report sell for more because they are rare.",
+      "cite": "gia-faq-heat, igs-ruby, gia-treatment"
+    },
+    {
+      "question": "What is a glass-filled or composite ruby?",
+      "answer": "A low-grade ruby whose cracks have been filled with lead-rich glass to make it look cleaner. In heavily treated stones the glass holds the material together, and laboratories call it a manufactured product. Glass-filled stones are worth much less than heated rubies, and acids, even lemon juice, can damage them.",
+      "cite": "lmhc-is3, gia-care, gia-faq-heat, gia-mcclure-2006"
+    },
+    {
+      "question": "What does \"pigeon's blood\" mean?",
+      "answer": "It is a color grade some laboratories add to a report for a vivid, saturated red with a strong glow. The laboratories do not agree on the rules: SSEF and Gübelin accept only untreated stones, while GRS and GIT also accept some heated ones. Always check which laboratory issued it.",
+      "cite": "ssef-colour-terms, gubelin-colour-terms, grs-pigeon-2015, git-pigeon-2023"
+    },
+    {
+      "question": "Where is the line between ruby and pink sapphire?",
+      "answer": "There is no single line. GIA calls a stone ruby when red is the dominant hue; lighter stones may be called pink sapphire, which costs less. Traditions differ between countries, so a laboratory report settles it for a given stone.",
+      "cite": "gia-quality, igs-ruby"
+    },
+    {
+      "question": "Is Burmese ruby worth more than Mozambican ruby?",
+      "answer": "Burmese ruby has the longer history and the most famous names, but no laboratory publishes a fixed price difference, and we found no public results for loose Mozambican stones to compare. Color, clarity and treatment matter more than origin. The record price for any ruby at auction belongs to a Mozambican stone, the Estrela de Fura.",
+      "cite": "gia-hughes-2022, gia-mozambique-2019, rapaport-estrela-2023"
+    },
+    {
+      "question": "Why does the price table leave out rings?",
+      "answer": "A ring price includes the diamonds, the metal and the maker, so it cannot be turned into a price per carat for the ruby. We list ring results only as context, for example a 3.85 ct unheated Burmese ruby ring (CHF38,100), a 3.02 ct unheated Mozambican ruby ring (CHF30,480) and a 5.20 ct heated Burmese ruby ring (HK$252,000).",
+      "cite": "phillips-ch-314, phillips-ch-380, phillips-hk-619, phillips-hk-542, phillips-hk-666, bonhams-2013-hk-1087, bonhams-2022-hk-575, bonhams-2025-hk-515, sothebys-burmese-2026, natjeweler-estrela-2023, gemfields-2025"
+    },
+    {
+      "question": "Is ruby found in Pakistan?",
+      "answer": "Yes. Ruby grows in marble in the Hunza and Nagar valleys of Gilgit-Baltistan, described by GIA as early as 1982, and at Nangimali in the Neelum Valley of Azad Jammu and Kashmir. Most Hunza crystals are small and fractured, and many are sold as specimens in their marble.",
+      "cite": "gia-gubelin-1982, gsp-hunza-ruby, gia-localities-2010, garnier-2004"
+    },
+    {
+      "question": "Can I wear a ruby every day?",
+      "answer": "Yes. Ruby is very hard and tough, and untreated or heated stones suit daily rings. Glass-filled stones are the exception: they need gentle cleaning and should be removed before jewelry repair.",
+      "cite": "gia-care, lmhc-is3"
+    },
+    {
+      "question": "Which birthstone and anniversary is ruby?",
+      "answer": "Ruby is the birthstone for July and the traditional gem for the 15th and 40th wedding anniversaries.",
+      "cite": "gia-ruby, gia-lore"
+    }
+  ],
+  "sources": [
+    {
+      "key": "gia-ruby",
+      "title": "Ruby (Gem Encyclopedia)",
+      "publisher": "GIA",
+      "url": "https://www.gia.edu/ruby",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gia-quality",
+      "title": "Ruby Quality Factors",
+      "publisher": "GIA",
+      "url": "https://www.gia.edu/ruby-quality-factor",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gia-description",
+      "title": "Ruby Description",
+      "publisher": "GIA",
+      "url": "https://www.gia.edu/ruby-description",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gia-lore",
+      "title": "Ruby History and Lore",
+      "publisher": "GIA",
+      "url": "https://www.gia.edu/ruby-history-lore",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gia-care",
+      "title": "Ruby Care and Cleaning",
+      "publisher": "GIA",
+      "url": "https://www.gia.edu/ruby-care-cleaning",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gia-treatment",
+      "title": "Gemstone Treatments",
+      "publisher": "GIA",
+      "url": "https://www.gia.edu/gem-treatment",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gia-faq-heat",
+      "title": "Does heat treatment affect the value of ruby?",
+      "publisher": "GIA",
+      "url": "https://www.gia.edu/gia-faq-heat-treatment-ruby",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gia-localities-2010",
+      "title": "Diamond and colored stone localities active 2000–2010 (data depository)",
+      "publisher": "GIA, Gems & Gemology",
+      "published": "Fall 2010",
+      "url": "https://www.gia.edu/doc/Fall-2010-Gems-Gemology-Diamond-Colored-Stone-Localities.pdf",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gia-gubelin-1982",
+      "title": "Gemstones of Pakistan: emerald, ruby, and spinel (E. Gübelin)",
+      "publisher": "GIA, Gems & Gemology",
+      "published": "Fall 1982",
+      "url": "https://www.gia.edu/doc/Fall-1982-Gems-Gemology-Pakistan-Emerald-Ruby-Spinel.pdf",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gia-mozambique-2019",
+      "title": "A decade of ruby from Mozambique",
+      "publisher": "GIA, Gems & Gemology",
+      "published": "Summer 2019",
+      "url": "https://www.gia.edu/gems-gemology/summer-2019-decade-of-ruby-from-mozambique",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gia-winza-2008",
+      "title": "Rubies and sapphires from Winza, central Tanzania (Schwarz et al.)",
+      "publisher": "GIA, Gems & Gemology",
+      "published": "Winter 2008",
+      "url": "https://gia.edu/gems-gemology/winter-2008-rubies-sapphires-tanzania-schwarz",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gia-monghsu-1995",
+      "title": "Rubies from Mong Hsu (Peretti et al.)",
+      "publisher": "GIA, Gems & Gemology",
+      "published": "Spring 1995",
+      "url": "https://www.gia.edu/gems-gemology/spring-1995-ruby-mong-hsu-peretti",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gia-hughes-2022",
+      "title": "A canary in the ruby mine: low-temperature heat treatment experiments on Burmese ruby (E. B. Hughes and W. Vertriest)",
+      "publisher": "GIA, Gems & Gemology",
+      "published": "Winter 2022",
+      "url": "https://gia.edu/gems-gemology/winter-2022-burmese-ruby",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gia-mcclure-2006",
+      "title": "Identification and durability of lead glass–filled rubies (S. F. McClure et al.)",
+      "publisher": "GIA, Gems & Gemology",
+      "published": "Spring 2006",
+      "url": "https://gia.edu/gems-gemology/spring-2006-identification-lead-glass-filled-rubies-mcclure",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gia-glass-lab-2021",
+      "title": "Lead glass–filled laboratory-grown ruby (Lab Notes)",
+      "publisher": "GIA, Gems & Gemology",
+      "published": "Spring 2021",
+      "url": "https://www.gia.edu/articles/spring-2021-labnotes-lead-glass-filled-laboratory-grown-ruby",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gia-synthetic-2014",
+      "title": "Flame-fusion synthetic ruby boule with flux synthetic ruby overgrowth (Lab Notes)",
+      "publisher": "GIA, Gems & Gemology",
+      "published": "Fall 2014",
+      "url": "https://www.gia.edu/articles/fall-2014-labnotes-flame-fusion-synthetic-ruby-boule-flux-synthetic-ruby-overgrowth",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gia-star-synthetic-2019",
+      "title": "Large laboratory-grown star ruby and sapphire (Lab Notes)",
+      "publisher": "GIA, Gems & Gemology",
+      "published": "Fall 2019",
+      "url": "https://www.gia.edu/gems-gemology/fall-2019-labnotes-large-laboratory-grown-star-ruby-and-sapphire",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gia-phenomenal",
+      "title": "Summary guide to phenomenal gems",
+      "publisher": "GIA",
+      "url": "https://www.gia.edu/gems-gemology-summary-guide-to-phenomenal-gems",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gia-spinel",
+      "title": "Spinel (Gem Encyclopedia)",
+      "publisher": "GIA",
+      "url": "https://www.gia.edu/spinel",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gia-garnet",
+      "title": "Garnet (Gem Encyclopedia)",
+      "publisher": "GIA",
+      "url": "https://www.gia.edu/garnet",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gia-tourmaline",
+      "title": "Tourmaline (Gem Encyclopedia)",
+      "publisher": "GIA",
+      "url": "https://www.gia.edu/tourmaline",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "lmhc-is1",
+      "title": "Information Sheet #1: corundum with residues from the heating process in healed fissures and cavities",
+      "publisher": "Laboratory Manual Harmonisation Committee (LMHC)",
+      "published": "Version 6, May 2025",
+      "url": "https://www.lmhc-gemmology.org/wp-content/uploads/2025/09/LMHC-Information-Sheet_1_V6_2025.pdf",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "lmhc-is2",
+      "title": "Information Sheet #2: corundum, lattice diffusion of foreign elements other than hydrogen",
+      "publisher": "Laboratory Manual Harmonisation Committee (LMHC)",
+      "published": "Version 9, May 2025",
+      "url": "https://www.lmhc-gemmology.org/wp-content/uploads/2025/09/LMHC-Information-Sheet_2_V9_2025.pdf",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "lmhc-is3",
+      "title": "Information Sheet #3: corundum with glass filled fissures and cavities; corundum with/and glass (manufactured product)",
+      "publisher": "Laboratory Manual Harmonisation Committee (LMHC)",
+      "published": "Version 10, May 2025",
+      "url": "https://www.lmhc-gemmology.org/wp-content/uploads/2025/09/LMHC-Information-Sheet_3_V10_2025.pdf",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "lmhc-is7",
+      "title": "Information Sheet #7: corundum, no indications of heating and indications of heating",
+      "publisher": "Laboratory Manual Harmonisation Committee (LMHC)",
+      "published": "Version 6, February 2023",
+      "url": "https://www.lmhc-gemmology.org/wp-content/uploads/2023/06/LMHC-Information-Sheet_7_V6_2023.pdf",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "lmhc-sheets",
+      "title": "Gemstone Information Sheets (list)",
+      "publisher": "Laboratory Manual Harmonisation Committee (LMHC)",
+      "url": "https://www.lmhc-gemmology.org/gemstones/",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "ssef-colour-terms",
+      "title": "Colour terms",
+      "publisher": "SSEF Swiss Gemmological Institute",
+      "url": "https://www.ssef.ch/colour-terms/",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "ssef-pigeon-2017",
+      "title": "Pigeon blood red and royal blue: working towards an international standard (M. S. Krzemnicki)",
+      "publisher": "SSEF Swiss Gemmological Institute",
+      "published": "March 2017",
+      "url": "https://www.ssef.ch/wp-content/uploads/2018/01/SSEF_Pigeonblood_Royalblue_Criteria_2017_HK.pdf",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gubelin-colour-terms",
+      "title": "Gemstone colour terms",
+      "publisher": "Gübelin Gem Lab",
+      "url": "https://www.gubelingemlab.com/en/gemstonecolourterms",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "grs-pigeon-2015",
+      "title": "The making of an international color standard by GRS: pigeon's blood and royal blue",
+      "publisher": "GRS GemResearch Swisslab",
+      "published": "April 2015",
+      "url": "https://www.gemresearch.ch/news/2015/04/30/the-making-of-an-international-color-standard-by-grs-pigeons-blood-and-royal-blue",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "git-pigeon-2023",
+      "title": "Pigeon's blood red ruby",
+      "publisher": "GIT (Gem and Jewelry Institute of Thailand)",
+      "published": "August 2023",
+      "url": "https://infocenter.git.or.th/en/article/article-20230815",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "igs-ruby",
+      "title": "Ruby Value, Price, and Jewelry Information",
+      "publisher": "International Gem Society",
+      "published": "Updated April 2025",
+      "url": "https://www.gemsociety.org/article/ruby-jewelry-and-gemstone-information/",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "igs-lead-glass",
+      "title": "Natural Rubies Clarity Enhanced with Leaded Glass (J. Bergman)",
+      "publisher": "International Gem Society",
+      "published": "Updated July 2025",
+      "url": "https://www.gemsociety.org/article/natural-rubies-clarity-enhanced-with-lead-glass/",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "igs-synthetic-corundum",
+      "title": "What is the Best Synthetic Corundum?",
+      "publisher": "International Gem Society",
+      "published": "Updated June 2024",
+      "url": "https://www.gemsociety.org/article/what-is-the-best-synthetic-corundum/",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gemdat-ruby",
+      "title": "Ruby",
+      "publisher": "Gemdat.org",
+      "url": "https://www.gemdat.org/gem-3473.html",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gemdat-aliabad",
+      "title": "Aliabad marbles, Aliabad, Nagar District, Gilgit-Baltistan, Pakistan",
+      "publisher": "Gemdat.org",
+      "url": "https://gemdat.org/loc-7058.html",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gemdat-nangimali",
+      "title": "Nangimali ruby deposit, Neelum District, Azad Jammu and Kashmir, Pakistan",
+      "publisher": "Gemdat.org",
+      "url": "https://www.gemdat.org/loc-156954.html",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "garnier-2004",
+      "title": "Fluor-rich aspidolite: a witness of evaporite implication in the genesis of ruby in Nangimali (Azad-Kashmir, Pakistan) marbles (V. Garnier, D. Ohnenstetter, G. Giuliani)",
+      "publisher": "Comptes Rendus Geoscience 336",
+      "published": "2004",
+      "url": "https://comptes-rendus.academie-sciences.fr/geoscience/item/10.1016/j.crte.2004.06.008.pdf",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gsp-hunza-ruby",
+      "title": "Hunza Ruby, Gilgit-Baltistan (ruby potential map)",
+      "publisher": "Geological Survey of Pakistan",
+      "published": "Data as of 2010",
+      "url": "https://gsp.gov.pk/gb-map/ruby-potential-map-of-gb",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "jeweller-2015",
+      "title": "The gem detective: red gemstones (M. Austin)",
+      "publisher": "Jeweller magazine",
+      "published": "August 2015",
+      "url": "https://www.jewellermagazine.com/Article/5306/The-gem-detective-red-gemstones",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "sothebys-burmese-2026",
+      "title": "Exploring the Burmese ruby: a detailed collector's guide (L. Dokko)",
+      "publisher": "Sotheby's",
+      "published": "September 2026",
+      "url": "https://www.sothebys.com/en/articles/exploring-the-burmese-ruby-a-detailed-collectors-guide",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "rapaport-estrela-2023",
+      "title": "55ct. ruby fetches world-record $35M",
+      "publisher": "Rapaport",
+      "published": "June 2023",
+      "url": "https://rapaport.com/news/55ct-ruby-fetches-world-record-35m/",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "natjeweler-estrela-2023",
+      "title": "'Estrela de Fura' ruby, purplish pink diamond sell for $30M+ each at Sotheby's",
+      "publisher": "National Jeweler",
+      "published": "June 2023",
+      "url": "https://nationaljeweler.com/articles/12020-estrela-de-fura-ruby-purplish-pink-diamond-sell-for-30m-each-at-sotheby-s",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gemsworld-2026",
+      "title": "GemsWorld 2026: Compelling case for corundum (dealer interviews)",
+      "publisher": "JNA (Jewellery News Asia)",
+      "published": "2026",
+      "url": "https://news.jewellerynet.com/uploads/ebook/Supplement/GEMSWORLDS-2026/32",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gemfields-2025",
+      "title": "Auction results: mixed-quality rubies (RNS)",
+      "publisher": "Gemfields Group (via ticker.app)",
+      "published": "June 2025",
+      "url": "https://www.ticker.app/lse/GEM/rns/2025-06-16/auction-results-mixed-quality-rubies/9574M",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "bonhams-2023-ny-260",
+      "title": "Lot 260, A loose Burmese ruby (New York Jewels, sale 28464)",
+      "publisher": "Bonhams",
+      "published": "December 2023",
+      "url": "https://www.bonhams.com/auction/28464/lot/260/a-loose-burmese-ruby/",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "bonhams-2013-hk-1087",
+      "title": "Lot 1087, A ruby and diamond ring by Harry Winston (Hong Kong, sale 20956)",
+      "publisher": "Bonhams",
+      "published": "May 2013",
+      "url": "https://www.bonhams.com/auction/20956/lot/1087/a-ruby-and-diamond-ring-by-harry-winston/",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "bonhams-2022-hk-575",
+      "title": "Lot 575, Kat Florence ruby and diamond ring (Hong Kong, sale 27459)",
+      "publisher": "Bonhams",
+      "published": "November 2022",
+      "url": "https://www.bonhams.com/auction/27459/lot/575/kat-florence-ruby-and-diamond-ring/",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "bonhams-2025-hk-515",
+      "title": "Lot 515, Ruby and diamond ring (Hong Kong, sale 31147)",
+      "publisher": "Bonhams",
+      "published": "November 2025",
+      "url": "https://www.bonhams.com/auction/31147/lot/515/ruby-and-diamond-ring/",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "phillips-hk-542",
+      "title": "Lot 542, A ruby and diamond ring (Jewels and Jadeite, HK060122)",
+      "publisher": "Phillips",
+      "url": "https://www.phillips.com/detail/HK060122/542",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "phillips-ch-314",
+      "title": "Lot 314, Ruby ring (The Geneva Jewels Auction: THREE, CH060424)",
+      "publisher": "Phillips",
+      "url": "https://www.phillips.com/detail/206851",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "phillips-ch-380",
+      "title": "Lot 380, Ruby and diamond ring (The Geneva Jewels Auction: TWO, CH060224)",
+      "publisher": "Phillips",
+      "url": "https://www.phillips.com/detail/CH060224/380",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "phillips-hk-666",
+      "title": "Lot 666, A ruby ring (HK060421)",
+      "publisher": "Phillips",
+      "url": "https://www.phillips.com/detail/HK060421/666",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "phillips-hk-619",
+      "title": "Lot 619, A ruby and diamond ring (HK060421)",
+      "publisher": "Phillips",
+      "url": "https://www.phillips.com/detail/HK060421/619",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "wikipedia-rosser-reeves",
+      "title": "Rosser Reeves Ruby",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Rosser_Reeves_Ruby",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "phillips-ny-2022",
+      "title": "Lots 131–135, Unmounted Ruby (Jewels, New York, NY060622)",
+      "publisher": "Phillips",
+      "url": "https://www.phillips.com/auctions/auction/NY060622",
+      "accessed": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "key": "phillips-ny-2023",
+      "title": "Lots 17–18, Unmounted Ruby (Jewels, New York, 13 June 2023, NY060123)",
+      "publisher": "Phillips",
+      "published": "June 2023",
+      "url": "https://www.phillips.com/auctions/auction/NY060123",
+      "accessed": "2026-12-07T00:00:00.000Z"
+    }
+  ],
+  "origins": [
+    {
+      "slug": "myanmar",
+      "name": "Myanmar",
+      "kind": "country",
+      "lat": 22,
+      "lng": 98,
+      "aliases": [
+        "Burma"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Geography_of_Myanmar"
+      ]
+    },
+    {
+      "slug": "mogok",
+      "name": "Mogok",
+      "kind": "region",
+      "parent": "myanmar",
+      "lat": 22.9,
+      "lng": 96.5,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mogok"
+      ]
+    },
+    {
+      "slug": "thailand",
+      "name": "Thailand",
+      "kind": "country",
+      "lat": 15,
+      "lng": 100,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Geography_of_Thailand"
+      ]
+    },
+    {
+      "slug": "cambodia",
+      "name": "Cambodia",
+      "kind": "country",
+      "lat": 13,
+      "lng": 105,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Geography_of_Cambodia"
+      ]
+    },
+    {
+      "slug": "sri-lanka",
+      "name": "Sri Lanka",
+      "kind": "country",
+      "lat": 7,
+      "lng": 81,
+      "aliases": [
+        "Ceylon"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Geography_of_Sri_Lanka"
+      ]
+    },
+    {
+      "slug": "tanzania",
+      "name": "Tanzania",
+      "kind": "country",
+      "lat": -6,
+      "lng": 35,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Geography_of_Tanzania"
+      ]
+    },
+    {
+      "slug": "cabo-delgado",
+      "name": "Cabo Delgado",
+      "kind": "region",
+      "parent": "mozambique",
+      "lat": -12.8,
+      "lng": 39.5,
+      "aliases": [
+        "Montepuez"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Cabo_Delgado_Province"
+      ]
+    },
+    {
+      "slug": "azad-kashmir",
+      "name": "Azad Jammu and Kashmir",
+      "kind": "region",
+      "parent": "pakistan",
+      "lat": 33.8,
+      "lng": 73.9,
+      "aliases": [
+        "Azad Kashmir",
+        "AJK"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Azad_Kashmir"
+      ]
+    }
+  ]
+}
