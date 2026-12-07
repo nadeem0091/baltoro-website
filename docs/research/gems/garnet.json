@@ -1,0 +1,1017 @@
+{
+  "gem": "garnet",
+  "title": "Garnet",
+  "summary": "Garnet is a group of related silicate minerals, not one mineral, and it comes in almost every color. Red garnet is common and affordable, while green tsavorite and demantoid and vivid orange mandarin spessartine are among the rarest colored stones. Pakistan has published finds of spessartine in Gilgit-Baltistan and demantoid in Balochistan and Khyber Pakhtunkhwa.",
+  "glance": {
+    "family": "Garnet group (pyrope, almandine, spessartine, grossular, andradite, uvarovite)",
+    "colorRange": "Almost every color: red, purplish red, orange, yellow, green, brown and black, plus rare color-change and blue-green stones.",
+    "hardness": "6.5–7.5 (demantoid is the softest)",
+    "birthstone": "January",
+    "anniversary": "2nd",
+    "mainOrigins": "Kenya and Tanzania (tsavorite), Russia, Namibia and Madagascar (demantoid), Nigeria and Namibia (spessartine), Sri Lanka, Madagascar, Mozambique, India and the United States (red garnet), Pakistan",
+    "priceOverview": "Most red garnet costs a few dollars to a few hundred dollars per carat. Fine tsavorite, demantoid and mandarin spessartine cost hundreds to thousands of dollars per carat, and more in large sizes.",
+    "durability": "Good for daily wear in most types. Toughness is fair to good, so avoid hard knocks. Demantoid is softer and better in earrings and pendants than in everyday rings.",
+    "pakistan": "yes",
+    "pakistanNote": "Spessartine from the Braldu valley (Hoh Nala) in Gilgit-Baltistan, and demantoid (green andradite) from Balochistan and the Kaghan valley in Khyber Pakhtunkhwa. Other Pakistani garnet localities have only one published source so far.",
+    "cite": "gia-garnet, gia-care, gia-quality, gia-localities-2010, gemdat-spessartine, gia-baluchistan-2014, crystals-2024, gema-iran-2022, pala-pakistan"
+  },
+  "about": "Garnet is the name of a mineral group. Its members share one cubic crystal structure but differ in chemistry. GIA counts more than twenty garnet species, of which five matter commercially as gems: pyrope, almandine, spessartine, grossular and andradite. A sixth, uvarovite, is a green garnet whose crystals are usually too small to cut.\n\nAll garnets are silicates with the general formula X3Z2(SiO4)3. Different metals fill the X and Z positions. GIA gives the end-member formulas: pyrope Mg3Al2(SiO4)3, almandine Fe3Al2(SiO4)3, spessartine Mn3Al2(SiO4)3, grossular Ca3Al2(SiO4)3 and andradite Ca3Fe2(SiO4)3. IGS adds uvarovite, Ca3Cr2(SiO4)3.\n\n## Two families\n\nGemologists split the group in two. The pyralspite garnets (pyrope, almandine and spessartine) have aluminum in the Z position. The ugrandite garnets (uvarovite, grossular and andradite) have calcium in the X position. Within each family the species blend into one another, so most gem garnets are mixtures. IGS notes that the purest gem pyrope found is only about 83% pyrope, while some andradite and spessartine reach 95%.\n\n## Species and trade names\n\nSome garnet names are mineral species. Others are trade or variety names for a color within a species or a blend of species. This guide keeps them apart:\n\n- **Species:** pyrope, almandine, spessartine, grossular, andradite, uvarovite.\n- **Varieties of one species:** tsavorite and hessonite (grossular), demantoid (andradite), mandarin (vivid orange spessartine).\n- **Names for blends:** rhodolite (pyrope with almandine), malaia (pyrope with spessartine), and most color-change garnet.\n\nGIA's main garnet page lists rhodolite next to the species, with its own formula, but GIA's quality-factors page and IGS both describe it as a pyrope-almandine variety. We follow the second reading.\n\n## Garnet and Pakistan\n\nGIA's survey of gem localities active from 2000 to 2010 lists spessartine from the Braldu valley (Byanno and Hoh Nala) and the Indus valley at Shengus in Gilgit-Baltistan, from the Neelum valley in Azad Kashmir and from Bajaur. Gemdat records spessartine from Seydar, Hoh Nala, in the Braldu valley. Demantoid is reported from Balochistan by GIA's 2010 survey, a 2014 Gems & Gemology report and a 2024 research paper, and from the Kaghan valley by GIA and Gem-A. Pala International's overview of Pakistani gems also names garnet among the minerals of the Braldu area. We found no published production figures for Pakistani garnet, and no second source for almandine from Gilgit-Baltistan.",
+  "colorNotes": "Garnet's color follows its chemistry. Gemdat attributes the reds, yellowish greens and common browns to iron, and the emerald green of uvarovite to chromium. Almandine's red comes from ferrous iron. Spessartine's orange comes from manganese, and IGS links mandarin's strong orange to high manganese content. Tsavorite is green from vanadium, with some chromium. Demantoid owes its green mainly to chromium in Russian material, though a 2024 study of Pakistani demantoid found iron to be the main colorant there. The blue-green to purple color change of the Bekily garnets of Madagascar comes from vanadium, according to a 1999 Gems & Gemology study.\n\n- **Red to purplish red:** almandine, pyrope and rhodolite.\n- **Orange:** spessartine; mandarin is the purest orange.\n- **Cinnamon to brownish red:** hessonite.\n- **Green:** tsavorite, demantoid and uvarovite; pale \"mint\" grossular.\n- **Yellow:** grossular and andradite (topazolite).\n- **Black:** melanite, a variety of andradite.\n- **Color change:** most often pyrope-spessartine.\n\nBlue garnet is the rarest color. GIA says garnet comes in some blues, and the Madagascar color-change garnets were described in 1999 as the first commercially available \"blue\" garnets.",
+  "aboutCite": "gia-garnet, gia-description, gia-quality, gemdat-garnet, gemdat-almandine, gemdat-spessartine, gemdat-demantoid, igs-garnet, igs-tsavorite, igs-mandarin, crystals-2024, gia-colorchange-1999, gia-localities-2010, gia-baluchistan-2014, gema-iran-2022, pala-pakistan",
+  "properties": {
+    "formula": "X3Z2(SiO4)3. Pyrope Mg3Al2(SiO4)3; almandine Fe3Al2(SiO4)3; spessartine Mn3Al2(SiO4)3; grossular Ca3Al2(SiO4)3; andradite Ca3Fe2(SiO4)3; uvarovite Ca3Cr2(SiO4)3",
+    "crystalSystem": "Cubic (isometric); dodecahedral and trapezohedral crystals",
+    "hardness": "6.5–7.5 (demantoid about 6.5)",
+    "toughness": "Fair to good",
+    "refractiveIndex": "1.714–1.888 (GIA). Gemdat gives 1.730–1.895 for the group; demantoid 1.880–1.890",
+    "birefringence": "None (singly refractive); some stones show anomalous double refraction",
+    "specificGravity": "3.47–4.15 (GIA). Gemdat gives 3.55–4.33",
+    "luster": "Vitreous to subadamantine; resinous in some grossular and andradite",
+    "cleavage": "None",
+    "fracture": "Conchoidal",
+    "pleochroism": "None (singly refractive)",
+    "fluorescence": "Most garnets are inert. Some grossular fluoresces.",
+    "phenomena": "Color change; rare star (4- or 6-rayed) and cat’s-eye; high dispersion in demantoid (0.057)",
+    "cite": "gia-garnet, gia-care, gemdat-garnet, gemdat-demantoid, gemdat-almandine, igs-garnet, gia-gem-project"
+  },
+  "types": [
+    {
+      "name": "Almandine",
+      "gemType": "almandine",
+      "description": "Almandine is the iron-aluminum garnet, and with pyrope it supplies most of the world's red garnet. Its color runs from purple to orangy red. Gemdat attributes the red to ferrous iron. It is the hardest of the common garnets, at 7 to 7.5, with a high refractive index (about 1.77–1.82) and density.\n\nAlmandine is common, and GIA notes that it is found in larger sizes far more often than tsavorite or demantoid, so its price per carat does not climb steeply with size. Dark tone is its usual weakness. Gemdat records rare four- and six-rayed stars, from fine needle inclusions, and lists sources in India, Madagascar, Myanmar, Sri Lanka, Austria and the United States, including the Emerald Creek placer of Idaho. Gemdat also lists almandine from Lower Dir in Khyber Pakhtunkhwa, Pakistan, from a single 1992 reference.",
+      "colors": "Purplish red, red, orangy red, brownish red",
+      "tellApart": "Garnet is singly refractive and shows no pleochroism, unlike ruby. Red spinel is also singly refractive, so a gemologist uses refractive index and density to separate it from almandine and pyrope.",
+      "rarity": "Common",
+      "cite": "gia-garnet, gia-quality, gemdat-almandine, igs-value, gia-localities-2010"
+    },
+    {
+      "name": "Pyrope",
+      "gemType": "pyrope",
+      "description": "Pyrope is the magnesium-aluminum garnet. Pure pyrope would be colorless; gem pyrope is red to purplish red because it always contains some iron and often chromium. IGS notes that even the purest gem pyrope found is only about 83% pyrope.\n\nPyrope is the garnet of the famous Bohemian jewelry of central Europe. GIA dates the discovery of the Bohemian deposits to around 1500 and says they fed a regional jewelry industry that peaked in the late 1800s. GIA's 2010 survey lists pyrope from the Czech Republic, Tanzania, Zambia, India, China and Russia's kimberlite pipes, and IGS describes small chrome pyrope from Garnet Ridge in Arizona. Most pyrope is small and cut in calibrated sizes.",
+      "colors": "Red, dark red, purplish red",
+      "tellApart": "A gemologist separates it from almandine and rhodolite by refractive index and density. It shows no pleochroism.",
+      "rarity": "Common in small sizes",
+      "cite": "gia-garnet, gia-lore, gia-localities-2010, igs-garnet"
+    },
+    {
+      "name": "Rhodolite",
+      "gemType": "rhodolite",
+      "description": "Rhodolite is the trade name for purplish red to raspberry garnet that is a blend of pyrope and almandine. GIA's quality-factors page calls it a purplish red variety of pyrope-almandine, and IGS describes it the same way.\n\nRhodolite is usually clean: GIA says it typically has no eye-visible inclusions. Supply comes from many places, including Tanzania, Kenya, Mozambique, Madagascar, Sri Lanka and India in GIA's 2010 survey. IGS says that because supply comes from multiple sources and large sizes are available, rhodolite stays relatively inexpensive. Rapaport reported in January 2026 that it \"remains relatively affordable\" and that a purple rhodolite find in Mozambique ran out quickly. Tanzania's Umba valley gives a related pyrope-almandine sold as \"umbalite\".",
+      "colors": "Purplish red, raspberry, pinkish purple",
+      "tellApart": "Its purplish hue separates it from orangy almandine by eye only roughly. A gemologist confirms it by refractive index and density.",
+      "rarity": "Common",
+      "cite": "gia-quality, gia-buyers, igs-garnet, igs-value, rapaport-2026, gia-localities-2010"
+    },
+    {
+      "name": "Spessartine (including mandarin)",
+      "gemType": "spessartine",
+      "description": "Spessartine (also spelled spessartite) is the manganese-aluminum garnet. Manganese gives it orange; mixing with almandine pushes it toward red and brown. Gemdat gives a refractive index of 1.789–1.820 and notes that it is inert under ultraviolet light.\n\n\"Mandarin garnet\" is the trade name for the purest, most vivid orange. IGS says the name was first used for Namibian stones in the mid-1990s, from the Marienfluss in the Kunene Region, and that Nigeria began producing similar orange spessartine in 1998. GemGuide wrote in August 2026 that true mandarin, with no brown or red, can cost more than twice as much per carat as other spessartine, and that mandarin prices have risen faster than the category because supply of fine stones over 2 carats has fallen. Bonhams catalogues use \"Fanta orange\" for the same color.\n\nSpessartine often shows eye-visible inclusions, GIA notes. Most gems on the market are under 5 carats, according to IGS, and mandarin over 10 carats is extremely rare. Nigeria and Tanzania were named as the dominant sources in Rapaport's 2026 report.\n\n**Pakistan.** GIA's 2000–2010 locality survey lists spessartine from the Braldu valley (Byanno and Hoh Nala) and Shengus in the Indus valley in Gilgit-Baltistan, the Neelum valley in Azad Kashmir and Bajaur. Gemdat records it from Seydar, Hoh Nala, in the Braldu valley. Pakistani spessartine is better known as mineral specimens than as cut stones; we found no published data on cut Pakistani spessartine.",
+      "colors": "Yellowish orange, orange, reddish orange, brownish red",
+      "tellApart": "Hessonite can look similar but shows a swirly \"roiled\" interior and has a lower refractive index. Mandarin should be orange with no brown face-up.",
+      "rarity": "Uncommon; fine mandarin is rare",
+      "cite": "gemdat-spessartine, gia-quality, igs-mandarin, igs-value, gemguide-2026, bonhams-mandarin-2016, rapaport-2026, gia-localities-2010, pala-pakistan"
+    },
+    {
+      "name": "Grossular",
+      "gemType": "grossular",
+      "description": "Grossular is the calcium-aluminum garnet. Pure grossular is colorless, and GIA says it has the widest color range of any garnet, from colorless through yellow and reddish orange to strong green. Its two best-known varieties are green tsavorite and orange-brown hessonite.\n\nMuch grossular is translucent and is cut as cabochons, beads and carvings. Pale \"mint\" grossular from Merelani in Tanzania is sold under its own name; a 12.64 ct Merelani mint grossular sold at Bonhams in May 2023 for US$88,575 with premium. IGS notes that some grossular fluoresces. GIA's 2010 survey lists grossular from Kenya, Tanzania, Mali, Sri Lanka, India, Myanmar, Afghanistan and Mohmand in Pakistan (one source).",
+      "colors": "Colorless, yellow, mint green, green, orange, brown",
+      "tellApart": "Refractive index (about 1.74) is lower than most other garnets. Green grossular is separated from demantoid by its lower dispersion and refractive index.",
+      "rarity": "Common to rare, depending on color",
+      "cite": "gia-quality, gia-garnet, igs-garnet, bonhams-mint-2023, gia-localities-2010"
+    },
+    {
+      "name": "Tsavorite",
+      "gemType": "tsavorite",
+      "description": "Tsavorite is green grossular colored by vanadium, with some chromium, according to IGS. It is named for Tsavo National Park in Kenya. GIA's 2017 history, written by Bruce Bridges, says his father Campbell Bridges found the first crystals near Komolo in Tanzania in 1967, then found it in Kenya's Taita area in 1970. Tiffany & Co. introduced it to the public in advertisements in 1974. (A 2014 Rapaport article dates the Kenyan discovery to 1967; we follow GIA.)\n\nTsavorite forms in metamorphic rocks with unusual chemistry, which GIA says is why it is rare. Most stones are small. IGS says clean tsavorite over one carat is rare and that the price per carat rises sharply above two carats. GIA notes that fine rough is often cut to save weight rather than to ideal proportions. The finest color is a pure, intense green. Tsavorite is normally untreated, and there is no synthetic on the market.\n\nKenya's mines near Taita and Tanzania's Merelani Hills and Lelatema Mountains are the main sources listed by GIA's 2010 survey. Rapaport reported in 2026 that prices and demand have risen sharply since 2020 and that fine stones over one carat are extremely scarce.",
+      "colors": "Yellowish green to bluish green; pale \"mint\" green",
+      "tellApart": "It is singly refractive and has no pleochroism, unlike emerald and green tourmaline. Demantoid has much stronger fire and often horsetail inclusions.",
+      "rarity": "Rare in fine quality above 1–2 carats",
+      "cite": "igs-tsavorite, gia-tsavorite-2017, rapaport-2014, gia-description, gia-quality, gia-buyers, gia-localities-2010, rapaport-2026"
+    },
+    {
+      "name": "Hessonite",
+      "gemType": "hessonite",
+      "description": "Hessonite is orange to brownish red grossular, often called \"cinnamon stone\" (IGS). GIA notes that it often has eye-visible inclusions and a swirly, \"roiled\" look inside caused by tiny crystals, which helps identify it. Except for the finest stones it is an affordable garnet, according to IGS, and most stones are small. Sri Lanka is the classic source; GIA's 2010 survey lists hessonite-grossular from the Ratnapura and southern Sri Lankan gem fields, as well as India and East Africa.",
+      "colors": "Yellowish orange, orange, cinnamon, brownish red",
+      "tellApart": "The \"roiled\" (heat-wave) interior is typical. Spessartine has a higher refractive index and usually a cleaner look.",
+      "rarity": "Common",
+      "cite": "gia-quality, igs-garnet, igs-value, gia-localities-2010"
+    },
+    {
+      "name": "Andradite",
+      "gemType": "andradite",
+      "description": "Andradite is the calcium-iron garnet. It has the highest dispersion of any garnet, at about 0.057, which IGS notes is higher than diamond's. Gemdat gives a refractive index of 1.88–1.94 and a hardness of 6.5 to 7, softer than other gem garnets. Its varieties are green demantoid, yellow to brownish topazolite and black melanite. GIA lists andradite colors as yellow and yellowish green. Andradite-grossular blends (\"grandite\") come from Mali, as noted by IGS, Gemdat and GIA's 2010 survey.",
+      "colors": "Yellow, yellowish green, green, brown, black",
+      "tellApart": "Very high refractive index and strong fire. A gemologist can separate it from other green and yellow stones with a refractometer and spectroscope.",
+      "rarity": "Uncommon in gem quality",
+      "cite": "gemdat-andradite, igs-garnet, gia-quality, gia-localities-2010"
+    },
+    {
+      "name": "Demantoid",
+      "gemType": "demantoid",
+      "description": "Demantoid is green andradite. Its name means \"diamond-like\", for its fire: its dispersion (0.057) is higher than diamond's. Gem-A's Journal of Gemmology dates its first description to 1853, from Nizhniy Tagil in Russia's Central Urals. For decades nearly all demantoid came from Russia. Today Russia's Korkodin and Poldnevaya mines are the main producers, and GIA reported in 2018 that only a few stones over 3 carats are found each year. Other sources include Namibia, Madagascar, Iran, Italy and Pakistan.\n\n**Horsetails.** Demantoid from serpentinite rock (Russia, Iran, Italy and Pakistan) often contains fine curved fibers of chrysotile radiating from a small crystal, known as \"horsetail\" inclusions. Demantoid from skarn deposits (Namibia and Madagascar) does not have them. GIA says horsetails can raise the value, but that their presence alone does not prove Russian origin.\n\n**Treatment.** Heating to remove a yellow or brownish tint is common, stable and generally not detectable, according to Gemdat. GIA's 2018 report says darker Korkodin material is often heated, while Poldnevaya material is naturally purer green. Pala International says demantoid has never been synthesized.\n\n**Pakistan.** A 2014 Gems & Gemology report described demantoid crystals bought in Peshawar and reportedly from the Khuzdar area of Balochistan, with horsetail fibers and very little chromium. A 2024 study of Balochistan demantoid from the Muslim Bagh area found iron to be the main colorant. GIA's 2010 survey also lists Balochistan and the Kaghan valley.",
+      "colors": "Yellowish green to pure green",
+      "tellApart": "Strong fire, very high refractive index and horsetail inclusions separate it from tsavorite, peridot and emerald. Only a laboratory can suggest an origin.",
+      "rarity": "Rare, especially above 2–3 carats",
+      "cite": "gemdat-demantoid, gema-iran-2022, gia-russia-2018, gia-buyers, gia-quality, pala-demantoid, gia-baluchistan-2014, crystals-2024, gia-localities-2010"
+    },
+    {
+      "name": "Uvarovite",
+      "gemType": "uvarovite",
+      "description": "Uvarovite is the calcium-chromium garnet, colored a vivid emerald green by chromium (Gemdat). GIA notes that its crystals are usually too small to facet, so it is sold as druzy clusters of tiny crystals set in jewelry. GIA's 2010 survey lists it from the Saranovskoye deposit in Russia's Middle Urals.",
+      "colors": "Emerald green",
+      "tellApart": "Sold as crystal clusters, which few other green gems imitate.",
+      "rarity": "Rare as a cut stone",
+      "cite": "gia-description, gemdat-garnet, igs-garnet, gia-localities-2010"
+    },
+    {
+      "name": "Color-change garnet",
+      "gemType": "color-change-garnet",
+      "description": "Some garnets change color between daylight and warm incandescent light, much like alexandrite. Most are pyrope-spessartine blends. A 1999 Gems & Gemology study of garnets from Bekily in Madagascar described a change from blue-green in daylight to purple in incandescent light, caused mainly by vanadium, and called them the first commercially available \"blue\" garnets. IGS adds that some almandine-pyrope from Idaho also changes color. IGS says color-change garnets are usually under two carats and that their rarity keeps per-carat prices high. The strength of the change, not just its presence, sets value.",
+      "colors": "Blue-green, green, brownish in daylight; purple, red or pink in incandescent light",
+      "tellApart": "Alexandrite is doubly refractive and pleochroic; garnet is singly refractive. A gemologist separates them quickly.",
+      "rarity": "Rare",
+      "cite": "gia-colorchange-1999, igs-garnet, igs-value, gia-description"
+    }
+  ],
+  "localitiesIntro": "Garnet is found on every continent. GIA notes that red garnet grows in metamorphic rocks worldwide, which is why it is among the most common gems. The rarer types are tied to particular rocks: tsavorite to unusual metamorphic rocks of the Kenya–Tanzania border, demantoid to serpentinite and skarn, and mandarin spessartine to a few pegmatite and alluvial deposits.\n\nIn northern Pakistan, spessartine is found in the granite pegmatites of the Braldu valley, a source better known for specimens than for cut stones. Demantoid has been reported from Balochistan and from the Kaghan valley. We found no production figures for any Pakistani garnet.\n\nOrigin seldom sets the price of red garnet. For demantoid it can: Russian stones with horsetail inclusions are the traditional benchmark, though GIA warns that horsetails alone do not prove Russian origin.",
+  "localities": [
+    {
+      "origin": "braldu",
+      "country": "Pakistan",
+      "region": "Gilgit-Baltistan",
+      "locality": "Braldu valley: Hoh Nala (Seydar) and Byanno",
+      "produces": "Orange to red spessartine in granite pegmatites, mostly sold as crystal specimens.",
+      "activity": "unknown",
+      "reputation": null,
+      "cite": "gia-localities-2010, gemdat-spessartine, pala-pakistan"
+    },
+    {
+      "origin": "balochistan",
+      "country": "Pakistan",
+      "region": "Balochistan",
+      "locality": "Khuzdar area and Muslim Bagh (sources differ)",
+      "produces": "Yellowish green to green demantoid from serpentinite, mostly small crystals; some with horsetail fibers. Sold through Peshawar.",
+      "activity": "unknown",
+      "reputation": null,
+      "cite": "gia-localities-2010, gia-baluchistan-2014, crystals-2024"
+    },
+    {
+      "origin": "khyber-pakhtunkhwa",
+      "country": "Pakistan",
+      "region": "Khyber Pakhtunkhwa",
+      "locality": "Kaghan valley",
+      "produces": "Demantoid from serpentinite.",
+      "activity": "unknown",
+      "reputation": null,
+      "cite": "gia-localities-2010, gema-iran-2022"
+    },
+    {
+      "origin": "kenya",
+      "country": "Kenya",
+      "region": "Taita-Taveta and Kajiado",
+      "locality": "Taita area mines (Scorpion, Kuranze and others); Kajiado",
+      "produces": "Tsavorite and other grossular; also rhodolite and spessartine.",
+      "activity": "sporadic",
+      "reputation": "Gave tsavorite its name; the Scorpion mine is described by GIA as the most prolific source of fine tsavorite",
+      "cite": "gia-localities-2010, gia-tsavorite-2017, gia-garnet, rapaport-2014"
+    },
+    {
+      "origin": "tanzania",
+      "country": "Tanzania",
+      "region": "Manyara, Arusha and Tanga",
+      "locality": "Merelani Hills, Lelatema Mountains, Komolo; Umba valley; Nani Hill (Loliondo)",
+      "produces": "Tsavorite and mint grossular; rhodolite, \"umbalite\", malaia and spessartine.",
+      "activity": "sporadic",
+      "reputation": "Where tsavorite was first found (1967)",
+      "cite": "gia-localities-2010, gia-tsavorite-2017, igs-tsavorite, gemdat-spessartine, rapaport-2014, rapaport-2026"
+    },
+    {
+      "origin": "russia",
+      "country": "Russia",
+      "region": "Ural Mountains",
+      "locality": "Korkodin and Poldnevaya (Middle Urals); historic Nizhniy Tagil",
+      "produces": "Demantoid, often with horsetail inclusions; few stones over 3 ct. Uvarovite from Saranovskoye.",
+      "activity": "active",
+      "reputation": "The original and benchmark source of demantoid",
+      "cite": "gia-localities-2010, gemdat-demantoid, gia-russia-2018, gema-iran-2022, pala-demantoid"
+    },
+    {
+      "origin": "namibia",
+      "country": "Namibia",
+      "region": "Erongo and Kunene",
+      "locality": "Green Dragon mine, Tubussis (Erongo); Marienfluss (Kunene)",
+      "produces": "Demantoid from skarn (no horsetails); vivid orange spessartine, the first \"mandarin\" garnet.",
+      "activity": "unknown",
+      "reputation": "Origin of the mandarin name (mid-1990s)",
+      "cite": "gia-localities-2010, gemdat-demantoid, gemdat-spessartine, crystals-2024, igs-mandarin"
+    },
+    {
+      "origin": "madagascar",
+      "country": "Madagascar",
+      "region": "Diana, Toliara and other regions",
+      "locality": "Antetezambato (demantoid); Bekily and Tranoroa (color-change); Ilakaka and many others",
+      "produces": "Demantoid from skarn; color-change pyrope-spessartine; rhodolite, almandine, malaia and spessartine.",
+      "activity": "unknown",
+      "reputation": "Main source of color-change garnet",
+      "cite": "gia-localities-2010, gemdat-demantoid, gia-colorchange-1999, igs-garnet, gia-garnet"
+    },
+    {
+      "origin": "nigeria",
+      "country": "Nigeria",
+      "region": "Oyo and other states",
+      "locality": "Komu, Ogbomosho, Iseyin",
+      "produces": "Orange spessartine, including large clean stones; also grossular.",
+      "activity": "active",
+      "reputation": "Has produced some of the largest and finest spessartine (GemGuide)",
+      "cite": "gia-localities-2010, gemdat-spessartine, igs-mandarin, gemguide-2026, rapaport-2026"
+    },
+    {
+      "origin": "mozambique",
+      "country": "Mozambique",
+      "region": "Niassa",
+      "locality": "Cuamba",
+      "produces": "Rhodolite, mostly under 5 ct; a purple rhodolite find sold out quickly.",
+      "activity": "unknown",
+      "reputation": null,
+      "cite": "gia-localities-2010, rapaport-2026"
+    },
+    {
+      "origin": "sri-lanka",
+      "country": "Sri Lanka",
+      "region": "Sabaragamuwa, Central, Southern and Uva",
+      "locality": "Ratnapura and other gem gravels; Elahera",
+      "produces": "Almandine and rhodolite; hessonite.",
+      "activity": "active",
+      "reputation": null,
+      "cite": "gia-localities-2010, gemdat-almandine"
+    },
+    {
+      "origin": "iran",
+      "country": "Iran",
+      "region": "Kerman",
+      "locality": "Soghan and Bagh Borj",
+      "produces": "Demantoid from serpentinite, with horsetail-type fibers.",
+      "activity": "unknown",
+      "reputation": null,
+      "cite": "gemdat-demantoid, gema-iran-2022, crystals-2024"
+    },
+    {
+      "origin": "italy",
+      "country": "Italy",
+      "region": "Lombardy",
+      "locality": "Val Malenco",
+      "produces": "Demantoid from serpentinite, with horsetail inclusions; mostly small.",
+      "activity": "unknown",
+      "reputation": null,
+      "cite": "gemdat-demantoid, gema-iran-2022, crystals-2024"
+    },
+    {
+      "origin": "california",
+      "country": "United States",
+      "region": "California (San Diego County)",
+      "locality": "Little Three mine, Ramona",
+      "produces": "Spessartine from pegmatites.",
+      "activity": "sporadic",
+      "reputation": null,
+      "cite": "gia-localities-2010, gemdat-spessartine"
+    },
+    {
+      "origin": "idaho",
+      "country": "United States",
+      "region": "Idaho",
+      "locality": "Emerald Creek (Benewah County)",
+      "produces": "Almandine; some almandine-pyrope changes color (IGS).",
+      "activity": "unknown",
+      "reputation": null,
+      "cite": "gia-localities-2010, gemdat-almandine, igs-garnet"
+    },
+    {
+      "origin": "czech-republic",
+      "country": "Czech Republic",
+      "region": "Bohemia",
+      "locality": null,
+      "produces": "Small red pyrope, the \"Bohemian garnet\" of 19th-century jewelry.",
+      "activity": "unknown",
+      "reputation": "Bohemian garnet jewelry industry, peaking in the late 1800s",
+      "cite": "gia-localities-2010, gia-lore"
+    },
+    {
+      "origin": "mali",
+      "country": "Mali",
+      "region": "Kayes",
+      "locality": "Sandaré and Diakon area",
+      "produces": "Grossular-andradite (\"grandite\"), yellow to green-brown.",
+      "activity": "unknown",
+      "reputation": null,
+      "cite": "gia-localities-2010, gemdat-andradite, igs-garnet"
+    }
+  ],
+  "priceFactors": "Garnet prices span a very wide range. Most red garnet is inexpensive, while tsavorite, demantoid and fine mandarin spessartine sit among the more costly colored stones. No standard grading scale exists for garnet; GIA warns that labels like AAA are each company's own.\n\n**Type and color** matter most. IGS says rhodolite stays relatively inexpensive because many sources supply it, while finely colored large spessartine is among the most expensive garnets. GemGuide (August 2026) says pure orange mandarin can cost more than twice as much per carat as other spessartine.\n\n**Size** matters most for the rare green garnets. GIA says demantoid and tsavorite are mostly small, so their value rises significantly with size, while almandine is common in large sizes and its price does not climb much. IGS says demantoid is rarely over three carats and clean tsavorite over one carat is rare.\n\n**Inclusions** usually lower value, with one exception: GIA and IGS both say well-formed horsetail inclusions can raise a demantoid's price.\n\n**Origin** matters mainly for demantoid. In the auction results we opened, Russian stones sold well above Namibian ones: a 3.41 ct Namibian demantoid brought about $935 per carat (Bonhams, 2020) and two slightly brownish Namibian stones of 5.79 ct total about $66 per carat (2021).\n\n**Context, not in the table.** A pair of Russian demantoids of 2.68 and 2.43 ct sold for $33,750 in 2016 (about $6,600 per carat), and a pair of about 21 ct each for $65,075 in 2020 (about $1,520 per carat), both at Bonhams. A 14.91 ct East African tsavorite, with no evidence of treatment, sold for $20,075 in 2020 (about $1,350 per carat). A 12.64 ct Merelani mint grossular sold for $88,575 in 2023 (about $7,000 per carat), a single record-type result. A 30 ct spessartine in a Harry Winston ring sold for $151,200 at Christie's in 2024; that price includes the ring, so it says little about the stone. Rhodolite and color-change garnet are left out of the table because only one source gave figures: the Multicolour trade site's asking-price index (December 2026) averages about $31 per carat for rhodolite and about $490 for color-change garnet.\n\nPrices for Pakistani garnet are not well documented.",
+  "prices": [
+    {
+      "type": "Demantoid",
+      "origin": "Russia",
+      "tier": "fine",
+      "sizeBand": "5-10",
+      "treatment": "either",
+      "low": 1400,
+      "high": 3600,
+      "currency": "USD",
+      "unit": "carat",
+      "market": "retail",
+      "asOf": "2026-12-01T00:00:00.000Z",
+      "confidence": "low",
+      "note": "Two Bonhams results with premium: 9.27 ct (2021, about $1,375/ct) and 5.03 ct, no clarity enhancement (Hong Kong 2024, HK$140,800, about $3,600/ct). Pala gives up to $10,000/ct for top retail stones.",
+      "cite": "bonhams-demantoid-2021, bonhams-demantoid-2024, pala-demantoid"
+    },
+    {
+      "type": "Tsavorite",
+      "origin": "Kenya / East Africa",
+      "tier": "fine",
+      "sizeBand": "1-3",
+      "treatment": "either",
+      "low": 840,
+      "high": 2250,
+      "currency": "USD",
+      "unit": "carat",
+      "market": "retail",
+      "asOf": "2026-12-01T00:00:00.000Z",
+      "confidence": "low",
+      "note": "Low end: Bonhams 2021, a loose Kenyan pair of 2.21 and 2.03 ct, about $840/ct with premium. High end: GemGuide wholesale index for the finest grade, $1,550/ct (1–2 ct) and $2,250/ct (2–3 ct), as reported by a dealer. Mixed retail and wholesale data.",
+      "cite": "bonhams-tsavorite-2021, raregem-tsavorite"
+    },
+    {
+      "type": "Tsavorite",
+      "origin": "Kenya / East Africa",
+      "tier": "fine",
+      "sizeBand": "5-10",
+      "treatment": "either",
+      "low": 8500,
+      "high": 10000,
+      "currency": "USD",
+      "unit": "carat",
+      "market": "wholesale",
+      "asOf": "2026-12-01T00:00:00.000Z",
+      "confidence": "low",
+      "note": "GemGuide wholesale index, finest grade 5–10 ct: $8,500/ct (via a dealer). A dealer quoted by Rapaport in 2014: $9,000–10,000/ct for fine stones over 5 ct. Few stones exist in this size.",
+      "cite": "raregem-tsavorite, rapaport-2014"
+    },
+    {
+      "type": "Spessartine",
+      "origin": "Nigeria",
+      "tier": "good",
+      "sizeBand": "1-3",
+      "treatment": "untreated",
+      "low": 190,
+      "high": 480,
+      "currency": "USD",
+      "unit": "carat",
+      "market": "retail",
+      "asOf": "2026-12-01T00:00:00.000Z",
+      "confidence": "low",
+      "note": "Two loose 2.5 ct Nigerian stones with GFCO reports of no treatment, Bonhams 2021: about $190/ct and $480/ct with premium. The Multicolour asking-price index tops out near $360/ct.",
+      "cite": "bonhams-spess-4045, bonhams-spess-4046, multicolour-index"
+    },
+    {
+      "type": "Spessartine, orange",
+      "origin": "Nigeria",
+      "tier": "fine",
+      "sizeBand": "10-plus",
+      "treatment": "either",
+      "low": 500,
+      "high": 650,
+      "currency": "USD",
+      "unit": "carat",
+      "market": "retail",
+      "asOf": "2026-12-01T00:00:00.000Z",
+      "confidence": "low",
+      "note": "Two Bonhams results with premium: 12.5 ct (2020, about $506/ct) and 58.36 ct (2023, about $654/ct). Same auction house, separate sales. True mandarin may sell for more (GemGuide).",
+      "cite": "bonhams-spess-2020, bonhams-spess-2023, gemguide-2026"
+    }
+  ],
+  "treatmentsIntro": "Garnet is rarely treated, which sets it apart from most colored stones. GIA's buyer's guide says garnet treatments do not typically raise durability concerns, and IGS says tsavorite normally receives no treatment. The main exception is demantoid, which is often heated to remove a yellow or brown tint. Fracture filling is rare, and a few almandine-pyrope stones have been given a metallic surface coating. BALTORO states the treatment of every stone: treated, untreated, or not known.",
+  "treatments": [
+    {
+      "treatment": "Heating (demantoid)",
+      "prevalence": "common",
+      "stability": "Stable",
+      "detection": "Generally not detectable; some stones show disc-shaped fissures around horsetails",
+      "valueEffect": "Accepted by the trade when disclosed",
+      "care": "Normal care",
+      "cite": "gemdat-demantoid, gia-russia-2018, pala-demantoid"
+    },
+    {
+      "treatment": "Fracture filling",
+      "prevalence": "rare",
+      "stability": "Filler can be damaged by heat and chemicals",
+      "detection": "Detectable by a gemologist with magnification",
+      "valueEffect": "Lowers value",
+      "care": "Clean only with warm soapy water",
+      "cite": "gia-care"
+    },
+    {
+      "treatment": "Metallic surface coating (\"Proteus\" almandine-pyrope)",
+      "prevalence": "rare",
+      "stability": "Surface layer can wear",
+      "detection": "Visible: metallic gray in reflected light, red in transmitted light",
+      "valueEffect": "Sold as a novelty",
+      "care": "Avoid abrasion and harsh cleaning",
+      "cite": "igs-garnet"
+    }
+  ],
+  "imitations": [
+    {
+      "name": "YAG (yttrium aluminum garnet)",
+      "kind": "simulant",
+      "howToTell": "A man-made crystal with a garnet structure but no natural equivalent. It can be made in almost any color and imitates tsavorite and diamond. A gemologist separates it by refractive index and density.",
+      "cite": "igs-garnet, igs-tsavorite"
+    },
+    {
+      "name": "GGG (gadolinium gallium garnet)",
+      "kind": "simulant",
+      "howToTell": "A man-made garnet-structure crystal once used as a diamond imitation, with dispersion of 0.038. Very heavy. Rarely seen since cubic zirconia replaced it.",
+      "cite": "igs-garnet"
+    },
+    {
+      "name": "Green glass",
+      "kind": "simulant",
+      "howToTell": "Imitates tsavorite. Glass shows gas bubbles and swirl marks under magnification and is softer.",
+      "cite": "igs-tsavorite"
+    },
+    {
+      "name": "Synthetic tsavorite or demantoid",
+      "kind": "synthetic",
+      "howToTell": "Not on the market. IGS says tsavorite has not been synthesized, and Pala says demantoid has never been synthesized.",
+      "cite": "igs-tsavorite, pala-demantoid"
+    },
+    {
+      "name": "Alexandrite",
+      "kind": "lookalike",
+      "howToTell": "Also changes color, but it is doubly refractive and strongly pleochroic. Color-change garnet is singly refractive.",
+      "cite": "gia-description, gia-colorchange-1999, gemdat-garnet"
+    }
+  ],
+  "quality": "## Color\n\nColor decides value. In red garnet, look for a clear red to purplish red that is not too dark. In spessartine, the purer the orange, the more valuable the stone; brown lowers the price. In tsavorite and demantoid, a pure, intense green without a yellow or brown cast is the goal.\n\n## Clarity\n\nExpectations depend on type. GIA says almandine, pyrope and rhodolite usually have no eye-visible inclusions, so buyers should expect clean stones. Spessartine and hessonite often show inclusions, and hessonite's swirly interior is normal. In demantoid, well-formed horsetail inclusions are wanted and can raise the price.\n\n## Cut\n\nMuch red garnet is cut in standard calibrated sizes for easy setting. Fine tsavorite is often cut to save weight. Demantoid should be cut to good proportions to show its fire. Very dark red garnet is often cut shallow or as a cabochon to let light through.\n\n## Size\n\nRed garnet is easy to find in large sizes, so price per carat rises slowly. Tsavorite, demantoid, mandarin and color-change garnet are mostly small, and price per carat climbs quickly above 1–3 carats.\n\n## Questions to ask\n\n- Which garnet is it? Ask for the species or variety, not just \"garnet\".\n- For demantoid: has it been heated? Is there a report on origin? Remember that horsetails alone do not prove Russian origin.\n- For color-change garnet: how strong is the change, and under which light?\n- For tsavorite and demantoid over 2 carats: is there a laboratory report?\n- Has the stone been fracture filled or coated?",
+  "qualityCite": "gia-quality, gia-buyers, igs-value, igs-mandarin, igs-tsavorite, gemguide-2026, gemdat-demantoid",
+  "care": "Garnet ranges from 6.5 to 7.5 on the Mohs scale. Almandine, pyrope, spessartine and tsavorite are at the harder end; demantoid is softer. GIA rates toughness as fair to good, so avoid hard blows.\n\n- Warm soapy water and a soft brush are always safe.\n- An ultrasonic cleaner is usually safe, except for stones with fractures or fillings.\n- Do not use a steam cleaner.\n- Garnet is stable to light and most chemicals, but hydrofluoric acid attacks it.\n- Some garnets are sensitive to heat; ask the jeweler to remove the stone before repairs with a torch.\n- Store demantoid apart from harder gems, which can scratch it.",
+  "careCite": "gia-care, gia-buyers, igs-garnet",
+  "folklore": "The name comes from the Latin granatus, \"grain\", because many garnet deposits look like small red grains in rock (IGS). Writers of the past often called red garnets \"carbuncle\", a word used for almost any red stone.\n\n## History\n\n- **Egypt and Rome.** GIA says red garnet necklaces were buried with Egyptian pharaohs, and a garnet bead necklace from a grave dated to about 3800 BC is known. Romans used carved garnets in signet rings to seal documents.\n- **Middle Ages.** Red garnet was a favorite of clergy and nobles.\n- **Bohemia.** Garnet deposits in central Europe were found around 1500 and supported a jewelry industry that peaked in the late 1800s.\n- **Demantoid.** First described in 1853 from the Russian Urals, it became a prized gem at the Russian court.\n- **Tsavorite.** Found in 1967 and introduced to the public by Tiffany & Co. in 1974.\n\n**Folklore.** Garnet is the birthstone for January and the gem for the second wedding anniversary. Old beliefs that garnet protects travelers or brings good fortune are folklore, not facts about the stone.",
+  "folkloreCite": "igs-garnet, gia-lore, gia-garnet, gema-iran-2022, gia-tsavorite-2017",
+  "faq": [
+    {
+      "question": "Is garnet one mineral?",
+      "answer": "No. Garnet is a group of related minerals with one crystal structure and different chemistry. Five species matter most as gems: pyrope, almandine, spessartine, grossular and andradite. Names like tsavorite, rhodolite and demantoid are varieties or blends of these species.",
+      "cite": "gia-description, gia-garnet, igs-garnet"
+    },
+    {
+      "question": "Are all garnets red?",
+      "answer": "No. Garnet comes in almost every color: orange spessartine, green tsavorite and demantoid, yellow grossular, and rare color-change stones that look blue-green in daylight.",
+      "cite": "gia-description, gia-quality, gia-colorchange-1999"
+    },
+    {
+      "question": "What is the most valuable garnet?",
+      "answer": "Fine demantoid and tsavorite are generally the most expensive, followed by fine mandarin spessartine and color-change garnet. Value rises quickly with size for all of these.",
+      "cite": "gia-quality, igs-value, pala-demantoid, gemguide-2026"
+    },
+    {
+      "question": "Is garnet treated?",
+      "answer": "Rarely. Most garnet is sold untreated. Demantoid is often heated to remove a yellow tint, which is stable and usually undetectable. Fracture filling and surface coatings exist but are rare.",
+      "cite": "gia-care, gia-buyers, gemdat-demantoid, igs-garnet"
+    },
+    {
+      "question": "What are horsetail inclusions?",
+      "answer": "Fine curved fibers of chrysotile that radiate from a small crystal inside demantoid. They occur in demantoid from serpentinite rock in Russia, Iran, Italy and Pakistan, but not from Namibia or Madagascar. They can raise value but do not prove Russian origin.",
+      "cite": "gema-iran-2022, gia-buyers, gia-quality, gia-baluchistan-2014"
+    },
+    {
+      "question": "Is garnet found in Pakistan?",
+      "answer": "Yes. Published sources list spessartine from the Braldu valley in Gilgit-Baltistan and demantoid from Balochistan and the Kaghan valley. Other Pakistani reports, including almandine, have only one source so far.",
+      "cite": "gia-localities-2010, gemdat-spessartine, gia-baluchistan-2014, crystals-2024, gema-iran-2022"
+    },
+    {
+      "question": "What is mandarin garnet?",
+      "answer": "A trade name for spessartine of pure, vivid orange with no brown. It was first used for stones from Namibia in the mid-1990s; Nigeria and Tanzania now produce similar material.",
+      "cite": "igs-mandarin, gemguide-2026, bonhams-mandarin-2016"
+    },
+    {
+      "question": "Can garnet be worn every day?",
+      "answer": "Most garnets can, with care. They are 6.5 to 7.5 on the Mohs scale with fair to good toughness. Demantoid is softer and better kept for earrings and pendants or rings worn with care.",
+      "cite": "gia-care, gia-buyers"
+    },
+    {
+      "question": "How do I tell garnet from ruby?",
+      "answer": "Garnet is singly refractive and shows no pleochroism; ruby is doubly refractive and pleochroic. A gemologist can tell them apart in minutes with a refractometer or polariscope.",
+      "cite": "gemdat-garnet, igs-garnet"
+    }
+  ],
+  "sources": [
+    {
+      "key": "gia-garnet",
+      "title": "Garnet (Gem Encyclopedia)",
+      "publisher": "GIA",
+      "url": "https://www.gia.edu/garnet",
+      "accessed": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "key": "gia-description",
+      "title": "Garnet Description",
+      "publisher": "GIA",
+      "url": "https://www.gia.edu/garnet-description",
+      "accessed": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "key": "gia-quality",
+      "title": "Garnet Quality Factors",
+      "publisher": "GIA",
+      "url": "https://www.gia.edu/garnet-quality-factor",
+      "accessed": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "key": "gia-care",
+      "title": "Garnet Care and Cleaning",
+      "publisher": "GIA",
+      "url": "https://www.gia.edu/garnet-care-cleaning",
+      "accessed": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "key": "gia-lore",
+      "title": "Garnet History and Lore",
+      "publisher": "GIA",
+      "url": "https://www.gia.edu/garnet-history-lore",
+      "accessed": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "key": "gia-buyers",
+      "title": "Garnet Buyer’s Guide",
+      "publisher": "GIA",
+      "url": "https://www.gia.edu/garnet/buyers-guide",
+      "accessed": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "key": "gia-gem-project",
+      "title": "GIA Gem Project: Garnet (Gübelin collection)",
+      "publisher": "GIA",
+      "url": "https://www.gia.edu/gia-gem-project-garnet",
+      "accessed": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "key": "gia-localities-2010",
+      "title": "G&G Data Depository: diamond and colored stone localities active 2000–2010",
+      "publisher": "GIA (Gems & Gemology)",
+      "url": "https://www.gia.edu/doc/Fall-2010-Gems-Gemology-Diamond-Colored-Stone-Localities.pdf",
+      "accessed": "2026-12-07T00:00:00.000Z",
+      "published": "Fall 2010"
+    },
+    {
+      "key": "gia-baluchistan-2014",
+      "title": "Demantoid from Baluchistan Province in Pakistan (A. C. Palke and V. Pardieu), Gem News International",
+      "publisher": "GIA (Gems & Gemology)",
+      "url": "https://www.gia.edu/gems-gemology/winter-2014-gemnews-demantoid-baluchistan-province-pakistan",
+      "accessed": "2026-12-07T00:00:00.000Z",
+      "published": "Winter 2014, Vol. 50, No. 4"
+    },
+    {
+      "key": "gia-russia-2018",
+      "title": "Update on Russian demantoid production (W. Vertriest), Gem News International",
+      "publisher": "GIA (Gems & Gemology)",
+      "url": "https://www.gia.edu/gems-gemology/spring-2018-gemnews-update-on-russian-demantoid-production",
+      "accessed": "2026-12-07T00:00:00.000Z",
+      "published": "Spring 2018, Vol. 54, No. 1"
+    },
+    {
+      "key": "gia-tsavorite-2017",
+      "title": "Celebrating 50 years of tsavorite (B. Bridges), Gem News International",
+      "publisher": "GIA (Gems & Gemology)",
+      "url": "https://gia.edu/gems-gemology/winter-2017-gemnews-celebrating-years-tsavorite",
+      "accessed": "2026-12-07T00:00:00.000Z",
+      "published": "Winter 2017, Vol. 53, No. 4"
+    },
+    {
+      "key": "gia-colorchange-1999",
+      "title": "Color-change garnets from Madagascar (K. Schmetzer and H.-J. Bernhardt)",
+      "publisher": "GIA (Gems & Gemology)",
+      "url": "https://gia.edu/gems-gemology/winter-1999-color-change-garnets-madagascar-schmetzer",
+      "accessed": "2026-12-07T00:00:00.000Z",
+      "published": "Winter 1999, Vol. 35, No. 4"
+    },
+    {
+      "key": "gemdat-garnet",
+      "title": "Garnet Group",
+      "publisher": "Gemdat.org",
+      "url": "https://www.gemdat.org/gem-10272.html",
+      "accessed": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "key": "gemdat-spessartine",
+      "title": "Spessartine",
+      "publisher": "Gemdat.org",
+      "url": "https://www.gemdat.org/gem-3725.html",
+      "accessed": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "key": "gemdat-demantoid",
+      "title": "Demantoid",
+      "publisher": "Gemdat.org",
+      "url": "https://www.gemdat.org/gem-1258.html",
+      "accessed": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "key": "gemdat-andradite",
+      "title": "Andradite",
+      "publisher": "Gemdat.org",
+      "url": "https://www.gemdat.org/gem-223.html",
+      "accessed": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "key": "gemdat-almandine",
+      "title": "Almandine",
+      "publisher": "Gemdat.org",
+      "url": "https://www.gemdat.org/gem-452.html",
+      "accessed": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "key": "igs-garnet",
+      "title": "Garnet Value, Price, and Jewelry Information",
+      "publisher": "International Gem Society",
+      "url": "https://www.gemsociety.org/article/garnet-jewelry-and-gemstone-information/",
+      "accessed": "2026-12-07T00:00:00.000Z",
+      "published": "Updated May 5, 2025"
+    },
+    {
+      "key": "igs-value",
+      "title": "Is Garnet Expensive?",
+      "publisher": "International Gem Society",
+      "url": "https://www.gemsociety.org/article/is-garnet-expensive/",
+      "accessed": "2026-12-07T00:00:00.000Z",
+      "published": "Updated December 15, 2025"
+    },
+    {
+      "key": "igs-tsavorite",
+      "title": "Tsavorite Garnet Value, Price, and Jewelry Information",
+      "publisher": "International Gem Society",
+      "url": "https://www.gemsociety.org/article/tsavorite/",
+      "accessed": "2026-12-07T00:00:00.000Z",
+      "published": "Updated January 10, 2023"
+    },
+    {
+      "key": "igs-mandarin",
+      "title": "Mandarin Garnet",
+      "publisher": "International Gem Society",
+      "url": "https://www.gemsociety.org/article/mandarin-garnet/",
+      "accessed": "2026-12-07T00:00:00.000Z",
+      "published": "Updated January 15, 2021"
+    },
+    {
+      "key": "pala-pakistan",
+      "title": "Pakistan’s Gemstones: An Overview",
+      "publisher": "Pala International",
+      "url": "http://www.palagems.com/pakistanoverview",
+      "accessed": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "key": "pala-demantoid",
+      "title": "Demantoid Buying Guide (R. W. Hughes)",
+      "publisher": "Pala International",
+      "url": "https://palagems.com/demantoid-buying-guide",
+      "accessed": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "key": "crystals-2024",
+      "title": "Inclusions and Spectral Characterization of Demantoid from Baluchistan, Pakistan (J.-Y. Zhang, G. Li, Y. Tian, F. Schmitz)",
+      "publisher": "Crystals (MDPI)",
+      "url": "https://mdpi.com/2073-4352/14/1/84",
+      "accessed": "2026-12-07T00:00:00.000Z",
+      "published": "16 January 2024"
+    },
+    {
+      "key": "gema-iran-2022",
+      "title": "Demantoid from Kerman Province, South-east Iran (V. Ahadnejad, M. S. Krzemnicki, A. M. Hirt)",
+      "publisher": "Gem-A (The Journal of Gemmology)",
+      "url": "https://gem-a.com/wp-content/uploads/2024/01/2.-Ahadnejad_JoG2022_38_4-Vol-38-4.pdf",
+      "accessed": "2026-12-07T00:00:00.000Z",
+      "published": "2022, Vol. 38, No. 4"
+    },
+    {
+      "key": "rapaport-2026",
+      "title": "From Mandarin to Tsavorite: Why Garnets Are Trading High (I. Yan)",
+      "publisher": "Rapaport Magazine",
+      "url": "https://rapaport.com/magazine-article/from-mandarin-to-tsavorite-why-garnets-are-trading-high/",
+      "accessed": "2026-12-07T00:00:00.000Z",
+      "published": "January 28, 2026"
+    },
+    {
+      "key": "rapaport-2014",
+      "title": "True Green (M. Lepage)",
+      "publisher": "Rapaport Magazine",
+      "url": "https://rapaport.com/magazine-article/true-green/",
+      "accessed": "2026-12-07T00:00:00.000Z",
+      "published": "October 1, 2014"
+    },
+    {
+      "key": "gemguide-2026",
+      "title": "Gem Focus August 2026: Spessartine Garnet",
+      "publisher": "GemGuide (Gemworld International)",
+      "url": "https://www.gemguide.com/gem-focus-august-2026-spessartine-garnet/",
+      "accessed": "2026-12-07T00:00:00.000Z",
+      "published": "August 12, 2026"
+    },
+    {
+      "key": "raregem-tsavorite",
+      "title": "Tsavorite buying guide (A. Zagoritis), citing the GemGuide wholesale price index",
+      "publisher": "The Rare Gemstone Company (dealer)",
+      "url": "https://www.theraregemstonecompany.com/gemology-articles/tsavorite-buying-guide",
+      "accessed": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "key": "multicolour-index",
+      "title": "Price Analysis Index (asking prices on the Multicolour trade site)",
+      "publisher": "Multicolour.com",
+      "url": "https://www.multicolour.com/help/reports/c_report.html",
+      "accessed": "2026-12-07T00:00:00.000Z",
+      "published": "Index dated December 7, 2026"
+    },
+    {
+      "key": "bonhams-demantoid-2016",
+      "title": "Pair of Demantoid Garnets, lot 72, Los Angeles, 7 December 2016",
+      "publisher": "Bonhams",
+      "url": "https://www.bonhams.com/auction/23475/lot/72/pair-of-demantoid-garnets",
+      "accessed": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "key": "bonhams-demantoid-2020",
+      "title": "Exceptional Demantoid Garnet Pair, lot 1288, Los Angeles, 27 October 2020",
+      "publisher": "Bonhams",
+      "url": "https://www.bonhams.com/auction/26150/lot/1288/exceptional-demantoid-garnet-pair",
+      "accessed": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "key": "bonhams-demantoid-2021",
+      "title": "Very Large Demantoid Garnet, lot 3026, Los Angeles, 16 June 2021",
+      "publisher": "Bonhams",
+      "url": "https://www.bonhams.com/auction/26600/lot/3026/very-large-demantoid-garnet",
+      "accessed": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "key": "bonhams-demantoid-2024",
+      "title": "Unmounted Demantoid Garnet, lot 578, Hong Kong, 28 November 2024",
+      "publisher": "Bonhams",
+      "url": "https://www.bonhams.com/auction/30002/lot/578/unmounted-demantoid-garnet",
+      "accessed": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "key": "bonhams-namibia-2020",
+      "title": "Demantoid Garnet, lot 327, Los Angeles, 11 August 2020",
+      "publisher": "Bonhams",
+      "url": "https://www.bonhams.com/auction/26081/lot/327/demantoid-garnet",
+      "accessed": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "key": "bonhams-namibia-2021",
+      "title": "Two Andradite Garnets var. Demantoid, lot 2029, Los Angeles, 7 December 2021",
+      "publisher": "Bonhams",
+      "url": "https://www.bonhams.com/auction/26880/lot/2029/two-andradite-garnets-var-demantoid",
+      "accessed": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "key": "bonhams-tsavorite-2020",
+      "title": "Important Tsavorite Garnet, lot 332, Los Angeles, 11 August 2020",
+      "publisher": "Bonhams",
+      "url": "https://www.bonhams.com/auction/26081/lot/332/important-tsavorite-garnet",
+      "accessed": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "key": "bonhams-tsavorite-2021",
+      "title": "Pair of Tsavorite Garnets, lot 4049, Los Angeles, 30 June–9 July 2021",
+      "publisher": "Bonhams",
+      "url": "https://www.bonhams.com/auction/27119/lot/4049/pair-of-tsavorite-garnets",
+      "accessed": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "key": "bonhams-mint-2023",
+      "title": "Merelani Mint Grossular Garnet, lot 39, Los Angeles, 2 May 2023",
+      "publisher": "Bonhams",
+      "url": "https://www.bonhams.com/auction/28233/lot/39/merelani-mint-grossular-garnet",
+      "accessed": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "key": "bonhams-spess-4045",
+      "title": "Spessartite Garnet, lot 4045, Los Angeles, 30 June–9 July 2021",
+      "publisher": "Bonhams",
+      "url": "https://www.bonhams.com/auction/27119/lot/4045/spessartite-garnet",
+      "accessed": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "key": "bonhams-spess-4046",
+      "title": "Spessartite Garnet, lot 4046, Los Angeles, 30 June–9 July 2021",
+      "publisher": "Bonhams",
+      "url": "https://www.bonhams.com/auction/27119/lot/4046/spessartite-garnet",
+      "accessed": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "key": "bonhams-spess-2020",
+      "title": "Spessartite Garnet, lot 254, Los Angeles, 11 August 2020",
+      "publisher": "Bonhams",
+      "url": "https://www.bonhams.com/auction/26081/lot/254/spessartite-garnet",
+      "accessed": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "key": "bonhams-spess-2023",
+      "title": "Large and Impressive Spessarite Garnet, lot 37, Los Angeles, 2 May 2023",
+      "publisher": "Bonhams",
+      "url": "https://www.bonhams.com/auction/28233/lot/37/large-and-impressive-spessarite-garnet",
+      "accessed": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "key": "bonhams-mandarin-2016",
+      "title": "Garnet var. Spessartite, “Mandarin Garnet”, lot 75, Los Angeles, 7 December 2016",
+      "publisher": "Bonhams",
+      "url": "https://www.bonhams.com/auction/23475/lot/75/garnet-var-spessartite-mandarin-garnet",
+      "accessed": "2026-12-07T00:00:00.000Z"
+    }
+  ],
+  "origins": [
+    {
+      "slug": "balochistan",
+      "name": "Balochistan",
+      "kind": "region",
+      "parent": "pakistan",
+      "lat": 28.5,
+      "lng": 65.5,
+      "aliases": [
+        "Baluchistan"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Balochistan,_Pakistan"
+      ]
+    },
+    {
+      "slug": "khyber-pakhtunkhwa",
+      "name": "Khyber Pakhtunkhwa",
+      "kind": "region",
+      "parent": "pakistan",
+      "lat": 34,
+      "lng": 71.3,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Khyber_Pakhtunkhwa"
+      ]
+    },
+    {
+      "slug": "kenya",
+      "name": "Kenya",
+      "kind": "country",
+      "lat": 0.2,
+      "lng": 37.9,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Geography_of_Kenya"
+      ]
+    },
+    {
+      "slug": "tanzania",
+      "name": "Tanzania",
+      "kind": "country",
+      "lat": -6,
+      "lng": 35,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Geography_of_Tanzania"
+      ]
+    },
+    {
+      "slug": "russia",
+      "name": "Russia",
+      "kind": "country",
+      "lat": 60,
+      "lng": 100,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Geography_of_Russia"
+      ]
+    },
+    {
+      "slug": "namibia",
+      "name": "Namibia",
+      "kind": "country",
+      "lat": -22,
+      "lng": 17,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Geography_of_Namibia"
+      ]
+    },
+    {
+      "slug": "madagascar",
+      "name": "Madagascar",
+      "kind": "country",
+      "lat": -20,
+      "lng": 47,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Geography_of_Madagascar"
+      ]
+    },
+    {
+      "slug": "nigeria",
+      "name": "Nigeria",
+      "kind": "country",
+      "lat": 9.1,
+      "lng": 8.7,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Geography_of_Nigeria"
+      ]
+    },
+    {
+      "slug": "mozambique",
+      "name": "Mozambique",
+      "kind": "country",
+      "lat": -18.3,
+      "lng": 35,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Geography_of_Mozambique"
+      ]
+    },
+    {
+      "slug": "sri-lanka",
+      "name": "Sri Lanka",
+      "kind": "country",
+      "lat": 7,
+      "lng": 81,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Geography_of_Sri_Lanka"
+      ]
+    },
+    {
+      "slug": "iran",
+      "name": "Iran",
+      "kind": "country",
+      "lat": 32,
+      "lng": 53,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Geography_of_Iran"
+      ]
+    },
+    {
+      "slug": "italy",
+      "name": "Italy",
+      "kind": "country",
+      "lat": 42.8,
+      "lng": 12.8,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Geography_of_Italy"
+      ]
+    },
+    {
+      "slug": "united-states",
+      "name": "United States",
+      "kind": "country",
+      "lat": 40,
+      "lng": -100,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Geography_of_the_United_States"
+      ]
+    },
+    {
+      "slug": "california",
+      "name": "California",
+      "kind": "region",
+      "parent": "united-states",
+      "lat": 37,
+      "lng": -120,
+      "sources": [
+        "https://en.wikipedia.org/wiki/California"
+      ]
+    },
+    {
+      "slug": "idaho",
+      "name": "Idaho",
+      "kind": "region",
+      "parent": "united-states",
+      "lat": 44.1,
+      "lng": -114.7,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Idaho"
+      ]
+    },
+    {
+      "slug": "czech-republic",
+      "name": "Czech Republic",
+      "kind": "country",
+      "lat": 49.8,
+      "lng": 15.5,
+      "aliases": [
+        "Czechia",
+        "Bohemia"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Geography_of_the_Czech_Republic"
+      ]
+    },
+    {
+      "slug": "mali",
+      "name": "Mali",
+      "kind": "country",
+      "lat": 17,
+      "lng": -4,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Geography_of_Mali"
+      ]
+    }
+  ]
+}

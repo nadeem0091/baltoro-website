@@ -1,0 +1,418 @@
+{
+  "gem": "citrine",
+  "title": "Citrine",
+  "summary": "Citrine is yellow to orange quartz. Natural citrine is rare and usually pale; most citrine on the market is amethyst that has been heated until it turns yellow, orange or reddish brown. It is hard enough for daily wear, affordable in large sizes, and a birthstone for November.",
+  "glance": {
+    "family": "Quartz (silicon dioxide)",
+    "colorRange": "Pale yellow and lemon to golden, orange and reddish brown. Saturated yellow to reddish orange without brown is prized.",
+    "hardness": "7",
+    "birthstone": "November (with topaz, per GIA)",
+    "anniversary": "13th wedding anniversary (per GIA)",
+    "mainOrigins": "Brazil, Bolivia, Zambia, Madagascar, Russia, Democratic Republic of the Congo",
+    "priceOverview": "Affordable. Most cut citrine costs a few dollars to a few tens of dollars per carat, and price per carat rises little with size.",
+    "durability": "Good for daily wear with some care. Hard (7) with good toughness. Keep it away from heat, sudden temperature changes and long exposure to strong light.",
+    "pakistan": "unconfirmed",
+    "pakistanNote": "No source we found names citrine from Pakistan.",
+    "cite": "gia-citrine, gia-citrine-description, gia-citrine-care, igs-citrine, gia-localities-2010, gia-ametrine-description, gia-citrine-zambia"
+  },
+  "about": "Citrine is the transparent, pale yellow to brownish orange variety of quartz, silicon dioxide (SiO2). It is the same mineral as amethyst, rock crystal and smoky quartz, and has the same hardness and the same optical properties.\n\n## Natural citrine is rare\n\nGIA states plainly that natural citrine is rare and that most citrine on the market is the result of heat treatment of amethyst. Heating removes amethyst's purple and leaves yellow, orange or reddish brown. Light to medium yellows can also be made by heating smoky quartz, and GIA notes that lime-colored citrine can come from heated smoky quartz. The International Gem Society puts it simply: mining yields very little citrine.\n\nNatural citrine is usually pale yellow, often with a smoky tint. The deep orange and reddish brown colors seen in most jewelry are typical of heated amethyst.\n\n## Where the color comes from\n\nIn heated amethyst, GIA notes that iron in the quartz is responsible for the yellow to orange color, and that the original color of the amethyst affects how rich the yellow becomes. Wikipedia's summary of the research describes the color of heated amethyst as coming from tiny amounts of iron oxides. For natural citrine, it reports no scientific agreement: the color may come from aluminum-related color centers or from traces of iron. Quartz that is yellow only because of stains, coatings or inclusions is not considered citrine.\n\n## Can a laboratory tell natural from heated?\n\nNot always. Heated amethyst loses the two-color effect (dichroism) that amethyst shows, and some natural citrine shows color zones and inclusions typical of natural growth. When GIA examined natural-color citrine from Zambia, the infrared band often used to confirm natural amethyst was absent, and GIA noted that this band is often missing in citrine, so identification has to rely on inclusions or on trace-element analysis. For most citrine sold, no one checks, because the cost of a report is high compared with the value of the stone.\n\n## Citrine and topaz\n\nBefore modern gemology, citrine's tawny color led to confusion with topaz. The two are different minerals. They share November as their birthstone month.\n\n## Citrine and Pakistan\n\nWe found no source that names citrine from Pakistan. Pakistan's lists of gems from Gilgit-Baltistan include amethyst but not citrine. The gem tree keeps Pakistan as not confirmed.",
+  "colorNotes": "GIA describes the finest citrine color as a saturated yellow to reddish orange free of brownish tints. The most popular shade in recent years is an earthy, deep brownish or reddish orange. Vivid yellows and reddish oranges are popular too.\n\nThe trade uses a few color names. They describe color, not origin.\n\n- **\"Madeira\"** is a rich orange to reddish brown with red flashes. The International Gem Society notes that it refers strictly to color, not to the island of Madeira, and that it is made by heating citrine with the right iron content. Some dealers call it the most valuable citrine color.\n- **\"Golden\"** describes the middle yellow to yellow-orange range.\n- **\"Lemon\"** and **\"lime\"** describe light, bright yellow to greenish yellow. GIA notes that lime colors can come from heated smoky quartz.\n\nPale or smoky stones sit at the bottom of the price range.",
+  "aboutCite": "gia-citrine, gia-citrine-description, gia-citrine-quality, igs-citrine, wikipedia-quartz, wikipedia-amethyst, gia-citrine-zambia",
+  "properties": {
+    "formula": "SiO2 (silicon dioxide), with traces of iron",
+    "crystalSystem": "Six-sided prisms with pyramid-shaped ends (quartz)",
+    "hardness": "7",
+    "toughness": "Good",
+    "refractiveIndex": "1.544–1.553 (Zambian natural citrine: 1.542–1.552)",
+    "birefringence": "About 0.010 (Zambian samples)",
+    "specificGravity": "2.66 (+0.03/−0.02)",
+    "luster": null,
+    "cleavage": null,
+    "fracture": null,
+    "pleochroism": "Very weak, shades of yellow or orange",
+    "fluorescence": "Usually inert (Zambian samples)",
+    "phenomena": "None",
+    "cite": "gia-citrine, gia-citrine-care, gia-citrine-zambia, igs-citrine"
+  },
+  "types": [
+    {
+      "name": "Natural citrine (pale yellow)",
+      "color": "#E6CF74",
+      "description": "Natural citrine, which has never been heated, is rare. It is usually pale yellow to brownish yellow, often with a smoky tint. Wikipedia's summary describes natural citrine as yellow to yellow-green or yellow-orange, often with smoky hues.\n\nThe International Gem Society says virtually all natural citrine comes from Brazil. GIA has described natural-color citrine from the Kitwe area of Zambia: pale, slightly brownish yellow to brownish orangy yellow, with straight and angular color zones and hazy bands of tiny particles that GIA considered proof of natural origin. The Anahí mine in Bolivia, best known for ametrine, also produces natural citrine. Russian natural citrine crystals are known to collectors.\n\nBecause natural and heated citrine are the same mineral, a claim of natural color should come with evidence: a laboratory report, or a trusted record from the mine. Natural citrine sells for more than heated citrine, but published prices are few.",
+      "colors": "Pale yellow to brownish yellow, often slightly smoky",
+      "tellApart": "Natural citrine keeps a weak two-color effect and can show natural color zoning; heated amethyst loses its dichroism. A laboratory may still be unable to decide.",
+      "rarity": "Rare",
+      "cite": "gia-citrine, igs-citrine, wikipedia-quartz, gia-citrine-zambia, gia-ametrine-description, wikipedia-amethyst"
+    },
+    {
+      "name": "Heated citrine: golden to \"Madeira\" orange",
+      "color": "#B4561E",
+      "description": "Most citrine sold today is heated amethyst. Heat turns the purple into yellow, orange, red or brown, and GIA notes that the original color of the amethyst affects how rich the result is. Heating amethyst with the right iron content gives the deep orange to reddish brown that the trade calls \"Madeira\". GIA lists this earthy, deep brownish or reddish orange as the most popular modern shade.\n\nGiant amethyst geodes from Brazil are often heated whole and sold as citrine \"cathedrals\": tall geodes lined with orange to brown crystal points. Wikipedia notes that heating amethyst only partly can produce two-colored stones similar to ametrine.\n\nHeated citrine is stable in normal wear. The International Gem Society warns that heat-treated stones may fade with heat, so they should not be steam cleaned or boiled. Heating is standard and should be disclosed by the seller.",
+      "colors": "Golden yellow, orange, reddish orange, reddish brown",
+      "tellApart": "Often no visible difference from natural citrine. Deep orange to reddish brown is typical of heated material. A refractometer separates citrine from topaz.",
+      "rarity": "Common",
+      "cite": "gia-citrine, gia-citrine-description, gia-citrine-quality, igs-citrine, wikipedia-quartz, wikipedia-amethyst"
+    },
+    {
+      "name": "Lemon and lime citrine",
+      "color": "#D8D04A",
+      "description": "Lemon and lime citrine are light, bright yellow to greenish yellow. The International Gem Society says light to medium yellows come mainly from heating smoky quartz, and GIA notes that lime colors can result from heat-treating smoky quartz. These colors are popular in fashion jewelry and are among the most affordable citrines.\n\nIn the trade, these stones are sold as citrine. They are quartz like any other citrine, but buyers should expect them to be treated.",
+      "colors": "Light lemon yellow to greenish yellow",
+      "tellApart": "Same properties as other citrine. A refractometer separates it from topaz and other yellow gems.",
+      "rarity": "Common",
+      "cite": "gia-citrine-quality, igs-citrine"
+    }
+  ],
+  "localitiesIntro": "GIA's survey of gem localities active from 2000 to 2010 lists amethyst, citrine and ametrine together, in more than twenty countries. Most citrine on the market is heated amethyst, so it is often cut from Brazilian and Uruguayan amethyst rather than mined as citrine. Natural citrine comes from a few places, mainly Brazil, with smaller amounts from Bolivia, Zambia, Madagascar, Russia and the Democratic Republic of the Congo.\n\nOrigin is rarely proven for citrine, and a place name on a citrine does not tell you whether it is natural or heated.",
+  "localities": [
+    {
+      "origin": "brazil",
+      "country": "Brazil",
+      "region": "Several states",
+      "locality": "Bahia, Minas Gerais, Pará and Rio Grande do Sul",
+      "produces": "Almost all natural citrine, and most of the amethyst that is heated to make citrine, including whole geodes heated into citrine \"cathedrals\".",
+      "activity": "unknown",
+      "reputation": "Main source of citrine, natural and heated",
+      "cite": "igs-citrine, gia-localities-2010, gia-citrine"
+    },
+    {
+      "origin": "bolivia",
+      "country": "Bolivia",
+      "region": "Santa Cruz",
+      "locality": "Anahí mine (Sandoval area), near the Brazilian border",
+      "produces": "Natural citrine, amethyst and ametrine. The only commercial source of natural ametrine.",
+      "activity": "unknown",
+      "reputation": "Source of ametrine and natural citrine",
+      "cite": "gia-ametrine-description, gia-localities-2010, igs-citrine"
+    },
+    {
+      "origin": "zambia",
+      "country": "Zambia",
+      "region": "Copperbelt",
+      "locality": "Kitwe area",
+      "produces": "Natural-color citrine, pale slightly brownish yellow to brownish orangy yellow, reported untreated. Cut stones examined by GIA weighed 3.38 to 43.86 ct.",
+      "activity": "unknown",
+      "reputation": "Documented source of natural citrine",
+      "cite": "gia-citrine-zambia, gia-localities-2010, igs-citrine"
+    },
+    {
+      "origin": "madagascar",
+      "country": "Madagascar",
+      "region": "Several provinces",
+      "locality": "Antananarivo, Fianarantsoa, Toamasina and other provinces",
+      "produces": "Citrine, amethyst and ametrine from many small localities.",
+      "activity": "unknown",
+      "reputation": null,
+      "cite": "gia-localities-2010, igs-citrine"
+    },
+    {
+      "origin": "russia",
+      "country": "Russia",
+      "region": null,
+      "locality": null,
+      "produces": "Natural citrine crystals, including twinned crystals known to collectors.",
+      "activity": "unknown",
+      "reputation": null,
+      "cite": "wikipedia-quartz, igs-citrine, gia-localities-2010"
+    },
+    {
+      "country": "Democratic Republic of the Congo",
+      "region": null,
+      "locality": null,
+      "produces": "Citrine is listed among the country's quartz gems.",
+      "activity": "unknown",
+      "reputation": null,
+      "cite": "igs-citrine, gia-localities-2010"
+    }
+  ],
+  "priceFactors": "Color sets the price first. Saturated yellow to reddish orange without brown costs the most; pale, smoky or brownish stones the least. Most faceted citrine is eye-clean, so clean stones are the norm. Size matters little: GIA notes that the price per carat does not rise dramatically in larger stones, and stones up to 20 carats are readily available in jewelry.\n\nNatural, unheated citrine sells for more than heated citrine. One dealer guide gives about $4–12 per carat for heated citrine and \"around $40 per carat\" and up for quality natural stones, but natural citrine is so rarely documented that we found no second source to make a range. The difference between natural and heated is not shown in the table.\n\nPublic price data are thin. The ranges below come from dealer price guides for loose stones, not from auctions or trade price lists, so they are rough.\n\n- Madeira color: one dealer names it the most expensive citrine color but gives no separate figure we could check.\n- Citrine geodes and \"cathedrals\" are sold by the piece, not by the carat.\n- Pakistani citrine: no data.",
+  "prices": [
+    {
+      "type": "Citrine, commercial to good color (mostly heated)",
+      "origin": "Any",
+      "tier": "good",
+      "sizeBand": "1-3",
+      "treatment": "either",
+      "low": 5,
+      "high": 30,
+      "currency": "USD",
+      "unit": "carat",
+      "market": "retail",
+      "asOf": "2026-12-01T00:00:00.000Z",
+      "confidence": "low",
+      "note": "Loose faceted stones. Dealer guides: commercial $5–15/ct and medium $15–30/ct (1–3 ct); heated citrine $4–12/ct, overall $5–50/ct (2025 data). Not transaction data.",
+      "cite": "naturalgemstones-citrine, gemselect-citrine"
+    },
+    {
+      "type": "Deep yellow to orange, eye-clean",
+      "origin": "Any",
+      "tier": "fine",
+      "sizeBand": "1-3",
+      "treatment": "either",
+      "low": 30,
+      "high": 60,
+      "currency": "USD",
+      "unit": "carat",
+      "market": "retail",
+      "asOf": "2026-12-01T00:00:00.000Z",
+      "confidence": "low",
+      "note": "Loose faceted stones. Dealer guides: high quality deep yellow to orange $30–50/ct (1–3 ct); top of the 2025 range about $50–60/ct. Not transaction data.",
+      "cite": "naturalgemstones-citrine, gemselect-citrine"
+    }
+  ],
+  "treatmentsIntro": "Heating is the normal way citrine is made. Most citrine on the market is heated amethyst, and some is heated smoky quartz. Heating is stable and accepted in the trade, but it should be disclosed. Dyeing and fracture filling are rare.",
+  "treatments": [
+    {
+      "treatment": "Heating of amethyst or smoky quartz",
+      "prevalence": "common",
+      "stability": "Stable in normal wear; avoid strong heat",
+      "detection": "Often not provable. Loss of dichroism and the color itself are clues; laboratories use inclusions and trace elements.",
+      "valueEffect": "Standard; natural citrine sells for more",
+      "care": "No steam cleaning or boiling",
+      "cite": "gia-citrine, gia-citrine-quality, igs-citrine, wikipedia-amethyst, gia-citrine-zambia, naturalgemstones-citrine"
+    },
+    {
+      "treatment": "Dyeing and fracture filling",
+      "prevalence": "rare",
+      "stability": "Can change over time",
+      "detection": "A gemologist with magnification",
+      "valueEffect": "Lowers value; must be disclosed",
+      "care": "No ultrasonic cleaning; soapy water only",
+      "cite": "gia-citrine-care"
+    }
+  ],
+  "imitations": [
+    {
+      "name": "Heated amethyst sold as natural citrine",
+      "kind": "lookalike",
+      "howToTell": "The main risk with citrine. Deep orange to reddish brown is typical of heated stones, and heated amethyst loses the two-color effect. Natural citrine is usually pale. Ask for evidence of natural color.",
+      "cite": "gia-citrine, igs-citrine, wikipedia-amethyst"
+    },
+    {
+      "name": "Synthetic citrine and ametrine",
+      "kind": "synthetic",
+      "howToTell": "Russian synthetic ametrine, with yellow citrine sectors, has been sold since 1994. In immersion under a microscope, its color boundaries and growth lines run at different angles than in natural ametrine. Laboratories confirm it with chemistry and infrared spectra.",
+      "cite": "gem-a-ametrine-2017"
+    },
+    {
+      "name": "Topaz",
+      "kind": "lookalike",
+      "howToTell": "Before modern gemology, citrine was often taken for topaz. They are different minerals, and a refractometer or a laboratory separates them.",
+      "cite": "gia-citrine, gia-citrine-description"
+    },
+    {
+      "name": "Stained or coated yellow quartz",
+      "kind": "simulant",
+      "howToTell": "Quartz that is yellow only because of stains, coatings or inclusions is not citrine. Look for color sitting in cracks or on the surface.",
+      "cite": "wikipedia-quartz"
+    }
+  ],
+  "quality": "## Color\n\nJudge color first. Look for saturated yellow to reddish orange, free of brown. Deep orange and reddish brown (\"Madeira\") are popular; pale and smoky stones cost the least. Dealers prefer stones without visible color zoning.\n\n## Clarity\n\nMuch faceted citrine is eye-clean, and eye-visible inclusions are uncommon. When they are present they lower the value.\n\n## Cut\n\nCitrine comes in standard shapes and calibrated sizes, and designers and carvers also use it for unusual cuts and carvings. A good cut gives even color and brightness across the face.\n\n## Size\n\nCitrine is found in a wide range of sizes, and stones up to 20 carats are readily available for jewelry. Price per carat rises little with size.\n\n## Questions to ask\n\n- Is the stone heated? Assume yes unless there is evidence. Natural citrine is rare.\n- If the stone is sold as natural, what is the evidence?\n- Is the stone citrine, or topaz or another yellow gem? A refractometer settles this.",
+  "qualityCite": "gia-citrine, gia-citrine-description, gia-citrine-quality, igs-citrine",
+  "care": "Citrine is 7 on the Mohs scale and has good toughness, so it can be worn in all jewelry, including rings. Everyday dust contains quartz of the same hardness, so it can still be scratched over time.\n\n- Warm soapy water and a soft brush are always safe.\n- Ultrasonic cleaners are usually safe, but not for the rare stones that are dyed or fracture-filled. Clean included stones by hand.\n- Do not steam clean or boil citrine. Heat-treated stones can change color with heat.\n- Keep it away from heat and sudden temperature changes, which can crack it.\n- Long exposure to intense light can fade some citrine.\n- Avoid hydrofluoric acid, ammonium fluoride and alkaline solutions.",
+  "careCite": "gia-citrine-care, igs-citrine",
+  "folklore": "People have worn quartz for thousands of years, and GIA notes that citrine was probably valued long before the jewelry that survives today. Citrine jewelry from the Victorian era has survived, including an ornate brooch thought to date from the 1860s. For centuries citrine was confused with topaz because of its tawny color.\n\nGIA lists citrine, together with topaz, as the birthstone for November, and as the gem for the 13th wedding anniversary.",
+  "folkloreCite": "gia-citrine-lore, gia-citrine, gia-citrine-description",
+  "faq": [
+    {
+      "question": "Is my citrine natural?",
+      "answer": "Probably not. Most citrine sold is heated amethyst, and natural citrine is rare and usually pale. Only evidence, such as a laboratory report, can show natural color, and even laboratories cannot always decide.",
+      "cite": "gia-citrine, igs-citrine, gia-citrine-zambia"
+    },
+    {
+      "question": "Is heated citrine fake?",
+      "answer": "No. It is real quartz whose color was changed by heat. It should be sold as heated. A synthetic is grown in a laboratory, which is different.",
+      "cite": "gia-citrine, gem-a-ametrine-2017"
+    },
+    {
+      "question": "What is Madeira citrine?",
+      "answer": "A color name for rich orange to reddish brown citrine with red flashes. It describes color, not the island of Madeira, and is made by heating amethyst with the right iron content.",
+      "cite": "igs-citrine, gia-citrine-quality"
+    },
+    {
+      "question": "Does citrine fade?",
+      "answer": "Some can. GIA notes that long exposure to intense light can fade some citrine, and heat can change the color of heated stones. Avoid steam cleaning and strong heat.",
+      "cite": "gia-citrine-care, igs-citrine"
+    },
+    {
+      "question": "Is citrine expensive?",
+      "answer": "No. Most citrine costs a few dollars to a few tens of dollars per carat, and large stones are affordable because the price per carat rises little with size.",
+      "cite": "gia-citrine, gemselect-citrine, naturalgemstones-citrine"
+    },
+    {
+      "question": "Is citrine found in Pakistan?",
+      "answer": "We found no source that names citrine from Pakistan, so it is listed as not confirmed.",
+      "cite": "pgjdc-gems"
+    },
+    {
+      "question": "Which birthstone is citrine?",
+      "answer": "November, together with topaz. GIA also lists it for the 13th wedding anniversary.",
+      "cite": "gia-citrine"
+    }
+  ],
+  "sources": [
+    {
+      "key": "gia-citrine",
+      "title": "Citrine (Gem Encyclopedia)",
+      "publisher": "GIA",
+      "url": "https://www.gia.edu/citrine",
+      "accessed": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "key": "gia-citrine-description",
+      "title": "Citrine Description",
+      "publisher": "GIA",
+      "url": "https://www.gia.edu/citrine-description",
+      "accessed": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "key": "gia-citrine-quality",
+      "title": "Citrine Quality Factors",
+      "publisher": "GIA",
+      "url": "https://www.gia.edu/citrine-quality-factors",
+      "accessed": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "key": "gia-citrine-care",
+      "title": "Citrine Care and Cleaning Guide",
+      "publisher": "GIA",
+      "url": "https://www.gia.edu/citrine-care-cleaning",
+      "accessed": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "key": "gia-citrine-lore",
+      "title": "Citrine History and Lore",
+      "publisher": "GIA",
+      "url": "https://www.gia.edu/citrine-history-lore",
+      "accessed": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "key": "gia-citrine-zambia",
+      "title": "Citrine from Zambia (D. Beaton), Gem News International",
+      "publisher": "GIA, Gems & Gemology",
+      "published": "Fall 2012",
+      "url": "https://www.gia.edu/gems-gemology/citrine-from-zambia",
+      "accessed": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "key": "gia-ametrine-description",
+      "title": "Ametrine Description",
+      "publisher": "GIA",
+      "url": "https://www.gia.edu/ametrine-description",
+      "accessed": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "key": "gia-localities-2010",
+      "title": "Diamond and colored stone localities active 2000–2010 (data depository)",
+      "publisher": "GIA, Gems & Gemology",
+      "published": "Fall 2010",
+      "url": "https://www.gia.edu/doc/Fall-2010-Gems-Gemology-Diamond-Colored-Stone-Localities.pdf",
+      "accessed": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "key": "igs-citrine",
+      "title": "Citrine value, price, and jewelry information (J. E. Arem, D. Clark, B. Smigel)",
+      "publisher": "International Gem Society",
+      "published": "Updated June 2022",
+      "url": "https://www.gemsociety.org/article/citrine-jewelry-gemstone-information/",
+      "accessed": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "key": "wikipedia-quartz",
+      "title": "Quartz (varieties: citrine)",
+      "publisher": "Wikipedia",
+      "published": "Revision of 2 December 2026",
+      "url": "https://en.wikipedia.org/wiki/Quartz",
+      "accessed": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "key": "wikipedia-amethyst",
+      "title": "Amethyst",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Amethyst",
+      "accessed": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "key": "gem-a-ametrine-2017",
+      "title": "How to separate natural from synthetic ametrine using conventional equipment (G. Lalous, after K. Schmetzer, J. Gemmology 2017)",
+      "publisher": "Gem-A",
+      "published": "August 2017",
+      "url": "https://gem-a.com/gem-hub/how-to-separate-natural-from-synthetic-ametrine-using-conventional-equipment/",
+      "accessed": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "key": "gemselect-citrine",
+      "title": "How much is citrine worth today?",
+      "publisher": "GemSelect (dealer)",
+      "published": "Price data stated as 2025",
+      "url": "https://www.gemselect.com/other-info/how-much-is-citrine-worth-today.php",
+      "accessed": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "key": "naturalgemstones-citrine",
+      "title": "Pricing chart of citrine",
+      "publisher": "The Natural Gemstone Company (dealer)",
+      "url": "https://naturalgemstones.com/education/pricing-chart-of-citrine/",
+      "accessed": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "key": "pgjdc-gems",
+      "title": "Gems and jewellery data: gemstones of Pakistan by region",
+      "publisher": "Pakistan Gems and Jewellery Development Company (PGJDC)",
+      "url": "https://pgjdc.org/gnjdata.php?cId=61",
+      "accessed": "2026-12-07T00:00:00.000Z"
+    }
+  ],
+  "origins": [
+    {
+      "slug": "brazil",
+      "name": "Brazil",
+      "kind": "country",
+      "lat": -10,
+      "lng": -55,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Geography_of_Brazil"
+      ]
+    },
+    {
+      "slug": "bolivia",
+      "name": "Bolivia",
+      "kind": "country",
+      "lat": -17,
+      "lng": -65,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Geography_of_Bolivia"
+      ]
+    },
+    {
+      "slug": "zambia",
+      "name": "Zambia",
+      "kind": "country",
+      "lat": -15,
+      "lng": 30,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Geography_of_Zambia"
+      ]
+    },
+    {
+      "slug": "madagascar",
+      "name": "Madagascar",
+      "kind": "country",
+      "lat": -20,
+      "lng": 47,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Geography_of_Madagascar"
+      ]
+    },
+    {
+      "slug": "russia",
+      "name": "Russia",
+      "kind": "country",
+      "lat": 60,
+      "lng": 100,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Geography_of_Russia"
+      ]
+    }
+  ]
+}

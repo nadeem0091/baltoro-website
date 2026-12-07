@@ -1,0 +1,558 @@
+{
+  "gem": "amethyst",
+  "title": "Amethyst",
+  "summary": "Amethyst is purple quartz. Traces of iron and natural radiation in the rock give its color, which runs from pale lilac to deep reddish purple. It was once priced with ruby and emerald; large finds in Brazil made it affordable. Most amethyst is untreated, but synthetic amethyst is common and needs a laboratory to rule out.",
+  "glance": {
+    "family": "Quartz (silicon dioxide)",
+    "colorRange": "Pale lilac to deep reddish purple and bluish purple, often with darker and lighter zones. Strong, even purple without brown is the most valued.",
+    "hardness": "7",
+    "birthstone": "February (per GIA)",
+    "anniversary": "6th and 17th wedding anniversaries (per GIA)",
+    "mainOrigins": "Brazil, Uruguay, Zambia, Bolivia, Madagascar, Russia, United States (Arizona)",
+    "priceOverview": "Affordable. Commercial stones cost a few dollars to tens of dollars per carat; deep, even purple costs more. Price per carat rises little with size.",
+    "durability": "Good for daily wear with some care. Hard (7) with good toughness. Keep it away from heat, sudden temperature changes and long exposure to strong light.",
+    "pakistan": "unconfirmed",
+    "pakistanNote": "Listed from Baltistan (Khaplu, Braldu) by a Pakistani trade list and a dealer using the same wording; not confirmed by a gemological source.",
+    "cite": "gia-amethyst, gia-quality, gia-care, gia-lore, gia-localities-2010, wikipedia-amethyst, pgjdc-gems, pala-pakistan, dawn-2010"
+  },
+  "about": "Amethyst is the purple variety of quartz, silicon dioxide (SiO2). It belongs to the same mineral species as rock crystal, smoky quartz and citrine. GIA calls it the most valued quartz variety. Its crystals are six-sided columns with a pointed, pyramid-shaped end, and they often line the inside of hollow rocks called geodes.\n\n## Where the color comes from\n\nPure quartz is colorless. GIA's amethyst pages do not explain the cause; the account summarized in Wikipedia from the research literature is this. In amethyst, a small amount of iron sits in the crystal where silicon would normally be. On its own this iron gives little color. Natural radiation from the surrounding rock, over long periods, changes the charge on the iron and creates a \"color center\" that absorbs light and gives the purple. The same process is copied in the laboratory: colorless quartz that contains iron turns purple when it is irradiated.\n\nBecause the color depends on this delicate center, heat can remove it. Heated amethyst turns yellow, orange or brown and becomes what the trade sells as citrine. Long exposure to strong light can also fade some amethyst.\n\n## Color zoning\n\nAmethyst often grows in layers of stronger and weaker color. GIA describes angular zones of darker and lighter purple, and the deepest color is usually near the tips of the crystals. A cutter orients the stone to spread the color evenly across the face. Zoning that shows in a finished stone lowers its value. Zoning is also useful to a gemologist, because its pattern helps separate natural from synthetic amethyst.\n\n## From royal gem to everyday gem\n\nUntil the 1800s, fine amethyst was as costly as ruby and emerald, and it appears in crown jewels and church regalia. When very large deposits were found in Brazil in the 19th century, the price fell. Today even fine amethyst has a modest price, and GIA notes that the price per carat does not rise steeply with size. This makes amethyst one of the few gems that can be bought as a large center stone at an everyday price.\n\n## Amethyst and Pakistan\n\nAmethyst is reported from Baltistan in Gilgit-Baltistan. The Pakistan Gems and Jewellery Development Company and the dealer Pala International list amethyst at Khaplu and near the Siachen area, and among the gems of Appu Aligund, Fuljo, Braldu, Bashu and Karma. Both lists use the same wording, so they may share one origin. A 2010 news report on Gilgit-Baltistan's minerals also lists amethyst among the gems of the region. We found no gemological study of Pakistani amethyst, and no data on its color, size or production. If a stone is described as Pakistani, ask how that is known.",
+  "colorNotes": "Color sets the value of amethyst more than anything else. GIA describes the finest color as a strong reddish purple or purple with no visible color zoning. Dealers prefer strongly saturated reddish purple to dark purple, but not so dark that the stone looks dull. Brownish or bronze tints, and zoning that can be seen, lower the value sharply.\n\nThe trade uses a few color names. They describe color, not origin, and they are not laboratory grades.\n\n- **\"Siberian\"** or **\"Deep Siberian\"** is used for the deepest purple with red and blue flashes. The name comes from the historic amethyst of the Ural Mountains in Russia, which was famous for its color. Today the name is used for stones of that color from any source, including Zambia, Brazil and Uruguay.\n- **\"Rose de France\"** is used for pale lilac to lavender amethyst. These light colors were once little wanted but have become popular.\n- **\"Raspberry\"** is sometimes used for the reddish purple typical of some Zambian material.\n\nGIA notes that origin alone does not add value to amethyst. A stone with Siberian color from Brazil is worth as much as the same color from Zambia.",
+  "aboutCite": "gia-amethyst, gia-description, gia-quality, gia-care, gia-lore, gia-citrine-description, wikipedia-amethyst, igs-expensive, pgjdc-gems, pala-pakistan, dawn-2010",
+  "properties": {
+    "formula": "SiO2 (silicon dioxide), with traces of iron",
+    "crystalSystem": "Six-sided prisms with pyramid-shaped ends (quartz)",
+    "hardness": "7",
+    "toughness": "Good",
+    "refractiveIndex": "1.544–1.553",
+    "birefringence": "0.009",
+    "specificGravity": "2.66",
+    "luster": null,
+    "cleavage": null,
+    "fracture": null,
+    "pleochroism": "Dichroic (two shades of purple); lost when the stone is heated",
+    "fluorescence": null,
+    "phenomena": "None. Natural stones often show Brazil-law twinning under polarized light.",
+    "cite": "gia-amethyst, gia-care, wikipedia-amethyst, gia-four-peaks-2004"
+  },
+  "types": [
+    {
+      "name": "Deep purple amethyst",
+      "color": "#5B2A86",
+      "description": "Deep purple is the most valued amethyst. The best stones are a strong, even purple to reddish purple, sometimes with red and blue flashes, and are bright rather than inky. The trade often calls this color \"Siberian\" or \"Deep Siberian\", after the famous historic amethyst of the Ural Mountains. The name describes a color, not a place.\n\nZambia is known for deep, saturated reddish purple, which GIA calls raspberry. Zambian stones tend to have more inclusions than Brazilian stones, and the trade accepts this because of the color. Brazil and Uruguay produce much more amethyst, mostly lighter on average, but deep stones are found there too. The Four Peaks mine in Arizona has produced gem amethyst in small amounts for more than a century.\n\nDeep color is where synthetic amethyst does the most harm, because it imitates this color well. For an important deep purple stone, ask whether a laboratory has confirmed it is natural.",
+      "colors": "Strong purple to reddish purple, sometimes with red and blue flashes",
+      "tellApart": "Purple sapphire, spinel and tanzanite are heavier and have different refractive indexes. Synthetic amethyst has the same properties as natural, so a laboratory is needed.",
+      "rarity": "Fine, even deep purple without zoning is uncommon",
+      "cite": "gia-quality, gia-amethyst, gia-description, wikipedia-amethyst, igs-expensive, jck-1998, gia-four-peaks-2004"
+    },
+    {
+      "name": "Pale lilac (\"Rose de France\")",
+      "color": "#C8A2C8",
+      "description": "Pale amethyst ranges from light lilac to lavender. The trade often calls it \"Rose de France\". GIA describes the full amethyst range as running from a light lilac to a deep, intense royal purple, and pale stones sit at the light end.\n\nThese light colors were once seen as poor amethyst. They have since become popular in jewelry, especially in large, well-cut stones where the soft color shows evenly. Pale stones cost less than deep purple ones.\n\nLight amethyst and light quartz are sometimes dyed purple. Dyed color sits in cracks and on the surface, and a gemologist can see it with magnification.",
+      "colors": "Light lilac, lavender, pinkish purple",
+      "tellApart": "Kunzite and pale pink-purple spinel look similar; a refractometer separates them. Check for dye in surface-reaching cracks.",
+      "rarity": "Common",
+      "cite": "gia-description, gia-quality, wikipedia-amethyst"
+    },
+    {
+      "name": "Amethyst geodes and clusters (specimens)",
+      "color": "#6E3FA3",
+      "description": "Much amethyst is sold as a mineral specimen, not a cut gem. It grows inside gas bubbles in old lava flows. Over time, water carrying silica filled these hollows with crystals, leaving a geode: a rock shell lined with purple points.\n\nThe largest geodes come from the Paraná lava field, which spans southern Brazil and northern Uruguay. GIA notes that Brazilian geodes can be large enough to stand in. In Uruguay's Los Catalanes district near Artigas, geodes reach about 4 m tall, and irregular ones up to 5 m wide and 20 tons in weight, according to a geoheritage listing. Clusters, polished geode slices and single points are also sold.\n\nSpecimens are priced by size, color depth and condition, not by the carat. One specimen dealer reports that the darkest clusters sell for about three to five times the price of lighter material. Some large Brazilian geodes are heated to turn them yellow, and are sold as citrine geodes.",
+      "colors": "Pale to deep purple crystal points on a gray rock shell",
+      "tellApart": "Check for dye on pale clusters, and ask whether a yellow geode was heated.",
+      "rarity": "Common; very large or very dark geodes are scarce",
+      "cite": "gia-amethyst, iugs-catalanes, fossilera-amethyst, gia-citrine-description, wikipedia-amethyst"
+    }
+  ],
+  "localitiesIntro": "Amethyst is found on every continent. GIA's survey of gem localities active from 2000 to 2010 lists amethyst, citrine and ametrine in more than twenty countries. Two kinds of deposit dominate. Huge volumes come from geodes in old lava flows, above all in southern Brazil and northern Uruguay. Smaller amounts of often darker material come from veins and cavities in other rocks, as in Zambia, the Ural Mountains of Russia, and Arizona.\n\nOrigin can rarely be proven for amethyst, and GIA notes it adds little value on its own. A dealer source reported in 1998 that amethyst from other places was sometimes sold as Zambian, because Zambian color was in demand.",
+  "localities": [
+    {
+      "origin": "rio-grande-do-sul",
+      "country": "Brazil",
+      "region": "Rio Grande do Sul",
+      "locality": "Paraná Basin lava flows",
+      "produces": "Amethyst geodes, from small to large enough to stand in, and cut stones. Mostly medium to light purple. Some geodes are heated to make citrine.",
+      "activity": "unknown",
+      "reputation": "Largest source of amethyst geodes",
+      "cite": "gia-localities-2010, wikipedia-amethyst, gia-amethyst, gia-citrine-description, igs-expensive"
+    },
+    {
+      "origin": "brazil",
+      "country": "Brazil",
+      "region": "Pará, Bahia and Minas Gerais",
+      "locality": "Marabá and Pau d'Arco (Pará); Brejinho das Ametistas (Bahia); several Minas Gerais localities",
+      "produces": "Amethyst crystals and gem rough. Brazilian stones are usually cleaner than Zambian stones.",
+      "activity": "unknown",
+      "reputation": "Deposits found in the 19th century made amethyst affordable",
+      "cite": "gia-localities-2010, wikipedia-amethyst, gia-quality, gia-amethyst"
+    },
+    {
+      "origin": "artigas",
+      "country": "Uruguay",
+      "region": "Artigas Department",
+      "locality": "Los Catalanes gemological district (Catalán Grande stream)",
+      "produces": "Deep purple amethyst geodes in the Paraná flood basalt, some up to about 4 m tall. Known since 1750.",
+      "activity": "active",
+      "reputation": "Geodes of strong purple color; a major world producer",
+      "cite": "iugs-catalanes, gia-localities-2010, wikipedia-amethyst, igs-expensive"
+    },
+    {
+      "origin": "zambia",
+      "country": "Zambia",
+      "region": "Southern and Central provinces",
+      "locality": "Kalomo district (Mapatizya); Mumbwa",
+      "produces": "Saturated reddish purple (\"raspberry\") amethyst, often more included than Brazilian. Kalomo output was reported at about 1,000 tons a year in 2006.",
+      "activity": "unknown",
+      "reputation": "Known for deep color with reddish tones",
+      "cite": "gia-localities-2010, gia-quality, wikipedia-amethyst, jck-1998"
+    },
+    {
+      "origin": "bolivia",
+      "country": "Bolivia",
+      "region": "Santa Cruz",
+      "locality": "Sandoval area: Anahí mine",
+      "produces": "Amethyst, citrine and ametrine (both colors in one crystal). The Anahí mine is the only commercial source of natural ametrine.",
+      "activity": "unknown",
+      "reputation": "Source of ametrine",
+      "cite": "gia-localities-2010, gia-ametrine-description, wikipedia-amethyst"
+    },
+    {
+      "origin": "madagascar",
+      "country": "Madagascar",
+      "region": "Several provinces",
+      "locality": "Antananarivo, Fianarantsoa, Toamasina and other provinces",
+      "produces": "Amethyst, citrine and ametrine from many small localities.",
+      "activity": "unknown",
+      "reputation": null,
+      "cite": "gia-localities-2010"
+    },
+    {
+      "origin": "russia",
+      "country": "Russia",
+      "region": "Ural Mountains (Sverdlovsk Oblast)",
+      "locality": "Mursinka; Aduy near Yekaterinburg",
+      "produces": "Historically fine deep purple amethyst from cavities in granite. A 1998 trade article said this material was no longer produced.",
+      "activity": "historic",
+      "reputation": "Origin of the \"Siberian\" color name",
+      "cite": "wikipedia-amethyst, gia-localities-2010, jck-1998"
+    },
+    {
+      "origin": "arizona",
+      "country": "United States",
+      "region": "Arizona (Maricopa County)",
+      "locality": "Four Peaks mine",
+      "produces": "A range of purples, with uneven color zoning, fluid inclusions and tiny hematite flakes, from cavities in brecciated quartzite. Mined for more than a century.",
+      "activity": "sporadic",
+      "reputation": "Small production; described as top-grade amethyst",
+      "cite": "gia-four-peaks-2004, gia-localities-2010, wikipedia-amethyst"
+    }
+  ],
+  "priceFactors": "Color sets the price first. Strong, even purple to reddish purple costs the most; pale, brownish or visibly zoned stones cost the least. Clarity matters less than in many gems, because most faceted amethyst is eye-clean; clean stones carry only a small premium, and included stones with good color are cut as cabochons or beads. Size matters little: GIA notes that the price per carat does not rise much in larger stones. Origin on its own does not add value.\n\nPublic price data for loose amethyst are thin. The ranges below come from dealer price guides, not from auction results or a trade price list, so they are rough. We found no source that compares Zambian and Brazilian prices directly: the difference in the market follows color, and Zambia is known for deep color.\n\nNot in the table:\n\n- Synthetic amethyst sells for a few dollars per carat. A 1998 trade article reported synthetic 2–5 ct stones at about $4.50 per carat, and natural amethyst then averaging about $10 per carat, with highly saturated 5–10 ct stones up to about $40.\n- Specimens are not priced by the carat. One dealer reports mine-direct geodes and clusters at about $10 to over $100 per kilogram wholesale, depending on grade.\n- Pakistani amethyst: no public price data.",
+  "prices": [
+    {
+      "type": "Amethyst, commercial to good color",
+      "origin": "Any",
+      "tier": "good",
+      "sizeBand": "1-3",
+      "treatment": "either",
+      "low": 5,
+      "high": 50,
+      "currency": "USD",
+      "unit": "carat",
+      "market": "retail",
+      "asOf": "2026-12-01T00:00:00.000Z",
+      "confidence": "low",
+      "note": "Loose faceted stones. Dealer price guides (2026): \"AA\" 1–3 ct $10–50/ct; commercial to good $5–20/ct. A specimen dealer gives $5–10/ct for better Brazilian color. Not transaction data.",
+      "cite": "ajluxe-2026, thepricer-2026, fossilera-amethyst"
+    },
+    {
+      "type": "Deep purple (\"Siberian\" color)",
+      "origin": "Any",
+      "tier": "fine",
+      "sizeBand": "1-3",
+      "treatment": "either",
+      "low": 20,
+      "high": 150,
+      "currency": "USD",
+      "unit": "carat",
+      "market": "retail",
+      "asOf": "2026-12-01T00:00:00.000Z",
+      "confidence": "low",
+      "note": "Loose faceted stones. Dealer price guides (2026): top tier $20–80/ct; \"AAA Deep Siberian\" 1–3 ct $40–150/ct. Retail listings of 7.5–12.8 ct stones at about $50–60/ct. Not transaction data.",
+      "cite": "ajluxe-2026, thepricer-2026"
+    }
+  ],
+  "treatmentsIntro": "Most amethyst is sold untreated. Heating is used to lighten very dark stones, and stronger heating turns amethyst into yellow to orange citrine. Pale amethyst and quartz are sometimes dyed, and fracture filling is rare. The bigger risk for buyers is not treatment but synthetic amethyst, which is common and has the same properties as natural. BALTORO states the treatment of every stone: heated, untreated, or not known.",
+  "treatments": [
+    {
+      "treatment": "Heating to lighten color",
+      "prevalence": "unknown",
+      "stability": "Stable",
+      "detection": "Usually not detectable",
+      "valueEffect": "Small; should be disclosed",
+      "care": "Avoid heat",
+      "cite": "gia-quality"
+    },
+    {
+      "treatment": "Heating to yellow or orange (sold as citrine)",
+      "prevalence": "common",
+      "stability": "Stable",
+      "detection": "Often hard to prove; see the Citrine guide",
+      "valueEffect": "The result is sold as citrine, not amethyst",
+      "care": "Avoid heat",
+      "cite": "gia-citrine-description, wikipedia-amethyst"
+    },
+    {
+      "treatment": "Dyeing",
+      "prevalence": "rare",
+      "stability": "Dye can fade or wash out",
+      "detection": "A gemologist with magnification: color concentrated in cracks",
+      "valueEffect": "Large drop; must be disclosed",
+      "care": "No ultrasonic cleaning; soapy water only",
+      "cite": "gia-quality, gia-care"
+    },
+    {
+      "treatment": "Fracture filling",
+      "prevalence": "rare",
+      "stability": "Fillers can change over time",
+      "detection": "A gemologist with magnification",
+      "valueEffect": "Lowers value; must be disclosed",
+      "care": "No ultrasonic cleaning; soapy water only",
+      "cite": "gia-quality, gia-care"
+    }
+  ],
+  "imitations": [
+    {
+      "name": "Synthetic amethyst",
+      "kind": "synthetic",
+      "howToTell": "Grown hydrothermally in high-pressure vessels since about 1970, first in Russia and later in Japan and China. It has the same hardness, refractive index and density as natural amethyst. A 1998 trade article estimated that as much as half the amethyst then on the market was synthetic, and that it was sometimes mixed into parcels of natural stones. Clues under the microscope include tiny \"breadcrumb\" inclusions, unnatural color zoning and the absence of Brazil-law twinning, but some synthetics are grown twinned, so no single clue is final. Laboratories add infrared spectra and chemical analysis.",
+      "cite": "jck-1998, wikipedia-amethyst, gia-koivula-1989, gia-four-peaks-2004, gem-a-ametrine-2017"
+    },
+    {
+      "name": "Synthetic ametrine",
+      "kind": "synthetic",
+      "howToTell": "Russian synthetic ametrine (purple and yellow in one stone) has been sold since 1994. In immersion under a microscope, the boundary between the two colors and the growth lines run at different angles than in natural Bolivian ametrine. Laboratories confirm it with chemistry and infrared spectra.",
+      "cite": "gem-a-ametrine-2017, gia-ametrine-description"
+    },
+    {
+      "name": "Glass",
+      "kind": "simulant",
+      "howToTell": "Purple glass is softer, often has round gas bubbles and swirl marks, and shows no double refraction.",
+      "cite": "gia-amethyst"
+    },
+    {
+      "name": "Purple sapphire, spinel and tanzanite",
+      "kind": "lookalike",
+      "howToTell": "All are purple gems with higher refractive index and density than amethyst. A refractometer or a specific gravity test separates them.",
+      "cite": "gia-description, gia-amethyst"
+    }
+  ],
+  "quality": "## Color\n\nJudge color first. Look for a strong, even purple to reddish purple that stays bright. Avoid stones that look brownish, bronze or so dark that they turn black in dim light. Look at the stone face-down on a white surface: color zoning shows most clearly from the back.\n\n## Clarity\n\nMost faceted amethyst is eye-clean, so expect a clean stone. Zambian stones with very deep color may show some inclusions, and the trade accepts this. Included stones with good color are often cut as cabochons or beads.\n\n## Cut\n\nAmethyst comes in all standard shapes: rounds, ovals, pears, emerald cuts, triangles, marquises and cushions. Because rough is plentiful, designer and fantasy cuts, concave faceting and carvings are common. A good cut spreads the color evenly and hides zoning.\n\n## Size\n\nAmethyst is found in all sizes, and calibrated sizes are common in every quality. Because the price per carat rises little with size, large stones are good value.\n\n## Questions to ask\n\n- Is the stone natural? Synthetic amethyst is common. For a deep purple stone of some value, ask whether a laboratory has confirmed it.\n- Has the color been dyed? This matters for pale stones and beads.\n- Is the color even, or does it show zones from some angles?\n- If origin is claimed (Zambian, Siberian, Uruguayan), is it a color name or a proven source?",
+  "qualityCite": "gia-quality, gia-amethyst, igs-expensive, jck-1998, wikipedia-amethyst",
+  "care": "Amethyst is 7 on the Mohs scale and has good toughness, so it can be worn in all jewelry, including rings. Everyday dust contains quartz of the same hardness, so it can still be scratched over time.\n\n- Warm soapy water and a soft brush are always safe.\n- Ultrasonic cleaners are usually safe, but not for dyed or fracture-filled stones.\n- Do not steam clean.\n- Keep it away from heat and sudden temperature changes, which can crack it. Heat can also change the color.\n- Long exposure to strong light can fade some amethyst. Do not leave it for months in a sunny window or under strong display lights.\n- Avoid hydrofluoric acid, ammonium fluoride and alkaline solutions.",
+  "careCite": "gia-care, wikipedia-amethyst",
+  "folklore": "The name comes from ancient Greek and means \"not drunk\". Because of its wine-like color, early Greek legends linked the stone with Dionysus, the god of wine, whom the Romans called Bacchus, and people believed it kept the wearer sober. Legends also held that it kept the wearer clear-headed and quick-witted in battle and in business. These are stories from history, not properties of the stone.\n\nFine amethyst has been set in religious jewelry and royal regalia for centuries. GIA notes that it still adorns bishops' rings and the British coronation regalia, and that it is one of the emblems of the twelve apostles. Saint Valentine is said to have worn an amethyst ring carved with Cupid. A necklace dated to about 2000 BCE holds an amethyst with an inscription added in South Arabian script in the 8th century BCE.\n\nAmethyst is the birthstone for February and the gem for the 6th and 17th wedding anniversaries.",
+  "folkloreCite": "gia-lore, gia-amethyst, wikipedia-amethyst",
+  "faq": [
+    {
+      "question": "What gives amethyst its color?",
+      "answer": "Traces of iron in the quartz, changed by natural radiation in the rock over a long time. Heat can undo this, which is why heated amethyst turns yellow.",
+      "cite": "wikipedia-amethyst, gia-citrine-description"
+    },
+    {
+      "question": "Does amethyst fade?",
+      "answer": "Some can. GIA notes that long exposure to intense light can fade some amethyst, and heat changes its color. Normal wear is fine; avoid months in strong sun or under hot lamps.",
+      "cite": "gia-care, wikipedia-amethyst"
+    },
+    {
+      "question": "Is my amethyst synthetic?",
+      "answer": "It might be. Synthetic amethyst has been sold since about 1970 and has the same properties as natural. A gemologist can find clues with a microscope, but a laboratory is the safe answer for an important stone.",
+      "cite": "jck-1998, wikipedia-amethyst, gia-koivula-1989"
+    },
+    {
+      "question": "What is \"Siberian\" amethyst?",
+      "answer": "A trade name for the deepest purple with red and blue flashes, named after the historic Ural amethyst of Russia. Today it describes color, not origin.",
+      "cite": "wikipedia-amethyst, jck-1998"
+    },
+    {
+      "question": "Is amethyst expensive?",
+      "answer": "No. Even fine amethyst has a modest price, and the price per carat rises little with size. Deep, even purple costs more than pale or zoned stones.",
+      "cite": "gia-amethyst, gia-quality, igs-expensive"
+    },
+    {
+      "question": "Is amethyst found in Pakistan?",
+      "answer": "It is listed from Baltistan in Gilgit-Baltistan, around Khaplu and in the Braldu valley, but only by two lists that share the same wording. No gemological study confirms it, and nothing is published on its quality or output.",
+      "cite": "pgjdc-gems, pala-pakistan, dawn-2010"
+    },
+    {
+      "question": "Which birthstone is amethyst?",
+      "answer": "February. GIA also lists it for the 6th and 17th wedding anniversaries.",
+      "cite": "gia-amethyst, gia-lore"
+    }
+  ],
+  "sources": [
+    {
+      "key": "gia-amethyst",
+      "title": "Amethyst (Gem Encyclopedia)",
+      "publisher": "GIA",
+      "url": "https://www.gia.edu/amethyst",
+      "accessed": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "key": "gia-description",
+      "title": "Amethyst Description",
+      "publisher": "GIA",
+      "url": "https://www.gia.edu/amethyst-description",
+      "accessed": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "key": "gia-quality",
+      "title": "Amethyst Quality Factors",
+      "publisher": "GIA",
+      "url": "https://www.gia.edu/amethyst-quality-factor",
+      "accessed": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "key": "gia-care",
+      "title": "Amethyst Care and Cleaning Guide",
+      "publisher": "GIA",
+      "url": "https://www.gia.edu/amethyst-care-cleaning",
+      "accessed": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "key": "gia-lore",
+      "title": "Amethyst History and Lore",
+      "publisher": "GIA",
+      "url": "https://www.gia.edu/amethyst-history-lore",
+      "accessed": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "key": "gia-citrine-description",
+      "title": "Citrine Description",
+      "publisher": "GIA",
+      "url": "https://www.gia.edu/citrine-description",
+      "accessed": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "key": "gia-ametrine-description",
+      "title": "Ametrine Description",
+      "publisher": "GIA",
+      "url": "https://www.gia.edu/ametrine-description",
+      "accessed": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "key": "gia-localities-2010",
+      "title": "Diamond and colored stone localities active 2000–2010 (data depository)",
+      "publisher": "GIA, Gems & Gemology",
+      "published": "Fall 2010",
+      "url": "https://www.gia.edu/doc/Fall-2010-Gems-Gemology-Diamond-Colored-Stone-Localities.pdf",
+      "accessed": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "key": "gia-four-peaks-2004",
+      "title": "Amethyst from Four Peaks, Arizona (J. Lowell and J. I. Koivula)",
+      "publisher": "GIA, Gems & Gemology",
+      "published": "Winter 2004",
+      "url": "https://gia.edu/gems-gemology/fall-2004-amethyst-four-peaks-arizona-lowell",
+      "accessed": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "key": "gia-koivula-1989",
+      "title": "The growth of Brazil-twinned synthetic quartz and the potential for synthetic amethyst twinned on the Brazil law (J. I. Koivula and E. Fritsch)",
+      "publisher": "GIA, Gems & Gemology",
+      "published": "Fall 1989",
+      "url": "https://www.gia.edu/gems-gemology/fall-1989-synthetic-quartz-koivula",
+      "accessed": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "key": "gem-a-ametrine-2017",
+      "title": "How to separate natural from synthetic ametrine using conventional equipment (G. Lalous, after K. Schmetzer, J. Gemmology 2017)",
+      "publisher": "Gem-A",
+      "published": "August 2017",
+      "url": "https://gem-a.com/gem-hub/how-to-separate-natural-from-synthetic-ametrine-using-conventional-equipment/",
+      "accessed": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "key": "wikipedia-amethyst",
+      "title": "Amethyst",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Amethyst",
+      "accessed": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "key": "iugs-catalanes",
+      "title": "Deposits of amethysts of Los Catalanes gemological district (C. Goso Aguilar and M. Faraone)",
+      "publisher": "IUGS Geoheritage",
+      "url": "https://iugs-geoheritage.org/geoheritage_sites/deposits-of-amethysts-of-los-catalanes-gemological-district/",
+      "accessed": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "key": "igs-expensive",
+      "title": "Is Amethyst Expensive?",
+      "publisher": "International Gem Society",
+      "published": "Updated September 2025",
+      "url": "https://gemsociety.org/article/is-amethyst-expensive",
+      "accessed": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "key": "jck-1998",
+      "title": "Buying amethyst today (R. B. Drucker)",
+      "publisher": "JCK",
+      "published": "January 1998",
+      "url": "https://www.jckonline.com/magazine-article/buying-amethyst-today/",
+      "accessed": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "key": "ajluxe-2026",
+      "title": "Amethyst buying guide (price guide table)",
+      "publisher": "AJLuxe (jeweler)",
+      "published": "June 2026, updated September 2026",
+      "url": "https://ajluxe.com/blogs/jewelry-guide/amethyst-buying-guide",
+      "accessed": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "key": "thepricer-2026",
+      "title": "How much does an amethyst stone cost?",
+      "publisher": "ThePricer (cites GemSelect and AfricaGems listings)",
+      "published": "Updated August 2026",
+      "url": "https://www.thepricer.org/amethyst-stone-cost/",
+      "accessed": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "key": "fossilera-amethyst",
+      "title": "What is amethyst worth? Amethyst price and valuation",
+      "publisher": "FossilEra (specimen dealer)",
+      "url": "https://www.fossilera.com/pages/what-is-amethyst-worth-amethyst-price-valuation",
+      "accessed": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "key": "pgjdc-gems",
+      "title": "Gems and jewellery data: gemstones of Pakistan by region",
+      "publisher": "Pakistan Gems and Jewellery Development Company (PGJDC)",
+      "url": "https://pgjdc.org/gnjdata.php?cId=61",
+      "accessed": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "key": "pala-pakistan",
+      "title": "Pakistan's gemstones: an overview",
+      "publisher": "Pala International",
+      "url": "https://palagems.com/pakistanoverview",
+      "accessed": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "key": "dawn-2010",
+      "title": "Eleven areas in GB have gold deposits (APP)",
+      "publisher": "Dawn",
+      "published": "8 February 2010",
+      "url": "https://www.dawn.com/news/954815",
+      "accessed": "2026-12-07T00:00:00.000Z"
+    }
+  ],
+  "origins": [
+    {
+      "slug": "brazil",
+      "name": "Brazil",
+      "kind": "country",
+      "lat": -10,
+      "lng": -55,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Geography_of_Brazil"
+      ]
+    },
+    {
+      "slug": "rio-grande-do-sul",
+      "name": "Rio Grande do Sul",
+      "kind": "region",
+      "parent": "brazil",
+      "lat": -30,
+      "lng": -53,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Rio_Grande_do_Sul"
+      ]
+    },
+    {
+      "slug": "uruguay",
+      "name": "Uruguay",
+      "kind": "country",
+      "lat": -33,
+      "lng": -56,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Geography_of_Uruguay"
+      ]
+    },
+    {
+      "slug": "artigas",
+      "name": "Artigas",
+      "kind": "region",
+      "parent": "uruguay",
+      "lat": -30.6,
+      "lng": -56.95,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Artigas_Department"
+      ]
+    },
+    {
+      "slug": "zambia",
+      "name": "Zambia",
+      "kind": "country",
+      "lat": -15,
+      "lng": 30,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Geography_of_Zambia"
+      ]
+    },
+    {
+      "slug": "bolivia",
+      "name": "Bolivia",
+      "kind": "country",
+      "lat": -17,
+      "lng": -65,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Geography_of_Bolivia"
+      ]
+    },
+    {
+      "slug": "madagascar",
+      "name": "Madagascar",
+      "kind": "country",
+      "lat": -20,
+      "lng": 47,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Geography_of_Madagascar"
+      ]
+    },
+    {
+      "slug": "russia",
+      "name": "Russia",
+      "kind": "country",
+      "lat": 60,
+      "lng": 100,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Geography_of_Russia"
+      ]
+    },
+    {
+      "slug": "united-states",
+      "name": "United States",
+      "kind": "country",
+      "lat": 40,
+      "lng": -100,
+      "aliases": [
+        "USA"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Geography_of_the_United_States"
+      ]
+    },
+    {
+      "slug": "arizona",
+      "name": "Arizona",
+      "kind": "region",
+      "parent": "united-states",
+      "lat": 35,
+      "lng": -112,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Arizona"
+      ]
+    }
+  ]
+}
