@@ -1,0 +1,685 @@
+{
+  "gem": "spinel",
+  "title": "Spinel",
+  "summary": "Spinel is a magnesium aluminum oxide that forms sharp octahedral crystals in marble. It comes in red, pink, orange, purple, blue and black, and most stones on the market are not treated. For centuries large red spinels were taken for rubies. The marble of the Hunza Valley, in Gilgit-Baltistan, is one of its sources.",
+  "glance": {
+    "family": "Spinel (spinel group)",
+    "colorRange": "Red, pink, orange, purple, violet, gray-blue to cobalt blue, and black. Bright red, cobalt blue and vivid pink and orange are the most valued.",
+    "hardness": "8",
+    "birthstone": "August (with peridot and sardonyx, per GIA)",
+    "anniversary": null,
+    "mainOrigins": "Myanmar, Tajikistan, Sri Lanka, Vietnam, Tanzania, Madagascar, Pakistan",
+    "priceOverview": "Pale and grayish colors are affordable. Fine red, hot pink and cobalt blue cost thousands of dollars per carat, and more in large sizes.",
+    "durability": "Very good for daily wear. Hard (8) with good toughness. Avoid high heat, which can change some colors.",
+    "pakistan": "yes",
+    "pakistanNote": "Marble of the Hunza Valley and the neighboring Ganish area, Gilgit-Baltistan.",
+    "cite": "gia-spinel, gia-quality, gia-care, gia-gubelin-1982, gsp-1974, gia-localities-2010, gemdat-spinel"
+  },
+  "about": "Spinel is a mineral of magnesium and aluminum oxide, MgAl2O4. It belongs to the cubic crystal system and usually grows as an octahedron: a crystal shaped like two pyramids set base to base. Well-formed crystals are fairly common, and in some deposits they come out of the rock with bright, natural faces. Flattened twin crystals also occur, and large gems cut from them tend to be shallow.\n\nBecause spinel is cubic, it is singly refractive. Light travels through it the same way in every direction, as in garnet and diamond. A spinel therefore shows one color from every side, with none of the two-color effect seen in ruby or sapphire. This simple fact is one of the ways a gemologist tells spinel from ruby.\n\nMost gem spinel forms in marble: limestone or dolomite that was heated and squeezed deep in the crust. The same marbles often carry ruby. When the marble weathers, the hard spinel crystals collect in river gravels, where they are mined together with other gems.\n\n## Where the color comes from\n\nTraces of chromium give the reds and pinks; more chromium gives a stronger red. Orange and purple stones are colored by a mix of iron and chromium. Iron alone gives violet to grayish blue and bluish green. The rare, vivid cobalt blue comes from traces of cobalt, which colors spinel far more strongly than iron does: one study of Vietnamese stones found it absorbs light about twenty times more efficiently. When iron rises against cobalt, the blue turns grayer.\n\n## Spinel and ruby\n\nFor most of history red spinel and ruby were not told apart. Both are red, both come from marble, and they are often found together. A French mineralogist separated the two by their chemistry only in 1783. Many famous \"rubies\" in old royal collections are spinels, including the Black Prince's Ruby at the front of Britain's Imperial State Crown and the Timur Ruby in the Royal Collection. The old trade name \"balas ruby\" comes from Badakhshan, the mountain region on both sides of today's border between Tajikistan and Afghanistan, where the historic Kuh-i-Lal mines lie.\n\n## Spinel and Pakistan\n\nThe Hunza Valley in Gilgit-Baltistan has gem spinel in the same marble beds that carry its ruby. A Gems & Gemology report from 1982 describes red, brownish red, plum-red, lilac, violet and blue spinel there, in marble layers within gneiss and mica schist below the Karakoram peaks. Some crystals measure 5 cm or more, larger than the ruby crystals found with them, and many are sharply formed. Spinel is less common than ruby in Hunza: the report gives a ratio of about one spinel to ten corundum, compared with five to one in Myanmar.\n\nThe Geological Survey of Pakistan studied the deposits in 1972. It recorded spinel in shades of red and blue at five places in a belt north of Karimabad, between the Hassanabad Nala in the west and Muhammadabad in the east, including Aliabad and Altit. Most grains were small, but transparent crystals up to about 5 cm were also found. GIA's survey of active gem localities for 2000–2010 lists Pakistani spinel from Ganesh, Hassanabad and Muchara Nala in the Hunza Valley. Gemdat lists the Upper Hunza Valley and the Ganish marbles. GIA's reference collection holds a 3.43 ct vivid red-orange spinel from the Hunza Valley.",
+  "colorNotes": "Spinel has one of the widest color ranges of any gem. GIA ranks red as the most desirable color, followed by fine cobalt blue, then vibrant hot pink and vivid orange. Violet, bluish purple, purple and lavender are less in demand, which makes them good value. The finest reds are pure red to slightly purplish red, of medium to medium-dark tone. Fine blues are intense violet-blue to pure blue, neither too dark nor too light.\n\nSaturation matters more than anything else. A clean stone with strong, pure color costs many times more than a paler or grayer stone of the same size. Brown or gray tints lower the value.\n\nThe trade uses a few names you will meet. \"Mahenge\" describes the bright pink to red spinel from the Mahenge area of Tanzania, where large crystals were found in 2007. \"Cobalt spinel\" or \"cobalt blue\" describes blue spinel colored mainly by cobalt; most of it has come from Luc Yen in Vietnam, and a laboratory can confirm the cobalt. \"Balas ruby\" is a historic name for red and pink spinel from Badakhshan and is not used for new stones. Like any place name, \"Burma\" or \"Mahenge\" should be backed by a laboratory report if origin matters to you.",
+  "aboutCite": "gia-spinel, gia-description, gia-quality, gia-lore, gemdat-spinel, gia-blue-vietnam-2015, malsy-2010, gia-gubelin-1982, gsp-1974, gia-localities-2010, gemdat-upper-hunza, gia-collection-33506, wikipedia-black-prince, wikipedia-timur, lotus-tanzania-2007, jck-2026",
+  "properties": {
+    "formula": "MgAl2O4 (magnesium aluminum oxide)",
+    "crystalSystem": "Cubic (isometric); usually octahedra",
+    "hardness": "8",
+    "toughness": "Good",
+    "refractiveIndex": "1.710–1.735 (references differ; GIA gives 1.718; Hunza samples 1.715–1.720)",
+    "birefringence": "None (singly refractive); weak anomalous double refraction can occur",
+    "specificGravity": "3.54–3.70 (GIA gives 3.60; Hunza samples 3.585–3.614)",
+    "luster": "Vitreous",
+    "cleavage": "Indistinct; large crystals can show parting",
+    "fracture": "Conchoidal",
+    "pleochroism": "None",
+    "fluorescence": "Red and pink stones often glow red under long-wave UV; blue stones usually inert or weak; cobalt blue can show weak to moderate red",
+    "phenomena": "Star (rare); some stones change color under different light (not well documented)",
+    "cite": "gia-spinel, gia-description, gia-care, gemdat-spinel, malsy-2010, gia-gubelin-1982, gia-collection-33506, gsp-1974, gia-quality"
+  },
+  "types": [
+    {
+      "name": "Red spinel",
+      "gemType": "red-spinel",
+      "description": "Red is the most valued spinel color. Chromium gives the red, and the more chromium, the stronger the red. The finest stones are pure red to slightly purplish red, of medium to medium-dark tone, without brown. Red spinel can look much like ruby, but it costs far less: GIA notes that a top 5-carat red spinel might sell for about a tenth of the price of an equal ruby.\n\nMogok in Myanmar is the classic source, where red spinel comes from the same marble as ruby. Mahenge in Tanzania has produced large red to pinkish red stones since 2007, and Luc Yen in Vietnam produces some red, though pure red is rather rare there. Pakistan's Hunza Valley has red, brownish red and plum-red spinel in its ruby marble.\n\nMost fine red spinel at auction is sold with a laboratory report stating no indications of heating. Heating of red spinel does occur and laboratories can usually detect it, so a report matters for any important stone. Fine red stones are rare above 5 carats.",
+      "colors": "Pure red to slightly purplish or orangy red",
+      "tellApart": "Singly refractive: it shows the same red from every side, while ruby shows two shades. A refractometer or a laboratory separates it from ruby, garnet and red glass.",
+      "rarity": "Fine red rare, especially above 5 ct",
+      "cite": "gia-quality, gia-description, gia-spinel, malsy-2010, lotus-tanzania-2007, gia-gubelin-1982, bonhams-2016, bonhams-2021, bonhams-london-2021, bonhams-hk-2025, gia-heated-2026"
+    },
+    {
+      "name": "Pink spinel",
+      "gemType": "pink-spinel",
+      "description": "Pink spinel ranges from pale rose to an intense hot pink. Like red, it is colored by chromium. Vibrant hot pink ranks just after red and cobalt blue in demand, and pink spinel often sells for less than pink sapphire.\n\nThe historic \"balas rubies\" of Badakhshan were mostly pink. Samples from Kuh-i-Lal in Tajikistan studied by the Gübelin Gem Lab were light pink, often called rose. Mahenge in Tanzania is the best-known modern source of hot pink, and dealers report steady production of bright pink stones from there. Pink also comes from Mogok, Luc Yen and Sri Lanka. The Geological Survey of Pakistan recorded pink grains in the Hunza marbles.\n\nLarge, clean hot pink stones are scarce. One price guide puts fine 5 to 10 ct pink at about $4,500 per carat, and dealers report top stones selling for much more.",
+      "colors": "Pale rose to vivid hot pink",
+      "tellApart": "Same color from every side. Pink sapphire and pink tourmaline both show two shades, and a refractometer separates them.",
+      "rarity": "Commercial pink common; vivid hot pink above 5 ct scarce",
+      "cite": "gia-quality, gia-description, malsy-2010, jck-2026, gemsworld-2025, gsp-1974, gemdat-spinel"
+    },
+    {
+      "name": "Orange spinel",
+      "gemType": "orange-spinel",
+      "description": "Orange spinel gets its color from a mix of iron and chromium. Vivid orange is one of the colors GIA lists among the most valued, after red, cobalt blue and hot pink. Many stones sit between colors: orangy red, orangy pink or reddish orange, and the trade often names them by eye.\n\nMogok, Luc Yen and Mahenge all produce orange to orangy red stones. GIA's reference collection holds a vivid red-orange spinel from Pakistan's Hunza Valley. Pure, saturated orange in larger sizes is not common, and few public sales are recorded, so its prices are not well documented.",
+      "colors": "Orange, reddish orange, orangy pink",
+      "tellApart": "Singly refractive. Orange sapphire and garnet need a refractometer or laboratory test.",
+      "rarity": "Vivid orange uncommon",
+      "cite": "gia-description, gia-quality, malsy-2010, jck-2026, gia-collection-33506"
+    },
+    {
+      "name": "Cobalt blue spinel",
+      "gemType": "cobalt-blue-spinel",
+      "description": "Cobalt blue is the rarest spinel color, and fine stones rank second only to red. Traces of cobalt give a vivid, saturated blue that iron alone cannot produce. When a stone also holds much iron, the blue turns grayer.\n\nThe Luc Yen district of northern Vietnam became the leading source of vivid blue spinel in the 2000s. GIA researchers found the blue spinel there in a thick marble layer, and proposed that fluids carried the cobalt into the rock during metamorphism. Most crystals are small: many deposits rarely give stones over 1 ct, though some reach 5 to 10 ct. Dealers describe Vietnamese cobalt spinel as very scarce today. A cobalt-bearing blue spinel found at Mahenge in 2022 holds more iron and is darker. GRS also refers to dark natural cobalt spinel from Sri Lanka.\n\nBecause the color is so valuable, a laboratory report is important. A laboratory confirms the cobalt and separates natural stones from cobalt-colored synthetic spinel and from cobalt-diffused stones.",
+      "colors": "Vivid blue to violetish blue",
+      "tellApart": "A laboratory confirms cobalt and natural origin. Synthetic blue spinel is the main risk.",
+      "rarity": "Very rare in fine quality, especially above 1 ct",
+      "cite": "gia-quality, gia-description, gia-blue-vietnam-2015, gemsworld-2025, gemdat-spinel, grs-2015"
+    },
+    {
+      "name": "Blue and gray spinel",
+      "gemType": "blue-spinel",
+      "description": "Most blue spinel is colored by iron, not cobalt. Its color runs from grayish blue and steel gray to violetish blue, with lower saturation than cobalt spinel. These stones cost much less, though IGS notes that prices for gray spinel have risen steadily.\n\nBlue spinel is mined in Sri Lanka, Tanzania, Myanmar, Pakistan and Vietnam. In the Hunza Valley it is found as cornflower blue to bluish gray grains and crystals in the ruby marble. A GIA study found that heating iron-rich blue spinel to about 800–900 °C made it grayer; the authors think such heating was probably unintentional.",
+      "colors": "Grayish blue, steel gray, violetish blue",
+      "tellApart": "Same color from every side. A laboratory separates it from synthetic spinel and from blue sapphire.",
+      "rarity": "Common to moderately common",
+      "cite": "gia-description, gia-blue-vietnam-2015, gia-gubelin-1982, gsp-1974, gia-lowtemp-2021, igs-expensive"
+    },
+    {
+      "name": "Purple and lavender spinel",
+      "gemType": "purple-spinel",
+      "description": "Purple, violet, mauve and lavender spinel get their color from chromium together with iron. These are the most widely available colors and among the most affordable. GIA notes that pale lavender costs much less than the top colors, and that purple stones are less in demand than red, pink or cobalt blue.\n\nHunza produces lilac, violet and grayish red-violet spinel, and plum-red stones that sit between purple and red. Mogok and Luc Yen produce purple too. A GIA heating study found violet spinel changed little when heated in air between 600 and 1000 °C.",
+      "colors": "Lavender, mauve, violet, purple, plum",
+      "tellApart": "Singly refractive. Amethyst and purple sapphire are both doubly refractive.",
+      "rarity": "Common",
+      "cite": "gia-spinel, gia-description, gia-quality, gia-gubelin-1982, malsy-2010, gia-lowtemp-2021"
+    },
+    {
+      "name": "Black spinel",
+      "gemType": "black-spinel",
+      "description": "Black spinel is opaque and rich in iron. GIA lists black among spinel's colors, and Gemdat lists the dark, iron-rich variety pleonaste from Madagascar. It is hard, takes a bright polish and is affordable, so it is used for beads, accents and men's jewelry. Detailed published data on black gem spinel are thin.",
+      "colors": "Opaque black",
+      "tellApart": "Black glass, black onyx and black diamond look similar. Spinel is heavier than glass, and a laboratory can confirm it.",
+      "rarity": "Common",
+      "cite": "gia-spinel, gemdat-spinel"
+    }
+  ],
+  "localitiesIntro": "Much gem spinel comes from marble belts formed when India collided with Asia, including Mogok in Myanmar, Luc Yen in Vietnam and Kuh-i-Lal in Tajikistan. Gübelin found the Hunza marble deposits very similar to those of Myanmar. It also comes from the gem gravels of Sri Lanka and from Tanzania and Madagascar. GIA's survey of active gem localities for 2000–2010 lists spinel in more than a dozen countries.\n\nA laboratory can sometimes suggest an origin from inclusions and trace elements: one study separated Mogok, Luc Yen and Kuh-i-Lal spinel this way. Origin names on red spinel from Myanmar and pink to red spinel from Mahenge are well known in the trade and are usually backed by a laboratory report.",
+  "localities": [
+    {
+      "origin": "hunza",
+      "country": "Pakistan",
+      "region": "Gilgit-Baltistan",
+      "locality": "Hunza Valley: around Karimabad, Altit, Aliabad, Hassanabad and Muhammadabad",
+      "produces": "Red, brownish red, plum-red, pink, lilac, violet and blue spinel in marble beds that also carry ruby. Mostly small grains; some well-formed crystals reach 5 cm.",
+      "activity": "unknown",
+      "reputation": "Specimens of spinel on white marble; spinel is less common than ruby here",
+      "cite": "gia-gubelin-1982, gsp-1974, gia-localities-2010, gemdat-upper-hunza, gemdat-spinel"
+    },
+    {
+      "origin": "nagar",
+      "country": "Pakistan",
+      "region": "Gilgit-Baltistan",
+      "locality": "Ganish (Ganesh) marbles",
+      "produces": "Spinel in the ruby-bearing marble. Gemdat files the Ganish marbles under Nagar District; GIA's 2010 list places Ganesh in the Hunza Valley.",
+      "activity": "unknown",
+      "reputation": null,
+      "cite": "gemdat-spinel, gia-localities-2010"
+    },
+    {
+      "origin": "mogok",
+      "country": "Myanmar",
+      "region": "Mandalay Region",
+      "locality": "Mogok Stone Tract",
+      "produces": "Red, orangy red, pink, orange and purple spinel from marble and from gem gravels, often with apatite and calcite inclusions.",
+      "activity": "unknown",
+      "reputation": "Classic source of fine red spinel",
+      "cite": "gemdat-spinel, gia-localities-2010, malsy-2010, gia-quality"
+    },
+    {
+      "origin": "myanmar",
+      "country": "Myanmar",
+      "region": "Kachin State",
+      "locality": "Namya (Nanyaseik)",
+      "produces": "Spinel crystals; GIA's reading list includes a study of spinel from this deposit.",
+      "activity": "unknown",
+      "reputation": null,
+      "cite": "gemdat-spinel, gia-localities-2010, gia-spinel"
+    },
+    {
+      "origin": "tajikistan",
+      "country": "Tajikistan",
+      "region": "Gorno-Badakhshan",
+      "locality": "Kuh-i-Lal, Pamir Mountains",
+      "produces": "Mostly light pink (\"rose\") spinel. GIA shows a 123.14 ct gem cut from 532 ct rough from the Pamirs.",
+      "activity": "unknown",
+      "reputation": "Historic source of \"balas rubies\"",
+      "cite": "gia-localities-2010, gemdat-spinel, malsy-2010, gia-quality"
+    },
+    {
+      "origin": "sri-lanka",
+      "country": "Sri Lanka",
+      "region": "Sabaragamuwa and others",
+      "locality": "Ratnapura, Balangoda, Elahera",
+      "produces": "Spinel of many colors from the gem gravels, including blue.",
+      "activity": "unknown",
+      "reputation": null,
+      "cite": "gia-localities-2010, gemdat-spinel, gia-description, gia-blue-vietnam-2015"
+    },
+    {
+      "origin": "vietnam",
+      "country": "Vietnam",
+      "region": "Yen Bai Province",
+      "locality": "Luc Yen district, including An Phu",
+      "produces": "Pink, red, orange and purple spinel, and vivid cobalt blue in mostly small sizes. Found at the end of the 1980s.",
+      "activity": "active",
+      "reputation": "Leading source of vivid cobalt blue spinel",
+      "cite": "gia-blue-vietnam-2015, gia-localities-2010, gemdat-spinel, malsy-2010, gemsworld-2025"
+    },
+    {
+      "origin": "tanzania",
+      "country": "Tanzania",
+      "region": "Morogoro",
+      "locality": "Mahenge, including Ipanko",
+      "produces": "Hot pink, red and orangy red spinel from marble. In 2007 four very large crystals were found, the largest about 52 kg. A darker, cobalt-bearing blue was found in 2022.",
+      "activity": "active",
+      "reputation": "Main modern source of vivid pink and red spinel",
+      "cite": "gia-localities-2010, gemdat-spinel, lotus-tanzania-2007, jck-2026, gemsworld-2025"
+    },
+    {
+      "country": "Tanzania",
+      "region": "Ruvuma",
+      "locality": "Tunduru",
+      "produces": "Spinel from alluvial gem gravels.",
+      "activity": "unknown",
+      "reputation": null,
+      "cite": "gia-localities-2010, gemdat-spinel"
+    },
+    {
+      "origin": "madagascar",
+      "country": "Madagascar",
+      "region": "Ihorombe",
+      "locality": "Ilakaka",
+      "produces": "Spinel from the Ilakaka gem gravels.",
+      "activity": "unknown",
+      "reputation": null,
+      "cite": "gia-localities-2010, gemdat-spinel"
+    },
+    {
+      "origin": "afghanistan",
+      "country": "Afghanistan",
+      "region": "Kabul Province",
+      "locality": "Jegdalek",
+      "produces": "Spinel in the Jegdalek ruby marble. GIA's 2010 list includes Afghan spinel without naming a place. Afghanistan's Badakhshan is linked with the historic balas rubies.",
+      "activity": "unknown",
+      "reputation": null,
+      "cite": "gemdat-spinel, gia-localities-2010, gia-lore, malsy-2010"
+    }
+  ],
+  "priceFactors": "Color sets the price first. Red is the most valued, then fine cobalt blue, then vivid hot pink and orange. Lavender, gray and grayish blue cost much less. Clarity comes next: eye-clean stones are worth clearly more than visibly included ones. Size matters a great deal, because fine red, pink and blue become scarce above 5 carats, and price per carat rises steeply with size. Untreated stones are the norm, and fine stones are usually sold with a laboratory report stating no heating. Origin can add a premium: IGS notes that fine spinel from Myanmar commands premium prices.\n\nSpinel prices rose for several years. One dealer group reported in 2025 that prices across all colors have now leveled off after years of double-digit increases. Red spinel still sells for a small fraction of a ruby of the same look: GIA suggests about a tenth for a fine 5-carat stone.\n\nSome results are not in the table because they come from a single source, from large or record stones, or from jewelry, where the price includes the mount:\n\n- Loose Tanzanian stones over 10 carats at auction: 25.77 ct at about $2,040 per carat (2018) and an unheated 23.91 ct at about $4,190 per carat (2020). A trade blog reports an 18.17 ct Mahenge red spinel sold at the same house in 2022 for about $34,700 per carat. These figures are too far apart to make a range.\n- A loose 4.14 ct Burmese red with a laboratory report sold for about $5,430 per carat in 2016.\n- In 2007, fine Mahenge red was reported changing hands at more than $10,000 per carat in Tanzania.\n- One cutter estimated top red spinel at $15,000–20,000 per carat today, against about $100 per carat thirty-five years ago.\n- Record sales, not a market range: the 50.13 ct Hope Spinel brooch sold for about $30,000 per carat in 2015, and a pair of Tanzanian reddish pink spinel earrings (22.42 and 21.87 ct) sold for $2.23 million in 2024. Price includes the mount.\n- Price includes the mount: a 4.37 ct Burmese red spinel ring sold for £52,750 in 2021.\n- Cobalt blue: dealers describe large cobalt spinel as commanding very high prices, but we found no reliable public per-carat figures. Not well documented.\n- Pakistani spinel: no public price data.",
+  "prices": [
+    {
+      "type": "Red to purplish red",
+      "origin": "Myanmar",
+      "tier": "good",
+      "sizeBand": "any",
+      "treatment": "untreated",
+      "low": 250,
+      "high": 1500,
+      "currency": "USD",
+      "unit": "carat",
+      "market": "retail",
+      "asOf": "2026-11-01T00:00:00.000Z",
+      "confidence": "low",
+      "note": "Loose stones of about 2 to 9 ct sold at auction 2018–2025 with no-heat reports, with buyer's premium. One auction house; IGS gives $500 per carat as an example of a lower-market spinel.",
+      "cite": "bonhams-2018, bonhams-2020, bonhams-2021, bonhams-hk-2025, igs-buying"
+    },
+    {
+      "type": "Fine pink",
+      "origin": "Any (incl. Mahenge, Tanzania)",
+      "tier": "fine",
+      "sizeBand": "5-10",
+      "treatment": "either",
+      "low": 4500,
+      "high": 20000,
+      "currency": "USD",
+      "unit": "carat",
+      "market": "wholesale",
+      "asOf": "2026-11-01T00:00:00.000Z",
+      "confidence": "low",
+      "note": "A 2026 price-guide figure for fine 5–10 ct pink spinel of any origin ($4,500, market level not stated), a dealer's 2026 sale of an 8.18 ct vivid pink Mahenge stone near $9,000/ct, and a dealer's \"up to $20,000\" for top-quality pink. Dealer and guide figures, not auction results.",
+      "cite": "jck-2026, gemsworld-2025"
+    }
+  ],
+  "treatmentsIntro": "Most spinel is not treated. GIA notes that most spinels seen by laboratories are untreated, and that heated stones turn up only on rare occasions. Oiling of surface-reaching cracks is the most common treatment, and glass filling has been found. Heating, when done, aims to clean up and deepen pink to red stones, and laboratories can usually detect it with photoluminescence. BALTORO states the treatment of every stone: heated, untreated, or not known.",
+  "treatments": [
+    {
+      "treatment": "Heating",
+      "prevalence": "rare",
+      "stability": "Stable under normal wear",
+      "detection": "Laboratories: a shifted, broadened chromium peak in photoluminescence, and altered inclusions. Not visible with a loupe in clean stones.",
+      "valueEffect": "Must be disclosed; fine stones are usually sold with a no-heat report",
+      "care": "Avoid high heat",
+      "cite": "gia-lowtemp-2021, gia-heated-2026, gia-microworld-2026, grs-2015, gia-care"
+    },
+    {
+      "treatment": "Oiling and fracture filling (including glass)",
+      "prevalence": "rare",
+      "stability": "Fillers can change over time",
+      "detection": "A gemologist with magnification; laboratories identify the filler",
+      "valueEffect": "Lowers value; must be disclosed",
+      "care": "Clean only with warm soapy water or a damp cloth",
+      "cite": "gia-microworld-2026, gia-care, gia-heated-2026, igs-expensive"
+    },
+    {
+      "treatment": "Cobalt diffusion (with heat)",
+      "prevalence": "rare",
+      "stability": "Color sits in a thin surface layer; recutting can remove it",
+      "detection": "Laboratories: a blue rim following the facets, and chemistry. One documented case (GRS, 2015).",
+      "valueEffect": "Not accepted as natural cobalt spinel",
+      "care": "Do not recut or repolish",
+      "cite": "grs-2015"
+    }
+  ],
+  "imitations": [
+    {
+      "name": "Synthetic spinel",
+      "kind": "synthetic",
+      "howToTell": "Made by flame fusion since the early 1900s, and also grown by flux. It comes in many colors, including cobalt blue, and is widely used to imitate other gems. Laboratories separate it by inclusions, fluorescence and photoluminescence.",
+      "cite": "malsy-2010, gemdat-spinel, gia-lore, gia-heated-2026"
+    },
+    {
+      "name": "Ruby",
+      "kind": "lookalike",
+      "howToTell": "Ruby is doubly refractive and shows two shades of red with a dichroscope; spinel shows one. A refractometer and specific gravity separate them. Many historic \"rubies\" are spinels.",
+      "cite": "gia-description, gia-spinel, gia-lore, gemdat-spinel"
+    },
+    {
+      "name": "Assembled stones (triplets)",
+      "kind": "simulant",
+      "howToTell": "Spinel triplets with a colored layer have been used to imitate emerald, ruby and tanzanite. Look at the girdle for a join line; unstable dyes can fade.",
+      "cite": "gemdat-spinel"
+    },
+    {
+      "name": "Cobalt-diffused spinel",
+      "kind": "simulant",
+      "howToTell": "Pale natural spinel given a blue surface layer by heat and cobalt. Seen in immersion, the blue follows the outline of the cut stone. A laboratory confirms it.",
+      "cite": "grs-2015"
+    }
+  ],
+  "quality": "## Color\n\nJudge color first. Look for strong, pure color without brown or gray. In red, the best is pure red to slightly purplish red of medium to medium-dark tone. In blue, look for intense violet-blue to pure blue that is neither too dark nor too light. Because spinel shows the same color from every side, a well-cut stone shows its color evenly across the face.\n\n## Clarity\n\nMany spinels are eye-clean, and eye-clean stones are worth clearly more than stones with visible inclusions. Small octahedral \"negative crystals\" and tiny crystals of other minerals are typical of natural spinel and help laboratories confirm it.\n\n## Cut\n\nOvals and cushions are the most common shapes. Fine rough is often cut to odd sizes to save weight, so expect non-standard measurements in fine stones. Commercial stones are more often cut to standard sizes such as 6×4 mm and 7×5 mm.\n\n## Size\n\nFine red, pink and blue become scarce above 5 carats, and the price per carat rises sharply. Matched pairs and sets of large, fine stones are very rare.\n\n## Questions to ask\n\n- Is the stone heated or filled? Most spinel is untreated, but ask for a report on any important stone.\n- Is the stone natural? Synthetic spinel is common, especially in blue.\n- For cobalt blue, has a laboratory confirmed the cobalt and ruled out diffusion?\n- If origin matters to you (Burma, Mahenge, Hunza), is it stated on a laboratory report?",
+  "qualityCite": "gia-quality, gia-description, malsy-2010, gia-heated-2026, grs-2015, igs-expensive",
+  "care": "Spinel is 8 on the Mohs scale and has good toughness, so it suits every kind of jewelry, including rings worn every day.\n\n- Warm soapy water and a soft brush are always safe.\n- Ultrasonic and steam cleaners are usually safe, but not for stones with fractures or other inclusions that reach the surface.\n- Clean filled stones only with warm soapy water or a damp cloth.\n- Avoid high heat. Strong heat can fade some colors, so ask the jeweler to protect or remove the stone before torch work.\n- Spinel is stable to light and to household chemicals.",
+  "careCite": "gia-care, gemdat-spinel",
+  "folklore": "The name may come from the Latin spinella, \"little thorn\", or from a Greek word for spark. In the Middle Ages, red gems were grouped together, and the name \"balas\" came from Badakhshan, whose mines sent red and pink spinel along the trade routes. Kings and emperors prized large balas rubies, and they often changed hands as spoils of war. These are stories from history, not properties of the stone.\n\n## Famous stones\n\n- **The Black Prince's Ruby.** A large red spinel of about 170 carats at the front of Britain's Imperial State Crown. It first appears in fourteenth-century Spanish records, and Edward, Prince of Wales, received it in 1367. It was probably mined in the mountains of Afghanistan.\n- **The Timur Ruby.** A polished red spinel of more than 350 carats in Britain's Royal Collection, carved with Persian inscriptions naming earlier owners, including Mughal emperors. It was recognized as spinel in 1851 and set in a necklace in 1853. Its link to the conqueror Timur is now doubted.\n- **The Noor Jahan spinel.** A spinel at the Field Museum in Chicago is inscribed \"noor jahan\", which GIA translates as \"light of the universe\".\n- **The Hope Spinel.** A 50.13 ct spinel set in a 19th-century brooch, sold at auction in 2015 for a record price per carat for spinel. Bonhams said the SSEF laboratory confirmed it came from the ancient mines.",
+  "folkloreCite": "gia-lore, gia-spinel, malsy-2010, wikipedia-black-prince, wikipedia-timur, natjeweler-hope-2016",
+  "faq": [
+    {
+      "question": "Is spinel a ruby?",
+      "answer": "No. Spinel and ruby are different minerals, though they can look alike and often grow in the same marble. They were separated only in 1783. Many famous historic \"rubies\", including the Black Prince's Ruby, are red spinels.",
+      "cite": "gia-spinel, gia-lore, wikipedia-black-prince"
+    },
+    {
+      "question": "Is spinel treated?",
+      "answer": "Usually not. Most spinel is untreated. Some stones are oiled or filled, and heated stones appear occasionally. Laboratories can usually detect heating, so ask for a report on any important stone.",
+      "cite": "gia-microworld-2026, gia-lowtemp-2021, gia-heated-2026"
+    },
+    {
+      "question": "Is spinel expensive?",
+      "answer": "It depends on the color. Lavender, gray and pale pink are affordable. Fine red, hot pink and cobalt blue cost thousands of dollars per carat, and large top stones much more. Red spinel still costs far less than a ruby of the same look.",
+      "cite": "gia-quality, igs-buying, jck-2026, gemsworld-2025, bonhams-2020, ngc-2022"
+    },
+    {
+      "question": "Can I wear spinel every day?",
+      "answer": "Yes. It is 8 on the Mohs scale with good toughness. Keep it away from high heat, which can change some colors.",
+      "cite": "gia-care"
+    },
+    {
+      "question": "What makes cobalt spinel special?",
+      "answer": "Traces of cobalt give a vivid blue that iron alone cannot. Fine cobalt blue is rare, mostly small, and has come mainly from Luc Yen in Vietnam. A laboratory confirms the cobalt and rules out synthetics and diffusion.",
+      "cite": "gia-blue-vietnam-2015, gia-description, grs-2015"
+    },
+    {
+      "question": "Is spinel found in Pakistan?",
+      "answer": "Yes. Red, pink, plum, violet and blue spinel occur in the ruby-bearing marble of the Hunza Valley and the nearby Ganish area in Gilgit-Baltistan. Most is small, but some crystals reach 5 cm.",
+      "cite": "gia-gubelin-1982, gsp-1974, gia-localities-2010, gemdat-spinel"
+    },
+    {
+      "question": "Which birthstone is spinel?",
+      "answer": "GIA lists spinel as a birthstone for August, together with peridot and sardonyx.",
+      "cite": "gia-spinel"
+    }
+  ],
+  "sources": [
+    {
+      "key": "gia-spinel",
+      "title": "Spinel (Gem Encyclopedia)",
+      "publisher": "GIA",
+      "url": "https://www.gia.edu/spinel",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gia-description",
+      "title": "Spinel Description",
+      "publisher": "GIA",
+      "url": "https://www.gia.edu/spinel-description",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gia-quality",
+      "title": "Spinel Quality Factors",
+      "publisher": "GIA",
+      "url": "https://www.gia.edu/spinel-quality-factor",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gia-lore",
+      "title": "Spinel History and Lore",
+      "publisher": "GIA",
+      "url": "https://www.gia.edu/spinel-history-lore",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gia-care",
+      "title": "Spinel Care and Cleaning Guide",
+      "publisher": "GIA",
+      "url": "https://www.gia.edu/spinel-care-cleaning",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gia-localities-2010",
+      "title": "Diamond and colored stone localities active 2000–2010 (data depository)",
+      "publisher": "GIA, Gems & Gemology",
+      "published": "Fall 2010",
+      "url": "https://www.gia.edu/doc/Fall-2010-Gems-Gemology-Diamond-Colored-Stone-Localities.pdf",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gia-gubelin-1982",
+      "title": "Gemstones of Pakistan: Emerald, Ruby, and Spinel (E. J. Gübelin)",
+      "publisher": "GIA, Gems & Gemology",
+      "published": "Fall 1982",
+      "url": "https://www.gia.edu/doc/Fall-1982-Gems-Gemology-Pakistan-Emerald-Ruby-Spinel.pdf",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gia-collection-33506",
+      "title": "Spinel, Hunza Valley (Gübelin Collection no. 33506)",
+      "publisher": "GIA Gem Database",
+      "url": "https://www.gia.edu/doc/spinel-33506.pdf",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gia-blue-vietnam-2015",
+      "title": "Blue spinel from the Luc Yen district of Vietnam (Chauviré et al.)",
+      "publisher": "GIA, Gems & Gemology",
+      "published": "Spring 2015",
+      "url": "https://www.gia.edu/gems-gemology/spring-2015-blue-spinel-luc-yen-district-vietnam",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gia-lowtemp-2021",
+      "title": "Spectroscopic characteristics of low-temperature heated blue to violet spinel (Soonthorntantikul et al.)",
+      "publisher": "GIA, Gems & Gemology",
+      "published": "Fall 2021",
+      "url": "https://www.gia.edu/gems-gemology/fall-2021-gemnews-spectroscopic-low-temp-heated-spinel",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gia-heated-2026",
+      "title": "Heat-treated red spinel (T. W. Lai and A. Cooper)",
+      "publisher": "GIA, Gems & Gemology",
+      "published": "Summer 2026",
+      "url": "https://www.gia.edu/gems-gemology/summer-2026-lab-notes-heat-treated-spinel",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gia-microworld-2026",
+      "title": "Evidence of heat treatment in spinel (E. B. Hughes)",
+      "publisher": "GIA, Gems & Gemology",
+      "published": "Spring 2026",
+      "url": "https://www.gia.edu/gems-gemology/spring-2026-microworld-evidence-of-heat-treatment-in-spinel",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gsp-1974",
+      "title": "Hunza spinel (ruby spinel) deposits, Hunza State, Gilgit Agency, Pakistan (Information Release No. 77)",
+      "publisher": "Geological Survey of Pakistan",
+      "published": "Field study October 1972; scanned report",
+      "url": "https://gsp.gov.pk/wp-content/uploads/2026/02/Hunza-Spinal-Ruby-Spinal-deposits-Hunza-state-Gilgit-Agency-Pakistan.pdf",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gemdat-spinel",
+      "title": "Spinel",
+      "publisher": "Gemdat.org",
+      "url": "https://www.gemdat.org/gem-3729.html",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gemdat-upper-hunza",
+      "title": "Upper Hunza Valley, Hunza District, Gilgit-Baltistan, Pakistan",
+      "publisher": "Gemdat.org",
+      "url": "https://www.gemdat.org/loc-8339.html",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "malsy-2010",
+      "title": "Distinction of gem spinels from the Himalayan mountain belt (A. Malsy and L. Klemm)",
+      "publisher": "CHIMIA (Gübelin Gem Lab authors)",
+      "published": "2010",
+      "url": "https://chimia.ch/chimia/article/download/2010_741/4201/14886",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "grs-2015",
+      "title": "GRS Alert: New spinel treatment discovered involving heat and cobalt-diffusion",
+      "publisher": "GRS GemResearch Swisslab",
+      "published": "May 2015",
+      "url": "https://www.gemresearch.ch/news/2015/05/22/grs-alert-new-spinel-treatment-discovered-involving-heat-and-cobalt-diffusion",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "lotus-tanzania-2007",
+      "title": "Downtown: gem hunting in Tanzania (R. W. Hughes and V. Pardieu)",
+      "publisher": "Lotus Gemology",
+      "published": "October 2007",
+      "url": "https://www.lotusgemology.com/resources/articles/147-downtown-gem-hunting-in-tanzania",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "igs-expensive",
+      "title": "Is Spinel Expensive?",
+      "publisher": "International Gem Society",
+      "published": "Updated October 2025",
+      "url": "https://www.gemsociety.org/article/is-spinel-expensive/",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "igs-buying",
+      "title": "Spinel Buying Guide",
+      "publisher": "International Gem Society",
+      "published": "Updated June 2025",
+      "url": "https://www.gemsociety.org/article/spinel-buying-guide/",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "jck-2026",
+      "title": "Are Tanzania's Mahenge pink spinels finally reaching America's jewelers? (S. Cooley)",
+      "publisher": "JCK",
+      "published": "August 2026",
+      "url": "https://www.jckonline.com/editorial-article/tanzanian-mahenge-pink-spinel/",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gemsworld-2025",
+      "title": "GemsWorld 2025: spinel (dealer interviews)",
+      "publisher": "JNA (Jewellery News Asia)",
+      "published": "2025",
+      "url": "https://news.jewellerynet.com/uploads/ebook/Supplement/GEMSWORLDS-2025/46",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "natjeweler-hope-2016",
+      "title": "The Hope raises the auction bar for spinel (M. Graff)",
+      "publisher": "National Jeweler",
+      "published": "March 2016",
+      "url": "https://www.nationaljeweler.com/articles/8058-the-hope-raises-the-auction-bar-for-spinel",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "ngc-2022",
+      "title": "18.17 Mahenge Tanzania red spinel sold $630,375",
+      "publisher": "Precious Gemstones (NGC blog)",
+      "published": "May 2022",
+      "url": "https://preciousgemstones.com/blog/1817-mahenge-tanzania-red-spinel-sold-630375-or-almost-35000-carat",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "bonhams-2016",
+      "title": "Lot 243, sale 23475 (Los Angeles)",
+      "publisher": "Bonhams",
+      "published": "December 2016",
+      "url": "https://www.bonhams.com/auction/23475/lot/243/very-fine-classic-red-spinel",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "bonhams-2018",
+      "title": "Lots 4298 and 4306, sale 24619 (Los Angeles)",
+      "publisher": "Bonhams",
+      "published": "May 2018",
+      "url": "https://www.bonhams.com/auction/24619/lot/4298/purplish-red-spinel",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "bonhams-2020",
+      "title": "Lots 1335 and 1337, sale 26150, and lot 380, sale 26081 (Los Angeles)",
+      "publisher": "Bonhams",
+      "published": "August and October 2020",
+      "url": "https://www.bonhams.com/auction/26150/lot/1335/red-spinel",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "bonhams-2021",
+      "title": "Lot 4163, sale 27119, and lot 2092, sale 26880 (Los Angeles)",
+      "publisher": "Bonhams",
+      "published": "July and December 2021",
+      "url": "https://www.bonhams.com/auction/27119/lot/4163/rich-red-spinel",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "bonhams-london-2021",
+      "title": "Spinel and diamond ring, lot 119, sale 26788 (London)",
+      "publisher": "Bonhams",
+      "published": "September 2021",
+      "url": "https://www.bonhams.com/auction/26788/lot/119/spinel-and-diamond-ring",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "bonhams-hk-2025",
+      "title": "Unmounted deep red spinel, lot 532, sale 31143 (Hong Kong)",
+      "publisher": "Bonhams",
+      "published": "March–April 2025",
+      "url": "https://bonhams.com/auction/31143/lot/532/unmounted-deep-red-spinel",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "wikipedia-black-prince",
+      "title": "Black Prince's Ruby",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Black_Prince%27s_Ruby",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "wikipedia-timur",
+      "title": "Timur Ruby",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Timur_Ruby",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    }
+  ],
+  "origins": [
+    {
+      "slug": "myanmar",
+      "name": "Myanmar",
+      "kind": "country",
+      "lat": 22,
+      "lng": 98,
+      "aliases": [
+        "Burma"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Geography_of_Myanmar"
+      ]
+    },
+    {
+      "slug": "mogok",
+      "name": "Mogok",
+      "kind": "region",
+      "parent": "myanmar",
+      "lat": 22.9,
+      "lng": 96.5,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mogok"
+      ]
+    },
+    {
+      "slug": "tajikistan",
+      "name": "Tajikistan",
+      "kind": "country",
+      "lat": 39,
+      "lng": 71,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Geography_of_Tajikistan"
+      ]
+    },
+    {
+      "slug": "sri-lanka",
+      "name": "Sri Lanka",
+      "kind": "country",
+      "lat": 7,
+      "lng": 81,
+      "aliases": [
+        "Ceylon"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Geography_of_Sri_Lanka"
+      ]
+    },
+    {
+      "slug": "vietnam",
+      "name": "Vietnam",
+      "kind": "country",
+      "lat": 16,
+      "lng": 108,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Geography_of_Vietnam"
+      ]
+    },
+    {
+      "slug": "tanzania",
+      "name": "Tanzania",
+      "kind": "country",
+      "lat": -6,
+      "lng": 35,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Geography_of_Tanzania"
+      ]
+    },
+    {
+      "slug": "madagascar",
+      "name": "Madagascar",
+      "kind": "country",
+      "lat": -20,
+      "lng": 47,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Geography_of_Madagascar"
+      ]
+    },
+    {
+      "slug": "afghanistan",
+      "name": "Afghanistan",
+      "kind": "country",
+      "lat": 33,
+      "lng": 65,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Geography_of_Afghanistan"
+      ]
+    }
+  ]
+}
