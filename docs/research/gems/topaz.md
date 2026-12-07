@@ -433,3 +433,7 @@ Others (GIA 2010 + GIA November page)
 9. **Gem-A, SSEF, Gübelin Gem Lab, GRS, Lotus**: no topaz pages found or opened.
 10. **Utah Geological Survey and Smithsonian pages**: blocked (403). Utah rests on IGS, Gemdat and Wikipedia.
 11. **December birthstone**: GIA's two pages disagree, and there is no third authoritative source.
+
+## Lead's check (6 November 2026)
+
+Re-opened GIA G&G Fall 1986 (Gübelin, Graziani, Kazmi: Katlang pink topaz, chromium, crystals to 3 cm, more than 70,000 ct reported), Katerina Perez 2023 (US$200–2,000/ct by color), Pala/Hughes (prices from a 1984 book, undated) and Bonhams lot 1224 (8.61 ct pink, US$16,250 with premium, May 2016) — confirmed. The Imperial row no longer cites the 2022 ring lot or the 2010 mixed rough-and-cut lot: jewelry and mixed lots cannot give a per-carat price.
