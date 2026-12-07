@@ -1,0 +1,795 @@
+{
+  "gem": "sapphire",
+  "title": "Sapphire",
+  "summary": "Sapphire is corundum in every color except red. Blue is the classic color, but pink, yellow, orange, purple, green, colorless and the pinkish orange padparadscha are all sapphire too. It is the hardest natural gem after diamond, and most stones on the market are heated. Sapphire has been reported from the Hunza Valley in Gilgit-Baltistan and from the Batakundi area in northern Pakistan.",
+  "glance": {
+    "family": "Corundum",
+    "colorRange": "Every color but red: blue, pink, yellow, orange, purple, green, colorless, black, and color-change stones",
+    "hardness": "9",
+    "birthstone": "September",
+    "anniversary": "5th and 45th",
+    "mainOrigins": "Sri Lanka, Myanmar, Madagascar, Tanzania, Australia, Thailand and Cambodia, Montana (USA), Nigeria; historically Kashmir",
+    "priceOverview": "Commercial stones are affordable. Fine unheated blue and padparadscha cost thousands of dollars per carat, and the rarest stones far more.",
+    "durability": "Excellent for daily wear. Very hard, tough and without cleavage, so it suits rings. Glass-filled and some diffused stones need more care.",
+    "pakistan": "yes",
+    "pakistanNote": "Blue, pink and purple corundum in the marbles of the Hunza Valley (Gilgit-Baltistan), and pink to purple sapphire from the Batakundi area.",
+    "cite": "gia-sapphire, gia-description, gia-care, gia-gubelin-1982, gia-localities-2010, gemdat-sapphire, gia-batakundi-2009, guild-azad-kashmir-2023"
+  },
+  "about": "Sapphire is corundum, a crystal of aluminum oxide. Pure corundum is colorless. Tiny amounts of other elements color it, and only a few hundredths of a percent are needed. Red corundum is ruby. Corundum of every other color is sapphire, and when a gemologist says \"sapphire\" alone, the stone is blue. Other colors carry their color in the name: pink sapphire, yellow sapphire, and so on.\n\nCorundum forms only where there is little silicon, which is common in rocks, so gem corundum is relatively uncommon. It grows in two broad settings. Laboratories group sapphires into two broad types: those formed in metamorphic rocks such as marble and gneiss, as in Kashmir and northern Pakistan, and iron-rich stones linked with basalt. Many deposits are gravels, such as Ilakaka in Madagascar and the gem gravels of Sri Lanka.\n\n## Where the color comes from\n\nBlue comes from iron and titanium together. More iron gives a darker blue. Chromium gives pink, the same element that makes ruby red. Gemdat links yellow and green tones to small amounts of iron, and vanadium with violet, with color change and, together with iron, with orange.\n\n## Hardness and silk\n\nSapphire is 9 on the Mohs scale. It has no cleavage and good toughness, so it wears well in rings. Many sapphires contain fine needles of rutile, called silk. A little silk softens the color and gives the velvety look prized in some blue stones. Oriented silk cut as a dome gives a six-rayed star.\n\n## Sapphire and Pakistan\n\nNorthern Pakistan has two documented sapphire areas. In the Hunza Valley of Gilgit-Baltistan, corundum grows in white marble beds within gneiss and mica schist. A 1982 Gems & Gemology study recorded crystals from pale to deep blue and from pink to ruby red, with ruby more common than blue or violet. GIA's 2000–2010 locality survey lists sapphire at Ganesh in the Hunza Valley and at Batwash Gah in the Astore Valley. Gemdat lists sapphire at Ahmadabad and Aliabad in Nagar district.\n\nThe second area is around Batakundi, in the Kaghan Valley. Sources name the region differently. GIA's 2010 table lists Batakundi under the North-West Frontier Province (the name it used then). GIA's 2009 study describes the area as lying between Pakistan-administered Kashmir (Azad Kashmir) and the Northern Areas (the names it used then). A 2023 note from GUILD Gem Laboratories uses a similar description. The stones studied are mostly pink to purple, sometimes blue. Local traders sell them as \"Kashmir\" sapphire, but they differ from the classic Kashmir sapphire of Padar, and laboratories treat them as a separate source.",
+  "colorNotes": "Color sets most of a sapphire's value. GIA names velvety blue to violetish blue, in medium to medium-dark tones with strong to vivid saturation, as the most valued blue. Gray, very light or very dark stones are worth less. For fancy colors, more intense and more even color is worth more.\n\nSapphire is strongly pleochroic: it shows different colors in different directions. Cutters orient the stone around this and around color zoning to get the best face-up color.\n\n## \"Royal blue\" and \"cornflower\"\n\nThese are trade and laboratory color terms, not scientific grades, and laboratories do not use them in the same way. Gübelin Gem Lab and SSEF agreed in 2015 on shared criteria for \"royal blue\": an intense, saturated, even blue, pure or with a very slight purplish tint, with no treatment of any kind, including heating. Other laboratories may use their own criteria or no such names, and GIA's quality guidance uses neither term. \"Cornflower\" describes a softer, lighter blue linked with the classic Kashmir look; Gemdat uses it to describe Kashmir stones, but we found no published laboratory definition. Gübelin states that no universally accepted criteria exist for these terms. Read them as one laboratory's opinion, and check which laboratory issued the report.\n\n## Origin names\n\n\"Kashmir\", \"Burma\" and \"Ceylon\" are origin names, and stones with a Kashmir or Burma origin report often sell for more than similar stones from elsewhere. Origin is an expert opinion from an advanced laboratory, not a certainty. In 2017 SSEF warned that some sapphires from a new Madagascar deposit look \"Kashmir-like\" and might be sold with false Kashmir claims.",
+  "aboutCite": "gia-description, gia-sapphire, gia-quality, gia-lore, gia-care, gemdat-sapphire, igs-info, gia-gubelin-1982, gia-localities-2010, gia-batakundi-2009, guild-azad-kashmir-2023, gubelin-colour-terms, natjeweler-ssef-gubelin-2016, gemdat-padar, jb-ssef-bemainty-2017",
+  "properties": {
+    "formula": "Al2O3 (corundum), with traces of Fe, Ti, Cr, V",
+    "crystalSystem": "Trigonal; barrel-shaped and pyramidal crystals",
+    "hardness": "9",
+    "toughness": "Excellent; no cleavage, but parting is frequent",
+    "refractiveIndex": "1.757–1.788 (references differ; GIA gives 1.762–1.770)",
+    "birefringence": "0.008–0.010",
+    "specificGravity": "3.95–4.10 (GIA gives 4.00)",
+    "luster": "Vitreous to subadamantine",
+    "cleavage": "None; parting common",
+    "fracture": "Conchoidal to uneven",
+    "pleochroism": "Distinct to strong; blue stones show violetish blue and greenish blue",
+    "fluorescence": "Varies with color and origin: pink and orange stones may glow orangy red to orange; some heated blue stones show chalky blue-green",
+    "phenomena": "Star (six rays, rarely twelve); color change; cat's-eye",
+    "cite": "gia-sapphire, gemdat-sapphire, igs-info, gia-care, gia-quality"
+  },
+  "types": [
+    {
+      "name": "Blue sapphire",
+      "gemType": "blue-sapphire",
+      "description": "Blue is the color most people mean by sapphire. Its color comes from iron and titanium together; more iron makes the blue darker. Hues run from greenish blue through pure blue to violetish blue. GIA names velvety blue to violetish blue, medium to medium-dark in tone and strong to vivid in saturation, as the most valued.\n\nThe classic sources are Kashmir, Myanmar and Sri Lanka. Kashmir sapphire, found around 1881 near Soomjam in the Padar district of Jammu and Kashmir, was mined mainly until about 1887. Its fine, slightly hazy velvety look made it the benchmark for blue. Myanmar (Mogok) and Sri Lanka are the other classic sources. Madagascar has been a major source since the Ilakaka find of 1998, and Tanzania and Australia also produce blue.\n\nMost blue sapphire is heated. Heating can turn pale, milky \"geuda\" stones from Sri Lanka into an even blue, and it can dissolve silk. A laboratory report saying \"no indications of heating\" adds value. Laboratory terms such as \"royal blue\" and \"cornflower\" are not shared standards: Gübelin and SSEF apply \"royal blue\" only to untreated stones of intense, even blue, while other laboratories use their own terms. Synthetic blue sapphire has been made since the early 1900s, and thin blue surface layers can be diffused into colorless stones, so a report from a known laboratory matters for any important stone.",
+      "colors": "Greenish blue to pure blue to violetish blue, light to very dark",
+      "tellApart": "Flame-fusion synthetics show curved growth lines and gas bubbles. Surface-diffused stones show color concentrated at facet edges when immersed in liquid. Doublets show a join line at the girdle.",
+      "rarity": "Commercial blue is common; fine, unheated blue is rare",
+      "cite": "gia-description, gia-quality, gia-kashmir-reading, gemdat-padar, gemdat-sapphire, gemdat-ilakaka, gia-treatment, gubelin-colour-terms, natjeweler-ssef-gubelin-2016, gia-kane-1990, gia-localities-2010, gia-verneuil-2022, wikipedia-verneuil"
+    },
+    {
+      "name": "Pink sapphire",
+      "gemType": "pink-sapphire",
+      "description": "Pink sapphire is colored by chromium, the element that makes ruby red. Pink stones show strong pleochroism, and many glow orangy red under ultraviolet light.\n\nMadagascar and East Africa have supplied much of the pink sapphire on the market since the 1990s. Sri Lanka and Myanmar are older sources. In Pakistan, the Hunza Valley marbles of Gilgit-Baltistan yield pink corundum alongside ruby, and the Batakundi area produces light pink to purplish pink stones, studied unheated by GIA in 2009.\n\nAs with other sapphires, heating is common. Ask for a report that states the treatment.",
+      "colors": "Light pink to hot pink, often with purple or orange",
+      "tellApart": "Separated from ruby by depth of red, a judgment made by the grading laboratory. A laboratory also confirms natural origin and treatment.",
+      "rarity": "Fairly available in small sizes; fine large stones uncommon",
+      "cite": "gia-description, gemdat-sapphire, gia-gubelin-1982, gia-batakundi-2009, gia-emmett-2003, gia-localities-2010"
+    },
+    {
+      "name": "Yellow sapphire",
+      "gemType": "yellow-sapphire",
+      "description": "Yellow sapphire ranges from pale lemon to deep golden yellow. Gemdat attributes the color to small amounts of iron. Sri Lanka is a traditional source, and East Africa and Madagascar added supply from the 1990s. Gemdat notes that iron-bearing pale stones can be heated to yellow. Since the early 2000s, beryllium diffusion has also been used to create or strengthen yellow and orange colors. IGS notes that irradiation can turn colorless sapphire yellow or orange, and GIA notes that some irradiated orange fades in light, so a stable color matters.",
+      "colors": "Pale yellow to deep golden yellow",
+      "tellApart": "A refractometer confirms corundum. A laboratory checks for beryllium diffusion and color stability.",
+      "rarity": "Common in light tones; deep, clean, unheated stones uncommon",
+      "cite": "gemdat-sapphire, gia-description, gia-emmett-2003, igs-info, gia-treatment"
+    },
+    {
+      "name": "Orange sapphire",
+      "gemType": "orange-sapphire",
+      "description": "Natural orange sapphire is uncommon. Gemdat links the color to iron and vanadium. Pure orange stones are not padparadscha: under the LMHC definition, padparadscha needs a mix of pink and orange in soft, pastel tones.\n\nOrange is the color most affected by beryllium diffusion. In the early 2000s, large numbers of orange and orangy pink stones reached the market after heating with beryllium at over 1800 °C. Standard tests catch many of these, but some need advanced chemical analysis. GIA also notes that some bright orange sapphire made by irradiating pale yellow stones fades in light. An orange sapphire of any value needs a report from a laboratory that tests for beryllium.",
+      "colors": "Yellowish orange to reddish orange",
+      "tellApart": "Laboratory testing for beryllium. Color concentrated near the surface or a color rim under magnification is a warning sign.",
+      "rarity": "Natural, untreated orange is uncommon",
+      "cite": "gemdat-sapphire, lmhc-is4, gia-emmett-2003, gia-treatment, lmhc-is2"
+    },
+    {
+      "name": "Purple sapphire",
+      "gemType": "purple-sapphire",
+      "description": "Purple and violet sapphires sit between pink and blue, and they often combine chromium with the iron and titanium of blue. Gemdat links violet with vanadium. The 1990s finds in East Africa and Madagascar brought more purple stones to market.\n\nPurple sapphire is the main color reported from the Batakundi area of northern Pakistan. GIA's 2009 study described unheated stones from light pink to purplish pink and pinkish purple, some with strong red color banding. GUILD's 2023 study described mostly purple to bluish violet stones, occasionally blue, usually 1 to 3 carats, with graphite, zircon and hematite inclusions. The Hunza Valley marbles also yield purple and violet corundum.",
+      "colors": "Pinkish purple, purple, violet to bluish violet",
+      "tellApart": "Separated from pink or blue sapphire by hue. GUILD reports graphite inclusions and alternating purple and blue bands in Batakundi-area stones.",
+      "rarity": "Uncommon in fine quality",
+      "cite": "gemdat-sapphire, gia-description, gia-batakundi-2009, guild-azad-kashmir-2023, gia-gubelin-1982"
+    },
+    {
+      "name": "Green sapphire",
+      "gemType": "green-sapphire",
+      "description": "Green sapphire is usually a muted, olive to bluish green. Gemdat links it to small amounts of iron. It is distinctly pleochroic, showing yellow-green and blue-green in different directions. Public data on its value is thin.",
+      "colors": "Yellowish green to bluish green, often muted",
+      "tellApart": "A refractometer or laboratory confirms corundum.",
+      "rarity": "Available; bright green is rare",
+      "cite": "gemdat-sapphire, gia-description"
+    },
+    {
+      "name": "White (colorless) sapphire",
+      "gemType": "white-sapphire",
+      "description": "Pure corundum is colorless, but GIA notes that colorless corundum is rare because most crystals hold some coloring elements. The trade calls it white sapphire. Gemdat lists colorless sapphire among the output of Ilakaka in Madagascar. Colorless sapphire has been used as the starting material for surface diffusion, which adds a thin blue layer.",
+      "colors": "Colorless, sometimes with a faint tint",
+      "tellApart": "A refractometer separates it from diamond and other colorless gems; a laboratory separates natural from synthetic.",
+      "rarity": "Truly colorless natural stones are rare",
+      "cite": "gia-description, gemdat-ilakaka, igs-info"
+    },
+    {
+      "name": "Padparadscha sapphire",
+      "gemType": "padparadscha-sapphire",
+      "description": "GIA calls padparadscha extremely rare and collectible. The name comes from the Sinhalese word for lotus flower, and at first it was used only for stones from Sri Lanka.\n\nThe Laboratory Manual Harmonisation Committee (LMHC), whose members include GIA, Gübelin, SSEF and four other laboratories, defines padparadscha as corundum from any origin with a subtle mixture of pinkish orange to orangey pink, in pastel tones and low to medium saturation, seen in standard daylight. The name is not used when the stone has any modifier other than pink or orange, uneven color seen face up, color from orange or yellow material in fissures, beryllium or other lattice diffusion, glass filling, irradiation, dyeing or coating. Heated and unheated stones both qualify. Since the 2025 version of the sheet, a color stability test is required; a stone that fades to pink is reported as pink or fancy sapphire instead.\n\nEven with a shared definition, laboratories apply the borders with judgment. GIA says the definition has long been debated, and Gübelin notes that differences between laboratories can be reduced but not removed. Gübelin names Madagascar, Tanzania and Vietnam as sources besides Sri Lanka. GIA's 2017 report on Bemainty, Madagascar, notes pinkish orange stones up to about 10 carats in the local market. Because beryllium-diffused stones of padparadscha-like color reached the market in the early 2000s, a current report from a major laboratory is essential.",
+      "colors": "Pinkish orange to orangey pink, pastel",
+      "tellApart": "Only a laboratory can apply the name with confidence: it checks the color range, the color stability and treatments such as beryllium diffusion.",
+      "rarity": "Very rare",
+      "cite": "lmhc-is4, gia-lore, gia-quality, gia-padparadscha-faq, gubelin-colour-terms, gia-bemainty-2017, gia-emmett-2003"
+    },
+    {
+      "name": "Star sapphire",
+      "gemType": "star-sapphire",
+      "description": "A star sapphire shows a six-rayed star on a domed cabochon. Light reflects from fine needles of rutile (silk) that lie in three directions in the crystal. Star sapphire can be blue, black, gray, pink, yellow or other colors, and twelve-rayed stars are rare. GIA judges stars by a sharp, centered star against well-saturated color, with just enough silk to form the star while keeping some transparency. The dome should be high enough to show the star from different angles. A 330 ct blue star, the Star of Asia, is in the Smithsonian's collection. A star can also be created in a thin surface layer by titanium diffusion, so important stars need a laboratory report.",
+      "colors": "Blue, gray, black, pink, yellow and others",
+      "tellApart": "A laboratory separates a natural star from a diffused surface star or a synthetic.",
+      "rarity": "Commercial stars are available; fine, transparent stars are rare",
+      "cite": "gia-description, gia-quality, gemdat-sapphire, gia-lore"
+    },
+    {
+      "name": "Color-change sapphire",
+      "gemType": "color-change-sapphire",
+      "description": "Some sapphires change color with the light. The most common change is from blue in daylight or fluorescent light to purple under incandescent light. Gemdat and IGS link the effect with vanadium and chromium. The LMHC defines color change as a different main hue in daylight-equivalent light (5500–6500 K) and incandescent light (2700–3600 K), and laboratories describe both colors on the report. GIA calls the strength of the change the most important value factor.",
+      "colors": "Blue to purple; grayish blue to violet",
+      "tellApart": "Check the change under two light sources. Alexandrite is a different mineral (chrysoberyl) with a green-to-red change.",
+      "rarity": "Uncommon",
+      "cite": "gia-description, gia-quality, gemdat-sapphire, igs-info, lmhc-is9"
+    },
+    {
+      "name": "Parti-colored sapphire",
+      "gemType": "parti-colored-sapphire",
+      "description": "Parti-colored sapphires show two or more colors in one stone, such as blue and yellow or green and yellow, usually in zones or bands. GIA lists them among fancy sapphires. Detailed public data on their sources and value is thin, so treat claims about origin and rarity with care.",
+      "colors": "Combinations of blue, yellow, green and others",
+      "tellApart": "Visible color zoning that follows the crystal growth.",
+      "rarity": "Not well documented",
+      "cite": "gia-description"
+    },
+    {
+      "name": "Black sapphire",
+      "gemType": "black-sapphire",
+      "description": "GIA notes that sapphire can be gray, black or brown. Black sapphire is opaque and often cut as cabochons. Some black stones show a star. GIA notes that black star sapphires are usually cut very flat because they tend to break along parallel planes. Gemdat lists black among sapphire colors. Public data on its value is thin.",
+      "colors": "Black to very dark gray or brown",
+      "tellApart": "A refractometer or laboratory confirms corundum.",
+      "rarity": "Not well documented",
+      "cite": "gia-sapphire, gia-quality, gemdat-sapphire"
+    }
+  ],
+  "localitiesIntro": "Sapphire comes from many countries. GIA's survey of gem localities active between 2000 and 2010 lists sapphire across Africa, Asia, Australia and the Americas. Sri Lanka, Myanmar and Kashmir are the classic sources of fine blue. Madagascar became a major producer after the 1998 discovery at Ilakaka, and a rush near Ambatondrazaka (Bemainty) from 2016 produced large, fine blue stones. Tanzania, Australia, Thailand, Cambodia, Nigeria and Montana in the United States are also sources.\n\nIn Pakistan, sapphire is recorded in the Hunza and Nagar marbles of Gilgit-Baltistan, the Astore Valley, and the Batakundi area of the upper Kaghan Valley. The published record for Pakistan is small: we found no production figures for any Pakistani sapphire locality.\n\nOrigin can change price, especially for Kashmir and Burma blue. Only an advanced laboratory can give an origin opinion, from inclusions and trace elements, and not always.",
+  "localities": [
+    {
+      "origin": "hunza",
+      "country": "Pakistan",
+      "region": "Gilgit-Baltistan",
+      "locality": "Hunza Valley (Ganesh, Karimabad area)",
+      "produces": "Corundum crystals in white marble, from pale to deep blue and from pink to ruby red, with purple and violet. Ruby is more common than blue. Many crystals are included and cut as cabochons or sold as specimens.",
+      "activity": "unknown",
+      "reputation": "Better known for ruby and spinel than for sapphire",
+      "cite": "gia-gubelin-1982, gia-localities-2010, gemdat-sapphire"
+    },
+    {
+      "origin": "nagar",
+      "country": "Pakistan",
+      "region": "Gilgit-Baltistan",
+      "locality": "Ahmadabad, Aliabad and Jatorkhan",
+      "produces": "Sapphire listed from the Aliabad marbles. Gübelin's 1982 study describes corundum-bearing marble near Altiabad (Aliabad).",
+      "activity": "unknown",
+      "reputation": null,
+      "cite": "gemdat-sapphire, gia-gubelin-1982"
+    },
+    {
+      "origin": "pakistan",
+      "country": "Pakistan",
+      "region": "Kaghan Valley (see note on naming)",
+      "locality": "Batakundi and Basil (Basi) area",
+      "produces": "Mostly pink, purplish pink and purple sapphire, sometimes blue, usually 1–3 carats, often sold unheated. Sources place the area in Khyber Pakhtunkhwa (GIA 2010) or on the border between Azad Kashmir and Gilgit-Baltistan (GIA 2009, GUILD 2023).",
+      "activity": "sporadic",
+      "reputation": "Sold locally as \"Kashmir\" sapphire, but distinct from the classic Kashmir (Padar) material",
+      "cite": "gia-batakundi-2009, gia-localities-2010, guild-azad-kashmir-2023"
+    },
+    {
+      "country": "Pakistan",
+      "region": "Gilgit-Baltistan",
+      "locality": "Astore Valley (Batwash Gah)",
+      "produces": "Listed as a sapphire locality. Detail is not well documented.",
+      "activity": "unknown",
+      "reputation": null,
+      "cite": "gia-localities-2010"
+    },
+    {
+      "country": "India",
+      "region": "Jammu and Kashmir",
+      "locality": "Padar (Kishtwar district), near Soomjam",
+      "produces": "Velvety, saturated blue sapphire from metamorphic rocks; discovered about 1881 and mined mainly until about 1887, with only occasional work since.",
+      "activity": "historic",
+      "reputation": "The traditional benchmark for blue sapphire",
+      "cite": "gia-kashmir-reading, gemdat-padar, gia-localities-2010"
+    },
+    {
+      "origin": "sri-lanka",
+      "country": "Sri Lanka",
+      "region": "Sabaragamuwa, Uva and other provinces",
+      "locality": "Ratnapura, Balangoda, Pelmadulla, Elahera, Okkampitiya and others",
+      "produces": "Blue and fancy sapphire, the original padparadscha, and star sapphire from gem gravels; milky \"geuda\" rough that is heated to blue.",
+      "activity": "active",
+      "reputation": "Classic source of blue and the original source of padparadscha",
+      "cite": "gia-localities-2010, gemdat-sapphire, gia-description, gia-lore, gia-kane-1990"
+    },
+    {
+      "origin": "myanmar",
+      "country": "Myanmar",
+      "region": "Mandalay, Shan and Kachin",
+      "locality": "Mogok, Thabeikkyin, Mong Hsu, Namyazeik",
+      "produces": "Fine blue sapphire from the Mogok tract, alongside ruby and spinel.",
+      "activity": "active",
+      "reputation": "Classic source of fine blue (\"Burma\" sapphire)",
+      "cite": "gia-localities-2010, gemdat-sapphire, gia-description"
+    },
+    {
+      "origin": "madagascar",
+      "country": "Madagascar",
+      "region": "Ihorombe and Alaotra-Mangoro, among others",
+      "locality": "Ilakaka–Sakaraha; Bemainty near Ambatondrazaka; Andranondambo",
+      "produces": "Blue, pink, yellow, purple, colorless and padparadscha sapphire. Ilakaka, found in 1998, is a very large gravel deposit. The Bemainty rush of 2016 produced large, fine blue stones, some \"Kashmir-like\".",
+      "activity": "active",
+      "reputation": "Major modern source of blue and fancy sapphire",
+      "cite": "gemdat-ilakaka, gemdat-sapphire, gia-localities-2010, gia-bemainty-2017, jb-ssef-bemainty-2017"
+    },
+    {
+      "origin": "tanzania",
+      "country": "Tanzania",
+      "region": "Ruvuma, Tanga, Morogoro",
+      "locality": "Songea, Tunduru, Umba Valley, Winza",
+      "produces": "Blue and fancy-colored sapphire.",
+      "activity": "active",
+      "reputation": null,
+      "cite": "gia-localities-2010, gemdat-sapphire, gia-description"
+    },
+    {
+      "origin": "australia",
+      "country": "Australia",
+      "region": "Queensland and New South Wales",
+      "locality": "Anakie and Rubyvale; New England (Glen Innes, Inverell)",
+      "produces": "Blue and fancy sapphire from alluvial and fossicking areas.",
+      "activity": "active",
+      "reputation": null,
+      "cite": "gia-localities-2010, gemdat-sapphire, gia-description"
+    },
+    {
+      "origin": "thailand",
+      "country": "Thailand",
+      "region": "Chanthaburi and Kanchanaburi",
+      "locality": "Bang Kha Cha, Bo Phloi",
+      "produces": "Sapphire from the Chanthaburi and Kanchanaburi fields.",
+      "activity": "sporadic",
+      "reputation": null,
+      "cite": "gia-localities-2010, gemdat-sapphire"
+    },
+    {
+      "origin": "cambodia",
+      "country": "Cambodia",
+      "region": "Pailin",
+      "locality": "Pailin",
+      "produces": "Sapphire from the Pailin field.",
+      "activity": "unknown",
+      "reputation": null,
+      "cite": "gia-localities-2010, gemdat-sapphire"
+    },
+    {
+      "origin": "nigeria",
+      "country": "Nigeria",
+      "region": "Kaduna, Bauchi, Taraba",
+      "locality": "Antang, Gidan Waya, Godogodo and others",
+      "produces": "Sapphire from several states.",
+      "activity": "unknown",
+      "reputation": null,
+      "cite": "gia-localities-2010, gemdat-sapphire"
+    },
+    {
+      "origin": "montana",
+      "country": "United States",
+      "region": "Montana",
+      "locality": "Yogo Gulch, Rock Creek, Dry Cottonwood Creek, Missouri River bars",
+      "produces": "Sapphire from Yogo Gulch, Rock Creek and placer bars along the Missouri River near Helena.",
+      "activity": "unknown",
+      "reputation": null,
+      "cite": "gia-localities-2010, gemdat-sapphire, gia-sapphire"
+    }
+  ],
+  "priceFactors": "Color drives sapphire prices more than anything else: a saturated, even color is worth far more than a gray, very light or very dark one. Clarity comes next, then cut and size. Most commercial blue sapphire weighs under 5 carats, and size has a much larger effect on price for fine stones than for commercial ones.\n\nTreatment matters a great deal. Heating is common and accepted, but a laboratory report stating \"no indications of heating\" adds a premium. Beryllium diffusion, titanium surface diffusion and glass filling lower value sharply and must be disclosed. Origin also matters: Kashmir and Burma origin reports carry a premium, and GIA has noted that the Kashmir name in particular raises market value over stones of similar look.\n\nPublic price data for loose sapphire is thin. Most public auction results are for mounted jewels, whose price includes diamonds, metal and maker, so they cannot give a price per carat. The table therefore has one row only. Context, not market ranges:\n\n- **Record sales (record prices, not a market range; most are mounted jewels, so the price includes the mount).** The Regent Kashmir, a 35.09 ct Kashmir sapphire, sold at Christie's Hong Kong in May 2025 for about $9.56 million, reported as about $272,000 per carat, an auction record for sapphire. A 17.43 ct Kashmir sapphire ring sold at Bonhams London in 2019 (Bonhams reported about $54,000 per carat). Lotus Gemology lists Burma records up to about $90,000 per carat and Sri Lanka records up to about $51,000 per carat (record sales, several of them mounted). A necklace of sixteen Kashmir sapphires sold for about $16.2 million at Christie's Hong Kong in 2025.\n- **Padparadscha (records, mostly mounted).** Lotus Gemology lists an 8.01 ct padparadscha sold at Sotheby's Hong Kong in 2017 at about $97,500 per carat and a 28.04 ct stone at Christie's at about $88,800 per carat. Other padparadscha results compiled by a dealer in 2018 work out to roughly $4,600 to $19,300 per carat for 10–31 ct stones. These are record or jewel sales, not a market range. An unheated 20.12 ct padparadscha was offered at Bonhams in 2018 with an estimate of $75,000–85,000 (about $3,700–4,200 per carat); the result was not shown.\n- **Pink, yellow and star (one loose result each, so not in the table).** At Bonhams Los Angeles in 2018 an unheated 5.45 ct slightly brownish pink sapphire from East Africa sold for $7,500 (about $1,380 per carat), and an unheated 8.68 ct yellow sapphire from Sri Lanka sold for $3,125 (about $360 per carat). In 2020 an unheated 31.63 ct Burmese blue star sapphire sold there for $8,200 (about $260 per carat).\n- **Unheated blue (one guide only).** IGS gives $2,000–10,000 per carat for unheated, pure blue sapphire depending on size, and says Kashmir stones can sometimes exceed $200,000 per carat.\n\nWe found no public price data for Pakistani sapphire. Wholesale prices for any color, and prices for rough, are not well documented.",
+  "prices": [
+    {
+      "type": "Blue sapphire, loose",
+      "origin": "Any (results from Sri Lanka and one unstated origin)",
+      "tier": "good",
+      "sizeBand": "any",
+      "treatment": "either",
+      "low": 140,
+      "high": 1350,
+      "currency": "USD",
+      "unit": "carat",
+      "market": "retail",
+      "asOf": "2026-11-01T00:00:00.000Z",
+      "confidence": "low",
+      "note": "Three loose stones of about 2.4–6 ct at auction (Bonhams 2016 and 2018, with buyer's premium; one undated Phillips sale): a heated 6.04 ct ($1,345/ct), an unheated 2.37 ct ($527/ct) and a 4.61 ct of unstated treatment ($138/ct). Very few public results.",
+      "cite": "bonhams-2016, bonhams-2018, phillips-unmounted"
+    }
+  ],
+  "treatmentsIntro": "Most sapphire on the market has been heated, and the trade accepts heating when it is disclosed. Other treatments change value much more: beryllium diffusion, titanium surface diffusion, glass filling and irradiation. Some of these can only be found by a qualified laboratory. The LMHC laboratories report heating as \"indications of heating\" or \"no indications of heating\", and name diffusion and filling separately. BALTORO states the treatment of every stone: heated, untreated, other treatment, or not known.",
+  "treatments": [
+    {
+      "treatment": "Heating",
+      "prevalence": "common",
+      "stability": "Permanent under normal wear",
+      "detection": "Laboratories look for heat-altered inclusions and spectral changes; low-temperature heating can leave some inclusions unchanged",
+      "valueEffect": "Accepted; unheated stones with a laboratory report sell for more",
+      "care": "Very durable; intense heat can make corners slightly more brittle",
+      "cite": "gia-treatment, gia-care, lmhc-is7, gemdat-sapphire"
+    },
+    {
+      "treatment": "Beryllium (lattice) diffusion",
+      "prevalence": "common",
+      "stability": "Considered permanent; shallow color can be cut away on repolishing",
+      "detection": "Many cases by standard tests; some need a laboratory with mass spectrometry",
+      "valueEffect": "Lowers value greatly; a stone so treated cannot be called padparadscha",
+      "care": "No special care, but avoid re-cutting",
+      "cite": "gia-emmett-2003, gia-treatment, lmhc-is2, lmhc-is4, gemdat-sapphire"
+    },
+    {
+      "treatment": "Titanium and iron surface diffusion",
+      "prevalence": "occasional",
+      "stability": "Stable to cleaning; removed if the stone is repolished or recut",
+      "detection": "Color concentrated at facet edges and girdle when the stone is immersed in liquid",
+      "valueEffect": "Lowers value greatly",
+      "care": "Avoid repolishing or recutting",
+      "cite": "gia-kane-1990, igs-info, gemdat-sapphire, lmhc-is2"
+    },
+    {
+      "treatment": "Glass filling of fissures",
+      "prevalence": "unknown",
+      "stability": "Filler can be damaged by heat and chemicals",
+      "detection": "Usually visible to a gemologist with magnification",
+      "valueEffect": "Lowers value; must be disclosed; excludes the padparadscha name",
+      "care": "Clean only with a damp cloth; keep away from heat and even mild acids such as lemon juice",
+      "cite": "gia-care, gia-treatment, lmhc-is4"
+    },
+    {
+      "treatment": "Irradiation",
+      "prevalence": "rare",
+      "stability": "Unstable: some irradiated orange or yellow fades in light",
+      "detection": "Laboratory color stability (fading) test",
+      "valueEffect": "Not accepted for the padparadscha name",
+      "care": "Keep away from strong light",
+      "cite": "gia-treatment, igs-info, lmhc-is4"
+    }
+  ],
+  "imitations": [
+    {
+      "name": "Synthetic sapphire (flame fusion)",
+      "kind": "synthetic",
+      "howToTell": "Made since the early 1900s by the Verneuil flame-fusion method in every sapphire color. Same hardness and refractive index as natural. Look for curved growth lines and gas bubbles; laboratories also use ultraviolet imaging and trace elements.",
+      "cite": "wikipedia-verneuil, gia-verneuil-2022, igs-info"
+    },
+    {
+      "name": "Other synthetic sapphire (flux, pulled, hydrothermal)",
+      "kind": "synthetic",
+      "howToTell": "Grown by several other methods. These can contain inclusions that look natural, so separation often needs a laboratory.",
+      "cite": "igs-info"
+    },
+    {
+      "name": "Doublets",
+      "kind": "simulant",
+      "howToTell": "Two pieces glued together, for example a garnet or green sapphire top over a synthetic blue sapphire base, or blue glass. Look at the girdle for a join line and for a change in luster between top and bottom.",
+      "cite": "gemdat-sapphire"
+    }
+  ],
+  "quality": "## Color\n\nJudge color first, face up, in daylight-equivalent light. Look for a saturated, even color without gray or brown. For blue, GIA's most valued range is velvety blue to violetish blue in medium to medium-dark tones. Very dark stones that look black in low light, and pale stones, are worth less. For padparadscha the color must be a pastel mix of pink and orange; for color-change stones the strength of the change matters most.\n\n## Clarity\n\nBlue sapphire is often cleaner than ruby, but some inclusions are normal. Fine silk can add a soft, velvety look. Inclusions that reach the surface or threaten durability lower the price sharply. Very clean, fine stones are rare.\n\n## Cut\n\nSapphire is often cut with a brilliant crown and a step-cut pavilion. Cutters orient the stone for the best face-up color, so look for an even color across the face and no large dark or washed-out areas. Stars must be cut as cabochons with a well-centered star.\n\n## Size\n\nMost commercial blue sapphire is under 5 carats. Large fine stones are much rarer than large commercial ones, so price per carat rises steeply with size in fine qualities.\n\n## Questions to ask\n\n- Is the stone heated, or does it carry a report saying \"no indications of heating\"?\n- Has it been tested for beryllium diffusion? This matters most for orange, yellow and padparadscha colors.\n- Which laboratory issued the report? Color terms such as \"royal blue\" or \"cornflower\" are that laboratory's opinion, not a shared standard.\n- If origin is claimed (Kashmir, Burma, Ceylon), is it stated on a report from a laboratory that issues origin opinions?",
+  "qualityCite": "gia-quality, gia-sapphire, gia-treatment, lmhc-is4, lmhc-is9, gubelin-colour-terms, gia-emmett-2003",
+  "care": "Sapphire is 9 on the Mohs scale, with excellent toughness and no cleavage. It suits rings and every-day jewelry. Untreated, heated and lattice-diffused sapphire need no special care.\n\n- Warm soapy water and a soft brush are always safe.\n- Ultrasonic and steam cleaners are usually safe for untreated, heated and diffusion-treated stones.\n- Glass-filled, cavity-filled or dyed stones: use only a damp cloth, and keep them away from heat and chemicals. Even mild acids such as lemon juice can damage the filler.\n- Boric acid powder, used in jewelry repair, can etch the surface of any sapphire.\n- Stones with a shallow diffused color layer should not be repolished or recut.",
+  "careCite": "gia-care, gia-kane-1990",
+  "folklore": "The name comes from the Greek \"sappheiros\", which probably referred to lapis lazuli. Sapphire has long stood for nobility, truth, sincerity and faithfulness. In legend, kings and queens of ancient Greece and Rome believed blue sapphire protected them from envy and harm. In the Middle Ages, clergy wore it as a symbol of Heaven, and ordinary people thought it drew heavenly blessings. Other traditions said it guarded chastity, made peace between enemies and revealed the secrets of oracles. These are stories from history, not properties of the stone.\n\n## History\n\n- **Kashmir.** Sapphire was found around 1881 near Soomjam in the Padar district, apparently exposed by a landslide. The richest mining lasted only until about 1887.\n- **Padparadscha.** The name comes from the Sinhalese for lotus flower, and the color was first known from Sri Lanka.\n- **Famous stones.** The 330 ct Star of Asia star sapphire is in the Smithsonian's collection. In 1981 Prince Charles gave Lady Diana Spencer a blue sapphire engagement ring.\n- **Birthstone and anniversaries.** Sapphire is the birthstone for September and the gem for the 5th and 45th wedding anniversaries.",
+  "folkloreCite": "gia-lore, gia-sapphire, gia-kashmir-reading, gemdat-padar",
+  "faq": [
+    {
+      "question": "Are all sapphires blue?",
+      "answer": "No. Sapphire is corundum of any color except red, which is ruby. Pink, yellow, orange, purple, green and colorless sapphire all exist. When the trade says \"sapphire\" alone, it means blue.",
+      "cite": "gia-description, gia-lore"
+    },
+    {
+      "question": "Are most sapphires heated?",
+      "answer": "Yes. Heating improves color and clarity, and it is permanent and accepted when disclosed. Stones with a laboratory report saying \"no indications of heating\" sell for more.",
+      "cite": "gia-treatment, igs-info, lmhc-is7"
+    },
+    {
+      "question": "What is a padparadscha sapphire?",
+      "answer": "A sapphire with a pastel mix of pinkish orange to orangey pink. Under the shared definition of the major laboratories it may be heated, but not beryllium-diffused, filled, irradiated or coated, and its color must pass a stability test. Laboratories still apply the borders with some judgment.",
+      "cite": "lmhc-is4, gia-padparadscha-faq"
+    },
+    {
+      "question": "What do \"royal blue\" and \"cornflower\" mean on a report?",
+      "answer": "They are color terms used by some laboratories, not shared standards. Gübelin and SSEF use \"royal blue\" only for untreated stones of intense, even blue; other laboratories use their own criteria. Read the term as that laboratory's opinion.",
+      "cite": "gubelin-colour-terms, natjeweler-ssef-gubelin-2016"
+    },
+    {
+      "question": "Is sapphire found in Pakistan?",
+      "answer": "Yes, in small, little-documented amounts. Blue, pink and purple corundum occurs in the marbles of the Hunza Valley in Gilgit-Baltistan, and pink to purple sapphire comes from the Batakundi area of the upper Kaghan Valley.",
+      "cite": "gia-gubelin-1982, gia-localities-2010, gia-batakundi-2009, guild-azad-kashmir-2023"
+    },
+    {
+      "question": "Why are Kashmir sapphires so expensive?",
+      "answer": "They come from a small deposit worked mainly in the 1880s, and their velvety blue became the benchmark for the gem. A Kashmir origin report adds a large premium, and the 35.09 ct Regent Kashmir set an auction record in 2025.",
+      "cite": "gia-kashmir-reading, gia-batakundi-2009, lotus-auction-records, instoremag-regent-2025"
+    },
+    {
+      "question": "How much does sapphire cost?",
+      "answer": "It ranges widely. Loose commercial to good blue stones of a few carats have sold at auction for roughly $140 to $1,350 per carat. Fine unheated stones, and Kashmir, Burma and padparadscha stones with laboratory reports, cost far more, and record sales have passed $250,000 per carat. Treatment, color and size make the biggest differences.",
+      "cite": "bonhams-2016, bonhams-2018, phillips-unmounted, bonhams-2020-star, igs-info, lotus-auction-records, bonhams-press-2019, nsc-padparadscha-2018, gemsworld-2026"
+    },
+    {
+      "question": "Can I wear sapphire every day?",
+      "answer": "Yes. It is very hard, tough and has no cleavage. Glass-filled stones are the exception: they need gentle cleaning and no heat or chemicals.",
+      "cite": "gia-care"
+    },
+    {
+      "question": "Which birthstone and anniversary is sapphire?",
+      "answer": "It is the birthstone for September and the gem for the 5th and 45th wedding anniversaries.",
+      "cite": "gia-sapphire"
+    }
+  ],
+  "sources": [
+    {
+      "key": "gia-sapphire",
+      "title": "Sapphire (Gem Encyclopedia)",
+      "publisher": "GIA",
+      "url": "https://www.gia.edu/sapphire",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gia-description",
+      "title": "Sapphire Description",
+      "publisher": "GIA",
+      "url": "https://www.gia.edu/sapphire-description",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gia-quality",
+      "title": "Sapphire Quality Factors",
+      "publisher": "GIA",
+      "url": "https://www.gia.edu/sapphire-quality-factor",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gia-lore",
+      "title": "Sapphire History and Lore",
+      "publisher": "GIA",
+      "url": "https://www.gia.edu/sapphire-history-lore",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gia-care",
+      "title": "Ruby and Sapphire Care and Cleaning Guide",
+      "publisher": "GIA",
+      "url": "https://www.gia.edu/sapphire-care-cleaning",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gia-treatment",
+      "title": "Gemstone Treatments",
+      "publisher": "GIA",
+      "url": "https://www.gia.edu/gem-treatment",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gia-padparadscha-faq",
+      "title": "FAQ: Is my sapphire a real padparadscha?",
+      "publisher": "GIA",
+      "url": "https://www.gia.edu/gia-faq-sapphire-real-padparadscha",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gia-kashmir-reading",
+      "title": "Reading List: Kashmir Sapphires",
+      "publisher": "GIA",
+      "url": "https://www.gia.edu/articles/reading-list-kashmir-sapphires",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gia-batakundi-2009",
+      "title": "Sapphires reportedly from Batakundi/Basil area (V. Pardieu et al.)",
+      "publisher": "GIA Laboratory Bangkok",
+      "published": "May 2009",
+      "url": "https://www.gia.edu/doc/batakundi_sapphire.pdf",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gia-localities-2010",
+      "title": "Diamond and colored stone localities active 2000–2010 (data depository)",
+      "publisher": "GIA, Gems & Gemology",
+      "published": "Fall 2010",
+      "url": "https://www.gia.edu/doc/Fall-2010-Gems-Gemology-Diamond-Colored-Stone-Localities.pdf",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gia-gubelin-1982",
+      "title": "Gemstones of Pakistan: emerald, ruby, and spinel (E. J. Gübelin)",
+      "publisher": "GIA, Gems & Gemology",
+      "published": "Fall 1982",
+      "url": "https://www.gia.edu/doc/Fall-1982-Gems-Gemology-Pakistan-Emerald-Ruby-Spinel.pdf",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gia-emmett-2003",
+      "title": "Beryllium diffusion of ruby and sapphire (J. L. Emmett et al.)",
+      "publisher": "GIA, Gems & Gemology",
+      "published": "Summer 2003",
+      "url": "https://www.gia.edu/gems-gemology/summer-2003-beryllium-diffusion-ruby-sapphire-emmett",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gia-kane-1990",
+      "title": "The identification of blue diffusion-treated sapphires (R. E. Kane et al.)",
+      "publisher": "GIA, Gems & Gemology",
+      "published": "Summer 1990",
+      "url": "https://www.gia.edu/doc/the_identification_of_blue_diffusion_treated_sapphires.pdf",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gia-bemainty-2017",
+      "title": "Sapphires from the gem rush Bemainty area, Ambatondrazaka (Madagascar) (V. Pardieu et al.)",
+      "publisher": "GIA Laboratory Bangkok",
+      "published": "February 2017",
+      "url": "https://www.gia.edu/doc/Sapphires-Gem-Rush-Bemainty-area-Ambatondrazaka-Madagascar.pdf",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gia-verneuil-2022",
+      "title": "Synthetic sapphire with Rose channels",
+      "publisher": "GIA, Gems & Gemology",
+      "published": "Fall 2022",
+      "url": "https://www.gia.edu/gems-gemology/fall-2022-gemnews-synthetic-sapphire-with-rose-channels",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "lmhc-is2",
+      "title": "Information Sheet #2: Corundum, lattice diffusion of foreign elements other than hydrogen (version 9)",
+      "publisher": "Laboratory Manual Harmonisation Committee",
+      "published": "May 2025",
+      "url": "https://www.lmhc-gemmology.org/wp-content/uploads/2025/09/LMHC-Information-Sheet_2_V9_2025.pdf",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "lmhc-is4",
+      "title": "Information Sheet #4: Padparadscha sapphire (version 11)",
+      "publisher": "Laboratory Manual Harmonisation Committee",
+      "published": "May 2025",
+      "url": "https://www.lmhc-gemmology.org/wp-content/uploads/2025/09/LMHC-Information-Sheet_4_V11_2025.pdf",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "lmhc-is7",
+      "title": "Information Sheet #7: Corundum, no indications of heating and indications of heating (version 6)",
+      "publisher": "Laboratory Manual Harmonisation Committee",
+      "published": "February 2023",
+      "url": "https://www.lmhc-gemmology.org/wp-content/uploads/2023/06/LMHC-Information-Sheet_7_V6_2023.pdf",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "lmhc-is9",
+      "title": "Information Sheet #9: Alexandrite and other colour-change gemstones (version 4)",
+      "publisher": "Laboratory Manual Harmonisation Committee",
+      "published": "February 2023",
+      "url": "https://www.lmhc-gemmology.org/wp-content/uploads/2023/06/LMHC-Information-Sheet_9_V4_2023.pdf",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gubelin-colour-terms",
+      "title": "Gemstone Colour Terms",
+      "publisher": "Gübelin Gem Lab",
+      "url": "https://gubelingemlab.com/en/gemstonecolourterms",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "natjeweler-ssef-gubelin-2016",
+      "title": "SSEF, Gübelin agree on gem color standards (B. Branstrator)",
+      "publisher": "National Jeweler",
+      "published": "March 2016",
+      "url": "https://www.nationaljeweler.com/articles/8784-ssef-gubelin-agree-on-gem-color-standards",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "guild-azad-kashmir-2023",
+      "title": "Sapphire origin unveiled: Azad Kashmir",
+      "publisher": "GUILD Gem Laboratories",
+      "published": "May 2023",
+      "url": "https://www.guildgemlab.com/news/sapphire-origin-unveiled-azad-kashmir/",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gemdat-sapphire",
+      "title": "Sapphire",
+      "publisher": "Gemdat.org",
+      "url": "https://www.gemdat.org/gem-3529.html",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gemdat-padar",
+      "title": "Kashmir sapphire mines, Pádar, Kishtwar district",
+      "publisher": "Gemdat.org",
+      "url": "https://www.gemdat.org/loc-240921.html",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gemdat-ilakaka",
+      "title": "Ilakaka gem deposit",
+      "publisher": "Gemdat.org",
+      "url": "https://gemdat.org/loc-27802.html",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "igs-info",
+      "title": "Sapphire Value, Price, and Jewelry Information",
+      "publisher": "International Gem Society",
+      "published": "Updated July 2025",
+      "url": "https://www.gemsociety.org/article/sapphire-jewelry-and-gemstone-information/",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "jb-ssef-bemainty-2017",
+      "title": "'Kashmir-like' sapphires from Madagascar enter gem trade",
+      "publisher": "Jewellery Business",
+      "published": "April 2017",
+      "url": "https://www.jewellerybusiness.com/news/kashmir-like-sapphires-from-madagascar-enter-gem-trade/",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "wikipedia-verneuil",
+      "title": "Verneuil method",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Verneuil_method",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "lotus-auction-records",
+      "title": "Ruby, Sapphire and Spinel Auction Records: Under the Hammer",
+      "publisher": "Lotus Gemology",
+      "published": "Data as of June 2025",
+      "url": "https://lotusgemology.com/resources/articles/160-ruby-sapphire-spinel-auction-records-under-the-hammer-lotus-gemology",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "instoremag-regent-2025",
+      "title": "The Regent Kashmir breaks sapphire price record at Christie's Hong Kong",
+      "publisher": "INSTORE",
+      "published": "June 2025",
+      "url": "https://instoremag.com/the-regent-kashmir-breaks-sapphire-price-record-at-christies-hong-kong/",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "bonhams-press-2019",
+      "title": "A 17.43 carat Kashmir sapphire sells for £723,000 at Bonhams London Jewels sale",
+      "publisher": "Bonhams",
+      "published": "April 2019",
+      "url": "https://www.bonhams.com/press_release/27942",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "gemsworld-2026",
+      "title": "GemsWorld 2026: ruby and sapphire market (pp. 23, 32–33)",
+      "publisher": "JNA (Jewellery News Asia)",
+      "published": "2026",
+      "url": "https://news.jewellerynet.com/uploads/ebook/Supplement/GEMSWORLDS-2026/32",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "nsc-padparadscha-2018",
+      "title": "Padparadscha sapphires at auction are outperforming expectations",
+      "publisher": "The Natural Sapphire Company (dealer)",
+      "published": "November 2018",
+      "url": "https://www.thenaturalsapphirecompany.com/blog/padparadscha-sapphires-at-auction-are-outperforming-expectations",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "bonhams-2016",
+      "title": "Lot 225, sale 23475 (Los Angeles): Sapphire, 6.04 ct, heated",
+      "publisher": "Bonhams",
+      "published": "December 2016",
+      "url": "https://www.bonhams.com/auction/23475/lot/225/sapphire",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "bonhams-2018",
+      "title": "Lots 4261, 4265, 4269 and 4273, sale 24619 (Los Angeles)",
+      "publisher": "Bonhams",
+      "published": "May 2018",
+      "url": "https://www.bonhams.com/auction/24619/lot/4265/blue-sapphire",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "bonhams-2020-star",
+      "title": "Lot 1320, sale 26150 (Los Angeles): Star sapphire, 31.63 ct",
+      "publisher": "Bonhams",
+      "published": "October 2020",
+      "url": "https://www.bonhams.com/auction/26150/lot/1320/star-sapphire",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    },
+    {
+      "key": "phillips-unmounted",
+      "title": "Lot 16, Jewels sale NY060123: Unmounted sapphire, 4.61 ct",
+      "publisher": "Phillips",
+      "url": "https://www.phillips.com/detail/187465",
+      "accessed": "2026-11-06T00:00:00.000Z"
+    }
+  ],
+  "origins": [
+    {
+      "slug": "sri-lanka",
+      "name": "Sri Lanka",
+      "kind": "country",
+      "lat": 7,
+      "lng": 81,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Geography_of_Sri_Lanka"
+      ]
+    },
+    {
+      "slug": "myanmar",
+      "name": "Myanmar",
+      "kind": "country",
+      "lat": 22,
+      "lng": 98,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Geography_of_Myanmar"
+      ]
+    },
+    {
+      "slug": "tanzania",
+      "name": "Tanzania",
+      "kind": "country",
+      "lat": -6,
+      "lng": 35,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Geography_of_Tanzania"
+      ]
+    },
+    {
+      "slug": "australia",
+      "name": "Australia",
+      "kind": "country",
+      "lat": -23.6,
+      "lng": 133.4,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Geography_of_Australia"
+      ]
+    },
+    {
+      "slug": "thailand",
+      "name": "Thailand",
+      "kind": "country",
+      "lat": 15,
+      "lng": 100,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Geography_of_Thailand"
+      ]
+    },
+    {
+      "slug": "cambodia",
+      "name": "Cambodia",
+      "kind": "country",
+      "lat": 13,
+      "lng": 105,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Geography_of_Cambodia"
+      ]
+    },
+    {
+      "slug": "united-states",
+      "name": "United States",
+      "kind": "country",
+      "lat": 40,
+      "lng": -100,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Geography_of_the_United_States"
+      ]
+    },
+    {
+      "slug": "montana",
+      "name": "Montana",
+      "kind": "region",
+      "parent": "united-states",
+      "lat": 47,
+      "lng": -110,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Montana"
+      ]
+    }
+  ]
+}
